@@ -2289,6 +2289,7 @@
      page, so the list never moves; only the visible panel shrinks (title slides up, secondary rows fade, search stays).
      Scrolling back up expands it step by step and it is full again at the top. Focusing the search opens it fully
      (letter keys and filters are needed for typing). One rAF per frame, transform/height/opacity only. */
+  var COLLAPSE = false;
   function initCollapse() {
     var wrap = $('hwrap'), top = $('htop'), hin = $('hin'), sb = hin && hin.querySelector('.searchbox');
     if (!wrap || !top || !hin || !sb) return;
@@ -2304,7 +2305,8 @@
     function apply() {
       raf = 0;
       var y = window.scrollY || window.pageYOffset || 0;
-      var c = focus ? 0 : Math.max(0, Math.min(M.range, y));
+      // header stays full and fixed (same as inside Claude): rows and search never hide on scroll
+      var c = (focus || !COLLAPSE) ? 0 : Math.max(0, Math.min(M.range, y));
       if (c === lastC) return; lastC = c;
       var k = M.range ? c / M.range : 0;
       top.style.height = (M.full - c) + 'px';
