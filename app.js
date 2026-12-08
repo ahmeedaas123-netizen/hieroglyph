@@ -2289,23 +2289,29 @@
      page, so the list never moves; only the visible panel shrinks (title slides up, secondary rows fade, search stays).
      Scrolling back up expands it step by step and it is full again at the top. Focusing the search opens it fully
      (letter keys and filters are needed for typing). One rAF per frame, transform/height/opacity only. */
-  var COLLAPSE = false;
+  var COLLAPSE = true;
   function initCollapse() {
     var wrap = $('hwrap'), top = $('htop'), hin = $('hin'), sb = hin && hin.querySelector('.searchbox');
     if (!wrap || !top || !hin || !sb) return;
     var M = { full: 0, range: 0, slide: 0 }, focus = false, raf = 0, lastC = -1;
     function measure() {
       var cs = getComputedStyle(top), pt = parseFloat(cs.paddingTop) || 0, pb = parseFloat(cs.paddingBottom) || 0;
+      M.pt = cs.paddingTop; M.pb = cs.paddingBottom;
       M.full = Math.round(pt + hin.offsetHeight + pb);
-      M.slide = Math.max(0, sb.offsetTop - pt);
+      // distance of the search box from the top of the panel; measured on screen because Safari makes the
+      // panel itself the offsetParent (offsetTop minus the status-bar padding went to 0 on the home-screen app)
+      M.slide = Math.max(0, Math.round(sb.getBoundingClientRect().top - hin.getBoundingClientRect().top));
       M.range = Math.max(0, M.full - Math.round(pt + sb.offsetHeight + pb));
       wrap.style.height = M.full + 'px';
       lastC = -1; apply();
     }
     function apply() {
       raf = 0;
+      // iPhone home-screen app: the status-bar (safe-area) padding can arrive after the first measure;
+      // a stale measure clips the rows at the bottom and, when collapsed, the search box itself
+      var cs = getComputedStyle(top);
+      if (cs.paddingTop !== M.pt || cs.paddingBottom !== M.pb) { measure(); return; }
       var y = window.scrollY || window.pageYOffset || 0;
-      // header stays full and fixed (same as inside Claude): rows and search never hide on scroll
       var c = (focus || !COLLAPSE) ? 0 : Math.max(0, Math.min(M.range, y));
       if (c === lastC) return; lastC = c;
       var k = M.range ? c / M.range : 0;
@@ -2326,6 +2332,10 @@
     $('q').addEventListener('focus', function () { focus = true; fy = window.scrollY || 0; animate(); });
     $('q').addEventListener('blur', function () { focus = false; animate(); });
     if (window.ResizeObserver) new ResizeObserver(function () { measure(); }).observe(hin);
+    window.addEventListener('orientationchange', function () { setTimeout(measure, 300); });
+    window.addEventListener('pageshow', function () { measure(); });
+    if (window.visualViewport) window.visualViewport.addEventListener('resize', function () { lastC = -1; apply(); });
+    [300, 1000, 2500].forEach(function (t) { setTimeout(function () { lastC = -1; apply(); }, t); });
     measure(); wrap.classList.add('ready');
     window.__hdr = function () { return { full: M.full, range: M.range, height: top.offsetHeight, k: +wrap.style.getPropertyValue('--hc') || 0 }; };
   }
