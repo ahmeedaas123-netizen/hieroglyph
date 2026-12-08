@@ -1930,6 +1930,21 @@
   }
 
   function saveBlob(blob, name, okMsg) {
+    // inside Claude the page must hand files to the platform (browser downloads are blocked in the frame)
+    var dlNs = (typeof claude !== 'undefined' && claude && claude.use) ? claude.use('downloads') : Promise.resolve(null);
+    Promise.resolve(dlNs).then(function (ns) {
+      if (!ns) { plain(); return; }
+      ns.save({ filename: name, data: blob }).then(function (r) { if (r && r.status === 'saved') toast(okMsg); }, function (e) {
+        var c = e && e.code;
+        if (c === 'declined') return;
+        if (c === 'host_unavailable') { toast('التطبيق لا يسمح بحفظ الملفات هنا؛ افتح القاموس من المتصفح'); return; }
+        if (c === 'rate_limited') { toast('انتظر قليلًا ثم حاول مرة أخرى'); return; }
+        plain();
+      });
+    }, plain);
+    function plain() { saveBlobPlain(blob, name, okMsg); }
+  }
+  function saveBlobPlain(blob, name, okMsg) {
     try {
       var file = new File([blob], name, { type: blob.type || 'application/octet-stream' });
       if (navigator.canShare && navigator.canShare({ files: [file] }) && navigator.share) {
@@ -1958,22 +1973,7 @@
     var out = JSON.stringify({ app: 'hdict', kind: 'backup', v: 1, at: new Date().toISOString(),
       count: { fav: d.fav.length, words: d.words.length, edits: Object.keys(d.edits || {}).length, notes: (d.nb || []).length }, data: d });
     var name = 'hieroglyph-backup-' + new Date().toISOString().slice(0, 10) + '.json';
-    var blob = new Blob([out], { type: 'application/json' });
-    try {
-      var file = new File([blob], name, { type: 'application/json' });
-      if (navigator.canShare && navigator.canShare({ files: [file] }) && navigator.share) {
-        navigator.share({ files: [file], title: name }).then(function () { toast('تم حفظ النسخة'); }, function (e) { if (!e || e.name !== 'AbortError') dl(); });
-        return;
-      }
-    } catch (e) { /* fall back to a download */ }
-    dl();
-    function dl() {
-      try {
-        var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
-        document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
-        toast('تم تنزيل النسخة الاحتياطية');
-      } catch (e) { toast('تعذّر التنزيل'); }
-    }
+    saveBlob(new Blob([out], { type: 'application/json' }), name, 'تم حفظ النسخة الاحتياطية');
   }
   function backupRestorePick() {
     var inp = document.createElement('input'); inp.type = 'file'; inp.accept = '.json,application/json';
