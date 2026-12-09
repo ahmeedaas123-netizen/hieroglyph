@@ -285,7 +285,7 @@
   var EQS = { on: false, txt: 'ج=چ ب=پ' };
   try { var sv = JSON.parse(localStorage.getItem('hdlab.eq') || 'null'); if (sv) EQS = { on: !!sv.on, txt: String(sv.txt || EQS.txt) }; } catch (e) { }
   function saveEq() { try { localStorage.setItem('hdlab.eq', JSON.stringify(EQS)); } catch (e) { } }
-  function eqOpt() { return EQS.on ? parseEq(EQS.txt) : null; }
+  function eqOpt() { return null; }   // the old separate «ج=چ» switch was folded into the single sound-shift switch
   var SH_DEFAULT = 'ب=پ # المصرية: فقدان الجهر في المصرية المتأخرة\nج=چ # طريقة الكتابة: ج (g) وچ (ḏ)\nج=د # من جدولك\nچ=د # المصرية: ḏ صارت d/t في المصرية المتأخرة والقبطية\nچ=ت # المصرية: ḏ صارت t (ⲧ) في القبطية\nث=ت # المصرية: ṯ صارت t — مصر والشام اليوم (ثلاجة ← تلاجة) — والأجانب\nث=چ # المصرية: ṯ وḏ صارتا ϫ في بعض اللهجات القبطية\nث=س # مصر في الكلمات الفصيحة (ثانية ← سانية) — والأجانب\nك=ث # المصرية: تبادل k وṯ\nد=ت # المصرية: فقدان الجهر في المصرية المتأخرة\nج=ك # المصرية: g صارت k في المصرية المتأخرة\nس=ز # المصرية: s وz اندمجتا منذ المصرية الوسطى\nس=ش # اليونانية بلا ش: š المصرية كُتبت σ (س) — وتبادل الصفير والتفشي\nخ=غ # المصرية: ḫ وẖ اندمجتا\nغ=ش # المصرية: ẖ صارت š (ϣ) في القبطية\nخ=ش # المصرية: ḫ صارت š في بعض الكلمات القبطية\nح=ه # المصرية: ḥ وh اندمجتا في القبطية — والأجانب ينطقون الحاء هاء\nح=خ # إبدال الحلقيات\nع=أ # المصرية المتأخرة: ضعف العين — والأجانب ينطقون العين همزة\nه=أ # إبدال الحلقيات\nر=أ # المصرية: r ضعفت إلى همزة وسقطت في آخر الكلمة\nر=ل # المصرية: الراء كُتبت لامًا في اليونانية والسامية، واللام كُتبت راءً في المصرية\nن=ل # المصرية: اللام كانت تُكتب بالنون أو nr\nن=م # الإقلاب: النون قبل الباء تُنطق ميمًا\nب=و # المصرية المتأخرة: b قريبة من w/v (ⲃ في القبطية)\nب=ف # تقارب الشفويات\nم=ب # تقارب الشفويات\nق=ك # العراق وأرياف فلسطين (قلب ← كلب) — والأجانب\nق=ج # الخليج والبادية واليمن وصعيد مصر (القاف g) — والمصرية: q وg\nق=أ # القاهرة ومدن الشام (قال ← آل)\nق=غ # السودان وبعض اليمن\nج=ي # الخليج (دجاج ← دياي)\nك=چ # الخليج والعراق ونجد (كلب ← چلب)\nذ=د # مصر والشام (ذهب ← دهب)\nذ=ز # مصر في الكلمات الفصيحة (ذكي ← زكي) — والأجانب\nظ=ض # اندماج الضاد والظاء في أغلب اللهجات\nظ=ز # مصر (ظريف ← زريف) — والأجانب\nض=ز # مصر في بعض الكلمات (ضابط ← زابط)\nض=د # الأجانب ينطقون الضاد دالًا — ومصر والشام في بعض الكلمات\nص=س # الأجانب: الحرف المفخم يُنطق مرققًا\nط=ت # الأجانب: الحرف المفخم يُنطق مرققًا\nخ=ك # الأجانب: لا خاء عندهم فتُنطق كافًا (kh ← k)\nخ=ه # الأجانب: الخاء تُنطق هاءً\nغ=ر # الأجانب (الفرنسية والألمانية): الغين تُسمع راءً\nغ=ج # الأجانب: الغين تُنطق g\nپ=ف # العربية بلا p: پ تُعرّب فاءً (pr-ꜥꜣ ← فرعون)\nو=ف # العربية بلا v: v تُعرّب فاءً\nچ=ش # العربية بلا ch: تُعرّب شينًا';
   function shTxt() { var S = H().state(); return typeof S.lsh === 'string' ? S.lsh : SH_DEFAULT; }
   function shOn() { var S = H().state(); return S.lshOn !== false; }
@@ -389,7 +389,7 @@
       if (!JS || !SGX || SGN !== hd.version()) { box.append(h('div', { class: 'empty', text: 'جاري تجهيز العلامات… لحظة' })); loadJS().then(function () { ensureSigns(); results(); }); return; }
       subView(box); return;
     }
-    box.append(eqBar(), shBar());
+    box.append(shBar());   // one switch only: the sound-shift table (it covers ج=چ and ب=پ too)
     if (!QV.trim()) {
       box.append(h('div', { class: 'labintro' },
         h('p', { text: 'اكتب أي لفظ بالحروف العربية أو اللاتينية، وتظهر كل الكلمات التي تحمله، مقسّمة إلى مجموعات منفصلة:' }),
@@ -405,12 +405,12 @@
     var ix = IX, key = QV + '\u0001' + IXN + '\u0001' + (EQS.on ? EQS.txt : '') + '\u0001' + (shOn() ? shTxt() : '');
     if (!LAST || LAST.k !== key) LAST = { k: key, r: ix.query(QV, { eq: eqOpt(), shifts: shOpt() }) };
     var R = LAST.r;
-    box.append(h('div', { class: 'labsum', text: R.total.toLocaleString('ar-EG') + ' كلمة · ' + (R.script === 'ar' ? 'بالنطق العربي' : 'بالنطق اللاتيني') + (EQS.on ? ' · مع توحيد الحروف' : '') + ' · ' + R.ms + ' ms' }));
+    box.append(h('div', { class: 'labsum', text: R.total.toLocaleString('ar-EG') + ' كلمة · ' + (R.script === 'ar' ? 'بالنطق العربي' : 'بالنطق اللاتيني') + (shOn() ? ' · التبادل الصوتي مفعّل' : '') + ' · ' + R.ms + ' ms' }));
     box.append(h('div', { class: 'labtabs' },
       [['words', 'الكلمات'], ['signs', 'العلامات']].map(function (x) {
         return h('button', { class: VIEW === x[0] ? 'on' : '', text: x[1], onclick: function () { VIEW = x[0]; SUB = null; results(); } });
       })));
-    box.append(h('button', { class: 'labsave', text: '☆ حفظ هذا البحث في مجموعة', onclick: function () { pickColl({ k: 'q', q: QV.trim(), eq: EQS.on ? EQS.txt : '' }); } }));
+    box.append(h('button', { class: 'labsave', text: '☆ حفظ هذا البحث في مجموعة', onclick: function () { pickColl({ k: 'q', q: QV.trim(), eq: '' }); } }));
     if (VIEW === 'signs') { signsView(box, R); return; }
     if (!R.total) { box.append(h('div', { class: 'empty', text: 'لا توجد كلمة تحمل هذا اللفظ.' })); return; }
     if (!R.groups.exact.length) {
@@ -1118,7 +1118,7 @@
       send.onclick = function () {
         if (AIBUSY) { if (AICTRL) AICTRL.abort(); return; }
         var text = ta.value.trim(); if (!text) { ta.focus(); return; }
-        var ctxTxt = 'سياق الصفحة: اللفظ الحالي في المختبر = «' + (QV.trim() || 'لا يوجد') + '»' + (EQS.on ? ' (مع توحيد الحروف ' + EQS.txt + ')' : '') +
+        var ctxTxt = 'سياق الصفحة: اللفظ الحالي في المختبر = «' + (QV.trim() || 'لا يوجد') + '»' + (shOn() ? ' (التبادل الصوتي مفعّل)' : '') +
           (CMP[0] ? '؛ الكلمة المختارة الأولى للمقارنة id=' + CMP[0] : '') + (CMP[1] ? '؛ الثانية id=' + CMP[1] : '') + '.';
         CHAT.push({ role: 'user', content: text });
         var msgs = CHAT.map(function (m, i) { return { role: m.role, content: i === 0 ? AI_RULES + '\n\n' + ctxTxt + '\n\nالسؤال: ' + m.content : (m.role === 'user' && i === CHAT.length - 1 ? ctxTxt + '\n\nالسؤال: ' + m.content : m.content) }; });
@@ -1170,7 +1170,7 @@
       c.items.forEach(function (it, ix) {
         var del = h('button', { class: 'labact', 'aria-label': 'حذف من المجموعة', text: '✕', onclick: function () { c.items.splice(ix, 1); c.u = Date.now(); hd.save(); results(); } });
         if (it.k === 'w') { var r = hd.byId(it.i); if (!r) return; var rw = row({ r: r }, 'coll'); rw.querySelector('.labacts').append(del); sec.append(rw); }
-        else sec.append(h('div', { class: 'labrow' }, h('button', { class: 'labmain labqrow', onclick: function () { if (it.eq) { EQS.on = true; EQS.txt = it.eq; saveEq(); } VIEW = 'words'; COLL = null; setQ(it.q); } },
+        else sec.append(h('div', { class: 'labrow' }, h('button', { class: 'labmain labqrow', onclick: function () { VIEW = 'words'; COLL = null; setQ(it.q); } },
           h('span', { class: 'labqi', text: '⌕' }), h('span', { class: 'labpa', text: it.q }), it.eq ? h('span', { class: 'labwhy', text: 'مع توحيد ' + it.eq }) : null), h('div', { class: 'labacts' }, del)));
       });
       box.append(sec);
