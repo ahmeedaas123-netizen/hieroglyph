@@ -2354,12 +2354,32 @@
     window.__hdr = function () { return { full: M.full, range: M.range, height: top.offsetHeight, k: +wrap.style.getPropertyValue('--hc') || 0 }; };
   }
 
+  /* short name of the source layer an entry comes from (same rules as the source panel of the word page) */
+  function srcName(r) {
+    function nm(x, d) { return (x && x.name) || d; }
+    if (r.u) return 'كلمة أضفتها أنت';
+    if (r.dk) return nm(DKSRC, 'Paul Dickson, Dictionary of Middle Egyptian (2006)');
+    if (r.vg) return nm(VGSRC, 'Mark Vygus, Middle Egyptian Dictionary (2018)');
+    if (r.n === 4) return 'كتاب القاموس الملوّن (PDF)';
+    if (r.n === 6 && r.ml) return nm(MLSRC, 'المجموعة المعجمية Vygus/Dickson');
+    if (r.n === 6 && r.hf) return nm(HRWSRC, 'ملفات Hierowords');
+    if (r.n === 6) return nm(APPSRC, 'تطبيق English Hieroglyph Dictionary 2.0.4');
+    if (r.n === 5 && r.sx === 't') return nm(TNSRC, 'قائمة TLA الحالية');
+    if (r.n === 5 && r.sx === 'o') return nm(ORSRC, 'ORAEC — كتابات TLA');
+    if (r.n === 5) return nm(LEMSRC, 'TLA Lemmata 2024');
+    if (r.n === 3) return nm(USRSRC, 'مدخلات المستخدم');
+    if (r.n === 2) return nm(EXTSRC, 'قواميس مجمّعة');
+    if (r.n === 7) return nm(AAEWSRC, 'AAEW');
+    if (r.n === 8) return nm(KKSRC, 'ويكيقاموس المصري القديم');
+    if (r.n) return nm(TLASRC, 'طبقة مستقلة');
+    return 'TLA / BBAW — قائمة الكلمات الأساسية';
+  }
   /* small read-only bridge for lab.js (records are shared, never copied) */
   window.__HD = {
     all: function () { return ALL; }, byId: function (id) { return BYID.get(id); }, h: h, disp: disp, effAr: effAr, isMT: isMT,
     hieroEl: hieroEl, hiero: function () { return HIERO_OK; }, openDetail: openDetail,
     ensureEnc: ensureEnc, jsm: function () { return JSM; },
-    rel: function () { return REL; }, state: function () { return S; }, save: function () { scheduleSave(); }, toast: toast, meanOf: meanOf,
+    srcName: srcName, rel: function () { return REL; }, state: function () { return S; }, save: function () { scheduleSave(); }, toast: toast, meanOf: meanOf,
     signEl: function (c, ch, w, hh) { return signEl(c, ch || GCMAP[c] || '', null, w || 60, hh || 48); },
     E: E, bookSigns: function () { return SIGNS.map(function (o) { return { c: sgv(o, 'c'), p: sgv(o, 'p') }; }); }, glyphOf: function (c) { return GCMAP[c] || NOIMG[c] || ''; },
     ready: function () { return LOADED && !INDEXING; },

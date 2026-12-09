@@ -314,12 +314,13 @@
     box.textContent = '';
     if (!hd.ready()) { box.append(h('div', { class: 'empty', text: 'جاري تحميل القاموس… لحظات' })); setTimeout(results, 600); return; }
     if (VIEW === 'coll') { collView(box); return; }
+    if (VIEW === 'ai') { if (!IX || IXN !== hd.version()) ensureIndex(); aiView(box); return; }
     if (VIEW === 'pat') { if (!IX || IXN !== hd.version()) { ensureIndex(); } patView(box); return; }
     if (VIEW === 'rel' && RVIEW) {
       if (!IX || IXN !== hd.version()) { box.append(h('div', { class: 'empty', text: 'جاري تجهيز الفهرس… لحظة' })); setTimeout(function () { ensureIndex(); results(); }, 30); return; }
       relView(box); return;
     }
-    box.append(h('div', { class: 'labtop' }, h('button', { class: 'labcollbtn', text: '🔍 اكتشاف الأنماط', onclick: function () { VIEW = 'pat'; results(); } }), h('button', { class: 'labcollbtn', text: '📚 مجموعاتي', onclick: function () { VIEW = 'coll'; COLL = null; results(); } })));
+    box.append(h('div', { class: 'labtop' }, h('button', { class: 'labcollbtn', text: '🤖 المساعد', onclick: function () { VIEW = 'ai'; results(); } }), h('button', { class: 'labcollbtn', text: '🔍 اكتشاف الأنماط', onclick: function () { VIEW = 'pat'; results(); } }), h('button', { class: 'labcollbtn', text: '📚 مجموعاتي', onclick: function () { VIEW = 'coll'; COLL = null; results(); } })));
     box.append(eqBar());
     if (!QV.trim()) {
       box.append(h('div', { class: 'labintro' },
@@ -471,6 +472,7 @@
         meta.length ? h('div', { class: 'labmeta' }, meta) : null));
     var acts = h('div', { class: 'labacts' },
       h('button', { class: 'labact', title: 'علاقات الكلمة', 'aria-label': 'علاقات الكلمة', text: '🔗', onclick: function () { openRel(r.i); } }),
+      h('button', { class: 'labact' + ((CMP[0] === r.i || CMP[1] === r.i) ? ' on' : ''), title: 'اختر للمقارنة', 'aria-label': 'اختر للمقارنة', text: '⚖', onclick: function () { setCmp(r.i); } }),
       h('button', { class: 'labact', title: 'أضف إلى مجموعة دراسية', 'aria-label': 'أضف إلى مجموعة دراسية', text: inAnyColl(r.i) ? '★' : '☆', onclick: function () { pickColl({ k: 'w', i: r.i }); } }));
     return h('div', { class: 'labrow' }, main, acts);
   }
@@ -860,6 +862,210 @@
     leads('leadB', 'مؤشرات تستحق المراجعة: كتابة واحدة بمعانٍ مختلفة', 'نفس النطق ونفس تسلسل العلامات، ولا تشترك المعاني في أي كلمة. اقتراح آلي فقط.');
   }
 
+  /* ---------- phase 6: assistant ----------
+     Local answers (offline, no AI): fixed questions computed from the dictionary itself.
+     Free questions (inside Claude only, needs internet): Claude answers ONLY from what the page's own tools return
+     (search, word, relations, signs, comparison, patterns), cites each entry as [#id] with its source, and is told
+     never to invent words, roots, historical pronunciations or sign values. The basic search never depends on it. */
+  var CMP = [null, null], CHAT = [], AIBUSY = false, AICTRL = null, SAMPLE = undefined;
+  function sampleFn() {
+    if (SAMPLE !== undefined) return Promise.resolve(SAMPLE);
+    if (typeof root.claude === 'undefined' || !root.claude || !root.claude.use) { SAMPLE = null; return Promise.resolve(null); }
+    return root.claude.use('sample').then(function (s) { SAMPLE = s || null; return SAMPLE; }).catch(function () { SAMPLE = null; return null; });
+  }
+  function setCmp(id) {
+    if (CMP[0] === id || CMP[1] === id) { H().toast('الكلمة مختارة للمقارنة'); return; }
+    if (!CMP[0]) CMP[0] = id; else if (!CMP[1]) CMP[1] = id; else { CMP[0] = CMP[1]; CMP[1] = id; }
+    H().toast(CMP[1] ? 'جاهزة للمقارنة — افتح «🤖 المساعد»' : 'اختر الكلمة الثانية للمقارنة');
+    results();
+  }
+  function wInfo(r, full) {
+    var hd = H();
+    var o = { id: String(r.i), pron_ar: r._pa || '', pron_lat: r._pl || '', translit: r.t || '', codes: r.g || '', meaning_en: hd.E.cleanE(r) || '', meaning_ar: hd.effAr(r) || '', arabic_is_machine_translation: !!hd.isMT(r), source: hd.srcName(r) };
+    if (full) { if (r.d) o.meaning_de = r.d; if (r.w) o.reference = r.w; if (r.y) o.type = r.y; if (r.o) o.old_entry = true; }
+    return o;
+  }
+  function compareWords(a, b) {
+    var hd = H(), ca = codesOf(a), cb = codesOf(b);
+    var sa = {}, shared = []; ca.forEach(function (c) { sa[c] = 1; }); cb.forEach(function (c) { if (sa[c] && shared.indexOf(c) === -1) shared.push(c); });
+    var runs = []; for (var i = 0; i + 1 < ca.length; i++) { var rr = ca[i] + '-' + ca[i + 1]; if (('-' + cb.join('-') + '-').indexOf('-' + rr + '-') !== -1 && runs.indexOf(rr) === -1) runs.push(rr); }
+    var ka = arExact(a._xa), kb = arExact(b._xa), d = (ka && kb) ? dist(arConv(ka), arConv(kb), 99) : null;
+    var ta = {}, tb = {}, common = []; mtoks(a).forEach(function (w) { ta[w] = 1; }); mtoks(b).forEach(function (w) { tb[w] = 1; }); Object.keys(ta).forEach(function (w) { if (tb[w]) common.push(w); });
+    var RL = hd.rel(), doc = [];
+    if (RL) [['rootsOf', 'جذر'], ['kids', 'مشتقة'], ['seeOut', 'انظر أيضًا'], ['seeIn', 'تُحيل'], ['partUp', 'جزء من'], ['partDown', 'تحتوي']].forEach(function (m) { var L = RL[m[0]].get(a.i); if (L && L.indexOf(b.i) !== -1) doc.push(m[1]); });
+    var rv = []; RTYPES.forEach(function (t) { var x = review(t[0], a.i, b.i); if (x) rv.push(t[1] + ': ' + (x.s === 'c' ? 'أكدتها' : 'رفضتها')); });
+    return {
+      a: wInfo(a, true), b: wInfo(b, true),
+      sound: { same_reading: !!ka && ka === kb, same_after_unifying_conventions: !!ka && arConv(ka) === arConv(kb), same_consonants: !!ka && arWeak(ka) === arWeak(kb), edit_distance: d },
+      writing: { same_sequence: ca.join('-') === cb.join('-'), shared_signs: shared, shared_runs: runs, only_a: ca.filter(function (c) { return cb.indexOf(c) === -1; }), only_b: cb.filter(function (c) { return ca.indexOf(c) === -1; }) },
+      meaning: { identical: hd.meanOf(a) === hd.meanOf(b), shared_words: common },
+      documented_relation_in_source: doc, your_reviews: rv
+    };
+  }
+  /* ----- tools Claude may call (all read-only, all from the dictionary on this device) ----- */
+  function aiTools() {
+    var hd = H();
+    function brief(list, n) { return list.slice(0, n).map(function (x) { return wInfo(x.r || x); }); }
+    return [
+      { name: 'search_pronunciation', description: 'Search the dictionary by pronunciation (Arabic or Latin letters). Returns the six result groups (exact, start, end, contains, variant, near) with counts and the first entries of each.',
+        inputSchema: { type: 'object', properties: { q: { type: 'string' }, per_group: { type: 'integer' } }, required: ['q'] },
+        execute: function (inp) { var R = ensureIndex().query(inp.q, { eq: eqOpt() }), n = Math.min(+inp.per_group || 8, 20), o = { query: R.q, total: R.total, groups: {} }; GROUPS.forEach(function (g) { o.groups[g[0]] = { label: g[1], count: R.groups[g[0]].length, first: brief(R.groups[g[0]], n) }; }); return o; } },
+      { name: 'word', description: 'Full stored data of one entry by id.', inputSchema: { type: 'object', properties: { id: { type: 'string' } }, required: ['id'] },
+        execute: function (inp) { var r = hd.byId(String(inp.id)); if (!r) throw new Error('no entry ' + inp.id); return wInfo(r, true); } },
+      { name: 'relations', description: 'The seven relation kinds of one entry (same/close pronunciation, shared sign, shared sign run, identical sign sequence, documented in the source, shared meaning words). Only "documented" comes from a source; the others are machine suggestions.',
+        inputSchema: { type: 'object', properties: { id: { type: 'string' }, per_kind: { type: 'integer' } }, required: ['id'] },
+        execute: function (inp) { var r = hd.byId(String(inp.id)); if (!r) throw new Error('no entry'); ensureSigns(); var D = relationsOf(r), n = Math.min(+inp.per_kind || 8, 20), o = {}; RTYPES.forEach(function (t) { o[t[0]] = { label: t[1], origin: t[3], count: D[t[0]].length, first: D[t[0]].slice(0, n).map(function (x) { var w = wInfo(x.r); w.why = x.info; var rv = review(t[0], r.i, x.r.i); if (rv) w.user_review = rv.s === 'c' ? 'confirmed' : 'rejected'; return w; }) }; }); return o; } },
+      { name: 'signs_for_sound', description: 'Gardiner signs whose RECORDED sound value equals or shares part of a sound (values from the JSesh sign list and the user\'s book table only).',
+        inputSchema: { type: 'object', properties: { q: { type: 'string' } }, required: ['q'] },
+        execute: function (inp) { ensureSigns(); var isAr = /[؀-ۿ]/.test(inp.q), q = isAr ? arExact(inp.q) : latExact(inp.q), x = SGX.forSound(q, isAr ? 'ar' : 'lat', eqOpt()); function m(v) { return { code: v.code, value: v.v, source: v.src, words_with_sign: (SGX.byCode.get(v.code) || []).length }; } return { exact: x.exact.map(m), partial: x.part.slice(0, 30).map(m) }; } },
+      { name: 'sign_words', description: 'Entries whose Gardiner codes contain a sign (or a run like "D21-X1").', inputSchema: { type: 'object', properties: { codes: { type: 'string' }, limit: { type: 'integer' } }, required: ['codes'] },
+        execute: function (inp) { ensureSigns(); var cs = String(inp.codes).split(/[\s\-]+/).filter(Boolean), L = SGX.byCode.get(cs[0]) || []; if (cs.length > 1) L = L.filter(function (r) { return ('-' + codesOf(r).join('-') + '-').indexOf('-' + cs.join('-') + '-') !== -1; }); return { count: L.length, first: brief(L, Math.min(+inp.limit || 15, 40)) }; } },
+      { name: 'compare', description: 'Compare two entries by sound, writing (signs), meaning, documented relation and the user\'s reviews.', inputSchema: { type: 'object', properties: { a: { type: 'string' }, b: { type: 'string' } }, required: ['a', 'b'] },
+        execute: function (inp) { var a = hd.byId(String(inp.a)), b = hd.byId(String(inp.b)); if (!a || !b) throw new Error('entry not found'); return compareWords(a, b); } },
+      { name: 'sign_stats', description: 'Most frequent signs and repeated sign runs among the entries that carry a sound (exact/start/end/contains groups only).', inputSchema: { type: 'object', properties: { q: { type: 'string' } }, required: ['q'] },
+        execute: function (inp) { var R = ensureIndex().query(inp.q, { eq: eqOpt() }), recs = []; ['exact', 'start', 'end', 'contains'].forEach(function (g) { R.groups[g].forEach(function (x) { recs.push(x.r); }); }); var st = signStats(recs); return { words: recs.length, top_signs: st.signs, pairs: st.pairs, triples: st.triples, spellings: st.spellings.length }; } }
+    ];
+  }
+  var AI_RULES = [
+    'أنت مساعد داخل قاموس هيروغليفي شخصي للدراسة. أجب بالعربية بوضوح وباختصار مناسب لشاشة جوال.',
+    'اعتمد فقط على ما تعيده الأدوات من قاعدة بيانات القاموس. استدعِ الأدوات قبل أن تجيب، ولا تجب من معرفتك العامة.',
+    'اذكر بعد كل معلومة رقم المدخل بالشكل [#الرقم] ومصدره كما في حقل source.',
+    'ممنوع منعًا باتًا اختلاق كلمات أو جذور أو نطق تاريخي أو قيم صوتية للعلامات. القيم الصوتية للعلامات فقط من أداة signs_for_sound.',
+    'اشتراك كلمتين في صوت أو علامة ليس دليلًا على جذر واحد؛ الجذر لا يُذكر إلا إذا كان في العلاقات الموثقة في المصدر (origin = المصدر).',
+    'إذا كانت الترجمة العربية آلية (arabic_is_machine_translation) فقل ذلك. إذا لم تجد الجواب في البيانات فقل بوضوح إنه غير موجود في القاموس.',
+    'ميّز دائمًا بين ما في المصدر وبين الاستنتاج الآلي، وسمِّ الاستنتاج «اقتراحًا آليًا».'
+  ].join('\n');
+
+  // local (offline) quick answers
+  function localAnswer(kind) {
+    var hd = H(), h = hd.h, out = h('div', { class: 'labans' }), q = QV.trim();
+    function need(t) { out.append(h('div', { class: 'labnone', text: t })); return out; }
+    function wl(list, n) { var box = h('div'); list.slice(0, n).forEach(function (r) { box.append(row({ r: r }, 'ai')); }); return box; }
+    if (kind === 'sound') {
+      if (!q) return need('اكتب لفظًا في مربع البحث أولًا.');
+      var R = ensureIndex().query(q, { eq: eqOpt() });
+      out.append(h('p', { text: 'اللفظ «' + q + '» موجود في ' + R.total.toLocaleString('ar-EG') + ' كلمة:' }),
+        h('ul', null, GROUPS.map(function (g) { return h('li', null, g[1] + ': ' + R.groups[g[0]].length.toLocaleString('ar-EG')); })));
+      var ex = R.groups.exact.concat(R.groups.start).map(function (x) { return x.r; });
+      if (ex.length) out.append(h('div', { class: 'labsubt', text: 'أول الكلمات المطابقة:' }), wl(ex, 8));
+      return out;
+    }
+    if (kind === 'signs') {
+      if (!q) return need('اكتب لفظًا في مربع البحث أولًا.');
+      ensureSigns(); var R2 = ensureIndex().query(q, { eq: eqOpt() }), recs = [];
+      ['exact', 'start', 'end', 'contains'].forEach(function (g) { R2.groups[g].forEach(function (x) { recs.push(x.r); }); });
+      if (!recs.length) return need('لا توجد كلمات تحمل هذا اللفظ.');
+      var st = signStats(recs), w = h('div', { class: 'labsigns' });
+      st.signs.slice(0, 10).forEach(function (x) { w.append(signChip(x[0], x[1] + ' كلمة', function () { VIEW = 'signs'; openSign(x[0]); })); });
+      out.append(h('p', { text: 'أكثر العلامات في ' + recs.length.toLocaleString('ar-EG') + ' كلمة تحمل «' + q + '» (بلا المجموعات التقريبية):' }), w);
+      if (st.pairs.length) out.append(h('p', { text: 'أكثر علامتين متتاليتين: ' + st.pairs.slice(0, 5).map(function (x) { return x[0] + ' (' + x[1] + ')'; }).join('، ') }));
+      return out;
+    }
+    if (kind === 'similar') {
+      if (!q) return need('اكتب لفظًا في مربع البحث أولًا.');
+      var ix = ensureIndex(), isAr = /[؀-ۿ]/.test(q), keys = isAr ? ix.ar : ix.lat, w0 = isAr ? arWeak(arExact(q)) : latWeak(latExact(q));
+      if (!w0) return need('لا توجد حروف ساكنة في اللفظ.');
+      var same = keys.filter(function (e) { return e.w === w0; });
+      out.append(h('p', { text: 'نطقات لها نفس الحروف الساكنة «' + w0 + '» (بعد إهمال حروف العلة وتوحيد طريقة الكتابة): ' + same.length }));
+      var ks = h('div', { class: 'labpchs' }); same.slice(0, 40).forEach(function (e) { ks.append(h('button', { class: 'labpch', onclick: function () { VIEW = 'words'; setQ(e.k); } }, h('b', { text: e.k }), h('span', { text: String(e.rs.length) }))); });
+      out.append(ks, h('div', { class: 'labnote', text: 'تشابه التركيب الصوتي اقتراح آلي، وليس دليلًا على علاقة.' }));
+      return out;
+    }
+    if (kind === 'common' || kind === 'compare') {
+      var a = CMP[0] && hd.byId(CMP[0]), b = CMP[1] && hd.byId(CMP[1]);
+      if (!a || !b) return need('اختر كلمتين بزر ⚖ بجانب الكلمات أولًا.');
+      ensureSigns(); var C = compareWords(a, b);
+      function line(l, v) { return h('div', { class: 'labcmp' }, h('b', { text: l }), h('span', { text: v })); }
+      out.append(h('div', { class: 'labsubt', text: 'الصوت' }),
+        line('نفس القراءة', C.sound.same_reading ? 'نعم' : 'لا'), line('نفس الحروف بعد توحيد الكتابة', C.sound.same_after_unifying_conventions ? 'نعم' : 'لا'),
+        line('نفس الحروف الساكنة', C.sound.same_consonants ? 'نعم' : 'لا'), line('عدد الفروق في الحروف', C.sound.edit_distance == null ? '—' : String(C.sound.edit_distance)),
+        h('div', { class: 'labsubt', text: 'الكتابة والعلامات' }),
+        line('نفس تسلسل العلامات', C.writing.same_sequence ? 'نعم' : 'لا'), line('علامات مشتركة', C.writing.shared_signs.join(' ') || 'لا شيء'),
+        line('مجموعات مشتركة', C.writing.shared_runs.join('، ') || 'لا شيء'), line('في الأولى فقط', C.writing.only_a.join(' ') || '—'), line('في الثانية فقط', C.writing.only_b.join(' ') || '—'));
+      if (kind === 'compare') out.append(h('div', { class: 'labsubt', text: 'المعنى والمصدر' }),
+        line('نفس المعنى في المصدر', C.meaning.identical ? 'نعم' : 'لا'), line('كلمات مشتركة في المعنى', C.meaning.shared_words.join('، ') || 'لا شيء'),
+        line('علاقة موثقة في المصدر', C.documented_relation_in_source.join('، ') || 'لا توجد'), line('مراجعاتك', C.your_reviews.join('، ') || 'لا توجد'),
+        line('مصدر الأولى', C.a.source), line('مصدر الثانية', C.b.source));
+      out.append(h('div', { class: 'labnote', text: 'الاشتراك في صوت أو علامة ليس دليلًا على جذر واحد.' }));
+      return out;
+    }
+    if (kind === 'leads') {
+      if (!PAT || PATN !== hd.version()) { out.append(h('div', { class: 'empty', text: 'جاري تحليل الأنماط… لحظات' })); if (!PATBUSY) buildPatterns(function () { AILOC = 'leads'; results(); }); return out; }
+      var ids = {}; if (q) { var R3 = ensureIndex().query(q, { eq: eqOpt() }); ['exact', 'start', 'end', 'contains'].forEach(function (g) { R3.groups[g].forEach(function (x) { ids[x.r.i] = 1; }); }); }
+      var L = PAT.leadA.concat(PAT.leadB).filter(function (x) { return !q || ids[x.a.i] || ids[x.b.i]; });
+      out.append(h('p', { text: (q ? 'مؤشرات مرتبطة بـ«' + q + '»: ' : 'أهم المؤشرات في القاموس كله: ') + L.length.toLocaleString('ar-EG') + ' — اقتراحات آلية فقط' }));
+      L.slice(0, 10).forEach(function (x) { out.append(h('div', { class: 'labpair' },
+        h('button', { class: 'labpw', text: (x.a._pa || x.a._pl || x.a.t), onclick: function () { openRel(x.a.i); } }), h('span', { class: 'labpt', text: '↔' }),
+        h('button', { class: 'labpw', text: (x.b._pa || x.b._pl || x.b.t), onclick: function () { openRel(x.b.i); } }), h('div', { class: 'labmrel', text: x.why }))); });
+      if (L.length > 10) out.append(h('button', { class: 'more', text: 'كل المؤشرات في «اكتشاف الأنماط»', onclick: function () { VIEW = 'pat'; results(); } }));
+      return out;
+    }
+    return out;
+  }
+  var AILOC = null;
+  function linkify(text) {   // [#id] → button that opens the word; everything else as plain text
+    var hd = H(), h = hd.h, box = h('div', { class: 'labaitext' }), re = /\[#([^\]\s]+)\]/g, last = 0, m;
+    text = String(text || '');
+    while ((m = re.exec(text))) {
+      if (m.index > last) box.append(document.createTextNode(text.slice(last, m.index)));
+      var id = m[1], r = hd.byId(id);
+      box.append(r ? h('button', { class: 'labref', text: '#' + id, onclick: function (i) { return function () { hd.openDetail(i); }; }(id) }) : document.createTextNode(m[0]));
+      last = re.lastIndex;
+    }
+    if (last < text.length) box.append(document.createTextNode(text.slice(last)));
+    return box;
+  }
+  function aiView(box) {
+    var hd = H(), h = hd.h;
+    box.append(h('button', { class: 'labback', text: '‹ رجوع', onclick: function () { VIEW = 'words'; results(); } }));
+    if (!JS || !SGX || SGN !== hd.version()) { box.append(h('div', { class: 'empty', text: 'جاري التجهيز… لحظة' })); loadJS().then(function () { ensureIndex(); ensureSigns(); results(); }); return; }
+    // context
+    var ctx = h('div', { class: 'labctx' }, h('div', null, 'اللفظ الحالي: ', h('b', { text: QV.trim() || '—' })));
+    var cmp = h('div', { class: 'labcmps' }, 'المقارنة: ');
+    CMP.forEach(function (id, k) { var r = id && hd.byId(id); cmp.append(r ? h('button', { class: 'labpw', text: (r._pa || r._pl || r.t) + ' ✕', onclick: function () { CMP[k] = null; if (k === 0) { CMP[0] = CMP[1]; CMP[1] = null; } results(); } }) : h('span', { class: 'labnote', text: k ? '(الثانية)' : '(الأولى)' })); });
+    ctx.append(cmp, h('div', { class: 'labnote', text: 'اختر كلمات للمقارنة بزر ⚖ بجانب أي كلمة.' }));
+    box.append(ctx);
+    // local questions — always available, no internet
+    var QS = [['sound', 'ما الكلمات التي تحمل هذا الصوت؟'], ['signs', 'ما أكثر العلامات تكرارًا في هذه الكلمات؟'], ['similar', 'ما الكلمات التي تتشابه في تركيبها الصوتي؟'],
+      ['common', 'ما العلامات المشتركة بين الكلمتين؟'], ['compare', 'قارن بين الكلمتين (صوت، كتابة، علامات، معنى)'], ['leads', 'ما العلاقات التي تستحق الدراسة؟']];
+    var qb = h('div', { class: 'labqs' });
+    QS.forEach(function (x) { qb.append(h('button', { class: 'labq' + (AILOC === x[0] ? ' on' : ''), text: x[1], onclick: function () { AILOC = x[0]; results(); } })); });
+    box.append(card('أسئلة جاهزة', 'تُجاب محليًا من بيانات القاموس — تعمل بدون إنترنت', qb));
+    if (AILOC) box.append(card(QS.find(function (x) { return x[0] === AILOC; })[1], 'جواب محسوب من القاموس مباشرة', localAnswer(AILOC)));
+    // free questions through Claude
+    var sec = h('section', { class: 'labg on' }, h('div', { class: 'labgh' }, h('span', { class: 'labgt', text: 'اسأل المساعد الذكي' }), h('span', { class: 'labsrc', text: 'يحتاج إنترنت' })));
+    box.append(sec);
+    sampleFn().then(function (S) {
+      if (!S) { sec.append(h('div', { class: 'labgd', text: 'الأسئلة الحرة تعمل داخل Claude فقط (تحتاج إنترنت). في هذه النسخة استخدم الأسئلة الجاهزة أعلاه — كل ميزات المختبر الأخرى تعمل بدون إنترنت.' })); return; }
+      sec.append(h('div', { class: 'labgd', text: 'يجيب من قاعدة بيانات القاموس فقط، ويذكر رقم كل مدخل ومصدره. لا يخترع كلمات ولا جذورًا ولا نطقًا تاريخيًا ولا قيمًا صوتية.' }));
+      var log = h('div', { class: 'labchat' });
+      CHAT.forEach(function (m) { log.append(m.role === 'user' ? h('div', { class: 'labmsg me', text: m.content }) : h('div', { class: 'labmsg ai' }, linkify(m.content))); });
+      var live = h('div', { class: 'labmsg ai', style: AIBUSY ? '' : 'display:none' }); log.append(live);
+      var ta = h('textarea', { rows: '2', dir: 'rtl', placeholder: 'مثال: قارن بين الكلمتين المختارتين، أو ما العلامات التي تحمل صوت «نفر»؟' });
+      var send = h('button', { class: 'btn pri', text: AIBUSY ? 'إيقاف' : 'اسأل' });
+      send.onclick = function () {
+        if (AIBUSY) { if (AICTRL) AICTRL.abort(); return; }
+        var text = ta.value.trim(); if (!text) { ta.focus(); return; }
+        var ctxTxt = 'سياق الصفحة: اللفظ الحالي في المختبر = «' + (QV.trim() || 'لا يوجد') + '»' + (EQS.on ? ' (مع توحيد الحروف ' + EQS.txt + ')' : '') +
+          (CMP[0] ? '؛ الكلمة المختارة الأولى للمقارنة id=' + CMP[0] : '') + (CMP[1] ? '؛ الثانية id=' + CMP[1] : '') + '.';
+        CHAT.push({ role: 'user', content: text });
+        var msgs = CHAT.map(function (m, i) { return { role: m.role, content: i === 0 ? AI_RULES + '\n\n' + ctxTxt + '\n\nالسؤال: ' + m.content : (m.role === 'user' && i === CHAT.length - 1 ? ctxTxt + '\n\nالسؤال: ' + m.content : m.content) }; });
+        AIBUSY = true; AICTRL = new AbortController(); results();
+        S(msgs, { tools: aiTools(), signal: AICTRL.signal, cache: false, modelTier: 'default',
+          onText: function (p) { var lv = document.querySelector('.labmsg.ai.live'); if (lv) { lv.textContent = ''; lv.append(linkify(p.text)); } } })
+          .then(function (res) { CHAT.push({ role: 'assistant', content: res.text + (res.truncated ? '\n…(الجواب مقطوع)' : '') }); })
+          .catch(function (err) {
+            var t = err && err.code === 'not_granted' ? 'لم يُسمح باستخدام المساعد في هذه الصفحة.' : err && err.code === 'rate_limited' ? 'كثرت الأسئلة — انتظر قليلًا ثم حاول.' : (err && err.name === 'AbortError') || (err && err.code === 'aborted') ? 'أوقفت الجواب.' : 'تعذّر الحصول على جواب: ' + ((err && err.message) || err);
+            CHAT.push({ role: 'assistant', content: (err && err.text ? err.text + '\n\n' : '') + '⚠ ' + t });
+          })
+          .then(function () { AIBUSY = false; AICTRL = null; results(); });
+      };
+      live.classList.add('live');
+      sec.append(log, h('div', { class: 'labask' }, ta, send));
+      if (CHAT.length && !AIBUSY) sec.append(h('button', { class: 'btn', text: 'محادثة جديدة', onclick: function () { CHAT = []; results(); } }));
+    });
+  }
+
   function colls() { var S = H().state(); S.lc = S.lc || []; return S.lc.filter(function (c) { return !c.del; }); }
   function inAnyColl(id) { return colls().some(function (c) { return c.items.some(function (it) { return it.k === 'w' && it.i === id; }); }); }
   function itemKey(it) { return it.k === 'w' ? 'w:' + it.i : 'q:' + it.q + '|' + (it.eq || ''); }
@@ -927,6 +1133,7 @@
     query: function (q, eq) { return ensureIndex().query(q, { eq: eq ? parseEq(eq) : null }); },
     signs: function () { return loadJS().then(function () { return ensureSigns(); }); }, signStats: signStats, codesOf: codesOf,
     patterns: function () { return new Promise(function (ok) { loadJS().then(function () { ensureIndex(); ensureSigns(); buildPatterns(function () { ok(PAT); }); }); }); },
+    compare: function (a, b) { return loadJS().then(function () { ensureSigns(); return compareWords(H().byId(a), H().byId(b)); }); }, tools: function () { return loadJS().then(function () { ensureIndex(); ensureSigns(); return aiTools(); }); },
     relations: function (id) { return loadJS().then(function () { ensureIndex(); ensureSigns(); return relationsOf(H().byId(id)); }); }, openRel: openRel
   };
 })(typeof window !== 'undefined' ? window : this);
