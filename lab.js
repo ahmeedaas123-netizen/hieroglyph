@@ -231,7 +231,9 @@
   function mdcToTr(v) { return String(v || '').replace(/[aAHxXSTDiq]/g, function (c) { return MDC[c]; }); }
   function codesOf(r) {
     var g = String(r.g || ''); if (!g) return [];
-    return g.split(/[^A-Za-z0-9]+/).filter(function (c) { return /^(?:[A-Z]|Aa|NL|NU)\d{1,3}[A-Za-z]?$/.test(c); });
+    // one spelling per code: «AA28» → «Aa28», variant letter in capitals «N11a» → «N11A» (sources differ only in case)
+    return g.split(/[^A-Za-z0-9]+/).map(function (c) { return c.replace(/^AA(?=\d)/, 'Aa').replace(/(\d)([a-z])$/, function (m, d, l) { return d + l.toUpperCase(); }); })
+      .filter(function (c) { return /^(?:[A-Z]|Aa|NL|NU)\d{1,3}[A-Za-z]?$/.test(c); });
   }
   function SignIndex(list, js, book, E) {
     var byCode = new Map(), self = this;

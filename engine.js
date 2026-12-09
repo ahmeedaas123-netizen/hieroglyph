@@ -42,14 +42,16 @@
   }
 
   // Plain-letter pronunciation (no diacritics): Latin ("nefer") and Arabic with fatha ("نَفَر").
+  // Plain «i» is the reed leaf in the Vygus, Dickson, Android-app and multilingual sources (TLA writes it j / ꞽ): إ, like j.
+  // (Before 2026-12-09 it was read ي by mistake; y — the double reed — stays ي.)
   // Egyptologists' convention: an "e" is inserted between consecutive consonants.
-  var RL = { 'ꜣ': ['a', 'أ', 1], 'ꜥ': ['a', 'ع', 1], 'ꞽ': ['i', 'إ', 1], 'j': ['i', 'إ', 1], 'i': ['i', 'ي', 1], 'y': ['y', 'ي', 0],
+  var RL = { 'ꜣ': ['a', 'أ', 1], 'ꜥ': ['a', 'ع', 1], 'ꞽ': ['i', 'إ', 1], 'j': ['i', 'إ', 1], 'i': ['i', 'إ', 1], 'y': ['y', 'ي', 0],
     'w': ['w', 'و', 0], 'b': ['b', 'ب', 0], 'p': ['p', 'پ', 0], 'f': ['f', 'ف', 0], 'm': ['m', 'م', 0], 'n': ['n', 'ن', 0],
     'r': ['r', 'ر', 0], 'h': ['h', 'ه', 0], 'ḥ': ['h', 'ح', 0], 'ḫ': ['kh', 'خ', 0], 'ẖ': ['kh', 'غ', 0], 's': ['s', 'س', 0],
     'z': ['s', 'ز', 0], 'š': ['sh', 'ش', 0], 'q': ['q', 'ق', 0], 'ḳ': ['q', 'ق', 0], 'k': ['k', 'ك', 0], 'g': ['g', 'ج', 0],
     't': ['t', 'ت', 0], 'ṯ': ['tj', 'ث', 0], 'd': ['d', 'د', 0], 'ḏ': ['dj', 'چ', 0], 'ṭ': ['t', 'ط', 0], 'ʾ': ['a', 'ا', 1],
     'ʿ': ['a', 'ع', 1], 'a': ['a', 'ا', 1], 'u': ['u', 'و', 1], 'e': ['e', '', 1], 'o': ['o', 'و', 1],
-    'ỉ': ['i', 'إ', 1], 'x': ['kh', 'خ', 0], 'l': ['l', 'ل', 0], 'ṱ': ['tj', 'ث', 0] };
+    'ỉ': ['i', 'إ', 1], 'ı': ['i', 'ي', 1], 'x': ['kh', 'خ', 0], 'l': ['l', 'ل', 0], 'ṱ': ['tj', 'ث', 0] };
   // Source conventions. The MC-style layer (ml_new: Vygus 2018 etc.) writes a = ꜥ, x = ḫ and capitals A H D S T X = ꜣ ḥ ḏ š ṯ ẖ.
   // The text of r.t is never changed; only the reading derived from it uses this table.
   var MDC = { a: 'ꜥ', x: 'ḫ', A: 'ꜣ', H: 'ḥ', D: 'ḏ', S: 'š', T: 'ṯ', X: 'ẖ' };
@@ -81,7 +83,8 @@
   var CODE_RUN = /(?:\s+(?:[A-Z]|Aa|NL|NU)\d{1,3}[A-Z]?\s*-)+(?:\s*(?:[A-Z]|Aa|NL|NU)\d{1,3}[A-Z]?)?\s*$/;
   function cleanE(r) { var e = String(r.e || ''); if (r.ml) e = e.replace(CODE_RUN, ''); return e.replace(/\s+/g, ' ').trim(); }   // display only: stray double spaces in the source ('sift (flour  etc)')
   function readParts(t, skel) {
-    var s = String(t || '').toLowerCase().normalize('NFC').replace(/i̯/g, 'i').replace(/ı̯/g, 'i');
+    // i̯ (TLA: weak final radical, a glide) keeps its reading ي; it is mapped to «ı» so it is not taken for the reed leaf «i» (إ)
+    var s = String(t || '').toLowerCase().normalize('NFC').replace(/i̯/g, 'ı').replace(/ı̯/g, 'ı');
     var words = s.split(/[\s=]+/), res = [];
     words.forEach(function (w) {
       w.split('-').forEach(function (seg) {
