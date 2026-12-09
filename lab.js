@@ -177,12 +177,17 @@
     var SH = (opt.shifts && opt.shifts.n && q.length >= 2 && opt.near !== false) ? opt.shifts : null;
     // switched on = the table applies to every letter of the word and in every place; results ordered by place
     // (whole word first) then by the number of exchanged letters
-    var SHMAX = 99, SHPOS = 3;
+    var LOCK = !!opt.lock, SHMAX = 99, SHPOS = LOCK ? 0 : 3;
     for (var i = 0; i < keys.length; i++) {
       var e = keys[i], g = EQ ? posGroup(e.m, qe) : posGroup(e.k, q), k;
+      if (LOCK && g && g !== 'exact') g = null;
       if (g) { for (k = 0; k < e.rs.length; k++) put(e.rs[k], g, { key: e.k }); continue; }
       var why = '';
-      if (qc && e.c.indexOf(qc) !== -1) why = 'طريقة كتابة الحروف';
+      if (LOCK) {   // locked: the same number of letters, nothing added before, after or inside
+        if (qc && e.c === qc) why = 'طريقة كتابة الحروف';
+        else if (qw && e.w === qw && e.k.length === q.length) why = 'حروف العلة';
+      }
+      else if (qc && e.c.indexOf(qc) !== -1) why = 'طريقة كتابة الحروف';
       else if (qw && qw.length >= 2 && e.w.indexOf(qw) !== -1 && e.w.length <= qw.length + 4) why = 'حروف العلة';
       if (why) { for (k = 0; k < e.rs.length; k++) put(e.rs[k], 'variant', { key: e.k, why: why }); continue; }
       if (SH) {
@@ -289,6 +294,7 @@
   var SH_DEFAULT = 'ب=پ # المصرية: فقدان الجهر في المصرية المتأخرة\nج=چ # طريقة الكتابة: ج (g) وچ (ḏ)\nج=د # من جدولك\nچ=د # المصرية: ḏ صارت d/t في المصرية المتأخرة والقبطية\nچ=ت # المصرية: ḏ صارت t (ⲧ) في القبطية\nث=ت # المصرية: ṯ صارت t — مصر والشام اليوم (ثلاجة ← تلاجة) — والأجانب\nث=چ # المصرية: ṯ وḏ صارتا ϫ في بعض اللهجات القبطية\nث=س # مصر في الكلمات الفصيحة (ثانية ← سانية) — والأجانب\nك=ث # المصرية: تبادل k وṯ\nد=ت # المصرية: فقدان الجهر في المصرية المتأخرة\nج=ك # المصرية: g صارت k في المصرية المتأخرة\nس=ز # المصرية: s وz اندمجتا منذ المصرية الوسطى\nس=ش # اليونانية بلا ش: š المصرية كُتبت σ (س) — وتبادل الصفير والتفشي\nخ=غ # المصرية: ḫ وẖ اندمجتا\nغ=ش # المصرية: ẖ صارت š (ϣ) في القبطية\nخ=ش # المصرية: ḫ صارت š في بعض الكلمات القبطية\nح=ه # المصرية: ḥ وh اندمجتا في القبطية — والأجانب ينطقون الحاء هاء\nح=خ # إبدال الحلقيات\nع=أ # المصرية المتأخرة: ضعف العين — والأجانب ينطقون العين همزة\nه=أ # إبدال الحلقيات\nر=أ # المصرية: r ضعفت إلى همزة وسقطت في آخر الكلمة\nر=ل # المصرية: الراء كُتبت لامًا في اليونانية والسامية، واللام كُتبت راءً في المصرية\nن=ل # المصرية: اللام كانت تُكتب بالنون أو nr\nن=م # الإقلاب: النون قبل الباء تُنطق ميمًا\nب=و # المصرية المتأخرة: b قريبة من w/v (ⲃ في القبطية)\nب=ف # تقارب الشفويات\nم=ب # تقارب الشفويات\nق=ك # العراق وأرياف فلسطين (قلب ← كلب) — والأجانب\nق=ج # الخليج والبادية واليمن وصعيد مصر (القاف g) — والمصرية: q وg\nق=أ # القاهرة ومدن الشام (قال ← آل)\nق=غ # السودان وبعض اليمن\nج=ي # الخليج (دجاج ← دياي)\nك=چ # الخليج والعراق ونجد (كلب ← چلب)\nذ=د # مصر والشام (ذهب ← دهب)\nذ=ز # مصر في الكلمات الفصيحة (ذكي ← زكي) — والأجانب\nظ=ض # اندماج الضاد والظاء في أغلب اللهجات\nظ=ز # مصر (ظريف ← زريف) — والأجانب\nض=ز # مصر في بعض الكلمات (ضابط ← زابط)\nض=د # الأجانب ينطقون الضاد دالًا — ومصر والشام في بعض الكلمات\nص=س # الأجانب: الحرف المفخم يُنطق مرققًا\nط=ت # الأجانب: الحرف المفخم يُنطق مرققًا\nخ=ك # الأجانب: لا خاء عندهم فتُنطق كافًا (kh ← k)\nخ=ه # الأجانب: الخاء تُنطق هاءً\nغ=ر # الأجانب (الفرنسية والألمانية): الغين تُسمع راءً\nغ=ج # الأجانب: الغين تُنطق g\nپ=ف # العربية بلا p: پ تُعرّب فاءً (pr-ꜥꜣ ← فرعون)\nو=ف # العربية بلا v: v تُعرّب فاءً\nچ=ش # العربية بلا ch: تُعرّب شينًا';
   function shTxt() { var S = H().state(); return typeof S.lsh === 'string' ? S.lsh : SH_DEFAULT; }
   function shOn() { var S = H().state(); return S.lshOn !== false; }
+  function lockOn() { return H().state().llock === true; }
   function shOpt() { return shOn() ? parseShifts(shTxt()) : null; }
   function shEditor() {
     var hd = H(), h = hd.h, box = document.getElementById('labres'); if (!box) return;
@@ -361,6 +367,12 @@
         h('span', { class: 'labsw' }), h('span', { text: 'التبادل الصوتي (لهجات وتطور النطق): ' + n + ' زوجًا' })),
       h('button', { class: 'labeqed', text: 'الجدول', onclick: shEditor }));
   }
+  function lockBar() {
+    var hd = H(), h = hd.h, on = lockOn();
+    return h('div', { class: 'labeq' + (on ? ' on' : '') },
+      h('button', { class: 'labeqsw', 'aria-pressed': on ? 'true' : 'false', onclick: function () { hd.state().llock = !on; hd.save(); LAST = null; results(); } },
+        h('span', { class: 'labsw' }), h('span', { text: on ? '🔒 بدون زيادة حروف: نفس عدد الحروف فقط' : '🔓 مع زيادة الحروف (يبدأ به، ينتهي به، يحتويه)' })));
+  }
   function eqEditor() {
     var hd = H(), h = hd.h, box = document.getElementById('labres'); if (!box) return;
     var ta = h('textarea', { dir: 'rtl', rows: '3', class: 'labeqta' }); ta.value = EQS.txt;
@@ -389,7 +401,7 @@
       if (!JS || !SGX || SGN !== hd.version()) { box.append(h('div', { class: 'empty', text: 'جاري تجهيز العلامات… لحظة' })); loadJS().then(function () { ensureSigns(); results(); }); return; }
       subView(box); return;
     }
-    box.append(shBar());   // one switch only: the sound-shift table (it covers ج=چ and ب=پ too)
+    box.append(shBar(), lockBar());   // the sound-shift switch and the lock: the sound-shift table (it covers ج=چ and ب=پ too)
     if (!QV.trim()) {
       box.append(h('div', { class: 'labintro' },
         h('p', { text: 'اكتب أي لفظ بالحروف العربية أو اللاتينية، وتظهر كل الكلمات التي تحمله، مقسّمة إلى مجموعات منفصلة:' }),
@@ -402,10 +414,10 @@
       box.append(h('div', { class: 'empty', text: 'جاري تجهيز الفهرس الصوتي للقاموس كله… لحظة' }));
       setTimeout(function () { ensureIndex(); results(); }, 30); return;
     }
-    var ix = IX, key = QV + '\u0001' + IXN + '\u0001' + (EQS.on ? EQS.txt : '') + '\u0001' + (shOn() ? shTxt() : '');
-    if (!LAST || LAST.k !== key) LAST = { k: key, r: ix.query(QV, { eq: eqOpt(), shifts: shOpt() }) };
+    var ix = IX, key = QV + '\u0001' + IXN + '\u0001' + (EQS.on ? EQS.txt : '') + '\u0001' + (shOn() ? shTxt() : '') + '\u0001' + (lockOn() ? 'L' : '');
+    if (!LAST || LAST.k !== key) LAST = { k: key, r: ix.query(QV, { eq: eqOpt(), shifts: shOpt(), lock: lockOn() }) };
     var R = LAST.r;
-    box.append(h('div', { class: 'labsum', text: R.total.toLocaleString('ar-EG') + ' كلمة · ' + (R.script === 'ar' ? 'بالنطق العربي' : 'بالنطق اللاتيني') + (shOn() ? ' · التبادل الصوتي مفعّل' : '') + ' · ' + R.ms + ' ms' }));
+    box.append(h('div', { class: 'labsum', text: R.total.toLocaleString('ar-EG') + ' كلمة · ' + (R.script === 'ar' ? 'بالنطق العربي' : 'بالنطق اللاتيني') + (shOn() ? ' · التبادل الصوتي مفعّل' : '') + (lockOn() ? ' · 🔒 بدون زيادة حروف' : '') + ' · ' + R.ms + ' ms' }));
     box.append(h('div', { class: 'labtabs' },
       [['words', 'الكلمات'], ['signs', 'العلامات']].map(function (x) {
         return h('button', { class: VIEW === x[0] ? 'on' : '', text: x[1], onclick: function () { VIEW = x[0]; SUB = null; results(); } });
@@ -981,7 +993,7 @@
     return [
       { name: 'search_pronunciation', description: 'Search the dictionary by pronunciation (Arabic or Latin letters). Returns the six result groups (exact, start, end, contains, variant, near) with counts and the first entries of each.',
         inputSchema: { type: 'object', properties: { q: { type: 'string' }, per_group: { type: 'integer' } }, required: ['q'] },
-        execute: function (inp) { var R = ensureIndex().query(inp.q, { eq: eqOpt(), shifts: shOpt() }), n = Math.min(+inp.per_group || 8, 20), o = { query: R.q, total: R.total, groups: {} }; GROUPS.forEach(function (g) { o.groups[g[0]] = { label: g[1], count: R.groups[g[0]].length, first: brief(R.groups[g[0]], n) }; }); return o; } },
+        execute: function (inp) { var R = ensureIndex().query(inp.q, { eq: eqOpt(), shifts: shOpt(), lock: lockOn() }), n = Math.min(+inp.per_group || 8, 20), o = { query: R.q, total: R.total, groups: {} }; GROUPS.forEach(function (g) { o.groups[g[0]] = { label: g[1], count: R.groups[g[0]].length, first: brief(R.groups[g[0]], n) }; }); return o; } },
       { name: 'word', description: 'Full stored data of one entry by id.', inputSchema: { type: 'object', properties: { id: { type: 'string' } }, required: ['id'] },
         execute: function (inp) { var r = hd.byId(String(inp.id)); if (!r) throw new Error('no entry ' + inp.id); return wInfo(r, true); } },
       { name: 'relations', description: 'The seven relation kinds of one entry (same/close pronunciation, shared sign, shared sign run, identical sign sequence, documented in the source, shared meaning words). Only "documented" comes from a source; the others are machine suggestions.',
@@ -995,7 +1007,7 @@
       { name: 'compare', description: 'Compare two entries by sound, writing (signs), meaning, documented relation and the user\'s reviews.', inputSchema: { type: 'object', properties: { a: { type: 'string' }, b: { type: 'string' } }, required: ['a', 'b'] },
         execute: function (inp) { var a = hd.byId(String(inp.a)), b = hd.byId(String(inp.b)); if (!a || !b) throw new Error('entry not found'); return compareWords(a, b); } },
       { name: 'sign_stats', description: 'Most frequent signs and repeated sign runs among the entries that carry a sound (exact/start/end/contains groups only).', inputSchema: { type: 'object', properties: { q: { type: 'string' } }, required: ['q'] },
-        execute: function (inp) { var R = ensureIndex().query(inp.q, { eq: eqOpt(), shifts: shOpt() }), recs = []; ['exact', 'start', 'end', 'contains'].forEach(function (g) { R.groups[g].forEach(function (x) { recs.push(x.r); }); }); var st = signStats(recs); return { words: recs.length, top_signs: st.signs, pairs: st.pairs, triples: st.triples, spellings: st.spellings.length }; } }
+        execute: function (inp) { var R = ensureIndex().query(inp.q, { eq: eqOpt(), shifts: shOpt(), lock: lockOn() }), recs = []; ['exact', 'start', 'end', 'contains'].forEach(function (g) { R.groups[g].forEach(function (x) { recs.push(x.r); }); }); var st = signStats(recs); return { words: recs.length, top_signs: st.signs, pairs: st.pairs, triples: st.triples, spellings: st.spellings.length }; } }
     ];
   }
   var AI_RULES = [
@@ -1015,7 +1027,7 @@
     function wl(list, n) { var box = h('div'); list.slice(0, n).forEach(function (r) { box.append(row({ r: r }, 'ai')); }); return box; }
     if (kind === 'sound') {
       if (!q) return need('اكتب لفظًا في مربع البحث أولًا.');
-      var R = ensureIndex().query(q, { eq: eqOpt(), shifts: shOpt() });
+      var R = ensureIndex().query(q, { eq: eqOpt(), shifts: shOpt(), lock: lockOn() });
       out.append(h('p', { text: 'اللفظ «' + q + '» موجود في ' + R.total.toLocaleString('ar-EG') + ' كلمة:' }),
         h('ul', null, GROUPS.map(function (g) { return h('li', null, g[1] + ': ' + R.groups[g[0]].length.toLocaleString('ar-EG')); })));
       var ex = R.groups.exact.concat(R.groups.start).map(function (x) { return x.r; });
@@ -1209,7 +1221,7 @@
 
   root.HDLab = {
     open: open, close: close, isOpen: isOpen, index: function () { return ensureIndex(); },
-    query: function (q, eq, sh) { return ensureIndex().query(q, { eq: eq ? parseEq(eq) : null, shifts: sh === undefined ? shOpt() : (sh ? parseShifts(sh) : null) }); },
+    query: function (q, eq, sh, lock) { return ensureIndex().query(q, { eq: eq ? parseEq(eq) : null, shifts: sh === undefined ? shOpt() : (sh ? parseShifts(sh) : null), lock: lock === undefined ? lockOn() : !!lock }); },
     signs: function () { return loadJS().then(function () { return ensureSigns(); }); }, signStats: signStats, codesOf: codesOf,
     patterns: function () { return new Promise(function (ok) { loadJS().then(function () { ensureIndex(); ensureSigns(); buildPatterns(function () { ok(PAT); }); }); }); },
     compare: function (a, b) { return loadJS().then(function () { ensureSigns(); return compareWords(H().byId(a), H().byId(b)); }); }, tools: function () { return loadJS().then(function () { ensureIndex(); ensureSigns(); return aiTools(); }); },
