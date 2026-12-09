@@ -64,7 +64,7 @@
   var storeRef = null, storeKind = 'none', lastSaved = '', saving = false, saveTimer = null;
 
   function snapshotState() {
-    return JSON.stringify({ fav: S.fav, hist: S.hist, words: S.words, edits: S.edits, ok: S.ok, known: S.known, srs: S.srs, nb: S.nb, nl: S.nl, nd: S.nd, fs: S.fs, theme: S.theme, sg: S.sg, arx: S.arx, dr: S.dr, lr: S.lr, lc: S.lc });
+    return JSON.stringify({ fav: S.fav, hist: S.hist, words: S.words, edits: S.edits, ok: S.ok, known: S.known, srs: S.srs, nb: S.nb, nl: S.nl, nd: S.nd, fs: S.fs, theme: S.theme, sg: S.sg, arx: S.arx, dr: S.dr, lr: S.lr, lc: S.lc, lsh: S.lsh });
   }
   function loadLocal() {
     try {
@@ -90,6 +90,7 @@
     var lr = Object.assign({}, S.lr || {}); Object.keys(d.lr || {}).forEach(function (k) { var x = d.lr[k]; if (x && (!lr[k] || (x.t || 0) > (lr[k].t || 0))) lr[k] = x; }); S.lr = lr;
     var lc = {}; (S.lc || []).forEach(function (c) { lc[c.id] = c; }); (d.lc || []).forEach(function (c) { if (c && c.id && (!lc[c.id] || (c.u || 0) > (lc[c.id].u || 0))) lc[c.id] = c; });
     S.lc = Object.keys(lc).map(function (k) { return lc[k]; });
+    if (typeof d.lsh === 'string' && typeof S.lsh !== 'string') S.lsh = d.lsh;   // the lab's sound-shift table
     if (d.theme && THEMES[d.theme]) S.theme = d.theme;
     if (typeof d.fs === 'number' && d.fs >= 0 && d.fs < FS.length) S.fs = d.fs;
   }

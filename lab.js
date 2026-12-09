@@ -5,7 +5,9 @@
      2 start     it starts with them        3 end   it ends with them        4 contains   they appear in the middle
      5 variant   same letters once writing conventions are unified (أ إ ا ى ي, پ ب, چ گ ج / ḥ ḫ h, j i y, z s, ḳ q)
                  or once the vowel letters (ا و ي / a e i o u y) are left out
-     6 near      whole pronunciation close to the typed letters (weighted edit distance, score shown); never exact
+     6 near      «تبادل صوتي»: the typed letters with one or more letters exchanged according to YOUR table of sound shifts
+                 (dialects, change over time: ث↔س, ق↔ك, ق↔ج, ض↔ز …). Pairs are not chained: ق↔ك and ق↔ج do not make ك↔ج.
+                 Each result names the exchanged letters. Never mixed with the exact groups.
    Fields searched: Arabic letters → the Arabic reading of the word (or the source's own Arabic pronunciation);
    Latin letters → the Latin reading, its consonant skeleton and the transliteration as written.
    Hyphens and spaces between the parts of a pronunciation are ignored. Nothing in the records is changed. */
@@ -88,7 +90,7 @@
     ['end', 'تنتهي بـ', 'النطق ينتهي بالحروف المكتوبة'],
     ['contains', 'تحتوي عليه', 'الحروف المكتوبة في وسط النطق'],
     ['variant', 'اختلاف في الحركات أو طريقة النقل', 'تتطابق الحروف بعد توحيد طريقة كتابتها أو إهمال حروف العلة'],
-    ['near', 'تشابه صوتي قريب', 'تقريبي — ليس تطابقًا؛ الرقم درجة التشابه']
+    ['near', 'تبادل صوتي (لهجات وتطور النطق)', 'الحروف نفسها مع تبادل حرف أو أكثر حسب جدولك — مكتوب بجانب كل كلمة الحرف الذي تبادل']
   ];
 
   function posGroup(key, q) {
@@ -115,6 +117,42 @@
   }
   function applyEq(s, m) { var o = ''; for (var i = 0; i < s.length; i++) { var c = s.charAt(i); o += m[c] || c; } return o; }
 
+  /* sound-shift table: «ث=س ق=ك ق=ج ض=ز» — each «=» group makes every pair inside it exchangeable (both ways);
+     separate groups are never chained together. Text after «#» on a line is a note (e.g. the region). */
+  function parseShifts(txt) {
+    var pair = {}, list = [];
+    String(txt || '').split(/\n/).forEach(function (line) {
+      var note = '', k = line.indexOf('#'); if (k !== -1) { note = line.slice(k + 1).trim(); line = line.slice(0, k); }
+      line.split(/[\s,،؛;]+/).forEach(function (tok) {
+        var cs = tok.split('=').map(function (x) { return Array.from(x.trim())[0]; }).filter(Boolean);
+        if (cs.length < 2) return;
+        for (var i = 0; i < cs.length; i++) for (var j = 0; j < cs.length; j++) if (i !== j && cs[i] !== cs[j]) {
+          (pair[cs[i]] = pair[cs[i]] || {})[cs[j]] = note || 1;
+        }
+        list.push({ set: cs, note: note });
+      });
+    });
+    return { pair: pair, list: list, n: list.length };
+  }
+  // the typed letters q inside key k with exchanges from the table; best place: whole, start, end, middle; fewest exchanges
+  var POSN = ['كاملة', 'في البداية', 'في النهاية', 'في الوسط'];
+  function shiftMatch(k, q, P) {
+    var L = q.length, best = null;
+    if (k.length < L) return null;
+    for (var p = 0; p + L <= k.length; p++) {
+      var subs = [], ok = true;
+      for (var i = 0; i < L; i++) {
+        var a = q.charAt(i), b = k.charAt(p + i);
+        if (a === b) continue;
+        if (P[a] && P[a][b]) subs.push(a + '←' + b); else { ok = false; break; }
+      }
+      if (!ok || !subs.length) continue;
+      var pos = k.length === L ? 0 : p === 0 ? 1 : p + L === k.length ? 2 : 3;
+      if (!best || pos < best.pos || (pos === best.pos && subs.length < best.subs.length)) best = { pos: pos, subs: subs };
+    }
+    return best;
+  }
+
   Index.prototype.query = function (raw, opt) {
     opt = opt || {};
     var EQ = opt.eq && opt.eq.sets && opt.eq.sets.length ? opt.eq : null;
@@ -134,7 +172,7 @@
       if (cur && (RANK[cur.g] < RANK[g] || (cur.g === g && (cur.score || 0) >= (extra.score || 0)))) return;
       best.set(r, Object.assign({ g: g }, extra));
     }
-    var nearOn = qc.length >= 3 && opt.near !== false, cap = qc.length <= 4 ? 1 : qc.length <= 7 ? 1.5 : 2;
+    var SH = (opt.shifts && opt.shifts.n && q.length >= 2 && opt.near !== false) ? opt.shifts : null;
     for (var i = 0; i < keys.length; i++) {
       var e = keys[i], g = EQ ? posGroup(e.m, qe) : posGroup(e.k, q), k;
       if (g) { for (k = 0; k < e.rs.length; k++) put(e.rs[k], g, { key: e.k }); continue; }
@@ -142,12 +180,9 @@
       if (qc && e.c.indexOf(qc) !== -1) why = 'طريقة كتابة الحروف';
       else if (qw && qw.length >= 2 && e.w.indexOf(qw) !== -1 && e.w.length <= qw.length + 4) why = 'حروف العلة';
       if (why) { for (k = 0; k < e.rs.length; k++) put(e.rs[k], 'variant', { key: e.k, why: why }); continue; }
-      if (nearOn) {
-        var d = dist(qc, e.c, cap);
-        if (d > 0 && d <= cap) {
-          var sc = Math.round((1 - d / Math.max(qc.length, e.c.length)) * 100);
-          if (sc >= 65) for (k = 0; k < e.rs.length; k++) put(e.rs[k], 'near', { key: e.k, score: sc });
-        }
+      if (SH) {
+        var sm = shiftMatch(e.k, q, SH.pair);
+        if (sm) { var sc = 100 - sm.pos * 20 - sm.subs.length; for (k = 0; k < e.rs.length; k++) put(e.rs[k], 'near', { key: e.k, score: sc, why: sm.subs.join('، ') + ' · ' + POSN[sm.pos] }); }
       }
     }
     best.forEach(function (v, r) { res.groups[v.g].push({ r: r, key: v.key, why: v.why || '', score: v.score || 0 }); });
@@ -163,7 +198,7 @@
     return res;
   };
 
-  var api = { parseEq: parseEq, applyEq: applyEq, Index: Index, GROUPS: GROUPS, arExact: arExact, arConv: arConv, arWeak: arWeak, latExact: latExact, latConv: latConv, latWeak: latWeak, dist: dist };
+  var api = { parseShifts: parseShifts, shiftMatch: shiftMatch, parseEq: parseEq, applyEq: applyEq, Index: Index, GROUPS: GROUPS, arExact: arExact, arConv: arConv, arWeak: arWeak, latExact: latExact, latConv: latConv, latWeak: latWeak, dist: dist };
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
   root.HDLabEngine = api;
 
@@ -246,6 +281,22 @@
   try { var sv = JSON.parse(localStorage.getItem('hdlab.eq') || 'null'); if (sv) EQS = { on: !!sv.on, txt: String(sv.txt || EQS.txt) }; } catch (e) { }
   function saveEq() { try { localStorage.setItem('hdlab.eq', JSON.stringify(EQS)); } catch (e) { } }
   function eqOpt() { return EQS.on ? parseEq(EQS.txt) : null; }
+  var SH_DEFAULT = 'ب=پ\nج=چ\nج=د\nچ=د\nق=ك # العراق\nق=ج # اليمن\nث=س # مصر\nث=ت # مصر\nض=ز # مصر';
+  function shTxt() { var S = H().state(); return typeof S.lsh === 'string' ? S.lsh : SH_DEFAULT; }
+  function shOpt() { return parseShifts(shTxt()); }
+  function shEditor() {
+    var hd = H(), h = hd.h, box = document.getElementById('labres'); if (!box) return;
+    var ta = h('textarea', { dir: 'rtl', rows: '8', class: 'labeqta' }); ta.value = shTxt();
+    var ed = h('div', { class: 'labeqbox' },
+      h('b', { text: 'جدول التبادل الصوتي' }),
+      h('div', { text: 'كل سطر: حروف تتبادل بينها «=»، وبعد «#» ملاحظة (البلد أو الزمن). مثال: ق=ك # العراق. الأزواج لا تتسلسل: ق=ك وق=ج لا تجعل ك=ج.' }), ta,
+      h('div', { class: 'row' },
+        h('button', { class: 'btn pri', text: 'حفظ', onclick: function () { hd.state().lsh = ta.value; hd.save(); LAST = null; results(); } }),
+        h('button', { class: 'btn', text: 'الافتراضي', onclick: function () { ta.value = SH_DEFAULT; } }),
+        h('button', { class: 'btn', text: 'إلغاء', onclick: function () { results(); } })));
+    box.insertBefore(ed, box.firstChild);
+    try { ta.focus(); } catch (e) { }
+  }
   function H() { return root.__HD; }
   function el() { return document.getElementById('lab'); }
   function ensureIndex() {
@@ -297,6 +348,10 @@
         h('span', { class: 'labsw' }), h('span', { text: 'اعتبر ' + label + ' تطابقًا' })),
       h('button', { class: 'labeqed', text: 'تعديل', onclick: eqEditor }));
   }
+  function shBar() {
+    var hd = H(), h = hd.h, P = shOpt();
+    return h('div', { class: 'labeq' }, h('span', { class: 'labshl', text: 'جدول التبادل الصوتي: ' + P.n + ' مجموعة حروف' }), h('button', { class: 'labeqed', text: 'تعديل الجدول', onclick: shEditor }));
+  }
   function eqEditor() {
     var hd = H(), h = hd.h, box = document.getElementById('labres'); if (!box) return;
     var ta = h('textarea', { dir: 'rtl', rows: '3', class: 'labeqta' }); ta.value = EQS.txt;
@@ -325,7 +380,7 @@
       if (!JS || !SGX || SGN !== hd.version()) { box.append(h('div', { class: 'empty', text: 'جاري تجهيز العلامات… لحظة' })); loadJS().then(function () { ensureSigns(); results(); }); return; }
       subView(box); return;
     }
-    box.append(eqBar());
+    box.append(eqBar(), shBar());
     if (!QV.trim()) {
       box.append(h('div', { class: 'labintro' },
         h('p', { text: 'اكتب أي لفظ بالحروف العربية أو اللاتينية، وتظهر كل الكلمات التي تحمله، مقسّمة إلى مجموعات منفصلة:' }),
@@ -338,8 +393,8 @@
       box.append(h('div', { class: 'empty', text: 'جاري تجهيز الفهرس الصوتي للقاموس كله… لحظة' }));
       setTimeout(function () { ensureIndex(); results(); }, 30); return;
     }
-    var ix = IX, key = QV + '\u0001' + IXN + '\u0001' + (EQS.on ? EQS.txt : '');
-    if (!LAST || LAST.k !== key) LAST = { k: key, r: ix.query(QV, { eq: eqOpt() }) };
+    var ix = IX, key = QV + '\u0001' + IXN + '\u0001' + (EQS.on ? EQS.txt : '') + '\u0001' + shTxt();
+    if (!LAST || LAST.k !== key) LAST = { k: key, r: ix.query(QV, { eq: eqOpt(), shifts: shOpt() }) };
     var R = LAST.r;
     box.append(h('div', { class: 'labsum', text: R.total.toLocaleString('ar-EG') + ' كلمة · ' + (R.script === 'ar' ? 'بالنطق العربي' : 'بالنطق اللاتيني') + (EQS.on ? ' · مع توحيد الحروف' : '') + ' · ' + R.ms + ' ms' }));
     box.append(h('div', { class: 'labtabs' },
@@ -466,7 +521,7 @@
       r._pl ? h('span', { class: 'labpl', text: r._pl }) : null,
       !r._pa && !r._pl && r.t ? h('span', { class: 'labpl', text: r.t }) : null);
     var meta = [];
-    if (gid === 'near') meta.push(h('span', { class: 'labsc', text: x.score + '٪' }));
+    if (gid === 'near' && x.why) meta.push(h('span', { class: 'labsc', text: x.why }));
     if (gid === 'variant' && x.why) meta.push(h('span', { class: 'labwhy', text: x.why }));
     if (gid === 'sub' && r.g) meta.push(h('span', { class: 'labcode', text: r.g }));
     (extra || []).forEach(function (m) { if (m) meta.push(m); });
@@ -528,9 +583,9 @@
     [[ka, ix.ar], [kl, ix.lat]].forEach(function (p) { if (!p[0]) return; var e = keyMap(p[1]).get(p[0]); if (e) e.rs.forEach(function (x) { add('ph', x, p[0]); }); });
     var qk = ka || kl;
     if (qk) {
-      var R = ix.query(qk);
+      var R = ix.query(qk, { shifts: shOpt() });
       R.groups.variant.slice(0, 200).forEach(function (x) { add('pn', x.r, x.why); });
-      R.groups.near.slice(0, 200).forEach(function (x) { add('pn', x.r, x.score + '٪'); });
+      R.groups.near.slice(0, 200).forEach(function (x) { add('pn', x.r, x.why); });
     }
     // 3-5: signs
     var cs = codesOf(r);
@@ -913,7 +968,7 @@
     return [
       { name: 'search_pronunciation', description: 'Search the dictionary by pronunciation (Arabic or Latin letters). Returns the six result groups (exact, start, end, contains, variant, near) with counts and the first entries of each.',
         inputSchema: { type: 'object', properties: { q: { type: 'string' }, per_group: { type: 'integer' } }, required: ['q'] },
-        execute: function (inp) { var R = ensureIndex().query(inp.q, { eq: eqOpt() }), n = Math.min(+inp.per_group || 8, 20), o = { query: R.q, total: R.total, groups: {} }; GROUPS.forEach(function (g) { o.groups[g[0]] = { label: g[1], count: R.groups[g[0]].length, first: brief(R.groups[g[0]], n) }; }); return o; } },
+        execute: function (inp) { var R = ensureIndex().query(inp.q, { eq: eqOpt(), shifts: shOpt() }), n = Math.min(+inp.per_group || 8, 20), o = { query: R.q, total: R.total, groups: {} }; GROUPS.forEach(function (g) { o.groups[g[0]] = { label: g[1], count: R.groups[g[0]].length, first: brief(R.groups[g[0]], n) }; }); return o; } },
       { name: 'word', description: 'Full stored data of one entry by id.', inputSchema: { type: 'object', properties: { id: { type: 'string' } }, required: ['id'] },
         execute: function (inp) { var r = hd.byId(String(inp.id)); if (!r) throw new Error('no entry ' + inp.id); return wInfo(r, true); } },
       { name: 'relations', description: 'The seven relation kinds of one entry (same/close pronunciation, shared sign, shared sign run, identical sign sequence, documented in the source, shared meaning words). Only "documented" comes from a source; the others are machine suggestions.',
@@ -927,7 +982,7 @@
       { name: 'compare', description: 'Compare two entries by sound, writing (signs), meaning, documented relation and the user\'s reviews.', inputSchema: { type: 'object', properties: { a: { type: 'string' }, b: { type: 'string' } }, required: ['a', 'b'] },
         execute: function (inp) { var a = hd.byId(String(inp.a)), b = hd.byId(String(inp.b)); if (!a || !b) throw new Error('entry not found'); return compareWords(a, b); } },
       { name: 'sign_stats', description: 'Most frequent signs and repeated sign runs among the entries that carry a sound (exact/start/end/contains groups only).', inputSchema: { type: 'object', properties: { q: { type: 'string' } }, required: ['q'] },
-        execute: function (inp) { var R = ensureIndex().query(inp.q, { eq: eqOpt() }), recs = []; ['exact', 'start', 'end', 'contains'].forEach(function (g) { R.groups[g].forEach(function (x) { recs.push(x.r); }); }); var st = signStats(recs); return { words: recs.length, top_signs: st.signs, pairs: st.pairs, triples: st.triples, spellings: st.spellings.length }; } }
+        execute: function (inp) { var R = ensureIndex().query(inp.q, { eq: eqOpt(), shifts: shOpt() }), recs = []; ['exact', 'start', 'end', 'contains'].forEach(function (g) { R.groups[g].forEach(function (x) { recs.push(x.r); }); }); var st = signStats(recs); return { words: recs.length, top_signs: st.signs, pairs: st.pairs, triples: st.triples, spellings: st.spellings.length }; } }
     ];
   }
   var AI_RULES = [
@@ -947,7 +1002,7 @@
     function wl(list, n) { var box = h('div'); list.slice(0, n).forEach(function (r) { box.append(row({ r: r }, 'ai')); }); return box; }
     if (kind === 'sound') {
       if (!q) return need('اكتب لفظًا في مربع البحث أولًا.');
-      var R = ensureIndex().query(q, { eq: eqOpt() });
+      var R = ensureIndex().query(q, { eq: eqOpt(), shifts: shOpt() });
       out.append(h('p', { text: 'اللفظ «' + q + '» موجود في ' + R.total.toLocaleString('ar-EG') + ' كلمة:' }),
         h('ul', null, GROUPS.map(function (g) { return h('li', null, g[1] + ': ' + R.groups[g[0]].length.toLocaleString('ar-EG')); })));
       var ex = R.groups.exact.concat(R.groups.start).map(function (x) { return x.r; });
@@ -1141,7 +1196,7 @@
 
   root.HDLab = {
     open: open, close: close, isOpen: isOpen, index: function () { return ensureIndex(); },
-    query: function (q, eq) { return ensureIndex().query(q, { eq: eq ? parseEq(eq) : null }); },
+    query: function (q, eq, sh) { return ensureIndex().query(q, { eq: eq ? parseEq(eq) : null, shifts: sh === undefined ? shOpt() : (sh ? parseShifts(sh) : null) }); },
     signs: function () { return loadJS().then(function () { return ensureSigns(); }); }, signStats: signStats, codesOf: codesOf,
     patterns: function () { return new Promise(function (ok) { loadJS().then(function () { ensureIndex(); ensureSigns(); buildPatterns(function () { ok(PAT); }); }); }); },
     compare: function (a, b) { return loadJS().then(function () { ensureSigns(); return compareWords(H().byId(a), H().byId(b)); }); }, tools: function () { return loadJS().then(function () { ensureIndex(); ensureSigns(); return aiTools(); }); },
