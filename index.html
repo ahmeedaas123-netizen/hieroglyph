@@ -501,7 +501,7 @@ html:not([data-theme]) .labhead{background:linear-gradient(180deg,#6a4415 0%,#4e
 .mtw{font-size:21px;font-weight:700;fill:#3b2a10}.mts{font-size:20px;font-weight:700;fill:#7c2d12;direction:ltr}
 .labmctl{position:absolute;top:8px;inset-inline-start:8px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
 .labmctl>button{width:38px;height:38px;border-radius:12px;border:1px solid var(--line);background:var(--sand);font-size:1.1rem;color:inherit}
-.labmn{display:flex;align-items:center;gap:4px;background:var(--sand);border:1px solid var(--line);border-radius:12px;padding:2px 6px;font-size:.78rem}.labmn button{width:26px;height:26px;border:0;background:transparent;font-size:1rem;color:inherit}
+.labmapn{display:flex;align-items:center;gap:4px;background:var(--sand);border:1px solid var(--line);border-radius:12px;padding:2px 6px;font-size:.78rem}.labmapn button{width:26px;height:26px;border:0;background:transparent;font-size:1rem;color:inherit}
 .lableg{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.78rem;margin:0 2px 8px}.lableg i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-inline-end:4px;vertical-align:middle}
 .labmcard{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:10px}.labmcard .labrow{border-top:0}.labmcard .row{padding:0 12px 10px}
 .labmct{display:flex;align-items:center;gap:12px;padding:10px 12px}.labmrel{font-size:.8rem;color:var(--ink-2);padding:0 12px 8px}
@@ -525,6 +525,15 @@ html:not([data-theme]) .labhead{background:linear-gradient(180deg,#6a4415 0%,#4e
 .labmsg{border-radius:14px;padding:10px 12px;line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere}.labmsg.me{background:var(--tab);color:var(--tabfg);align-self:flex-start;max-width:90%}.labmsg.ai{background:var(--sand);border:1px solid var(--line)}
 .labref{border:1px solid var(--ochre);background:transparent;border-radius:8px;padding:0 6px;margin:0 2px;color:var(--ochre-d);font-size:.85rem;direction:ltr}
 .labask{display:flex;gap:8px;padding:6px 12px 12px;align-items:flex-end}.labask textarea{flex:1;min-width:0;border-radius:12px;border:1px solid var(--line);padding:8px;font-size:1rem;background:var(--field,#fff)}
+
+/* compact lab controls (maintenance pass) */
+.labtop{flex-wrap:nowrap;gap:6px}.labtop .labcollbtn{flex:1;min-width:0;padding:7px 4px;font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.labsws{display:flex;gap:6px;margin-bottom:8px}.labsws .labeq{flex:1;min-width:0;margin:0;padding:4px 6px}.labsws .labeqsw{font-size:.8rem;gap:6px;padding:2px}
+.labsws .labsw{width:34px;height:20px}.labsws .labsw::after{width:14px;height:14px}.labsws .labeq.on .labsw::after{inset-inline-start:17px}
+.labsws .labeqed{padding:4px 8px;font-size:.78rem}
+.labsum{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+.labacts{gap:3px;padding:4px 6px 4px 0}.labact{width:30px;height:26px;font-size:.85rem;border-radius:8px}
+.labsum .labsave{display:inline-block;width:auto;margin:0;padding:3px 10px;font-size:.78rem;border-radius:999px}
 </style>
 </head>
 <body>
