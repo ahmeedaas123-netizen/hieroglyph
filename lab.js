@@ -596,6 +596,10 @@
     chips.append(h('button', { class: SHOWREJ ? 'on' : '', text: 'إظهار المرفوضة', onclick: function () { SHOWREJ = !SHOWREJ; results(); } }));
     box.append(chips);
     box.append(h('div', { class: 'labnote', text: 'كل نوع مستقل عن الآخر. الاشتراك في صوت أو علامة ليس دليلًا على جذر واحد؛ الجذر يظهر فقط إذا كان موثقًا في المصدر.' }));
+    box.append(h('div', { class: 'labtabs' }, [['list', 'قائمة'], ['map', '🗺 خريطة']].map(function (x) {
+      return h('button', { class: MAPMODE === x[0] ? 'on' : '', text: x[1], onclick: function () { MAPMODE = x[0]; results(); } });
+    })));
+    if (MAPMODE === 'map') { mapView(box, r); return; }
     RTYPES.forEach(function (t) {
       if (!RON[t[0]]) return;
       var all = RVIEW.data[t[0]];
@@ -620,7 +624,119 @@
     });
   }
 
-  /* ---------- study collections (S.lc) ---------- */
+  /* ---------- phase 4: relations map ----------
+     The searched word in the centre; related words around it, one sector per relation kind; the focus word's signs as
+     their own nodes, linking it to the words that share them. Drag to move, pinch / wheel / ± to zoom, tap a node for its card
+     (open the word, or make it the new centre without leaving the lab). Rejected relations are left out; confirmed ones
+     are drawn thicker. Hidden kinds follow the same switches as the list. */
+  var RCOL = { ph: '#15803d', pn: '#7c3aed', sg: '#b45309', sr: '#c2410c', st: '#0f766e', rt: '#1d4ed8', sm: '#be123c' };
+  var MAPN = 8, MAPMODE = 'list', MV = { x: 0, y: 0, k: 1 };
+  var SVGNS = 'http://www.w3.org/2000/svg';
+  function svgEl(tag, at) { var e = document.createElementNS(SVGNS, tag); Object.keys(at || {}).forEach(function (k) { e.setAttribute(k, at[k]); }); return e; }
+  function shortLbl(r) { var t = r._pa || r._pl || r.t || r.g || '—'; t = String(t).replace(/[ً-ْ]/g, ''); return t.length > 14 ? t.slice(0, 13) + '…' : t; }
+  function mapView(box, r) {
+    var hd = H(), h = hd.h, D = RVIEW.data;
+    var nodes = [{ id: 'c', r: r, x: 0, y: 0, kind: 'c' }], edges = [], byR = new Map(); byR.set(r, nodes[0]);
+    var types = RTYPES.filter(function (t) { return RON[t[0]] && D[t[0]].length; });
+    // signs of the focus word as nodes (inner ring), only when «اشتراك في علامة» is shown
+    var cs = codesOf(r).filter(function (c, i, a) { return a.indexOf(c) === i; });
+    var signNodes = {};
+    if (RON.sg && cs.length) cs.slice(0, 8).forEach(function (c, i, a) {
+      var ang = -Math.PI / 2 + (i + 0.5) * (2 * Math.PI / a.length);
+      var n = { id: 's' + c, code: c, x: 125 * Math.cos(ang), y: 125 * Math.sin(ang), kind: 's' };
+      nodes.push(n); signNodes[c] = n; edges.push({ a: nodes[0], b: n, t: 'sg', w: 1.2 });
+    });
+    var sector = types.length ? 2 * Math.PI / types.length : 0;
+    types.forEach(function (t, ti) {
+      var list = D[t[0]].map(function (x) { return { x: x, rv: review(t[0], r.i, x.r.i) }; })
+        .filter(function (y) { return !(y.rv && y.rv.s === 'r'); })
+        .sort(function (a, b) { return ((b.rv && b.rv.s === 'c') ? 1 : 0) - ((a.rv && a.rv.s === 'c') ? 1 : 0); })
+        .slice(0, MAPN);
+      list.forEach(function (y, k) {
+        var x = y.x, n = byR.get(x.r);
+        if (!n) {
+          var ang = -Math.PI / 2 + ti * sector + (k + 0.5) * (sector / list.length);
+          var rad = 270 + (k % 2) * 80;
+          n = { id: 'w' + x.r.i, r: x.r, x: rad * Math.cos(ang), y: rad * Math.sin(ang), kind: 'w', t: t[0] };
+          nodes.push(n); byR.set(x.r, n);
+        }
+        var conf = y.rv && y.rv.s === 'c';
+        if (t[0] === 'sg' && Object.keys(signNodes).length) {
+          String(x.info).split(' ').forEach(function (c) { if (signNodes[c]) edges.push({ a: signNodes[c], b: n, t: 'sg', w: conf ? 3 : 1.2, info: c }); });
+        } else edges.push({ a: nodes[0], b: n, t: t[0], w: conf ? 3.5 : 1.4, info: x.info });
+      });
+    });
+    var wrap = h('div', { class: 'labmap' });
+    var svg = svgEl('svg', { viewBox: '-430 -430 860 860', class: 'labsvg' });
+    var g = svgEl('g'); svg.appendChild(g);
+    function apply() { g.setAttribute('transform', 'translate(' + MV.x + ' ' + MV.y + ') scale(' + MV.k + ')'); }
+    edges.forEach(function (e) { g.appendChild(svgEl('line', { x1: e.a.x, y1: e.a.y, x2: e.b.x, y2: e.b.y, stroke: RCOL[e.t], 'stroke-width': e.w, 'stroke-opacity': .7 })); });
+    nodes.forEach(function (n) {
+      var ng = svgEl('g', { class: 'mn mn-' + n.kind, 'data-id': n.id, transform: 'translate(' + n.x + ' ' + n.y + ')' });
+      if (n.kind === 'c') {
+        ng.appendChild(svgEl('circle', { r: 58, fill: 'var(--tab)', stroke: 'var(--gold,#d4a017)', 'stroke-width': 4 }));
+        var t1 = svgEl('text', { y: -4, 'text-anchor': 'middle', class: 'mtc' }); t1.textContent = shortLbl(n.r); ng.appendChild(t1);
+        var t2 = svgEl('text', { y: 22, 'text-anchor': 'middle', class: 'mtc2' }); t2.textContent = (n.r._pl || '').slice(0, 14); ng.appendChild(t2);
+      } else if (n.kind === 's') {
+        ng.appendChild(svgEl('rect', { x: -34, y: -24, width: 68, height: 48, rx: 12, fill: '#fff7e6', stroke: RCOL.sg, 'stroke-width': 2 }));
+        var ts = svgEl('text', { y: 7, 'text-anchor': 'middle', class: 'mts' }); ts.textContent = n.code; ng.appendChild(ts);
+      } else {
+        ng.appendChild(svgEl('circle', { r: 40, fill: '#fffaf0', stroke: RCOL[n.t], 'stroke-width': 2.5 }));
+        var tw = svgEl('text', { y: 5, 'text-anchor': 'middle', class: 'mtw' }); tw.textContent = shortLbl(n.r); ng.appendChild(tw);
+      }
+      g.appendChild(ng);
+    });
+    apply();
+    // pan / pinch / wheel
+    var P = new Map(), start = null, moved = 0;
+    function pt(e) { var b = svg.getBoundingClientRect(), s = 860 / Math.min(b.width, b.height); return { x: (e.clientX - b.left - b.width / 2) * s, y: (e.clientY - b.top - b.height / 2) * s }; }
+    var downNode = null;
+    svg.addEventListener('pointerdown', function (e) { downNode = e.target.closest ? e.target.closest('.mn') : null; try { svg.setPointerCapture(e.pointerId); } catch (x) { } P.set(e.pointerId, pt(e)); moved = 0; start = { v: Object.assign({}, MV), p: Array.from(P.values()).map(function (q) { return Object.assign({}, q); }) }; });
+    svg.addEventListener('pointermove', function (e) {
+      if (!P.has(e.pointerId)) return; P.set(e.pointerId, pt(e));
+      var ps = Array.from(P.values());
+      if (ps.length === 1 && start.p.length === 1) { MV.x = start.v.x + ps[0].x - start.p[0].x; MV.y = start.v.y + ps[0].y - start.p[0].y; moved += 1; }
+      else if (ps.length >= 2 && start.p.length >= 2) {
+        var d0 = Math.hypot(start.p[0].x - start.p[1].x, start.p[0].y - start.p[1].y) || 1, d1 = Math.hypot(ps[0].x - ps[1].x, ps[0].y - ps[1].y);
+        var k = Math.max(0.3, Math.min(4, start.v.k * d1 / d0)), mx = (start.p[0].x + start.p[1].x) / 2, my = (start.p[0].y + start.p[1].y) / 2;
+        MV.k = k; MV.x = mx - (mx - start.v.x) * k / start.v.k; MV.y = my - (my - start.v.y) * k / start.v.k; moved += 5;
+      }
+      apply();
+    });
+    function up(e) {
+      var wasTap = P.size === 1 && moved < 4;
+      P.delete(e.pointerId); start = { v: Object.assign({}, MV), p: Array.from(P.values()).map(function (q) { return Object.assign({}, q); }) };
+      if (wasTap && downNode) nodeCard(downNode.getAttribute('data-id'));   // the target at pointerup is the svg (pointer capture)
+    }
+    svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', function (e) { P.delete(e.pointerId); });
+    svg.addEventListener('wheel', function (e) { e.preventDefault(); zoom(e.deltaY < 0 ? 1.15 : 1 / 1.15); }, { passive: false });
+    function zoom(f) { MV.k = Math.max(0.3, Math.min(4, MV.k * f)); MV.x *= f; MV.y *= f; apply(); }
+    var card = h('div', { class: 'labmcard' });
+    function nodeCard(id) {
+      var n = nodes.find(function (x) { return x.id === id; }); if (!n) return;
+      card.textContent = '';
+      if (n.kind === 's') {
+        card.append(h('div', { class: 'labmct' }, hd.signEl(n.code, glyph(n.code), 56, 44), h('b', { text: n.code + ' — ' + cnt(n.code) })),
+          h('div', { class: 'row' }, h('button', { class: 'btn', text: 'كل كلماتها', onclick: function () { RVIEW = null; VIEW = 'signs'; openSign(n.code); } })));
+        return;
+      }
+      var x = n.r, rels = edges.filter(function (e) { return e.b === n; }).map(function (e) { var tt = RTYPES.find(function (t) { return t[0] === e.t; }); return (tt ? tt[1] : '') + (e.info ? ' (' + e.info + ')' : ''); });
+      card.append(row({ r: x }, 'map'));
+      if (rels.length) card.append(h('div', { class: 'labmrel', text: rels.join(' · ') }));
+      if (n.kind === 'w') card.append(h('div', { class: 'row' }, h('button', { class: 'btn pri', text: 'اجعلها المركز', onclick: function () { MV = { x: 0, y: 0, k: 1 }; openRel(x.i); MAPMODE = 'map'; results(); } })));
+    }
+    var legend = h('div', { class: 'lableg' }, types.map(function (t) { return h('span', null, h('i', { style: 'background:' + RCOL[t[0]] }), t[1]); }));
+    var ctr = h('div', { class: 'labmctl' },
+      h('button', { text: '＋', 'aria-label': 'تكبير', onclick: function () { zoom(1.25); } }),
+      h('button', { text: '－', 'aria-label': 'تصغير', onclick: function () { zoom(0.8); } }),
+      h('button', { text: '⟲', 'aria-label': 'إعادة', onclick: function () { MV = { x: 0, y: 0, k: 1 }; apply(); } }),
+      h('span', { class: 'labmn' }, 'لكل نوع ', h('button', { text: '−', onclick: function () { MAPN = Math.max(3, MAPN - 2); results(); } }), h('b', { text: String(MAPN) }), h('button', { text: '+', onclick: function () { MAPN = Math.min(20, MAPN + 2); results(); } })));
+    wrap.append(svg, ctr);
+    box.append(wrap, legend, card);
+    nodeCard('c');
+  }
+
+
   function colls() { var S = H().state(); S.lc = S.lc || []; return S.lc.filter(function (c) { return !c.del; }); }
   function inAnyColl(id) { return colls().some(function (c) { return c.items.some(function (it) { return it.k === 'w' && it.i === id; }); }); }
   function itemKey(it) { return it.k === 'w' ? 'w:' + it.i : 'q:' + it.q + '|' + (it.eq || ''); }
