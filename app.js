@@ -2122,7 +2122,17 @@
     function drawQuiz(body, r, hi, head) {
       var m = STUDY_MODE, pl = pool.list;
       var sh = h('div', { class: 'sheethead' }, h('button', { class: 'back', text: 'رجوع ›', onclick: function () { hideSheet(); } }), h('div', { class: 'acts' }));
-      var done = function () { sheet.append(head, body); };
+      var done = function () { sheet.append(head, body); reveal(); };
+      // inside Claude the screen is shorter, and the answers could sit under the bottom bar, where a tap lands on the bar:
+      // bring the answers (or «التالي» after answering) fully into view above it
+      function reveal() {
+        setTimeout(function () {
+          var t = sheet.querySelector(Q.done ? '.btn.pri' : '.qopts, .qxcols, input.ltr'); if (!t) return;
+          var nav = document.getElementById('nav'), navTop = nav ? nav.getBoundingClientRect().top : window.innerHeight;
+          var r = t.getBoundingClientRect();
+          if (r.bottom > navTop - 8) sheet.scrollTop += Math.min(r.bottom - navTop + 16, Math.max(0, r.top - 70));
+        }, 30);
+      }
       if (m === 'qm' || m === 'qp') {
         var fn = m === 'qm' ? shortAr : function (x) { return x._pl || ''; };
         if (!Q.opts) { Q.opts = shuffle(distract(pl, r, fn, 3).map(function (d) { return d.v; }).concat([fn(r)])); }
@@ -2140,7 +2150,7 @@
         if (!Q.opts) { Q.opts = shuffle(distract(pl, r, function (x) { return disp(x); }, 3).map(function (d) { return d.v; }).concat([disp(r)])); }
         body.append(h('div', { class: 'scard', style: 'cursor:default' }, h('div', { class: 'arbig', text: shortAr(r) }), h('div', { class: 'shint', text: 'أي كتابة هيروغليفية تطابق هذا المعنى؟' })));
         var og = h('div', { class: 'qopts qgrid' });
-        Q.opts.forEach(function (o) { og.append(optBtn('', o === disp(r), o === Q.pick, function () { Q.pick = o; answered(o === disp(r), r); }, HIERO_OK ? hieroEl('hi', o, 3.4, 150) : document.createTextNode(o))); });
+        Q.opts.forEach(function (o) { og.append(optBtn('', o === disp(r), o === Q.pick, function () { Q.pick = o; answered(o === disp(r), r); }, HIERO_OK ? hieroEl('hi', o, 2.4, 140) : document.createTextNode(o))); });
         body.append(og);
         if (Q.done) body.append(nextBtn());
         return done();
@@ -2170,7 +2180,7 @@
           h('button', { class: 'btn pri', text: 'تحقّق', onclick: check }),
           h('button', { class: 'btn', text: 'لا أعرف', onclick: function () { Q.val = Q.val || '—'; answered(false, r); } })));
         else { body.append(h('div', { class: Q.good ? 'qres qok' : 'qres qbad', text: (Q.good ? 'صحيح ✓ ' : 'الصواب: ') + (r._pl || '') + (r._pa ? ' — ' + r._pa : '') })); body.append(nextBtn()); }
-        sheet.append(head, body);
+        sheet.append(head, body); reveal();
         if (!Q.done) setTimeout(function () { try { inp.focus(); } catch (e) { } }, 50);
         return;
       }
