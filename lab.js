@@ -90,7 +90,7 @@
     ['end', 'تنتهي بـ', 'النطق ينتهي بالحروف المكتوبة'],
     ['contains', 'تحتوي عليه', 'الحروف المكتوبة في وسط النطق'],
     ['variant', 'اختلاف في الحركات أو طريقة النقل', 'تتطابق الحروف بعد توحيد طريقة كتابتها أو إهمال حروف العلة'],
-    ['near', 'تبادل صوتي (لهجات وتطور النطق)', 'الحروف نفسها مع تبادل حرف أو أكثر حسب جدولك — مكتوب بجانب كل كلمة الحرف الذي تبادل']
+    ['near', 'تبادل صوتي (لهجات وتطور النطق)', 'الحروف نفسها مع تبادل حرف حسب جدولك (حرفين للكلمات الطويلة) — مكتوب بجانب كل كلمة الحرف الذي تبادل. الكلمات القصيرة (٣ أحرف فأقل) تُطابق كاملة فقط']
   ];
 
   function posGroup(key, q) {
@@ -136,9 +136,10 @@
   }
   // the typed letters q inside key k with exchanges from the table; best place: whole, start, end, middle; fewest exchanges
   var POSN = ['كاملة', 'في البداية', 'في النهاية', 'في الوسط'];
-  function shiftMatch(k, q, P) {
+  function shiftMatch(k, q, P, maxSubs, maxPos) {
     var L = q.length, best = null;
     if (k.length < L) return null;
+    if (maxSubs == null) maxSubs = 99; if (maxPos == null) maxPos = 3;
     for (var p = 0; p + L <= k.length; p++) {
       var subs = [], ok = true;
       for (var i = 0; i < L; i++) {
@@ -146,8 +147,9 @@
         if (a === b) continue;
         if (P[a] && P[a][b]) subs.push(a + '←' + b); else { ok = false; break; }
       }
-      if (!ok || !subs.length) continue;
+      if (!ok || !subs.length || subs.length > maxSubs) continue;
       var pos = k.length === L ? 0 : p === 0 ? 1 : p + L === k.length ? 2 : 3;
+      if (pos > maxPos) continue;
       if (!best || pos < best.pos || (pos === best.pos && subs.length < best.subs.length)) best = { pos: pos, subs: subs };
     }
     return best;
@@ -173,6 +175,9 @@
       best.set(r, Object.assign({ g: g }, extra));
     }
     var SH = (opt.shifts && opt.shifts.n && q.length >= 2 && opt.near !== false) ? opt.shifts : null;
+    // precision: short words exchange one letter and must be the whole pronunciation; longer ones may exchange two
+    // letters and match at the start (4 letters) or anywhere (5+)
+    var SHMAX = q.length <= 3 ? 1 : 2, SHPOS = q.length <= 3 ? 0 : q.length === 4 ? 1 : 3;
     for (var i = 0; i < keys.length; i++) {
       var e = keys[i], g = EQ ? posGroup(e.m, qe) : posGroup(e.k, q), k;
       if (g) { for (k = 0; k < e.rs.length; k++) put(e.rs[k], g, { key: e.k }); continue; }
@@ -181,8 +186,8 @@
       else if (qw && qw.length >= 2 && e.w.indexOf(qw) !== -1 && e.w.length <= qw.length + 4) why = 'حروف العلة';
       if (why) { for (k = 0; k < e.rs.length; k++) put(e.rs[k], 'variant', { key: e.k, why: why }); continue; }
       if (SH) {
-        var sm = shiftMatch(e.k, q, SH.pair);
-        if (sm) { var sc = 100 - sm.pos * 20 - sm.subs.length; for (k = 0; k < e.rs.length; k++) put(e.rs[k], 'near', { key: e.k, score: sc, why: sm.subs.join('، ') + ' · ' + POSN[sm.pos] }); }
+        var sm = shiftMatch(e.k, q, SH.pair, SHMAX, SHPOS);
+        if (sm) { var sc = 100 - sm.pos * 20 - sm.subs.length; for (k = 0; k < e.rs.length; k++) put(e.rs[k], 'near', { key: e.k, score: sc, why: sm.subs.filter(function (x, i, a) { return a.indexOf(x) === i; }).join('، ') + ' · ' + POSN[sm.pos] }); }
       }
     }
     best.forEach(function (v, r) { res.groups[v.g].push({ r: r, key: v.key, why: v.why || '', score: v.score || 0 }); });
@@ -281,18 +286,19 @@
   try { var sv = JSON.parse(localStorage.getItem('hdlab.eq') || 'null'); if (sv) EQS = { on: !!sv.on, txt: String(sv.txt || EQS.txt) }; } catch (e) { }
   function saveEq() { try { localStorage.setItem('hdlab.eq', JSON.stringify(EQS)); } catch (e) { } }
   function eqOpt() { return EQS.on ? parseEq(EQS.txt) : null; }
-  var SH_DEFAULT = 'ب=پ\nج=چ\nج=د\nچ=د\nق=ك # العراق\nق=ج # اليمن\nث=س # مصر\nث=ت # مصر\nض=ز # مصر';
+  var SH_DEFAULT = 'ب=پ # المصرية: الباء والپاء (b/p) — الأصوات المجهورة فقدت جهرها في المصرية المتأخرة\nج=چ # طريقة الكتابة: ج (g) وچ (ḏ) — من جدولك\nج=د # من جدولك\nچ=د # المصرية: ḏ صارت d/t في المصرية المتأخرة والقبطية\nچ=ت # المصرية: ḏ صارت t (ⲧ) في القبطية\nث=ت # المصرية: ṯ صارت t — ومصر والشام اليوم (ثلاجة ← تلاجة)\nث=چ # المصرية: ṯ وḏ صارتا ϫ في بعض اللهجات القبطية\nث=س # مصر اليوم في الكلمات الفصيحة (ثانية ← سانية)\nك=ث # المصرية: تبادل k وṯ (ثابت في النصوص)\nد=ت # المصرية: الدال فقدت جهرها في المصرية المتأخرة\nج=ك # المصرية: g صارت k في المصرية المتأخرة\nق=ك # العراق وأرياف فلسطين (قلب ← كلب)\nق=ج # الخليج والبادية واليمن وصعيد مصر (القاف g) — والمصرية: q وg\nق=أ # القاهرة ومدن الشام (قال ← آل)\nق=غ # السودان وبعض اليمن\nج=ي # الخليج (دجاج ← دياي، رجّال ← ريّال)\nك=چ # الخليج والعراق ونجد (كلب ← چلب)\nذ=د # مصر والشام (ذهب ← دهب)\nذ=ز # مصر في الكلمات الفصيحة (ذكي ← زكي)\nظ=ض # اندماج الضاد والظاء في أغلب اللهجات\nظ=ز # مصر (ظريف ← زريف)\nض=ز # مصر في بعض الكلمات (ضابط ← زابط) — من جدولك\nض=د # مصر والشام في بعض الكلمات (ضفدع ← دفدع)\nص=س # الترقيق والتفخيم\nط=ت # الترقيق والتفخيم\nس=ز # المصرية: s وz اندمجتا منذ المصرية الوسطى\nس=ش # تبادل الصفير والتفشي\nخ=غ # المصرية: ḫ وẖ اندمجتا\nغ=ش # المصرية: ẖ صارت š (ϣ) في القبطية\nخ=ش # المصرية: ḫ صارت š في بعض الكلمات القبطية\nح=ه # المصرية: ḥ وh اندمجتا في القبطية — وإبدال الحلقيات في العربية\nح=خ # إبدال الحلقيات\nع=أ # المصرية المتأخرة: ضعف العين — وبعض اللهجات العربية\nه=أ # إبدال الحلقيات\nر=أ # المصرية: r ضعفت إلى ꜣ/همزة، وسقطت في آخر الكلمة\nر=ل # المصرية: اللام كانت تُكتب بالراء (r)\nن=ل # المصرية: اللام كانت تُكتب بالنون (n) أو nr\nب=و # المصرية المتأخرة: b قريبة من w/v (ⲃ في القبطية)\nب=ف # تقارب الشفويات\nم=ب # تقارب الشفويات';
   function shTxt() { var S = H().state(); return typeof S.lsh === 'string' ? S.lsh : SH_DEFAULT; }
-  function shOpt() { return parseShifts(shTxt()); }
+  function shOn() { var S = H().state(); return S.lshOn !== false; }
+  function shOpt() { return shOn() ? parseShifts(shTxt()) : null; }
   function shEditor() {
     var hd = H(), h = hd.h, box = document.getElementById('labres'); if (!box) return;
     var ta = h('textarea', { dir: 'rtl', rows: '8', class: 'labeqta' }); ta.value = shTxt();
     var ed = h('div', { class: 'labeqbox' },
-      h('b', { text: 'جدول التبادل الصوتي' }),
+      h('b', { text: 'جدول التبادل الصوتي — كل زوج يعمل في الاتجاهين (ج=چ يعني چ=ج أيضًا)' }),
       h('div', { text: 'كل سطر: حروف تتبادل بينها «=»، وبعد «#» ملاحظة (البلد أو الزمن). مثال: ق=ك # العراق. الأزواج لا تتسلسل: ق=ك وق=ج لا تجعل ك=ج.' }), ta,
       h('div', { class: 'row' },
         h('button', { class: 'btn pri', text: 'حفظ', onclick: function () { hd.state().lsh = ta.value; hd.save(); LAST = null; results(); } }),
-        h('button', { class: 'btn', text: 'الافتراضي', onclick: function () { ta.value = SH_DEFAULT; } }),
+        h('button', { class: 'btn', text: 'الجدول الكامل', onclick: function () { ta.value = SH_DEFAULT; } }),
         h('button', { class: 'btn', text: 'إلغاء', onclick: function () { results(); } })));
     box.insertBefore(ed, box.firstChild);
     try { ta.focus(); } catch (e) { }
@@ -349,8 +355,11 @@
       h('button', { class: 'labeqed', text: 'تعديل', onclick: eqEditor }));
   }
   function shBar() {
-    var hd = H(), h = hd.h, P = shOpt();
-    return h('div', { class: 'labeq' }, h('span', { class: 'labshl', text: 'جدول التبادل الصوتي: ' + P.n + ' مجموعة حروف' }), h('button', { class: 'labeqed', text: 'تعديل الجدول', onclick: shEditor }));
+    var hd = H(), h = hd.h, n = parseShifts(shTxt()).n, on = shOn();
+    return h('div', { class: 'labeq' + (on ? ' on' : '') },
+      h('button', { class: 'labeqsw', 'aria-pressed': on ? 'true' : 'false', onclick: function () { hd.state().lshOn = !on; hd.save(); LAST = null; results(); } },
+        h('span', { class: 'labsw' }), h('span', { text: 'التبادل الصوتي (لهجات وتطور النطق): ' + n + ' زوجًا' })),
+      h('button', { class: 'labeqed', text: 'الجدول', onclick: shEditor }));
   }
   function eqEditor() {
     var hd = H(), h = hd.h, box = document.getElementById('labres'); if (!box) return;
@@ -393,7 +402,7 @@
       box.append(h('div', { class: 'empty', text: 'جاري تجهيز الفهرس الصوتي للقاموس كله… لحظة' }));
       setTimeout(function () { ensureIndex(); results(); }, 30); return;
     }
-    var ix = IX, key = QV + '\u0001' + IXN + '\u0001' + (EQS.on ? EQS.txt : '') + '\u0001' + shTxt();
+    var ix = IX, key = QV + '\u0001' + IXN + '\u0001' + (EQS.on ? EQS.txt : '') + '\u0001' + (shOn() ? shTxt() : '');
     if (!LAST || LAST.k !== key) LAST = { k: key, r: ix.query(QV, { eq: eqOpt(), shifts: shOpt() }) };
     var R = LAST.r;
     box.append(h('div', { class: 'labsum', text: R.total.toLocaleString('ar-EG') + ' كلمة · ' + (R.script === 'ar' ? 'بالنطق العربي' : 'بالنطق اللاتيني') + (EQS.on ? ' · مع توحيد الحروف' : '') + ' · ' + R.ms + ' ms' }));
