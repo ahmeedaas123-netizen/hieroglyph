@@ -270,7 +270,7 @@
     if (!QV) setTimeout(function () { var i = document.getElementById('labq'); if (i) try { i.focus(); } catch (e) {} }, 80);
   }
   function close() { var b = el(); if (!b) return; b.classList.remove('open'); document.documentElement.classList.remove('labon'); }
-  function setQ(v) { QV = v; SHOW = {}; SUB = null; var i = document.getElementById('labq'); if (i && i.value !== v) i.value = v; results(); }
+  function setQ(v) { QV = v; SHOW = {}; SUB = null; if (VIEW === 'rel' || VIEW === 'coll') VIEW = 'words'; RVIEW = null; var i = document.getElementById('labq'); if (i && i.value !== v) i.value = v; results(); }
 
   function draw() {
     var hd = H(), h = hd.h, b = el(); b.textContent = '';
@@ -313,6 +313,12 @@
     var hd = H(), h = hd.h, box = document.getElementById('labres'); if (!box) return;
     box.textContent = '';
     if (!hd.ready()) { box.append(h('div', { class: 'empty', text: 'جاري تحميل القاموس… لحظات' })); setTimeout(results, 600); return; }
+    if (VIEW === 'coll') { collView(box); return; }
+    if (VIEW === 'rel' && RVIEW) {
+      if (!IX || IXN !== hd.version()) { box.append(h('div', { class: 'empty', text: 'جاري تجهيز الفهرس… لحظة' })); setTimeout(function () { ensureIndex(); results(); }, 30); return; }
+      relView(box); return;
+    }
+    box.append(h('div', { class: 'labtop' }, h('button', { class: 'labcollbtn', text: '📚 مجموعاتي', onclick: function () { VIEW = 'coll'; COLL = null; results(); } })));
     box.append(eqBar());
     if (!QV.trim()) {
       box.append(h('div', { class: 'labintro' },
@@ -334,6 +340,7 @@
       [['words', 'الكلمات'], ['signs', 'العلامات']].map(function (x) {
         return h('button', { class: VIEW === x[0] ? 'on' : '', text: x[1], onclick: function () { VIEW = x[0]; SUB = null; results(); } });
       })));
+    box.append(h('button', { class: 'labsave', text: '☆ حفظ هذا البحث في مجموعة', onclick: function () { pickColl({ k: 'q', q: QV.trim(), eq: EQS.on ? EQS.txt : '' }); } }));
     if (VIEW === 'signs') { signsView(box, R); return; }
     if (!R.total) { box.append(h('div', { class: 'empty', text: 'لا توجد كلمة تحمل هذا اللفظ.' })); return; }
     if (!R.groups.exact.length) {
@@ -441,7 +448,7 @@
     box.append(sec);
   }
 
-  function row(x, gid) {
+  function row(x, gid, extra) {
     var hd = H(), h = hd.h, r = x.r, ar = hd.effAr(r);
     var glyph = hd.disp(r);
     var n = Array.from(glyph || '').length;
@@ -456,15 +463,230 @@
     if (gid === 'near') meta.push(h('span', { class: 'labsc', text: x.score + '٪' }));
     if (gid === 'variant' && x.why) meta.push(h('span', { class: 'labwhy', text: x.why }));
     if (gid === 'sub' && r.g) meta.push(h('span', { class: 'labcode', text: r.g }));
-    return h('button', { class: 'labrow', onclick: function () { hd.openDetail(r.i); } },
+    (extra || []).forEach(function (m) { if (m) meta.push(m); });
+    var main = h('button', { class: 'labmain', onclick: function () { hd.openDetail(r.i); } },
       hi, h('div', { class: 'labtx' }, pr,
         h('div', { class: 'labmn' + (hd.isMT(r) ? ' mtr' : ''), text: ar || r.e || '' }),
         meta.length ? h('div', { class: 'labmeta' }, meta) : null));
+    var acts = h('div', { class: 'labacts' },
+      h('button', { class: 'labact', title: 'علاقات الكلمة', 'aria-label': 'علاقات الكلمة', text: '🔗', onclick: function () { openRel(r.i); } }),
+      h('button', { class: 'labact', title: 'أضف إلى مجموعة دراسية', 'aria-label': 'أضف إلى مجموعة دراسية', text: inAnyColl(r.i) ? '★' : '☆', onclick: function () { pickColl({ k: 'w', i: r.i }); } }));
+    return h('div', { class: 'labrow' }, main, acts);
   }
+
+  /* ---------- phase 3: relations between words ----------
+     Seven independent kinds; none is taken as proof of another, and none is stored as a fact:
+       1 same pronunciation            2 close pronunciation (variant / near, scored)
+       3 shared sign (rarer signs weigh more)   4 shared run of 2+ consecutive signs   5 identical sign sequence
+       6 documented in the source (rel.json: root, see also, part of / contains) — the only kind that comes from a source
+       7 meaning (shared words in the source meaning) — machine suggestion, unconfirmed until you review it
+     Your review (confirm / reject) is stored in your own data (S.lr), never in the dictionary. */
+  var RTYPES = [
+    ['ph', 'تطابق صوتي', 'نفس النطق بالضبط', 'آلي'],
+    ['pn', 'تشابه صوتي', 'نطق قريب أو مختلف في طريقة النقل', 'آلي'],
+    ['sg', 'اشتراك في علامة', 'تشترك في علامة أو أكثر (العلامات النادرة أهم)', 'آلي'],
+    ['sr', 'اشتراك في مجموعة علامات', 'علامتان أو أكثر متتالية بنفس الترتيب', 'آلي'],
+    ['st', 'نفس البنية الكتابية', 'نفس تسلسل أكواد Gardiner كاملًا', 'آلي'],
+    ['rt', 'علاقة موثقة في المصدر', 'جذر، انظر أيضًا، جزء من / يحتوي — من بيانات TLA', 'المصدر'],
+    ['sm', 'علاقة دلالية', 'تشترك في كلمات المعنى — اقتراح آلي غير مؤكد', 'آلي']
+  ];
+  var RON = { ph: 1, pn: 1, sg: 1, sr: 1, st: 1, rt: 1, sm: 1 }, SHOWREJ = false, RVIEW = null, MIX = null, MIXN = -1;
+  try { var ro = JSON.parse(localStorage.getItem('hdlab.rtypes') || 'null'); if (ro) RON = Object.assign(RON, ro); } catch (e) { }
+  var REL_N = 25;
+  function rkey(t, a, b) { return t + '|' + [String(a), String(b)].sort().join('|'); }
+  function review(t, a, b) { var S = H().state(); return (S.lr || {})[rkey(t, a, b)] || null; }
+  function setReview(t, a, b, v) {
+    var hd = H(), S = hd.state(); S.lr = S.lr || {};
+    var k = rkey(t, a, b), cur = S.lr[k];
+    if (cur && cur.s === v) delete S.lr[k]; else S.lr[k] = { s: v, t: Date.now() };
+    hd.save();
+  }
+  var STOP = {}; 'the a an of to in on for and or with by from as at be is are was this that his her its their god gods king one who which into upon out up down not no'.split(' ').forEach(function (w) { STOP[w] = 1; });
+  function mtoks(r) { var hd = H(); return hd.meanOf(r).split(' ').filter(function (w) { return w.length >= 3 && !STOP[w] && !/^\d+$/.test(w); }); }
+  function meanIndex() {
+    var hd = H();
+    if (MIX && MIXN === hd.version()) return MIX;
+    var inv = new Map();
+    hd.all().forEach(function (r) { var seen = {}; mtoks(r).forEach(function (w) { if (seen[w]) return; seen[w] = 1; var a = inv.get(w); if (!a) { a = []; inv.set(w, a); } a.push(r); }); });
+    MIX = inv; MIXN = hd.version(); return MIX;
+  }
+  function keyMap(arr) { if (!arr._m) { arr._m = new Map(); arr.forEach(function (e) { arr._m.set(e.k, e); }); } return arr._m; }
+
+  function relationsOf(r) {
+    var hd = H(), out = {}, self = r.i; RTYPES.forEach(function (t) { out[t[0]] = []; });
+    function add(t, x, info) { if (!x || x.i === self) return; if (out[t].some(function (y) { return y.r === x; })) return; out[t].push({ r: x, info: info || '' }); }
+    var ix = ensureIndex();
+    // 1 + 2: pronunciation
+    var ka = arExact(r._xa), kl = latExact(r._pl);
+    [[ka, ix.ar], [kl, ix.lat]].forEach(function (p) { if (!p[0]) return; var e = keyMap(p[1]).get(p[0]); if (e) e.rs.forEach(function (x) { add('ph', x, p[0]); }); });
+    var qk = ka || kl;
+    if (qk) {
+      var R = ix.query(qk);
+      R.groups.variant.slice(0, 200).forEach(function (x) { add('pn', x.r, x.why); });
+      R.groups.near.slice(0, 200).forEach(function (x) { add('pn', x.r, x.score + '٪'); });
+    }
+    // 3-5: signs
+    var cs = codesOf(r);
+    if (cs.length && SGX) {
+      var full = cs.join('-'), score = new Map(), shared = new Map(), N = hd.all().length;
+      var uniq = cs.filter(function (c, i) { return cs.indexOf(c) === i; });
+      uniq.forEach(function (c) {
+        var L = SGX.byCode.get(c) || []; if (!L.length || L.length > 6000) return;
+        var w = Math.log(N / L.length);
+        L.forEach(function (x) { if (x === r) return; score.set(x, (score.get(x) || 0) + w); var a = shared.get(x); if (!a) { a = []; shared.set(x, a); } a.push(c); });
+      });
+      Array.from(score.entries()).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 120).forEach(function (e) { add('sg', e[0], shared.get(e[0]).join(' ')); });
+      if (cs.length >= 2) {
+        var runs = []; for (var n = Math.min(cs.length, 4); n >= 2; n--) for (var i = 0; i + n <= cs.length; i++) runs.push(cs.slice(i, i + n).join('-'));
+        var rare = uniq.slice().sort(function (a, b) { return (SGX.byCode.get(a) || []).length - (SGX.byCode.get(b) || []).length; })[0];
+        (SGX.byCode.get(rare) || []).forEach(function (x) {
+          if (x === r) return;
+          var k = '-' + codesOf(x).join('-') + '-';
+          if (k === '-' + full + '-') { add('st', x, full); return; }
+          for (var q = 0; q < runs.length; q++) if (k.indexOf('-' + runs[q] + '-') !== -1) { add('sr', x, runs[q]); return; }
+        });
+        // runs that avoid the rarest sign
+        runs.forEach(function (run) {
+          if (run.split('-').indexOf(rare) !== -1) return;
+          var c0 = run.split('-').sort(function (a, b) { return (SGX.byCode.get(a) || []).length - (SGX.byCode.get(b) || []).length; })[0];
+          var L = SGX.byCode.get(c0) || []; if (L.length > 6000) return;
+          L.forEach(function (x) { if (x === r || out.sr.length > 400) return; var k = '-' + codesOf(x).join('-') + '-'; if (k !== '-' + full + '-' && k.indexOf('-' + run + '-') !== -1) add('sr', x, run); });
+        });
+        out.sr.sort(function (a, b) { return b.info.length - a.info.length; });
+      } else {
+        (SGX.byCode.get(cs[0]) || []).forEach(function (x) { if (x !== r && codesOf(x).join('-') === full) add('st', x, full); });
+      }
+    }
+    // 6: documented in the source
+    var RL = hd.rel();
+    if (RL) {
+      (RL.rootsOf.get(r.i) || []).forEach(function (id) { add('rt', hd.byId(id), 'جذرها (rootOf)'); });
+      (RL.kids.get(r.i) || []).forEach(function (id) { add('rt', hd.byId(id), 'مشتقة منها'); });
+      (RL.seeOut.get(r.i) || []).forEach(function (id) { add('rt', hd.byId(id), 'انظر أيضًا'); });
+      (RL.seeIn.get(r.i) || []).forEach(function (id) { add('rt', hd.byId(id), 'تُحيل إليها'); });
+      (RL.partUp.get(r.i) || []).forEach(function (id) { add('rt', hd.byId(id), 'جزء من'); });
+      (RL.partDown.get(r.i) || []).forEach(function (id) { add('rt', hd.byId(id), 'تحتوي على'); });
+    }
+    // 7: meaning
+    var tk = mtoks(r);
+    if (tk.length) {
+      var inv = meanIndex(), sc = new Map(), mine = hd.meanOf(r), set = {}; tk.forEach(function (w) { set[w] = 1; });
+      Object.keys(set).forEach(function (w) { var L = inv.get(w) || []; if (L.length > 3000) return; L.forEach(function (x) { if (x !== r) sc.set(x, (sc.get(x) || 0) + 1); }); });
+      var nT = Object.keys(set).length;
+      Array.from(sc.entries()).map(function (e) {
+        var x = e[0], same = hd.meanOf(x) === mine, other = {}; mtoks(x).forEach(function (w) { other[w] = 1; });
+        var jac = e[1] / (nT + Object.keys(other).length - e[1]);
+        return [x, same ? 1 : jac, same];
+      }).filter(function (e) { return e[1] >= 0.5; }).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 150)
+        .forEach(function (e) { add('sm', e[0], e[2] ? 'نفس المعنى في المصدر' : 'تشابه المعنى ' + Math.round(e[1] * 100) + '٪'); });
+    }
+    return out;
+  }
+
+  function openRel(id) { RVIEW = { id: id, show: {} }; SUB = null; VIEW = 'rel'; results(); var b = el(); if (b) b.scrollTop = 0; }
+  function relView(box) {
+    var hd = H(), h = hd.h, r = hd.byId(RVIEW.id);
+    if (!r) { RVIEW = null; VIEW = 'words'; results(); return; }
+    if (!JS || !SGX || SGN !== hd.version()) { box.append(h('div', { class: 'empty', text: 'جاري تجهيز العلامات… لحظة' })); loadJS().then(function () { ensureSigns(); results(); }); return; }
+    if (!RVIEW.data) { box.append(h('div', { class: 'empty', text: 'جاري حساب العلاقات… لحظة' })); setTimeout(function () { RVIEW.data = relationsOf(r); results(); }, 30); return; }
+    box.append(h('button', { class: 'labback', text: '‹ رجوع إلى النتائج', onclick: function () { RVIEW = null; VIEW = 'words'; results(); } }));
+    box.append(h('div', { class: 'labfocus' }, row({ r: r }, 'focus')));
+    var chips = h('div', { class: 'labchips' });
+    RTYPES.forEach(function (t) { chips.append(h('button', { class: RON[t[0]] ? 'on' : '', text: t[1] + ' (' + RVIEW.data[t[0]].length + ')', onclick: function () { RON[t[0]] = RON[t[0]] ? 0 : 1; try { localStorage.setItem('hdlab.rtypes', JSON.stringify(RON)); } catch (e) { } results(); } })); });
+    chips.append(h('button', { class: SHOWREJ ? 'on' : '', text: 'إظهار المرفوضة', onclick: function () { SHOWREJ = !SHOWREJ; results(); } }));
+    box.append(chips);
+    box.append(h('div', { class: 'labnote', text: 'كل نوع مستقل عن الآخر. الاشتراك في صوت أو علامة ليس دليلًا على جذر واحد؛ الجذر يظهر فقط إذا كان موثقًا في المصدر.' }));
+    RTYPES.forEach(function (t) {
+      if (!RON[t[0]]) return;
+      var all = RVIEW.data[t[0]];
+      var list = all.map(function (x) { return { x: x, rv: review(t[0], r.i, x.r.i) }; })
+        .filter(function (y) { return SHOWREJ || !(y.rv && y.rv.s === 'r'); });
+      list.sort(function (a, b) { return ((b.rv && b.rv.s === 'c') ? 1 : 0) - ((a.rv && a.rv.s === 'c') ? 1 : 0); });
+      var sec = h('section', { class: 'labg on labr-' + t[0] }, h('div', { class: 'labgh' }, h('span', { class: 'labgt', text: t[1] }), h('span', { class: 'labsrc' + (t[3] === 'المصدر' ? ' src' : ''), text: t[3] }), h('span', { class: 'labgn', text: list.length.toLocaleString('ar-EG') })),
+        h('div', { class: 'labgd', text: t[2] }));
+      if (!list.length) sec.append(h('div', { class: 'labnone', text: all.length ? 'كلها مرفوضة' : 'لا شيء' }));
+      var n = Math.min(list.length, RVIEW.show[t[0]] || REL_N);
+      list.slice(0, n).forEach(function (y) {
+        var x = y.x, st = y.rv && y.rv.s;
+        var badge = st === 'c' ? h('span', { class: 'labok', text: '✓ مؤكدة' }) : st === 'r' ? h('span', { class: 'labno', text: '✗ مرفوضة' }) : null;
+        var rv = h('div', { class: 'labrv' },
+          h('button', { class: 'labrvb' + (st === 'c' ? ' on ok' : ''), text: '✓ تأكيد', onclick: function () { setReview(t[0], r.i, x.r.i, 'c'); results(); } }),
+          h('button', { class: 'labrvb' + (st === 'r' ? ' on no' : ''), text: '✗ رفض', onclick: function () { setReview(t[0], r.i, x.r.i, 'r'); results(); } }));
+        var rw = row({ r: x.r }, 'rel', [x.info ? h('span', { class: 'labinfo', text: x.info }) : null, badge]);
+        sec.append(h('div', { class: 'labrel' + (st ? ' st-' + st : '') }, rw, rv));
+      });
+      if (list.length > n) sec.append(h('button', { class: 'more', text: 'عرض المزيد (' + (list.length - n).toLocaleString('ar-EG') + ')', onclick: function () { RVIEW.show[t[0]] = n + REL_N * 2; results(); } }));
+      box.append(sec);
+    });
+  }
+
+  /* ---------- study collections (S.lc) ---------- */
+  function colls() { var S = H().state(); S.lc = S.lc || []; return S.lc.filter(function (c) { return !c.del; }); }
+  function inAnyColl(id) { return colls().some(function (c) { return c.items.some(function (it) { return it.k === 'w' && it.i === id; }); }); }
+  function itemKey(it) { return it.k === 'w' ? 'w:' + it.i : 'q:' + it.q + '|' + (it.eq || ''); }
+  function addToColl(c, it) {
+    if (!c.items.some(function (x) { return itemKey(x) === itemKey(it); })) { c.items.unshift(Object.assign({ at: Date.now() }, it)); c.u = Date.now(); H().save(); H().toast('أضيفت إلى «' + c.name + '»'); }
+    else H().toast('موجودة في «' + c.name + '»');
+  }
+  function newColl(name) { var c = { id: 'c' + Date.now().toString(36), name: name || 'مجموعة', items: [], u: Date.now() }; H().state().lc.push(c); H().save(); return c; }
+  function closePop() { var p = document.getElementById('labpop'); if (p) p.remove(); }
+  function pickColl(it) {
+    var hd = H(), h = hd.h; closePop();
+    var inp = h('input', { dir: 'rtl', placeholder: 'اسم مجموعة جديدة' });
+    var list = h('div', { class: 'labpopl' });
+    colls().forEach(function (c) { list.append(h('button', { class: 'labpopi', text: c.name + ' (' + c.items.length + ')', onclick: function () { addToColl(c, it); closePop(); results(); } })); });
+    var pop = h('div', { id: 'labpop', class: 'labpop', onclick: function (e) { if (e.target === pop) closePop(); } },
+      h('div', { class: 'labpopc' },
+        h('b', { text: it.k === 'w' ? 'أضف الكلمة إلى مجموعة' : 'احفظ هذا البحث في مجموعة' }),
+        colls().length ? list : h('div', { class: 'labnone', text: 'لا توجد مجموعات بعد' }),
+        h('div', { class: 'row' }, inp, h('button', { class: 'btn pri', text: 'إنشاء وإضافة', onclick: function () { var n = inp.value.trim(); if (!n) { inp.focus(); return; } addToColl(newColl(n), it); closePop(); results(); } })),
+        h('button', { class: 'btn', text: 'إغلاق', onclick: closePop })));
+    el().append(pop);
+  }
+  function collView(box) {
+    var hd = H(), h = hd.h, S = hd.state();
+    box.append(h('button', { class: 'labback', text: '‹ رجوع', onclick: function () { VIEW = 'words'; COLL = null; results(); } }));
+    if (COLL) {
+      var c = colls().find(function (x) { return x.id === COLL; }); if (!c) { COLL = null; results(); return; }
+      var sec = h('section', { class: 'labg on' }, h('div', { class: 'labgh' }, h('span', { class: 'labgt', text: c.name }), h('span', { class: 'labgn', text: c.items.length })));
+      if (!c.items.length) sec.append(h('div', { class: 'labnone', text: 'المجموعة فارغة — أضف كلمات بزر ☆ أو احفظ بحثًا.' }));
+      c.items.forEach(function (it, ix) {
+        var del = h('button', { class: 'labact', 'aria-label': 'حذف من المجموعة', text: '✕', onclick: function () { c.items.splice(ix, 1); c.u = Date.now(); hd.save(); results(); } });
+        if (it.k === 'w') { var r = hd.byId(it.i); if (!r) return; var rw = row({ r: r }, 'coll'); rw.querySelector('.labacts').append(del); sec.append(rw); }
+        else sec.append(h('div', { class: 'labrow' }, h('button', { class: 'labmain labqrow', onclick: function () { if (it.eq) { EQS.on = true; EQS.txt = it.eq; saveEq(); } VIEW = 'words'; COLL = null; setQ(it.q); } },
+          h('span', { class: 'labqi', text: '⌕' }), h('span', { class: 'labpa', text: it.q }), it.eq ? h('span', { class: 'labwhy', text: 'مع توحيد ' + it.eq }) : null), h('div', { class: 'labacts' }, del)));
+      });
+      box.append(sec);
+      box.append(h('div', { class: 'row' },
+        h('button', { class: 'btn', text: 'إعادة تسمية', onclick: function () { var n = window.prompt('الاسم الجديد', c.name); if (n && n.trim()) { c.name = n.trim(); c.u = Date.now(); hd.save(); results(); } } }),
+        h('button', { class: 'btn', text: 'حذف المجموعة', onclick: function () { if (window.confirm('حذف «' + c.name + '»؟')) { c.del = 1; c.u = Date.now(); hd.save(); COLL = null; results(); } } })));
+      return;
+    }
+    var all = colls();
+    var sec2 = h('section', { class: 'labg on' }, h('div', { class: 'labgh' }, h('span', { class: 'labgt', text: 'مجموعاتي الدراسية' }), h('span', { class: 'labgn', text: all.length })));
+    if (!all.length) sec2.append(h('div', { class: 'labnone', text: 'لا توجد مجموعات بعد. اضغط ☆ بجانب أي كلمة، أو «حفظ هذا البحث».' }));
+    all.forEach(function (c) { sec2.append(h('button', { class: 'labcoll', onclick: function () { COLL = c.id; results(); } }, h('span', { text: c.name }), h('span', { class: 'labgn', text: c.items.length }))); });
+    box.append(sec2);
+    // confirmed relations, from your reviews
+    var lr = S.lr || {}, conf = Object.keys(lr).filter(function (k) { return lr[k].s === 'c'; });
+    var sec3 = h('section', { class: 'labg on' }, h('div', { class: 'labgh' }, h('span', { class: 'labgt', text: 'العلاقات التي أكدتها' }), h('span', { class: 'labgn', text: conf.length })));
+    if (!conf.length) sec3.append(h('div', { class: 'labnone', text: 'لم تؤكد أي علاقة بعد (زر 🔗 بجانب الكلمة).' }));
+    var TN = {}; RTYPES.forEach(function (t) { TN[t[0]] = t[1]; });
+    conf.sort(function (a, b) { return lr[b].t - lr[a].t; }).slice(0, 200).forEach(function (k) {
+      var p = k.split('|'), a = hd.byId(p[1]), b = hd.byId(p[2]); if (!a || !b) return;
+      sec3.append(h('div', { class: 'labpair' },
+        h('button', { class: 'labpw', text: (a._pa || a._pl || a.t || a.i), onclick: function () { openRel(a.i); } }),
+        h('span', { class: 'labpt', text: TN[p[0]] || p[0] }),
+        h('button', { class: 'labpw', text: (b._pa || b._pl || b.t || b.i), onclick: function () { openRel(b.i); } })));
+    });
+    box.append(sec3);
+  }
+  var COLL = null;
 
   root.HDLab = {
     open: open, close: close, isOpen: isOpen, index: function () { return ensureIndex(); },
     query: function (q, eq) { return ensureIndex().query(q, { eq: eq ? parseEq(eq) : null }); },
-    signs: function () { return loadJS().then(function () { return ensureSigns(); }); }, signStats: signStats, codesOf: codesOf
+    signs: function () { return loadJS().then(function () { return ensureSigns(); }); }, signStats: signStats, codesOf: codesOf,
+    relations: function (id) { return loadJS().then(function () { ensureIndex(); ensureSigns(); return relationsOf(H().byId(id)); }); }, openRel: openRel
   };
 })(typeof window !== 'undefined' ? window : this);

@@ -55,7 +55,7 @@
   }
 
   /* ---------- personal state ---------- */
-  var S = { fav: [], hist: [], words: [], edits: {}, ok: [], known: [], srs: {}, nb: [], nl: [], nd: [], fs: 1, theme: 'saqqara', sg: {}, arx: {}, dr: {} };
+  var S = { fav: [], hist: [], words: [], edits: {}, ok: [], known: [], srs: {}, nb: [], nl: [], nd: [], fs: 1, theme: 'saqqara', sg: {}, arx: {}, dr: {}, lr: {}, lc: [] };
   var FILTER = 'all';
   var MEAN = false;   // separate mode: search the Arabic / English meaning instead of the pronunciation
   var LOCKW = false;   // 🔒 whole-pronunciation lock: only words whose pronunciation is exactly the typed letters
@@ -64,7 +64,7 @@
   var storeRef = null, storeKind = 'none', lastSaved = '', saving = false, saveTimer = null;
 
   function snapshotState() {
-    return JSON.stringify({ fav: S.fav, hist: S.hist, words: S.words, edits: S.edits, ok: S.ok, known: S.known, srs: S.srs, nb: S.nb, nl: S.nl, nd: S.nd, fs: S.fs, theme: S.theme, sg: S.sg, arx: S.arx, dr: S.dr });
+    return JSON.stringify({ fav: S.fav, hist: S.hist, words: S.words, edits: S.edits, ok: S.ok, known: S.known, srs: S.srs, nb: S.nb, nl: S.nl, nd: S.nd, fs: S.fs, theme: S.theme, sg: S.sg, arx: S.arx, dr: S.dr, lr: S.lr, lc: S.lc });
   }
   function loadLocal() {
     try {
@@ -86,6 +86,10 @@
     S.arx = Object.assign({}, S.arx, d.arx || {});
     S.dr = Object.assign({}, d.dr || {}, S.dr);
     S.sg = Object.assign({}, d.sg || {}, S.sg);
+    // lab: relation reviews {key: {s:'c'|'r', t}} and study collections [{id, name, items, u, del}] — newest change wins
+    var lr = Object.assign({}, S.lr || {}); Object.keys(d.lr || {}).forEach(function (k) { var x = d.lr[k]; if (x && (!lr[k] || (x.t || 0) > (lr[k].t || 0))) lr[k] = x; }); S.lr = lr;
+    var lc = {}; (S.lc || []).forEach(function (c) { lc[c.id] = c; }); (d.lc || []).forEach(function (c) { if (c && c.id && (!lc[c.id] || (c.u || 0) > (lc[c.id].u || 0))) lc[c.id] = c; });
+    S.lc = Object.keys(lc).map(function (k) { return lc[k]; });
     if (d.theme && THEMES[d.theme]) S.theme = d.theme;
     if (typeof d.fs === 'number' && d.fs >= 0 && d.fs < FS.length) S.fs = d.fs;
   }
@@ -2355,6 +2359,7 @@
     all: function () { return ALL; }, byId: function (id) { return BYID.get(id); }, h: h, disp: disp, effAr: effAr, isMT: isMT,
     hieroEl: hieroEl, hiero: function () { return HIERO_OK; }, openDetail: openDetail,
     ensureEnc: ensureEnc, jsm: function () { return JSM; },
+    rel: function () { return REL; }, state: function () { return S; }, save: function () { scheduleSave(); }, toast: toast, meanOf: meanOf,
     signEl: function (c, ch, w, hh) { return signEl(c, ch || GCMAP[c] || '', null, w || 60, hh || 48); },
     E: E, bookSigns: function () { return SIGNS.map(function (o) { return { c: sgv(o, 'c'), p: sgv(o, 'p') }; }); }, glyphOf: function (c) { return GCMAP[c] || NOIMG[c] || ''; },
     ready: function () { return LOADED && !INDEXING; },
