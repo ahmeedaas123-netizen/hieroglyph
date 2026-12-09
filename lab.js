@@ -451,11 +451,12 @@
     var R = LAST.r;
     box.append(h('div', { class: 'labsum' }, h('span', { text: R.total.toLocaleString('ar-EG') + ' كلمة · ' + (R.script === 'ar' ? 'بالنطق العربي' : 'بالنطق اللاتيني') + (shOn() ? ' · التبادل الصوتي مفعّل' : '') + (lockOn() ? ' · 🔒 بدون زيادة حروف' : '') + ' · ' + R.ms + ' ms' }), h('button', { class: 'labsave', text: '☆ حفظ البحث', onclick: function () { pickColl({ k: 'q', q: QV.trim(), eq: '' }); } })));
     box.append(h('div', { class: 'labtabs' },
-      [['words', 'الكلمات'], ['signs', 'العلامات']].map(function (x) {
+      [['words', 'الكلمات'], ['card', 'بطاقة اللفظ'], ['signs', 'العلامات']].map(function (x) {
         return h('button', { class: VIEW === x[0] ? 'on' : '', text: x[1], onclick: function () { VIEW = x[0]; SUB = null; results(); } });
       })));
 
     if (VIEW === 'signs') { signsView(box, R); return; }
+    if (VIEW === 'card') { cardView(box); return; }
     if (!R.total) { box.append(h('div', { class: 'empty', text: 'لا توجد كلمة تحمل هذا اللفظ.' })); return; }
     if (!R.groups.exact.length) {
       var cv = R.groups.variant.filter(function (x) { return x.why === 'طريقة كتابة الحروف'; });
@@ -1251,6 +1252,176 @@
     });
     box.append(sec3);
   }
+  /* ---------- «بطاقة اللفظ» ----------
+     One pronunciation on one card, for the user's own study:
+       1 every sign spelling of EXACTLY this pronunciation, shown once; identical meanings under it fold into «×n», each with its source
+       2 meaning clusters: entries whose source meaning shares the same word (exact word, no stemming, no inference);
+         next to each cluster, the signs that ALL its spellings share
+       3 very close pronunciations (same letters once ꜣ ꜥ j w y / ا و ي ع and the writing conventions are left aside) —
+         a separate tier, closed by default
+       4 the user's own conclusion, saved in his notebook as a «فرضية» (never mixed with source data)
+     Nothing is merged, chosen or changed: meanings, pronunciations and codes are shown as stored. */
+  var ARSTOP = {}; 'من في على الى إلى عن او أو التي الذي الذين ما مع هو هي ذلك هذا هذه كان بين عند ثم قد كل'.split(' ').forEach(function (w) { ARSTOP[w] = 1; });
+  // only the weak letters are left aside; every other letter (ḥ ≠ h ≠ ḫ, ب ≠ پ …) must stay exactly the same
+  function closeKey(k, isAr) {
+    return isAr ? arExact(k).replace(/[اأإآءؤئىويع]/g, '')
+      : String(k || '').toLowerCase().normalize('NFC').replace(/i̯/g, '').replace(/[ꜣꜥʾʿʼꞽjiywaeou]/g, '');
+  }
+  function spellKey(r) { var c = codesOf(r); if (c.length) return c.join('-'); var d = H().disp(r); return d ? '#' + d : '—'; }
+  function meanToks(r) {
+    var t = mtoks(r); if (t.length) return t;
+    var hd = H(), a = String(hd.effAr(r) || '').replace(MARKS, '');
+    return a.split(/[^ء-ي]+/).filter(function (w) { return w.length >= 3 && !ARSTOP[w]; });
+  }
+  function cardData(raw) {
+    var ix = ensureIndex(), s = String(raw || '').trim(), isAr = /[؀-ۿ]/.test(s), q = isAr ? arExact(s) : latExact(s);
+    var D = { q: q, isAr: isAr, recs: [], spell: [], clusters: [], close: [], nomean: 0 };
+    if (!q) return D;
+    var keys = isAr ? ix.ar : ix.lat, ck = closeKey(q, isAr), seen = new Set(), cl = [];
+    for (var i = 0; i < keys.length; i++) {
+      var e = keys[i];
+      if (e.k === q) { e.rs.forEach(function (r) { if (!seen.has(r)) { seen.add(r); D.recs.push(r); } }); continue; }
+      if (!ck) continue;
+      if (e.ck === undefined || e.ckA !== isAr) { e.ck = closeKey(e.k, isAr); e.ckA = isAr; }
+      if (e.ck === ck) cl.push(e);
+    }
+    var cm = new Map();
+    cl.forEach(function (e) {
+      var rs = e.rs.filter(function (r) { return !seen.has(r); }); if (!rs.length) return;
+      var x = cm.get(e.k); if (!x) { x = { k: e.k, n: 0, why: 'حروف ضعيفة' }; cm.set(e.k, x); }
+      x.n += rs.length;
+    });
+    D.close = Array.from(cm.values()).sort(function (a, b) { return b.n - a.n || (a.k < b.k ? -1 : 1); });
+    // 1 spellings
+    var sp = new Map();
+    D.recs.forEach(function (r) { var k = spellKey(r), x = sp.get(k); if (!x) { x = { k: k, recs: [] }; sp.set(k, x); } x.recs.push(r); });
+    D.spell = Array.from(sp.values()).sort(function (a, b) { return ((a.k === '—') - (b.k === '—')) || b.recs.length - a.recs.length || (a.k < b.k ? -1 : 1); });   // entries with no sign drawing go last
+    // 2 clusters by shared word in the source meaning
+    var tm = new Map();
+    D.recs.forEach(function (r) {
+      var ts = meanToks(r); if (!ts.length) { D.nomean++; return; }
+      Array.from(new Set(ts)).forEach(function (w) { var a = tm.get(w); if (!a) { a = []; tm.set(w, a); } a.push(r); });
+    });
+    var bySet = new Map();
+    tm.forEach(function (rs, w) {
+      if (rs.length < 2) return;
+      var sig = rs.map(function (r) { return r.i; }).sort().join(',');
+      var c = bySet.get(sig); if (!c) { c = { words: [], recs: rs }; bySet.set(sig, c); } c.words.push(w);
+    });
+    D.clusters = Array.from(bySet.values()).map(function (c) {
+      var withC = c.recs.map(codesOf).filter(function (a) { return a.length; }), shared = [];
+      if (withC.length >= 2) shared = Array.from(new Set(withC[0])).filter(function (x) { return withC.every(function (a) { return a.indexOf(x) !== -1; }); });
+      var nsp = new Set(c.recs.map(spellKey)).size;
+      return { words: c.words.sort(), recs: c.recs, shared: shared, nsp: nsp, nc: withC.length };
+    }).sort(function (a, b) { return b.recs.length - a.recs.length || (a.words[0] < b.words[0] ? -1 : 1); });
+    return D;
+  }
+  function meanLines(recs) {   // identical meaning + source folds into one line with ×n
+    var hd = H(), m = new Map();
+    recs.forEach(function (r) {
+      var ar = hd.effAr(r) || '', en = r.e || '', src = hd.srcName(r), k = ar + '\u0001' + en + '\u0001' + src;
+      var x = m.get(k); if (!x) { x = { ar: ar, en: en, src: src, r: r, n: 0, mt: hd.isMT(r) }; m.set(k, x); } x.n++;
+    });
+    return Array.from(m.values());
+  }
+  function meanEl(x) {
+    var h = H().h;
+    return h('button', { class: 'lcm', onclick: function () { H().openDetail(x.r.i); } },
+      x.ar ? h('div', { class: 'labmn' + (x.mt ? ' mtr' : ''), text: x.ar }) : null,
+      x.en ? h('div', { class: 'lcen', text: x.en }) : null,
+      h('div', { class: 'lcsrc' }, h('span', { text: x.src }), x.n > 1 ? h('b', { class: 'lcx', text: '×' + x.n.toLocaleString('ar-EG') }) : null));
+  }
+  function pronsOf(recs) {
+    var a = new Set(), l = new Set();
+    recs.forEach(function (r) { if (r._pa) a.add(r._pa); if (r._pl) l.add(r._pl); else if (r.t) l.add(r.t); });
+    return Array.from(a).concat(Array.from(l));
+  }
+  function cardView(box) {
+    var hd = H(), h = hd.h, S = hd.state();
+    var key = 'card\u0001' + QV + '\u0001' + IXN;
+    if (!CARD || CARD.k !== key) CARD = { k: key, d: cardData(QV) };
+    var D = CARD.d, q = D.q;
+    var srcs = new Set(D.recs.map(function (r) { return hd.srcName(r); }));
+    box.append(h('div', { class: 'lchead' },
+      h('div', { class: 'lcq', dir: D.isAr ? 'rtl' : 'ltr', text: q }),
+      h('div', { class: 'lcstat', text: D.recs.length.toLocaleString('ar-EG') + ' مدخل · ' + D.spell.length.toLocaleString('ar-EG') + ' كتابة بالعلامات · ' + srcs.size.toLocaleString('ar-EG') + ' مصدر' }),
+      h('div', { class: 'labnote', text: 'تطابق كامل فقط — مفتاح التبادل والقفل لا يغيّران البطاقة. كل شيء معروض كما هو في المصدر.' })));
+    if (!D.recs.length) box.append(h('div', { class: 'empty', text: 'لا توجد كلمة نطقها «' + q + '» بالضبط.' }));
+    // 1 spellings
+    if (D.spell.length) {
+      var s1 = h('section', { class: 'labg on' }, h('div', { class: 'labgh' }, h('span', { class: 'labgt', text: 'الكتابات بالعلامات' }), h('span', { class: 'labgn', text: D.spell.length.toLocaleString('ar-EG') })));
+      var n1 = Math.min(D.spell.length, SHOW.c_sp || 8);
+      D.spell.slice(0, n1).forEach(function (x) {
+        var r0 = x.recs.find(function (r) { return r.h; }) || x.recs[0], gl = hd.disp(r0), gn = Array.from(gl || '').length;
+        var lines = meanLines(x.recs);
+        s1.append(h('div', { class: 'lcsp' },
+          h('div', { class: 'lcsph' },
+            gl && hd.hiero() ? h('div', { class: 'labhi' }, hd.hieroEl('hi', gl, gn <= 3 ? 2.4 : gn <= 6 ? 1.8 : 1.4, 124, r0.h ? r0.mdc : null)) : h('div', { class: 'labhi nog', text: r0.g || 'بدون رسم بالعلامات' }),
+            h('div', { class: 'labtx' },
+              h('div', { class: 'labpr' }, pronsOf(x.recs).slice(0, 4).map(function (p, i) { return h('span', { class: /[؀-ۿ]/.test(p) ? 'labpa' : 'labpl', text: p }); })),
+              x.k.charAt(0) !== '#' && x.k !== '—' ? h('div', { class: 'labcode', text: x.k }) : null,
+              h('div', { class: 'lcsrc', text: x.recs.length.toLocaleString('ar-EG') + ' مدخل' }))),
+          h('div', { class: 'lcms' }, lines.map(meanEl))));
+      });
+      if (D.spell.length > n1) s1.append(h('button', { class: 'more', text: 'عرض المزيد (' + (D.spell.length - n1).toLocaleString('ar-EG') + ')', onclick: function () { SHOW.c_sp = n1 + 10; results(); } }));
+      box.append(s1);
+    }
+    // 2 meaning clusters
+    if (D.recs.length) {
+      var s2 = h('section', { class: 'labg on' }, h('div', { class: 'labgh' }, h('span', { class: 'labgt', text: 'مجموعات المعنى' }), h('span', { class: 'labgn', text: D.clusters.length.toLocaleString('ar-EG') })));
+      s2.append(h('div', { class: 'labgd', text: 'مدخلات يتكرر في معناها (في المصدر) نفس الكلمة بالضبط. ترتيب فقط — لا جذر ولا علاقة مستنتجة. بجانب كل مجموعة: العلامات الموجودة في كل كتاباتها.' }));
+      if (!D.clusters.length) s2.append(h('div', { class: 'labgd', text: 'لا توجد كلمة معنى مشتركة بين مدخلين أو أكثر.' }));
+      var n2 = Math.min(D.clusters.length, SHOW.c_cl || 8);
+      D.clusters.slice(0, n2).forEach(function (c, ci) {
+        var op = !!(OPEN['c_cl' + ci + q]);
+        var hdr = h('button', { class: 'lccl', onclick: function () { OPEN['c_cl' + ci + q] = op ? 0 : 1; results(); } },
+          h('div', { class: 'lcclt' }, h('b', { dir: 'auto', text: c.words.join(' · ') }), h('span', { class: 'lcsrc', text: c.recs.length.toLocaleString('ar-EG') + ' مدخل · ' + c.nsp.toLocaleString('ar-EG') + ' كتابة' }), h('span', { class: 'labgc', text: op ? '▾' : '◂' })),
+          c.shared.length ? h('div', { class: 'lcsh' }, h('span', { class: 'lcsrc', text: 'علامات مشتركة:' }), c.shared.map(function (code) { return h('span', { class: 'lcsg' }, hd.signEl(code, hd.glyphOf(code), 30, 28), h('small', { text: code })); }))
+            : h('div', { class: 'lcsrc', text: c.nc >= 2 ? 'لا علامة مشتركة بين كل الكتابات' : 'أكواد العلامات غير متوفرة لمقارنتها' }));
+        var wrap = h('div', { class: 'lcclw' }, hdr);
+        if (op) wrap.append(h('div', { class: 'lcms' }, meanLines(c.recs).map(meanEl)));
+        s2.append(wrap);
+      });
+      if (D.clusters.length > n2) s2.append(h('button', { class: 'more', text: 'عرض المزيد (' + (D.clusters.length - n2).toLocaleString('ar-EG') + ')', onclick: function () { SHOW.c_cl = n2 + 10; results(); } }));
+      if (D.nomean) s2.append(h('div', { class: 'labgd', text: D.nomean.toLocaleString('ar-EG') + ' مدخل بدون معنى في المصدر.' }));
+      box.append(s2);
+    }
+    // 3 very close pronunciations (separate tier, closed by default)
+    var op3 = !!OPEN['c_close'];
+    var s3 = h('section', { class: 'labg' + (op3 ? ' on' : '') }, h('button', { class: 'labgh', onclick: function () { OPEN['c_close'] = op3 ? 0 : 1; results(); } },
+      h('span', { class: 'labgt', text: 'ألفاظ قريبة جدًا' }), h('span', { class: 'labgn', text: D.close.length.toLocaleString('ar-EG') }), h('span', { class: 'labgc', text: op3 ? '▾' : '◂' })));
+    if (op3) {
+      s3.append(h('div', { class: 'labgd', text: D.isAr ? 'نفس الحروف بالضبط، ويختلف فقط في الحروف الضعيفة أ إ ا ى و ي ع. اضغط أي لفظ لفتح بطاقته.' : 'نفس الحروف بالضبط، ويختلف فقط في الحروف الضعيفة ꜣ ꜥ j i y w وحروف العلة. اضغط أي لفظ لفتح بطاقته.' }));
+      var n3 = Math.min(D.close.length, SHOW.c_close || 20);
+      var wr = h('div', { class: 'lcclose' });
+      D.close.slice(0, n3).forEach(function (x) { wr.append(h('button', { class: 'lcck', onclick: function () { setQ(x.k); } }, h('b', { dir: 'auto', text: x.k }), h('span', { class: 'lcsrc', text: x.n.toLocaleString('ar-EG') + ' · ' + x.why }))); });
+      s3.append(wr);
+      if (D.close.length > n3) s3.append(h('button', { class: 'more', text: 'عرض المزيد (' + (D.close.length - n3).toLocaleString('ar-EG') + ')', onclick: function () { SHOW.c_close = n3 + 40; results(); } }));
+    }
+    box.append(s3);
+    // 4 the user's own conclusion
+    var mine = (S.nb || []).filter(function (n) { return n.p === q && n.k === 'h'; });
+    var s4 = h('section', { class: 'labg on lcmine' }, h('div', { class: 'labgh' }, h('span', { class: 'labgt', text: 'استنتاجك' }), h('span', { class: 'labgn', text: mine.length.toLocaleString('ar-EG') })));
+    s4.append(h('div', { class: 'labgd', text: 'يُحفظ في «دفتري» كفرضية مع التاريخ، ويدخل في النسخة الاحتياطية. نصك الشخصي، منفصل عن بيانات المصادر.' }));
+    mine.sort(function (a, b) { return (b.u || 0) - (a.u || 0); }).forEach(function (n) {
+      s4.append(h('div', { class: 'lchyp' }, h('div', { class: 'nbtext', text: n.t }),
+        h('div', { class: 'lcsrc' }, h('span', { text: new Date(n.u || n.c).toLocaleDateString('ar-EG') }),
+          h('button', { class: 'lcdel', text: 'حذف', onclick: function () {
+            if (!confirm('حذف هذا الاستنتاج؟')) return;
+            S.nb = S.nb.filter(function (x) { return x.id !== n.id; }); S.nd = (S.nd || []).concat([n.id]); hd.save(); results();
+          } }))));
+    });
+    var ta = h('textarea', { class: 'labeqta', dir: 'rtl', rows: '3', placeholder: 'مثال: القاسم المشترك بين المعاني: الحرارة' });
+    s4.append(h('div', { class: 'lcadd' }, ta, h('button', { class: 'btn pri', text: 'حفظ الاستنتاج', onclick: function () {
+      var t = ta.value.trim(); if (!t) { hd.toast('النص فارغ'); return; }
+      var now = Date.now();
+      S.nb = S.nb || []; S.nb.unshift({ id: 'n' + now.toString(36) + Math.random().toString(36).slice(2, 5), k: 'h', t: t, g: 'بطاقة اللفظ', p: q, w: [], s: [], c: now, u: now });
+      hd.save(); hd.toast('حُفظ في دفتري'); results();
+    } })));
+    box.append(s4);
+  }
+  var CARD = null;
+
   var COLL = null;
 
   root.HDLab = {
@@ -1259,6 +1430,6 @@
     signs: function () { return loadJS().then(function () { return ensureSigns(); }); }, signStats: signStats, codesOf: codesOf,
     patterns: function () { return new Promise(function (ok) { loadJS().then(function () { ensureIndex(); ensureSigns(); buildPatterns(function () { ok(PAT); }); }); }); },
     compare: function (a, b) { return loadJS().then(function () { ensureSigns(); return compareWords(H().byId(a), H().byId(b)); }); }, tools: function () { return loadJS().then(function () { ensureIndex(); ensureSigns(); return aiTools(); }); },
-    relations: function (id) { return loadJS().then(function () { ensureIndex(); ensureSigns(); return relationsOf(H().byId(id)); }); }, openRel: openRel
+    card: function (q) { return cardData(q); }, relations: function (id) { return loadJS().then(function () { ensureIndex(); ensureSigns(); return relationsOf(H().byId(id)); }); }, openRel: openRel
   };
 })(typeof window !== 'undefined' ? window : this);

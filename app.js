@@ -1840,7 +1840,7 @@
   }
   function noteCard(n, again) {
     var c = h('div', { class: 'nbcard ' + n.k },
-      h('div', { class: 'nbhead' }, h('span', { class: 'nbbadge ' + n.k, text: NBK[n.k] || 'ملاحظة' }), n.g ? h('span', { class: 'nbgrp', text: n.g }) : null, h('span', { class: 'nbdate', text: nbDate(n.u || n.c) })),
+      h('div', { class: 'nbhead' }, h('span', { class: 'nbbadge ' + n.k, text: NBK[n.k] || 'ملاحظة' }), n.g ? h('span', { class: 'nbgrp', text: n.g }) : null, n.p ? h('span', { class: 'nbgrp', dir: 'auto', text: 'اللفظ: ' + n.p }) : null, h('span', { class: 'nbdate', text: nbDate(n.u || n.c) })),
       h('div', { class: 'nbtext', text: n.t }),
       noteTargets(n).length ? h('div', { class: 'nbrefs' }, noteTargets(n)) : null);
     c.addEventListener('click', function (ev) { if (ev.target.closest && ev.target.closest('.nbref')) return; noteEditor(n, null, again); });

@@ -467,6 +467,19 @@ html:not([data-theme]) .labhead{background:linear-gradient(180deg,#6a4415 0%,#4e
 .labeqed{border:1px solid var(--line);background:transparent;border-radius:10px;padding:6px 10px;color:inherit;font-size:.85rem}
 .labeqbox{background:var(--card);border:1px solid var(--ochre);border-radius:14px;padding:10px;margin-bottom:10px;font-size:.88rem;line-height:1.6}
 .labeqta{width:100%;box-sizing:border-box;margin:6px 0;font-size:1.1rem;border-radius:10px;border:1px solid var(--line);padding:8px;background:var(--field,#fff)}
+.lchead{background:var(--card);border:2px solid var(--ochre);border-radius:16px;padding:10px 14px;margin-bottom:10px}
+.lcq{font-family:var(--ar);font-size:1.9rem;font-weight:800;color:var(--ochre-d);line-height:1.3}.lcstat{font-weight:700;margin:2px 0 4px}
+.lcsp{border-top:1px solid var(--line);padding:8px 0}.lcsph{display:flex;align-items:center;gap:10px;padding:0 12px}
+.lcms{display:flex;flex-direction:column;gap:4px;padding:6px 12px 2px}
+.lcm{display:block;width:100%;text-align:start;border:1px solid var(--line);background:var(--sand);border-radius:12px;padding:6px 10px;color:inherit}
+.lcen{direction:ltr;text-align:left;font-size:.82rem;color:var(--ink-2);overflow-wrap:anywhere}
+.lcsrc{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:.74rem;color:var(--ink-2)}.lcx{color:var(--ochre-d);font-size:.8rem}
+.lcclw{border-top:1px solid var(--line)}.lccl{display:block;width:100%;border:0;background:transparent;color:inherit;text-align:start;padding:8px 12px}
+.lcclt{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.lcclt b{font-size:1rem}.lcclt .labgc{margin-inline-start:auto}
+.lcsh{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:4px}.lcsg{display:inline-flex;flex-direction:column;align-items:center;font-size:.65rem;direction:ltr;color:var(--ink-2)}
+.lcclose{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 10px}.lcck{display:flex;flex-direction:column;align-items:center;border:1px solid var(--line);background:var(--sand);border-radius:12px;padding:4px 12px;color:inherit}.lcck b{font-size:1.1rem}
+.lcmine .lchyp{border-top:1px solid var(--line);padding:8px 12px}.lcdel{border:0;background:transparent;color:#b91c1c;font-size:.78rem}
+.lcadd{padding:4px 12px 12px}.lcadd .btn{width:100%}
 .labtabs{display:flex;gap:6px;margin:0 0 10px}.labtabs button{flex:1;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:inherit;font-weight:700}
 .labtabs button.on{background:var(--tab);color:var(--tabfg);border-color:var(--tab)}
 .labsigns{display:flex;flex-wrap:wrap;gap:8px;padding:4px 12px 12px}
@@ -602,7 +615,7 @@ else navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(fun
 try{if(!HOMECOPY&&window.caches)caches.keys().then(function(k){k.forEach(function(n){if(/^hd-shell-/.test(n))caches.delete(n)})}).catch(function(){})}catch(e){}})();</script>
 <script>/* load the three scripts of ONE update, in order: «name?v=build» so a new page never runs with old code;
    if a host ever refused the ?v= form, the plain name is used instead */
-window.__BUILD="202612092003";
+window.__BUILD="202612100215";
 (function(){var L=['engine.js','app.js','lab.js'];function go(i){if(i>=L.length)return;var tried=0;
 function add(src){var s=document.createElement('script');s.src=src;s.async=false;
 s.onload=function(){go(i+1)};s.onerror=function(){s.remove();if(!tried++)add(L[i]);else go(i+1)};document.body.appendChild(s)}
