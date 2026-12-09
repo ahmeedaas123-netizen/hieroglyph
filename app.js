@@ -197,7 +197,7 @@
   }
 
   function effAr(r) { return Object.prototype.hasOwnProperty.call(S.edits, r.i) ? S.edits[r.i] : r.a; }
-  var INDEXING = false;
+  var INDEXING = false, LOADED = false;   // LOADED: every layer is in ALL (lab index waits for it)
   function reindex(r) {
     DV++;
     r._ix = 1;
@@ -357,6 +357,7 @@
     BROWSE = ALL.filter(function (r) { return (disp(r) || r.im) && (r.a || (r.n === 6 && r.e) || (r.n === 8 && r.e)) && !r.o; });
     buildGroups(); BROWSE = collapse(BROWSE);
     rebuildUser();
+    LOADED = true;
     $('count').textContent = ALL.length.toLocaleString('ar-EG') + ' كلمة';
   }
 
@@ -1429,7 +1430,7 @@
   }
   function hideSheet() {
     var was = $('sheet').classList.contains('open');
-    if ($('sheet').classList.contains('study')) { $('sheet').classList.remove('study'); setNav(STUDY_PREV || 'search'); }
+    if ($('sheet').classList.contains('study')) { $('sheet').classList.remove('study'); studyBack(); }
     $('sheet').classList.remove('open'); $('sheet').textContent = ''; document.body.style.overflow = '';
     if (was) restoreListPos();
   }
@@ -1492,7 +1493,7 @@
     return out;
   }
   function showDetail(id) {
-    if ($('sheet').classList.contains('study')) { $('sheet').classList.remove('study'); setNav(STUDY_PREV || 'search'); }
+    if ($('sheet').classList.contains('study')) { $('sheet').classList.remove('study'); studyBack(); }
     var r = BYID.get(id);
     if (!r) { hideSheet(); return; }
     var i = S.hist.indexOf(id);
@@ -2235,6 +2236,7 @@
     setNav('study');
   }
   var STUDY_PREV = 'search';
+  function studyBack() { setNav(STUDY_PREV || 'search'); if (STUDY_PREV === 'lab' && window.HDLab) window.HDLab.open(); }
   // self-check used by the tests: one word answered in each written form
   window.__typedTest = function () {
     var r = BROWSE.find(function (x) { return x.t === 'ḥtp' && x._pl; }) || BROWSE.find(function (x) { return x._pl && x._pa && /[ḥḫšḏṯ]/.test(x.t || ''); });
@@ -2248,6 +2250,14 @@
     $('q').value = text; query = text; shown = PAGE; $('btnClear').style.display = 'block'; render(); window.scrollTo(0, 0);
   }
   function setTab(t) {
+    var LAB = window.HDLab;
+    if (t === 'lab') {
+      if (!LAB) return;
+      if ($('sheet').classList.contains('study')) { $('sheet').classList.remove('study'); }
+      if ($('sheet').classList.contains('open')) { LISTPOS = null; closeDetail(); }
+      sect = 'lab'; setNav('lab'); LAB.open(); return;
+    }
+    if (LAB && LAB.isOpen()) LAB.close();
     if (t === 'study') { if (!$('sheet').classList.contains('study')) { LISTPOS = null; if (location.hash) closeDetail(); openStudy(); } return; }
     if ($('sheet').classList.contains('open')) { LISTPOS = null; closeDetail(); }
     LISTPOS = null; tab = t === 'lib' ? libSub : t; shown = PAGE;
@@ -2340,6 +2350,13 @@
     window.__hdr = function () { return { full: M.full, range: M.range, height: top.offsetHeight, k: +wrap.style.getPropertyValue('--hc') || 0 }; };
   }
 
+  /* small read-only bridge for lab.js (records are shared, never copied) */
+  window.__HD = {
+    all: function () { return ALL; }, byId: function (id) { return BYID.get(id); }, h: h, disp: disp, effAr: effAr, isMT: isMT,
+    hieroEl: hieroEl, hiero: function () { return HIERO_OK; }, openDetail: openDetail,
+    ready: function () { return LOADED && !INDEXING; },
+    version: function () { return ALL.length + ':' + S.words.length + ':' + Object.keys(S.edits).length + ':' + Object.keys(S.dr || {}).length; }
+  };
   loadLocal(); applyFs(); applyTheme(); wire(); initCollapse();
   var fontReady = (document.fonts && document.fonts.load)
     ? Promise.race([document.fonts.load('32px "Noto Sans Egyptian Hieroglyphs"', '\u{13080}'), new Promise(function (ok) { setTimeout(ok, 3500); })]).catch(function () {})
