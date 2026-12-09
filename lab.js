@@ -20,7 +20,8 @@
       .replace(/[^ء-يپچگ]/g, '');
   }
   function arConv(s) {    // writing conventions unified
-    return arExact(s).replace(/[أإآءؤئ]/g, 'ا').replace(/ى/g, 'ي').replace(/پ/g, 'ب').replace(/[چگ]/g, 'ج').replace(/ة/g, 'ه');
+    // ب/پ and ج/چ are NOT unified here: they are pairs of the sound-shift table, so only its level decides them
+    return arExact(s).replace(/[أإآءؤئ]/g, 'ا').replace(/ى/g, 'ي').replace(/گ/g, 'ج').replace(/ة/g, 'ه');
   }
   function arWeak(s) { return arConv(s).replace(/[اوي]/g, ''); }
   function latExact(s) { return String(s || '').toLowerCase().normalize('NFC').replace(/[\s\-=.,;:()\[\]⸗]+/g, ''); }
@@ -101,7 +102,7 @@
     ['end', 'تنتهي بـ', 'النطق ينتهي بالحروف المكتوبة'],
     ['contains', 'تحتوي عليه', 'الحروف المكتوبة في وسط النطق'],
     ['variant', 'اختلاف في الحركات أو طريقة النقل', 'تتطابق الحروف بعد توحيد طريقة كتابتها أو إهمال حروف العلة'],
-    ['near', 'تبادل صوتي (لهجات وتطور النطق)', 'الحروف نفسها مع تبادل أي حرف حسب جدولك — مكتوب بجانب كل كلمة الحروف التي تبادلت وموضعها. الأقرب أولًا: الكلمة كاملة، ثم الأقل تبادلًا']
+    ['near', 'تبادل صوتي (لهجات وتطور النطق)', 'الحروف نفسها مع تبديل حروف حسب جدولك وفي حدود المستوى المختار — مكتوب بجانب كل كلمة عدد الحروف المتبدلة، وأي حرف بدل أي حرف وفي أي موضع. الأقل تبديلًا أولًا']
   ];
 
   function posGroup(key, q) {
@@ -147,23 +148,33 @@
   }
   // the typed letters q inside key k with exchanges from the table; best place: whole, start, end, middle; fewest exchanges
   var POSN = ['كاملة', 'في البداية', 'في النهاية', 'في الوسط'];
+  /* Letters are compared place by place (the word itself is never changed): each place of the typed letters whose letter
+     differs from the word's letter at that place counts ONCE, whatever the table says; a place whose letter is the same
+     counts nothing. Of all the ways the word holds the typed letters, the one with the FEWEST exchanged places is kept
+     (then the better place: whole word, start, end, middle). subs: [{i: place 0-based, a: typed letter, b: word letter}] */
   function shiftMatch(k, q, P, maxSubs, maxPos) {
     var L = q.length, best = null;
     if (k.length < L) return null;
     if (maxSubs == null) maxSubs = 99; if (maxPos == null) maxPos = 3;
     for (var p = 0; p + L <= k.length; p++) {
+      var pos = k.length === L ? 0 : p === 0 ? 1 : p + L === k.length ? 2 : 3;
+      if (pos > maxPos) continue;
       var subs = [], ok = true;
       for (var i = 0; i < L; i++) {
         var a = q.charAt(i), b = k.charAt(p + i);
         if (a === b) continue;
-        if (P[a] && P[a][b]) subs.push(a + '←' + b); else { ok = false; break; }
+        if (P[a] && P[a][b] && subs.length < maxSubs) subs.push({ i: i, a: a, b: b }); else { ok = false; break; }
       }
-      if (!ok || !subs.length || subs.length > maxSubs) continue;
-      var pos = k.length === L ? 0 : p === 0 ? 1 : p + L === k.length ? 2 : 3;
-      if (pos > maxPos) continue;
-      if (!best || pos < best.pos || (pos === best.pos && subs.length < best.subs.length)) best = { pos: pos, subs: subs };
+      if (!ok || !subs.length) continue;
+      if (!best || subs.length < best.subs.length || (subs.length === best.subs.length && pos < best.pos)) best = { pos: pos, subs: subs };
     }
     return best;
+  }
+  var ORD = ['الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن', 'التاسع', 'العاشر'];
+  var NSUB = ['', 'تبديل حرف واحد', 'تبديل حرفين'];
+  function nsubTxt(n) { return NSUB[n] || ('تبديل ' + n.toLocaleString('ar-EG') + ' حروف'); }
+  function shiftWhy(sm) {   // «تبديل حرفين · ه بدل ح (الحرف الأول)، ن بدل م (الحرف الثاني) · كاملة»
+    return nsubTxt(sm.subs.length) + ' · ' + sm.subs.map(function (x) { return x.b + ' بدل ' + x.a + ' (الحرف ' + (ORD[x.i] || (x.i + 1).toLocaleString('ar-EG')) + ')'; }).join('، ') + ' · ' + POSN[sm.pos];
   }
 
   Index.prototype.query = function (raw, opt) {
@@ -188,7 +199,7 @@
     var SH = (opt.shifts && opt.shifts.n && q.length >= 2 && opt.near !== false) ? opt.shifts : null;
     // switched on = the table applies to every letter of the word and in every place; results ordered by place
     // (whole word first) then by the number of exchanged letters
-    var LOCK = !!opt.lock, SHMAX = 99, SHPOS = LOCK ? 0 : 3;
+    var LOCK = !!opt.lock, SHMAX = opt.maxSubs > 0 ? opt.maxSubs : 99, SHPOS = LOCK ? 0 : 3;
     for (var i = 0; i < keys.length; i++) {
       var e = keys[i], g = EQ ? posGroup(e.m, qe) : posGroup(e.k, q), k;
       if (LOCK && g && g !== 'exact') g = null;
@@ -198,15 +209,20 @@
         if (qc && e.c === qc) why = 'طريقة كتابة الحروف';
         else if (qw && e.w === qw && e.k.length === q.length) why = 'حروف العلة';
       }
-      else if (qc && e.c.indexOf(qc) !== -1) why = 'طريقة كتابة الحروف';
-      else if (qw && qw.length >= 2 && e.w.indexOf(qw) !== -1 && e.w.length <= qw.length + 4) why = 'حروف العلة';
-      if (why) { for (k = 0; k < e.rs.length; k++) put(e.rs[k], 'variant', { key: e.k, why: why }); continue; }
+      else if (qc && e.c.indexOf(qc) !== -1) why = e.c === qc ? 'طريقة كتابة الحروف' : 'طريقة كتابة الحروف + حروف زائدة';
+      else if (qw && qw.length >= 2 && e.w.indexOf(qw) !== -1 && e.w.length <= qw.length + 4) why = e.w === qw ? 'حروف العلة' : 'حروف العلة + حروف زائدة';
+      // «+ حروف زائدة» is the loosest variant: when the table explains the word letter for letter (أمر → عمر: ع in the place
+      // of أ, not an extra ع) the word belongs to the sound-shift group instead
+      var smv = why && SH && why.indexOf('زائدة') !== -1 ? shiftMatch(e.k, q, SH.pair, SHMAX, SHPOS) : null;
+      if (why && !smv) { for (k = 0; k < e.rs.length; k++) put(e.rs[k], 'variant', { key: e.k, why: why }); continue; }
+      if (smv) { var scv = 1000 - smv.subs.length * 10 - smv.pos, wyv = shiftWhy(smv); for (k = 0; k < e.rs.length; k++) put(e.rs[k], 'near', { key: e.k, score: scv, why: wyv, ns: smv.subs.length, subs: smv.subs, pos: smv.pos }); continue; }
       if (SH) {
         var sm = shiftMatch(e.k, q, SH.pair, SHMAX, SHPOS);
-        if (sm) { var sc = 100 - sm.pos * 20 - sm.subs.length; for (k = 0; k < e.rs.length; k++) put(e.rs[k], 'near', { key: e.k, score: sc, why: sm.subs.filter(function (x, i, a) { return a.indexOf(x) === i; }).join('، ') + ' · ' + POSN[sm.pos] }); }
+        // order: fewest exchanged letters first, then the place (whole word, start, end, middle)
+        if (sm) { var sc = 1000 - sm.subs.length * 10 - sm.pos, wy = shiftWhy(sm); for (k = 0; k < e.rs.length; k++) put(e.rs[k], 'near', { key: e.k, score: sc, why: wy, ns: sm.subs.length, subs: sm.subs, pos: sm.pos }); }
       }
     }
-    best.forEach(function (v, r) { res.groups[v.g].push({ r: r, key: v.key, why: v.why || '', score: v.score || 0 }); });
+    best.forEach(function (v, r) { res.groups[v.g].push({ r: r, key: v.key, why: v.why || '', score: v.score || 0, ns: v.ns || 0, subs: v.subs || null, pos: v.pos }); });
     GROUPS.forEach(function (g) {
       var a = res.groups[g[0]];
       a.sort(function (x, y) {
@@ -219,7 +235,7 @@
     return res;
   };
 
-  var api = { parseShifts: parseShifts, shiftMatch: shiftMatch, parseEq: parseEq, applyEq: applyEq, Index: Index, GROUPS: GROUPS, arExact: arExact, arConv: arConv, arWeak: arWeak, latExact: latExact, latConv: latConv, latWeak: latWeak, dist: dist };
+  var api = { parseShifts: parseShifts, shiftMatch: shiftMatch, shiftWhy: shiftWhy, parseEq: parseEq, applyEq: applyEq, Index: Index, GROUPS: GROUPS, arExact: arExact, arConv: arConv, arWeak: arWeak, latExact: latExact, latConv: latConv, latWeak: latWeak, dist: dist };
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
   root.HDLabEngine = api;
 
@@ -280,6 +296,30 @@
     return { exact: exact, part: part };
   };
   // most frequent signs, repeated sign groups and distinct spellings among a set of words
+  /* distinct WRITINGS among a set of entries: same Gardiner codes in the same order AND the same arrangement of the signs
+     (MdC: side by side, stacked, grouped, inside) when the source records it — two different recorded arrangements are
+     two writings. Entries with no codes are grouped by their drawing. Nothing is re-ordered.
+     → [{ k, codes, lk (recorded arrangement or ''), recs }] */
+  function writingGroups(recs) {
+    var hd = H(), by = new Map(), out = [];
+    recs.forEach(function (r) {
+      var cs = codesOf(r), k = cs.length ? cs.join('-') : (hd.disp(r) ? '#' + hd.disp(r) : '—');
+      var a = by.get(k); if (!a) { a = []; by.set(k, a); } a.push(r);
+    });
+    by.forEach(function (a, k) {
+      var parts = k.charAt(0) === '#' || k === '—' || !hd.splitLayouts ? [a] : hd.splitLayouts(a);
+      parts.forEach(function (p) {
+        var lk = ''; for (var i = 0; i < p.length && !lk; i++) lk = hd.layoutKey ? hd.layoutKey(p[i]) : '';
+        out.push({ k: parts.length > 1 ? k + '|' + (lk || '?') : k, codes: k, lk: lk, recs: p });
+      });
+    });
+    return out;
+  }
+  function sameWriting(a, b) {   // same codes, same order, and no conflicting recorded arrangement
+    var hd = H(); if (codesOf(a).join('-') !== codesOf(b).join('-')) return false;
+    var la = hd.layoutKey ? hd.layoutKey(a) : '', lb = hd.layoutKey ? hd.layoutKey(b) : '';
+    return !la || !lb || la === lb;
+  }
   function signStats(recs) {
     var one = new Map(), two = new Map(), three = new Map(), sp = new Map();
     recs.forEach(function (r) {
@@ -290,14 +330,15 @@
         if (i + 1 < cs.length) { var b = c + '-' + cs[i + 1]; if (!s2[b]) { s2[b] = 1; two.set(b, (two.get(b) || 0) + 1); } }
         if (i + 2 < cs.length) { var t = c + '-' + cs[i + 1] + '-' + cs[i + 2]; if (!s3[t]) { s3[t] = 1; three.set(t, (three.get(t) || 0) + 1); } }
       });
-      var k = cs.join('-'), e = sp.get(k); if (!e) { e = { codes: k, n: 0, r: r }; sp.set(k, e); } e.n++;
     });
+    writingGroups(recs).forEach(function (w) { if (w.codes.charAt(0) !== '#' && w.codes !== '—') sp.set(w.k, { codes: w.codes, lk: w.lk, n: w.recs.length, r: w.recs[0], recs: w.recs }); });
     function top(map, min, n) { return Array.from(map.entries()).filter(function (x) { return x[1] >= min; }).sort(function (a, b) { return b[1] - a[1] || (a[0] < b[0] ? -1 : 1); }).slice(0, n); }
     return { signs: top(one, 1, 15), pairs: top(two, 2, 12), triples: top(three, 2, 8), spellings: Array.from(sp.values()).sort(function (a, b) { return b.n - a.n; }) };
   }
 
   /* ---------- UI (browser only) ---------- */
   var IX = null, IXN = -1, LAST = null, QV = '', SHOW = {}, OPEN = { exact: 1, start: 1, end: 1, contains: 1, variant: 1, near: 1 };
+  var CSTACK = [], BACK = null, SCR = {};   // card: pronunciations opened from «ألفاظ قريبة»; relations: where to come back; scroll per tab
   var VIEW = 'words', SUB = null, SGX = null, SGN = -1, JS = null, JSP = null;
   var STEP = 15;   // rows drawn per group at first (more on «عرض المزيد») — keeps typing fast on the phone
   var EQS = { on: false, txt: 'ج=چ ب=پ' };
@@ -306,7 +347,13 @@
   function eqOpt() { return null; }   // the old separate «ج=چ» switch was folded into the single sound-shift switch
   var SH_DEFAULT = 'ب=پ # المصرية: فقدان الجهر في المصرية المتأخرة\nج=چ # طريقة الكتابة: ج (g) وچ (ḏ)\nج=د # من جدولك\nچ=د # المصرية: ḏ صارت d/t في المصرية المتأخرة والقبطية\nچ=ت # المصرية: ḏ صارت t (ⲧ) في القبطية\nث=ت # المصرية: ṯ صارت t — مصر والشام اليوم (ثلاجة ← تلاجة) — والأجانب\nث=چ # المصرية: ṯ وḏ صارتا ϫ في بعض اللهجات القبطية\nث=س # مصر في الكلمات الفصيحة (ثانية ← سانية) — والأجانب\nك=ث # المصرية: تبادل k وṯ\nد=ت # المصرية: فقدان الجهر في المصرية المتأخرة\nج=ك # المصرية: g صارت k في المصرية المتأخرة\nس=ز # المصرية: s وz اندمجتا منذ المصرية الوسطى\nس=ش # اليونانية بلا ش: š المصرية كُتبت σ (س) — وتبادل الصفير والتفشي\nخ=غ # المصرية: ḫ وẖ اندمجتا\nغ=ش # المصرية: ẖ صارت š (ϣ) في القبطية\nخ=ش # المصرية: ḫ صارت š في بعض الكلمات القبطية\nح=ه # المصرية: ḥ وh اندمجتا في القبطية — والأجانب ينطقون الحاء هاء\nح=خ # إبدال الحلقيات\nع=أ # المصرية المتأخرة: ضعف العين — والأجانب ينطقون العين همزة\nه=أ # إبدال الحلقيات\nر=أ # المصرية: r ضعفت إلى همزة وسقطت في آخر الكلمة\nر=ل # المصرية: الراء كُتبت لامًا في اليونانية والسامية، واللام كُتبت راءً في المصرية\nن=ل # المصرية: اللام كانت تُكتب بالنون أو nr\nن=م # الإقلاب: النون قبل الباء تُنطق ميمًا\nب=و # المصرية المتأخرة: b قريبة من w/v (ⲃ في القبطية)\nب=ف # تقارب الشفويات\nم=ب # تقارب الشفويات\nق=ك # العراق وأرياف فلسطين (قلب ← كلب) — والأجانب\nق=ج # الخليج والبادية واليمن وصعيد مصر (القاف g) — والمصرية: q وg\nق=أ # القاهرة ومدن الشام (قال ← آل)\nق=غ # السودان وبعض اليمن\nج=ي # الخليج (دجاج ← دياي)\nك=چ # الخليج والعراق ونجد (كلب ← چلب)\nذ=د # مصر والشام (ذهب ← دهب)\nذ=ز # مصر في الكلمات الفصيحة (ذكي ← زكي) — والأجانب\nظ=ض # اندماج الضاد والظاء في أغلب اللهجات\nظ=ز # مصر (ظريف ← زريف) — والأجانب\nض=ز # مصر في بعض الكلمات (ضابط ← زابط)\nض=د # الأجانب ينطقون الضاد دالًا — ومصر والشام في بعض الكلمات\nص=س # الأجانب: الحرف المفخم يُنطق مرققًا\nط=ت # الأجانب: الحرف المفخم يُنطق مرققًا\nخ=ك # الأجانب: لا خاء عندهم فتُنطق كافًا (kh ← k)\nخ=ه # الأجانب: الخاء تُنطق هاءً\nغ=ر # الأجانب (الفرنسية والألمانية): الغين تُسمع راءً\nغ=ج # الأجانب: الغين تُنطق g\nپ=ف # العربية بلا p: پ تُعرّب فاءً (pr-ꜥꜣ ← فرعون)\nو=ف # العربية بلا v: v تُعرّب فاءً\nچ=ش # العربية بلا ch: تُعرّب شينًا';
   function shTxt() { var S = H().state(); return typeof S.lsh === 'string' ? S.lsh : SH_DEFAULT; }
-  function shOn() { var S = H().state(); return S.lshOn !== false; }
+  /* sound-shift level: 0 none · 1 at most one letter · 2 at most two letters · 99 open (every letter, the whole table).
+     Stored in S.lshLv; older saves only had the on/off switch S.lshOn (off = 0, on = open), so they keep working. */
+  var LEVELS = [[0, 'بدون'], [1, 'حرف'], [2, 'حرفين'], [99, 'مفتوح']];
+  var LVNAME = { 0: 'بدون تبادل', 1: 'تبديل حرف واحد كحد أقصى', 2: 'تبديل حرفين كحد أقصى', 99: 'تبادل مفتوح' };
+  function shLevel() { var S = H().state(); if (S.lshLv === 0 || S.lshLv === 1 || S.lshLv === 2 || S.lshLv === 99) return S.lshLv; return S.lshOn === false ? 0 : 99; }
+  function setLevel(v) { var hd = H(), S = hd.state(); S.lshLv = v; S.lshOn = v > 0; hd.save(); LAST = null; }
+  function shOn() { return shLevel() > 0; }
   function lockOn() { return H().state().llock === true; }
   function shOpt() { return shOn() ? parseShifts(shTxt()) : null; }
   function shEditor() {
@@ -323,6 +370,8 @@
     try { ta.focus(); } catch (e) { }
   }
   function H() { return root.__HD; }
+  // redraw without losing the reading place (level, lock or a tab changed): the lab panel keeps its scroll position
+  function keepScroll(fn) { var b = el(), t = b ? b.scrollTop : 0; fn(); if (b) b.scrollTop = t; }
   function el() { return document.getElementById('lab'); }
   function ensureIndex() {
     var hd = H(), all = hd.all();
@@ -356,7 +405,7 @@
     }, 60);
   }
   function close() { var b = el(); if (!b) return; b.classList.remove('open'); document.documentElement.classList.remove('labon'); }
-  function setQ(v) { QV = v; SHOW = {}; SUB = null; if (VIEW === 'rel' || VIEW === 'coll' || VIEW === 'pat') VIEW = 'words'; RVIEW = null; var i = document.getElementById('labq'); if (i && i.value !== v) i.value = v; results(); }
+  function setQ(v, keepStack) { if (!keepStack) CSTACK = []; QV = v; SHOW = {}; SUB = null; if (VIEW === 'rel' || VIEW === 'coll' || VIEW === 'pat') VIEW = 'words'; RVIEW = null; var i = document.getElementById('labq'); if (i && i.value !== v) i.value = v; results(); }
 
   function draw() {
     var hd = H(), h = hd.h, b = el(); b.textContent = '';
@@ -391,12 +440,14 @@
         h('span', { class: 'labsw' }), h('span', { text: 'اعتبر ' + label + ' تطابقًا' })),
       h('button', { class: 'labeqed', text: 'تعديل', onclick: eqEditor }));
   }
-  function shBar() {
-    var hd = H(), h = hd.h, n = parseShifts(shTxt()).n, on = shOn();
-    return h('div', { class: 'labeq' + (on ? ' on' : '') },
-      h('button', { class: 'labeqsw', 'aria-pressed': on ? 'true' : 'false', onclick: function () { hd.state().lshOn = !on; hd.save(); LAST = null; results(); } },
-        h('span', { class: 'labsw' }), h('span', { text: 'التبادل (' + n + ')' })),
-      h('button', { class: 'labeqed', text: 'الجدول', onclick: shEditor }));
+  function shBar() {   // the four levels side by side: the active one is filled; one tap changes it, nothing else changes
+    var hd = H(), h = hd.h, n = parseShifts(shTxt()).n, lv = shLevel();
+    return h('div', { class: 'lablv' + (lv ? ' on' : '') },
+      h('span', { class: 'lablvt', text: 'التبادل' }),
+      h('div', { class: 'lablvs', role: 'radiogroup', 'aria-label': 'مستوى التبادل الصوتي' }, LEVELS.map(function (x) {
+        return h('button', { class: lv === x[0] ? 'on' : '', role: 'radio', 'aria-checked': lv === x[0] ? 'true' : 'false', title: LVNAME[x[0]], text: x[1], onclick: function () { if (lv !== x[0]) { setLevel(x[0]); keepScroll(results); } } });
+      })),
+      h('button', { class: 'labeqed', text: 'الجدول (' + n + ')', onclick: shEditor }));
   }
   function lockBar() {
     var hd = H(), h = hd.h, on = lockOn();
@@ -433,7 +484,7 @@
       if (!JS || !SGX || SGN !== hd.version()) { box.append(h('div', { class: 'empty', text: 'جاري تجهيز العلامات… لحظة' })); loadJS().then(function () { ensureSigns(); results(); }); return; }
       subView(box); return;
     }
-    box.append(h('div', { class: 'labsws' }, shBar(), lockBar()));   // the sound-shift switch and the lock, side by side: the sound-shift table (it covers ج=چ and ب=پ too)
+    box.append(shBar(), h('div', { class: 'labsws' }, lockBar()));   // the sound-shift switch and the lock, side by side: the sound-shift table (it covers ج=چ and ب=پ too)
     if (!QV.trim()) {
       box.append(h('div', { class: 'labintro' },
         h('p', { text: 'اكتب أي لفظ بالحروف العربية أو اللاتينية، وتظهر كل الكلمات التي تحمله، مقسّمة إلى مجموعات منفصلة:' }),
@@ -446,13 +497,18 @@
       box.append(h('div', { class: 'empty', text: 'جاري تجهيز الفهرس الصوتي للقاموس كله… لحظة' }));
       setTimeout(function () { ensureIndex(); results(); }, 30); return;
     }
-    var ix = IX, key = QV + '\u0001' + IXN + '\u0001' + (EQS.on ? EQS.txt : '') + '\u0001' + (shOn() ? shTxt() : '') + '\u0001' + (lockOn() ? 'L' : '');
-    if (!LAST || LAST.k !== key) LAST = { k: key, r: ix.query(QV, { eq: eqOpt(), shifts: shOpt(), lock: lockOn() }) };
+    var ix = IX, key = QV + '\u0001' + IXN + '\u0001' + (EQS.on ? EQS.txt : '') + '\u0001' + (shOn() ? shTxt() : '') + '\u0001' + shLevel() + '\u0001' + (lockOn() ? 'L' : '');
+    if (!LAST || LAST.k !== key) LAST = { k: key, r: ix.query(QV, { eq: eqOpt(), shifts: shOpt(), lock: lockOn(), maxSubs: shLevel() }) };
     var R = LAST.r;
-    box.append(h('div', { class: 'labsum' }, h('span', { text: R.total.toLocaleString('ar-EG') + ' كلمة · ' + (R.script === 'ar' ? 'بالنطق العربي' : 'بالنطق اللاتيني') + (shOn() ? ' · التبادل الصوتي مفعّل' : '') + (lockOn() ? ' · 🔒 بدون زيادة حروف' : '') + ' · ' + R.ms + ' ms' }), h('button', { class: 'labsave', text: '☆ حفظ البحث', onclick: function () { pickColl({ k: 'q', q: QV.trim(), eq: '' }); } })));
+    box.append(h('div', { class: 'labsum' }, h('span', { text: R.total.toLocaleString('ar-EG') + ' كلمة · ' + (R.script === 'ar' ? 'بالنطق العربي' : 'بالنطق اللاتيني') + (shOn() ? ' · ' + LVNAME[shLevel()] : '') + (lockOn() ? ' · 🔒 بدون زيادة حروف' : '') + ' · ' + R.ms + ' ms' }), h('button', { class: 'labsave', text: '☆ حفظ البحث', onclick: function () { pickColl({ k: 'q', q: QV.trim(), eq: '' }); } })));
     box.append(h('div', { class: 'labtabs' },
       [['words', 'الكلمات'], ['card', 'بطاقة اللفظ'], ['signs', 'العلامات']].map(function (x) {
-        return h('button', { class: VIEW === x[0] ? 'on' : '', text: x[1], onclick: function () { VIEW = x[0]; SUB = null; results(); } });
+        return h('button', { class: VIEW === x[0] ? 'on' : '', text: x[1], onclick: function () {
+          if (VIEW === x[0] && !SUB) return;
+          var b = el(); if (b) SCR[VIEW + '\u0001' + QV] = b.scrollTop;
+          VIEW = x[0]; SUB = null; results();
+          var t = SCR[VIEW + '\u0001' + QV]; if (b && t != null) b.scrollTop = t;
+        } });
       })));
 
     if (VIEW === 'signs') { signsView(box, R); return; }
@@ -473,9 +529,9 @@
       sec.append(hdr);
       if (OPEN[id]) {
         sec.append(h('div', { class: 'labgd', text: g[2] }));
-        if (id === 'near') {   // how many at each place, so the closest ones are easy to see
-          var pc = {}; arr.forEach(function (x) { var w = String(x.why).split(' · ')[1] || ''; pc[w] = (pc[w] || 0) + 1; });
-          sec.append(h('div', { class: 'labgd', text: POSN.filter(function (w) { return pc[w]; }).map(function (w) { return w + ': ' + pc[w].toLocaleString('ar-EG'); }).join(' · ') }));
+        if (id === 'near') {   // how many with 1, 2, 3 … exchanged letters, so the closest ones are easy to see
+          var pc = {}; arr.forEach(function (x) { pc[x.ns] = (pc[x.ns] || 0) + 1; });
+          sec.append(h('div', { class: 'labgd', text: Object.keys(pc).map(Number).sort(function (a, b) { return a - b; }).map(function (n) { return nsubTxt(n) + ': ' + pc[n].toLocaleString('ar-EG'); }).join(' · ') }));
         }
         var n = Math.min(arr.length, SHOW[id] || (id === 'variant' || id === 'near' ? 10 : STEP));
         var frag = document.createDocumentFragment();
@@ -545,7 +601,7 @@
     var ex = []; R.groups.exact.forEach(function (x) { ex.push(x.r); });
     if (ex.length) {
       var sp = signStats(ex).spellings, w5 = h('div', { class: 'labruns' });
-      sp.slice(0, 40).forEach(function (x) { w5.append(codeRun(x.codes, function () { openSet(x.codes, ex, 'كلمات بالكتابة ' + x.codes, true); }, x.n + ' مدخل')); });
+      sp.slice(0, 40).forEach(function (x) { w5.append(codeRun(x.codes, function () { SUB = { title: 'كلمات بالكتابة ' + (x.lk || x.codes), code: x.codes, list: x.recs.slice() }; SHOW.sub = 0; results(); }, x.n + ' مدخل' + (x.lk && x.lk !== x.codes ? ' · ' + x.lk : ''))); });
       box.append(card('كتابات مختلفة لنفس النطق', 'الكتابات الهيروغليفية المختلفة بين كلمات «التطابق الكامل» (' + sp.length + ')', w5));
     }
   }
@@ -643,7 +699,7 @@
     [[ka, ix.ar], [kl, ix.lat]].forEach(function (p) { if (!p[0]) return; var e = keyMap(p[1]).get(p[0]); if (e) e.rs.forEach(function (x) { add('ph', x, p[0]); }); });
     var qk = ka || kl;
     if (qk) {
-      var R = ix.query(qk, { shifts: shOpt() });
+      var R = ix.query(qk, { shifts: shOpt(), maxSubs: shLevel() });
       R.groups.variant.slice(0, 200).forEach(function (x) { add('pn', x.r, x.why); });
       R.groups.near.slice(0, 200).forEach(function (x) { add('pn', x.r, x.why); });
     }
@@ -676,7 +732,7 @@
         });
         out.sr.sort(function (a, b) { return b.info.length - a.info.length; });
       } else {
-        (SGX.byCode.get(cs[0]) || []).forEach(function (x) { if (x !== r && codesOf(x).join('-') === full) add('st', x, full); });
+        (SGX.byCode.get(cs[0]) || []).forEach(function (x) { if (x !== r && codesOf(x).join('-') === full && sameWriting(x, r)) add('st', x, full); });
       }
     }
     // 6: documented in the source
@@ -705,13 +761,21 @@
     return out;
   }
 
-  function openRel(id) { RVIEW = { id: id, show: {} }; SUB = null; VIEW = 'rel'; results(); var b = el(); if (b) b.scrollTop = 0; }
+  function openRel(id) {
+    var b = el(); if (VIEW !== 'rel') BACK = { view: VIEW === 'signs' && SUB ? 'signs' : VIEW, sub: SUB, q: QV, top: b ? b.scrollTop : 0 };
+    RVIEW = { id: id, show: {} }; SUB = null; VIEW = 'rel'; results(); if (b) b.scrollTop = 0;
+  }
+  function goBack() {   // back to the same view and the same place in it
+    var B = BACK; BACK = null; RVIEW = null;
+    if (B && B.q === QV) { VIEW = B.view; SUB = B.sub || null; results(); var b = el(); if (b) b.scrollTop = B.top; }
+    else { VIEW = 'words'; results(); }
+  }
   function relView(box) {
     var hd = H(), h = hd.h, r = hd.byId(RVIEW.id);
     if (!r) { RVIEW = null; VIEW = 'words'; results(); return; }
     if (!JS || !SGX || SGN !== hd.version()) { box.append(h('div', { class: 'empty', text: 'جاري تجهيز العلامات… لحظة' })); loadJS().then(function () { ensureSigns(); results(); }); return; }
     if (!RVIEW.data) { box.append(h('div', { class: 'empty', text: 'جاري حساب العلاقات… لحظة' })); setTimeout(function () { RVIEW.data = relationsOf(r); results(); }, 30); return; }
-    box.append(h('button', { class: 'labback', text: '‹ رجوع إلى النتائج', onclick: function () { RVIEW = null; VIEW = 'words'; results(); } }));
+    box.append(h('button', { class: 'labback', text: BACK && BACK.view === 'card' && BACK.q === QV ? '‹ رجوع إلى بطاقة اللفظ' : '‹ رجوع إلى النتائج', onclick: goBack }));
     box.append(h('div', { class: 'labfocus' }, row({ r: r }, 'focus')));
     var chips = h('div', { class: 'labchips' });
     RTYPES.forEach(function (t) { chips.append(h('button', { class: RON[t[0]] ? 'on' : '', text: t[1] + ' (' + RVIEW.data[t[0]].length + ')', onclick: function () { RON[t[0]] = RON[t[0]] ? 0 : 1; try { localStorage.setItem('hdlab.rtypes', JSON.stringify(RON)); } catch (e) { } results(); } })); });
@@ -1016,7 +1080,7 @@
     return {
       a: wInfo(a, true), b: wInfo(b, true),
       sound: { same_reading: !!ka && ka === kb, same_after_unifying_conventions: !!ka && arConv(ka) === arConv(kb), same_consonants: !!ka && arWeak(ka) === arWeak(kb), edit_distance: d },
-      writing: { same_sequence: ca.join('-') === cb.join('-'), shared_signs: shared, shared_runs: runs, only_a: ca.filter(function (c) { return cb.indexOf(c) === -1; }), only_b: cb.filter(function (c) { return ca.indexOf(c) === -1; }) },
+      writing: { same_sequence: ca.join('-') === cb.join('-'), same_writing: ca.length > 0 && sameWriting(a, b), arrangement_a: (hd.layoutKey && hd.layoutKey(a)) || null, arrangement_b: (hd.layoutKey && hd.layoutKey(b)) || null, shared_signs: shared, shared_runs: runs, only_a: ca.filter(function (c) { return cb.indexOf(c) === -1; }), only_b: cb.filter(function (c) { return ca.indexOf(c) === -1; }) },
       meaning: { identical: hd.meanOf(a) === hd.meanOf(b), shared_words: common },
       documented_relation_in_source: doc, your_reviews: rv
     };
@@ -1028,7 +1092,7 @@
     return [
       { name: 'search_pronunciation', description: 'Search the dictionary by pronunciation (Arabic or Latin letters). Returns the six result groups (exact, start, end, contains, variant, near) with counts and the first entries of each.',
         inputSchema: { type: 'object', properties: { q: { type: 'string' }, per_group: { type: 'integer' } }, required: ['q'] },
-        execute: function (inp) { var R = ensureIndex().query(inp.q, { eq: eqOpt(), shifts: shOpt(), lock: lockOn() }), n = Math.min(+inp.per_group || 8, 20), o = { query: R.q, total: R.total, groups: {} }; GROUPS.forEach(function (g) { o.groups[g[0]] = { label: g[1], count: R.groups[g[0]].length, first: brief(R.groups[g[0]], n) }; }); return o; } },
+        execute: function (inp) { var R = ensureIndex().query(inp.q, { eq: eqOpt(), shifts: shOpt(), lock: lockOn(), maxSubs: shLevel() }), n = Math.min(+inp.per_group || 8, 20), o = { query: R.q, total: R.total, groups: {} }; GROUPS.forEach(function (g) { o.groups[g[0]] = { label: g[1], count: R.groups[g[0]].length, first: brief(R.groups[g[0]], n) }; }); return o; } },
       { name: 'word', description: 'Full stored data of one entry by id.', inputSchema: { type: 'object', properties: { id: { type: 'string' } }, required: ['id'] },
         execute: function (inp) { var r = hd.byId(String(inp.id)); if (!r) throw new Error('no entry ' + inp.id); return wInfo(r, true); } },
       { name: 'relations', description: 'The seven relation kinds of one entry (same/close pronunciation, shared sign, shared sign run, identical sign sequence, documented in the source, shared meaning words). Only "documented" comes from a source; the others are machine suggestions.',
@@ -1042,7 +1106,7 @@
       { name: 'compare', description: 'Compare two entries by sound, writing (signs), meaning, documented relation and the user\'s reviews.', inputSchema: { type: 'object', properties: { a: { type: 'string' }, b: { type: 'string' } }, required: ['a', 'b'] },
         execute: function (inp) { var a = hd.byId(String(inp.a)), b = hd.byId(String(inp.b)); if (!a || !b) throw new Error('entry not found'); return compareWords(a, b); } },
       { name: 'sign_stats', description: 'Most frequent signs and repeated sign runs among the entries that carry a sound (exact/start/end/contains groups only).', inputSchema: { type: 'object', properties: { q: { type: 'string' } }, required: ['q'] },
-        execute: function (inp) { var R = ensureIndex().query(inp.q, { eq: eqOpt(), shifts: shOpt(), lock: lockOn() }), recs = []; ['exact', 'start', 'end', 'contains'].forEach(function (g) { R.groups[g].forEach(function (x) { recs.push(x.r); }); }); var st = signStats(recs); return { words: recs.length, top_signs: st.signs, pairs: st.pairs, triples: st.triples, spellings: st.spellings.length }; } }
+        execute: function (inp) { var R = ensureIndex().query(inp.q, { eq: eqOpt(), shifts: shOpt(), lock: lockOn(), maxSubs: shLevel() }), recs = []; ['exact', 'start', 'end', 'contains'].forEach(function (g) { R.groups[g].forEach(function (x) { recs.push(x.r); }); }); var st = signStats(recs); return { words: recs.length, top_signs: st.signs, pairs: st.pairs, triples: st.triples, spellings: st.spellings.length }; } }
     ];
   }
   var AI_RULES = [
@@ -1062,7 +1126,7 @@
     function wl(list, n) { var box = h('div'); list.slice(0, n).forEach(function (r) { box.append(row({ r: r }, 'ai')); }); return box; }
     if (kind === 'sound') {
       if (!q) return need('اكتب لفظًا في مربع البحث أولًا.');
-      var R = ensureIndex().query(q, { eq: eqOpt(), shifts: shOpt(), lock: lockOn() });
+      var R = ensureIndex().query(q, { eq: eqOpt(), shifts: shOpt(), lock: lockOn(), maxSubs: shLevel() });
       out.append(h('p', { text: 'اللفظ «' + q + '» موجود في ' + R.total.toLocaleString('ar-EG') + ' كلمة:' }),
         h('ul', null, GROUPS.map(function (g) { return h('li', null, g[1] + ': ' + R.groups[g[0]].length.toLocaleString('ar-EG')); })));
       var ex = R.groups.exact.concat(R.groups.start).map(function (x) { return x.r; });
@@ -1099,7 +1163,7 @@
         line('نفس القراءة', C.sound.same_reading ? 'نعم' : 'لا'), line('نفس الحروف بعد توحيد الكتابة', C.sound.same_after_unifying_conventions ? 'نعم' : 'لا'),
         line('نفس الحروف الساكنة', C.sound.same_consonants ? 'نعم' : 'لا'), line('عدد الفروق في الحروف', C.sound.edit_distance == null ? '—' : String(C.sound.edit_distance)),
         h('div', { class: 'labsubt', text: 'الكتابة والعلامات' }),
-        line('نفس تسلسل العلامات', C.writing.same_sequence ? 'نعم' : 'لا'), line('علامات مشتركة', C.writing.shared_signs.join(' ') || 'لا شيء'),
+        line('نفس تسلسل العلامات', C.writing.same_sequence ? 'نعم' : 'لا'), line('نفس الكتابة (الترتيب المكاني)', !C.writing.same_sequence ? 'لا' : (C.writing.arrangement_a && C.writing.arrangement_b) ? (C.writing.same_writing ? 'نعم' : 'لا — الترتيب المكاني مختلف') : 'الترتيب المكاني غير مسجل في المصدر'), line('علامات مشتركة', C.writing.shared_signs.join(' ') || 'لا شيء'),
         line('مجموعات مشتركة', C.writing.shared_runs.join('، ') || 'لا شيء'), line('في الأولى فقط', C.writing.only_a.join(' ') || '—'), line('في الثانية فقط', C.writing.only_b.join(' ') || '—'));
       if (kind === 'compare') out.append(h('div', { class: 'labsubt', text: 'المعنى والمصدر' }),
         line('نفس المعنى في المصدر', C.meaning.identical ? 'نعم' : 'لا'), line('كلمات مشتركة في المعنى', C.meaning.shared_words.join('، ') || 'لا شيء'),
@@ -1267,7 +1331,6 @@
     return isAr ? arExact(k).replace(/[اأإآءؤئىويع]/g, '')
       : String(k || '').toLowerCase().normalize('NFC').replace(/i̯/g, '').replace(/[ꜣꜥʾʿʼꞽjiywaeou]/g, '');
   }
-  function spellKey(r) { var c = codesOf(r); if (c.length) return c.join('-'); var d = H().disp(r); return d ? '#' + d : '—'; }
   function meanToks(r) {
     var t = mtoks(r); if (t.length) return t;
     var hd = H(), a = String(hd.effAr(r) || '').replace(MARKS, '');
@@ -1293,9 +1356,7 @@
     });
     D.close = Array.from(cm.values()).sort(function (a, b) { return b.n - a.n || (a.k < b.k ? -1 : 1); });
     // 1 spellings
-    var sp = new Map();
-    D.recs.forEach(function (r) { var k = spellKey(r), x = sp.get(k); if (!x) { x = { k: k, recs: [] }; sp.set(k, x); } x.recs.push(r); });
-    D.spell = Array.from(sp.values()).sort(function (a, b) { return ((a.k === '—') - (b.k === '—')) || b.recs.length - a.recs.length || (a.k < b.k ? -1 : 1); });   // entries with no sign drawing go last
+    D.spell = writingGroups(D.recs).sort(function (a, b) { return ((a.k === '—') - (b.k === '—')) || b.recs.length - a.recs.length || (a.k < b.k ? -1 : 1); });   // entries with no sign drawing go last
     // 2 clusters by shared word in the source meaning
     var tm = new Map();
     D.recs.forEach(function (r) {
@@ -1311,7 +1372,7 @@
     D.clusters = Array.from(bySet.values()).map(function (c) {
       var withC = c.recs.map(codesOf).filter(function (a) { return a.length; }), shared = [];
       if (withC.length >= 2) shared = Array.from(new Set(withC[0])).filter(function (x) { return withC.every(function (a) { return a.indexOf(x) !== -1; }); });
-      var nsp = new Set(c.recs.map(spellKey)).size;
+      var nsp = writingGroups(c.recs).length;
       return { words: c.words.sort(), recs: c.recs, shared: shared, nsp: nsp, nc: withC.length };
     }).sort(function (a, b) { return b.recs.length - a.recs.length || (a.words[0] < b.words[0] ? -1 : 1); });
     return D;
@@ -1331,16 +1392,20 @@
       x.en ? h('div', { class: 'lcen', text: x.en }) : null,
       h('div', { class: 'lcsrc' }, h('span', { text: x.src }), x.n > 1 ? h('b', { class: 'lcx', text: '×' + x.n.toLocaleString('ar-EG') }) : null));
   }
-  function pronsOf(recs) {
+  function pronsOf(recs, isAr) {   // the card shows the pronunciation in the script that was searched (no Latin under an Arabic search)
     var a = new Set(), l = new Set();
     recs.forEach(function (r) { if (r._pa) a.add(r._pa); if (r._pl) l.add(r._pl); else if (r.t) l.add(r.t); });
-    return Array.from(a).concat(Array.from(l));
+    return isAr ? Array.from(a) : Array.from(l);
   }
   function cardView(box) {
     var hd = H(), h = hd.h, S = hd.state();
     var key = 'card\u0001' + QV + '\u0001' + IXN;
     if (!CARD || CARD.k !== key) CARD = { k: key, d: cardData(QV) };
     var D = CARD.d, q = D.q;
+    if (CSTACK.length) {
+      var prev = CSTACK[CSTACK.length - 1];
+      box.append(h('button', { class: 'labback', dir: 'rtl', text: '‹ رجوع إلى «' + prev.q + '»', onclick: function () { CSTACK.pop(); setQ(prev.q, true); var b = el(); if (b) b.scrollTop = prev.top; } }));
+    }
     var srcs = new Set(D.recs.map(function (r) { return hd.srcName(r); }));
     box.append(h('div', { class: 'lchead' },
       h('div', { class: 'lcq', dir: D.isAr ? 'rtl' : 'ltr', text: q }),
@@ -1352,15 +1417,16 @@
       var s1 = h('section', { class: 'labg on' }, h('div', { class: 'labgh' }, h('span', { class: 'labgt', text: 'الكتابات بالعلامات' }), h('span', { class: 'labgn', text: D.spell.length.toLocaleString('ar-EG') })));
       var n1 = Math.min(D.spell.length, SHOW.c_sp || 8);
       D.spell.slice(0, n1).forEach(function (x) {
-        var r0 = x.recs.find(function (r) { return r.h; }) || x.recs[0], gl = hd.disp(r0), gn = Array.from(gl || '').length;
+        // the drawing shown is an entry that records this writing's arrangement, so the signs keep their original places
+        var r0 = (x.lk && x.recs.find(function (r) { return r.h && hd.layoutKey(r) === x.lk; })) || x.recs.find(function (r) { return r.h; }) || x.recs[0], gl = hd.disp(r0), gn = Array.from(gl || '').length;
         var lines = meanLines(x.recs);
         s1.append(h('div', { class: 'lcsp' },
           h('div', { class: 'lcsph' },
             gl && hd.hiero() ? h('div', { class: 'labhi' }, hd.hieroEl('hi', gl, gn <= 3 ? 2.4 : gn <= 6 ? 1.8 : 1.4, 124, r0.h ? r0.mdc : null)) : h('div', { class: 'labhi nog', text: r0.g || 'بدون رسم بالعلامات' }),
             h('div', { class: 'labtx' },
-              h('div', { class: 'labpr' }, pronsOf(x.recs).slice(0, 4).map(function (p, i) { return h('span', { class: /[؀-ۿ]/.test(p) ? 'labpa' : 'labpl', text: p }); })),
-              x.k.charAt(0) !== '#' && x.k !== '—' ? h('div', { class: 'labcode', text: x.k }) : null,
-              h('div', { class: 'lcsrc', text: x.recs.length.toLocaleString('ar-EG') + ' مدخل' }))),
+              h('div', { class: 'labpr' }, pronsOf(x.recs, D.isAr).slice(0, 4).map(function (p) { return h('span', { class: D.isAr ? 'labpa' : 'labpl', text: p }); })),
+              h('div', { class: 'lcsrc' }, h('span', { text: x.recs.length.toLocaleString('ar-EG') + ' مدخل' }), x.k.indexOf('|') !== -1 ? h('span', { class: 'labwhy', text: 'نفس العلامات بترتيب مكاني مختلف' }) : null)),
+            h('button', { class: 'labact', title: 'علاقات هذه الكتابة', 'aria-label': 'علاقات هذه الكتابة', text: '🔗', onclick: function () { openRel(r0.i); } })),
           h('div', { class: 'lcms' }, lines.map(meanEl))));
       });
       if (D.spell.length > n1) s1.append(h('button', { class: 'more', text: 'عرض المزيد (' + (D.spell.length - n1).toLocaleString('ar-EG') + ')', onclick: function () { SHOW.c_sp = n1 + 10; results(); } }));
@@ -1376,8 +1442,8 @@
         var op = !!(OPEN['c_cl' + ci + q]);
         var hdr = h('button', { class: 'lccl', onclick: function () { OPEN['c_cl' + ci + q] = op ? 0 : 1; results(); } },
           h('div', { class: 'lcclt' }, h('b', { dir: 'auto', text: c.words.join(' · ') }), h('span', { class: 'lcsrc', text: c.recs.length.toLocaleString('ar-EG') + ' مدخل · ' + c.nsp.toLocaleString('ar-EG') + ' كتابة' }), h('span', { class: 'labgc', text: op ? '▾' : '◂' })),
-          c.shared.length ? h('div', { class: 'lcsh' }, h('span', { class: 'lcsrc', text: 'علامات مشتركة:' }), c.shared.map(function (code) { return h('span', { class: 'lcsg' }, hd.signEl(code, hd.glyphOf(code), 30, 28), h('small', { text: code })); }))
-            : h('div', { class: 'lcsrc', text: c.nc >= 2 ? 'لا علامة مشتركة بين كل الكتابات' : 'أكواد العلامات غير متوفرة لمقارنتها' }));
+          c.shared.length ? h('div', { class: 'lcsh' }, h('span', { class: 'lcsrc', text: 'علامات مشتركة:' }), c.shared.map(function (code) { return h('span', { class: 'lcsg' }, hd.signEl(code, hd.glyphOf(code), 30, 28)); }))
+            : h('div', { class: 'lcsrc', text: c.nc >= 2 ? 'لا علامة مشتركة بين كل الكتابات' : 'العلامات غير مسجلة لمقارنتها' }));
         var wrap = h('div', { class: 'lcclw' }, hdr);
         if (op) wrap.append(h('div', { class: 'lcms' }, meanLines(c.recs).map(meanEl)));
         s2.append(wrap);
@@ -1394,7 +1460,7 @@
       s3.append(h('div', { class: 'labgd', text: D.isAr ? 'نفس الحروف بالضبط، ويختلف فقط في الحروف الضعيفة أ إ ا ى و ي ع. اضغط أي لفظ لفتح بطاقته.' : 'نفس الحروف بالضبط، ويختلف فقط في الحروف الضعيفة ꜣ ꜥ j i y w وحروف العلة. اضغط أي لفظ لفتح بطاقته.' }));
       var n3 = Math.min(D.close.length, SHOW.c_close || 20);
       var wr = h('div', { class: 'lcclose' });
-      D.close.slice(0, n3).forEach(function (x) { wr.append(h('button', { class: 'lcck', onclick: function () { setQ(x.k); } }, h('b', { dir: 'auto', text: x.k }), h('span', { class: 'lcsrc', text: x.n.toLocaleString('ar-EG') + ' · ' + x.why }))); });
+      D.close.slice(0, n3).forEach(function (x) { wr.append(h('button', { class: 'lcck', onclick: function () { var b = el(); CSTACK.push({ q: QV.trim(), top: b ? b.scrollTop : 0 }); setQ(x.k, true); if (b) b.scrollTop = 0; } }, h('b', { dir: 'auto', text: x.k }), h('span', { class: 'lcsrc', text: x.n.toLocaleString('ar-EG') + ' · ' + x.why }))); });
       s3.append(wr);
       if (D.close.length > n3) s3.append(h('button', { class: 'more', text: 'عرض المزيد (' + (D.close.length - n3).toLocaleString('ar-EG') + ')', onclick: function () { SHOW.c_close = n3 + 40; results(); } }));
     }
@@ -1426,7 +1492,8 @@
 
   root.HDLab = {
     open: open, close: close, isOpen: isOpen, index: function () { return ensureIndex(); },
-    query: function (q, eq, sh, lock) { return ensureIndex().query(q, { eq: eq ? parseEq(eq) : null, shifts: sh === undefined ? shOpt() : (sh ? parseShifts(sh) : null), lock: lock === undefined ? lockOn() : !!lock }); },
+    query: function (q, eq, sh, lock, level) { var lv = level === undefined ? shLevel() : level; return ensureIndex().query(q, { eq: eq ? parseEq(eq) : null, shifts: sh === undefined ? (lv ? parseShifts(shTxt()) : null) : (sh && lv !== 0 ? parseShifts(sh) : null), lock: lock === undefined ? lockOn() : !!lock, maxSubs: lv }); },
+    level: function () { return shLevel(); }, setLevel: function (v) { setLevel(v); results(); },
     signs: function () { return loadJS().then(function () { return ensureSigns(); }); }, signStats: signStats, codesOf: codesOf,
     patterns: function () { return new Promise(function (ok) { loadJS().then(function () { ensureIndex(); ensureSigns(); buildPatterns(function () { ok(PAT); }); }); }); },
     compare: function (a, b) { return loadJS().then(function () { ensureSigns(); return compareWords(H().byId(a), H().byId(b)); }); }, tools: function () { return loadJS().then(function () { ensureIndex(); ensureSigns(); return aiTools(); }); },

@@ -467,6 +467,14 @@ html:not([data-theme]) .labhead{background:linear-gradient(180deg,#6a4415 0%,#4e
 .labeqed{border:1px solid var(--line);background:transparent;border-radius:10px;padding:6px 10px;color:inherit;font-size:.85rem}
 .labeqbox{background:var(--card);border:1px solid var(--ochre);border-radius:14px;padding:10px;margin-bottom:10px;font-size:.88rem;line-height:1.6}
 .labeqta{width:100%;box-sizing:border-box;margin:6px 0;font-size:1.1rem;border-radius:10px;border:1px solid var(--line);padding:8px;background:var(--field,#fff)}
+.lablv{display:flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 8px;margin-bottom:8px}
+.lablvt{font-size:.85rem;font-weight:700;flex:0 0 auto}
+.lablvs{flex:1;display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0}
+.lablvs button{flex:1;min-width:0;height:34px;border:0;background:transparent;color:inherit;font-size:.85rem;font-weight:700;padding:0 2px}
+.lablvs button+button{border-inline-start:1px solid var(--line)}
+.lablvs button.on{background:#15803d;color:#fff}
+.lablv:not(.on) .lablvs button.on{background:var(--ink-2);color:#fff}
+.lcsph .labact{flex:0 0 auto;align-self:center}
 .lchead{background:var(--card);border:2px solid var(--ochre);border-radius:16px;padding:10px 14px;margin-bottom:10px}
 .lcq{font-family:var(--ar);font-size:1.9rem;font-weight:800;color:var(--ochre-d);line-height:1.3}.lcstat{font-weight:700;margin:2px 0 4px}
 .lcsp{border-top:1px solid var(--line);padding:8px 0}.lcsph{display:flex;align-items:center;gap:10px;padding:0 12px}
@@ -615,7 +623,7 @@ else navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(fun
 try{if(!HOMECOPY&&window.caches)caches.keys().then(function(k){k.forEach(function(n){if(/^hd-shell-/.test(n))caches.delete(n)})}).catch(function(){})}catch(e){}})();</script>
 <script>/* load the three scripts of ONE update, in order: «name?v=build» so a new page never runs with old code;
    if a host ever refused the ?v= form, the plain name is used instead */
-window.__BUILD="202612100215";
+window.__BUILD="202612100300";
 (function(){var L=['engine.js','app.js','lab.js'];function go(i){if(i>=L.length)return;var tried=0;
 function add(src){var s=document.createElement('script');s.src=src;s.async=false;
 s.onload=function(){go(i+1)};s.onerror=function(){s.remove();if(!tried++)add(L[i]);else go(i+1)};document.body.appendChild(s)}

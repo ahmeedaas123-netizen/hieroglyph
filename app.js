@@ -64,7 +64,7 @@
   var storeRef = null, storeKind = 'none', lastSaved = '', saving = false, saveTimer = null;
 
   function snapshotState() {
-    return JSON.stringify({ fav: S.fav, hist: S.hist, words: S.words, edits: S.edits, ok: S.ok, known: S.known, srs: S.srs, nb: S.nb, nl: S.nl, nd: S.nd, fs: S.fs, theme: S.theme, sg: S.sg, arx: S.arx, dr: S.dr, lr: S.lr, lc: S.lc, lsh: S.lsh, lshOn: S.lshOn, llock: S.llock });
+    return JSON.stringify({ fav: S.fav, hist: S.hist, words: S.words, edits: S.edits, ok: S.ok, known: S.known, srs: S.srs, nb: S.nb, nl: S.nl, nd: S.nd, fs: S.fs, theme: S.theme, sg: S.sg, arx: S.arx, dr: S.dr, lr: S.lr, lc: S.lc, lsh: S.lsh, lshOn: S.lshOn, lshLv: S.lshLv, llock: S.llock });
   }
   function loadLocal() {
     try {
@@ -93,6 +93,7 @@
     if (typeof d.lsh === 'string' && typeof S.lsh !== 'string') S.lsh = d.lsh;   // the lab's sound-shift table
     if (typeof d.lshOn === 'boolean' && typeof S.lshOn !== 'boolean') S.lshOn = d.lshOn;
     if (typeof d.llock === 'boolean' && typeof S.llock !== 'boolean') S.llock = d.llock;
+    if (typeof d.lshLv === 'number' && typeof S.lshLv !== 'number') S.lshLv = d.lshLv;   // the lab's sound-shift level
     if (d.theme && THEMES[d.theme]) S.theme = d.theme;
     if (typeof d.fs === 'number' && d.fs >= 0 && d.fs < FS.length) S.fs = d.fs;
   }
@@ -713,11 +714,29 @@
   var NOMERGE = new Set();
   var VCOL = ['#c2410c', '#7c3aed', '#0f766e', '#b45309', '#be123c', '#1d4ed8'], MCOL = '#a21caf';
   function pkey(x) { return String(x || '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, ''); }
+  /* the arrangement of the signs (side by side «-», stacked «:», grouped «*», inside «&» …) when the source records it
+     as MdC; '' = the source does not record the arrangement. Only read, never changed; trivial differences ignored
+     (a separator at the very start or end, «:*» written for «:»). */
+  function layoutKey(r) {
+    var m = String(r.mdc || '').replace(/\s+/g, ''); if (!m) return '';
+    if (!(/[:*&()]/.test(m) || /(?:^|[^A-Za-z])(?:[A-IK-Z]|Aa|AA|NL|NU)\d/.test(m))) return '';   // a transliteration, not an arrangement
+    return m.replace(/AA(?=\d)/g, 'Aa').replace(/^[-:*&]+|[-:*&]+$/g, '').replace(/:\*/g, ':');
+  }
+  /* same codes in the same order is not enough: when two entries record DIFFERENT arrangements of those signs they are
+     different writings and are never merged; entries whose arrangement is not recorded join the one recorded arrangement,
+     or stay apart when there are several */
+  function splitLayouts(a) {
+    var by = new Map(), unk = [];
+    a.forEach(function (r) { var k = layoutKey(r); if (!k) { unk.push(r); return; } var x = by.get(k); if (!x) { x = []; by.set(k, x); } x.push(r); });
+    if (by.size <= 1) return [a];
+    var out = Array.from(by.values()); if (unk.length) out.push(unk); return out;
+  }
   function buildGroups() {
     var by = new Map();
     ALL.forEach(function (r) { r.gp = null; r.gk = null; if (!r.g || r.u || r.o || r.im || NOMERGE.has(r.i)) return; if (r.ml && /\[[^\]]+\]|\{[A-Z]\d/.test(r.e || '')) return; var a = by.get(r.g); if (!a) { a = []; by.set(r.g, a); } a.push(r); });
-    var ng = 0, nm = 0;
-    by.forEach(function (a) {
+    var ng = 0, nm = 0, nsplit = 0, parts = [];
+    by.forEach(function (a) { if (a.length < 2) return; var sp = splitLayouts(a); if (sp.length > 1) nsplit++; sp.forEach(function (x) { parts.push(x); }); });
+    parts.forEach(function (a) {
       if (a.length < 2) return;
       var best = a[0], bs = -1;
       a.forEach(function (r) { var sc = (effAr(r) ? 4 : 0) + (r.t ? 2 : 0) + (r.n ? 0 : 1); if (sc > bs) { bs = sc; best = r; } });
@@ -725,7 +744,7 @@
       best.gk.forEach(function (r) { r.gp = best; });
       ng++; nm += a.length - 1;
     });
-    window.__GS = { groups: ng, members: nm };
+    window.__GS = { groups: ng, members: nm, layoutSplit: nsplit };
   }
   // stable re-order by match tier only; inside a tier the engine's order is kept
   function tierSort(list, T) {
@@ -2392,7 +2411,7 @@
     all: function () { return ALL; }, byId: function (id) { return BYID.get(id); }, h: h, disp: disp, effAr: effAr, isMT: isMT,
     hieroEl: hieroEl, hiero: function () { return HIERO_OK; }, openDetail: openDetail,
     ensureEnc: ensureEnc, jsm: function () { return JSM; },
-    srcName: srcName, rel: function () { return REL; }, state: function () { return S; }, save: function () { scheduleSave(); }, toast: toast, meanOf: meanOf,
+    srcName: srcName, layoutKey: layoutKey, splitLayouts: splitLayouts, rel: function () { return REL; }, state: function () { return S; }, save: function () { scheduleSave(); }, toast: toast, meanOf: meanOf,
     signEl: function (c, ch, w, hh) { return signEl(c, ch || GCMAP[c] || '', null, w || 60, hh || 48); },
     E: E, bookSigns: function () { return SIGNS.map(function (o) { return { c: sgv(o, 'c'), p: sgv(o, 'p') }; }); }, glyphOf: function (c) { return GCMAP[c] || NOIMG[c] || ''; },
     ready: function () { return LOADED && !INDEXING; },
