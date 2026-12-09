@@ -2354,6 +2354,9 @@
   window.__HD = {
     all: function () { return ALL; }, byId: function (id) { return BYID.get(id); }, h: h, disp: disp, effAr: effAr, isMT: isMT,
     hieroEl: hieroEl, hiero: function () { return HIERO_OK; }, openDetail: openDetail,
+    ensureEnc: ensureEnc, jsm: function () { return JSM; },
+    signEl: function (c, ch, w, hh) { return signEl(c, ch || GCMAP[c] || '', null, w || 60, hh || 48); },
+    E: E, bookSigns: function () { return SIGNS.map(function (o) { return { c: sgv(o, 'c'), p: sgv(o, 'p') }; }); }, glyphOf: function (c) { return GCMAP[c] || NOIMG[c] || ''; },
     ready: function () { return LOADED && !INDEXING; },
     version: function () { return ALL.length + ':' + S.words.length + ':' + Object.keys(S.edits).length + ':' + Object.keys(S.dr || {}).length; }
   };
