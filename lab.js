@@ -362,10 +362,18 @@
     inp.value = QV;
     var t; inp.addEventListener('input', function () { clearTimeout(t); t = setTimeout(function () { setQ(inp.value); }, 220); });
     var keys = h('div', { class: 'keys labkeys' });
-    'أ ى ع و ب پ ف م ن ر ه ح خ غ س ز ش ق ك ج ت ث د چ'.split(' ').forEach(function (c) {
-      keys.append(h('button', { text: c, onclick: function () { setQ(inp.value + c); } }));
+    // same letters and order as the dictionary's row; typed at the cursor
+    function typeKey(c) {
+      var st = inp.selectionStart == null ? inp.value.length : inp.selectionStart, en = inp.selectionEnd == null ? st : inp.selectionEnd;
+      if (c === '\b') { if (st === en && st > 0) st--; inp.value = inp.value.slice(0, st) + inp.value.slice(en); en = st; }
+      else { inp.value = inp.value.slice(0, st) + c + inp.value.slice(en); st += c.length; }
+      try { inp.setSelectionRange(st, st); } catch (e) { }
+      setQ(inp.value);
+    }
+    'أ إ ا ى ب پ ت ث ج چ ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك گ ل م ن ه و ي'.split(' ').forEach(function (c) {
+      keys.append(h('button', { text: c, 'aria-label': 'حرف ' + c, onclick: function () { typeKey(c); } }));
     });
-    keys.append(h('button', { text: '⌫', onclick: function () { setQ(inp.value.slice(0, -1)); } }));
+    keys.append(h('button', { text: '⌫', 'aria-label': 'حذف', onclick: function () { typeKey('\b'); } }));
     var head = h('div', { class: 'labhead' },
       h('div', { class: 'labtitle' }, h('b', { text: 'مختبر العلاقات' }), h('span', { text: 'البحث الصوتي في القاموس كله' })),
       h('div', { class: 'searchbox' }, inp), keys);
