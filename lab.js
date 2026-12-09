@@ -321,6 +321,10 @@
       relView(box); return;
     }
     box.append(h('div', { class: 'labtop' }, h('button', { class: 'labcollbtn', text: '🤖 المساعد', onclick: function () { VIEW = 'ai'; results(); } }), h('button', { class: 'labcollbtn', text: '🔍 اكتشاف الأنماط', onclick: function () { VIEW = 'pat'; results(); } }), h('button', { class: 'labcollbtn', text: '📚 مجموعاتي', onclick: function () { VIEW = 'coll'; COLL = null; results(); } })));
+    if (VIEW === 'signs' && SUB) {   // a sign's word list opened from the map, the patterns or the assistant works without a search
+      if (!JS || !SGX || SGN !== hd.version()) { box.append(h('div', { class: 'empty', text: 'جاري تجهيز العلامات… لحظة' })); loadJS().then(function () { ensureSigns(); results(); }); return; }
+      subView(box); return;
+    }
     box.append(eqBar());
     if (!QV.trim()) {
       box.append(h('div', { class: 'labintro' },
@@ -442,7 +446,7 @@
   }
   function subView(box) {
     var hd = H(), h = hd.h, L = SUB.list;
-    box.append(h('button', { class: 'labback', text: '‹ رجوع إلى العلامات', onclick: function () { SUB = null; results(); } }));
+    box.append(h('button', { class: 'labback', text: QV.trim() ? '‹ رجوع إلى العلامات' : '‹ رجوع', onclick: function () { SUB = null; if (!QV.trim()) VIEW = 'words'; results(); } }));
     var n = Math.min(L.length, SHOW.sub || STEP * 2);
     var sec = h('section', { class: 'labg on' }, h('div', { class: 'labgh' }, h('span', { class: 'labgt', text: SUB.title }), h('span', { class: 'labgn', text: L.length.toLocaleString('ar-EG') })));
     for (var i = 0; i < n; i++) sec.append(row({ r: L[i] }, 'sub'));
@@ -1103,7 +1107,14 @@
       });
       box.append(sec);
       box.append(h('div', { class: 'row' },
-        h('button', { class: 'btn', text: 'إعادة تسمية', onclick: function () { var n = window.prompt('الاسم الجديد', c.name); if (n && n.trim()) { c.name = n.trim(); c.u = Date.now(); hd.save(); results(); } } }),
+        h('button', { class: 'btn', text: 'إعادة تسمية', onclick: function () {
+          closePop(); var inp = h('input', { dir: 'rtl' }); inp.value = c.name;
+          var pop = h('div', { id: 'labpop', class: 'labpop', onclick: function (e) { if (e.target === pop) closePop(); } },
+            h('div', { class: 'labpopc' }, h('b', { text: 'اسم المجموعة' }), h('div', { class: 'row' }, inp,
+              h('button', { class: 'btn pri', text: 'حفظ', onclick: function () { var n = inp.value.trim(); if (!n) { inp.focus(); return; } c.name = n; c.u = Date.now(); hd.save(); closePop(); results(); } })),
+              h('button', { class: 'btn', text: 'إلغاء', onclick: closePop })));
+          el().append(pop); try { inp.focus(); } catch (e) { }
+        } }),
         h('button', { class: 'btn', text: 'حذف المجموعة', onclick: function () { if (window.confirm('حذف «' + c.name + '»؟')) { c.del = 1; c.u = Date.now(); hd.save(); COLL = null; results(); } } })));
       return;
     }
