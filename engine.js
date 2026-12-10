@@ -106,7 +106,7 @@
   // Query-side: Persian پ گ چ and Arabic-letter variants collapse to the phonetic classes.
   function normAr(s) { return String(s || '').replace(/پ/g, 'ب').replace(/گ/g, 'ج').replace(/چ/g, 'ذ').replace(/ک/g, 'ك').replace(/ی/g, 'ي'); }
 
-  var TCACHE = new Map();
+  var TCACHE = new Map(), FECACHE = new Map(), FACACHE = new Map();
   var AR_MARKS = /[\u064B-\u0652\u0670\u0640]/g;
   // Precompute the folded search fields on a record. ar = effective Arabic text.
   function index(r, ar) {
@@ -128,8 +128,11 @@
     }
     r._ft = tc._ft; r._rd = tc._rd; r._pl = tc._pl; r._pa = tc._pa; r._fr = tc._fr; r._fw = tc._fw; r._fp = tc._fp;
     r._cl = r.e ? (/^\[/.test(r.e) ? 0 : 1) : 0;
-    r._fe = ' ' + String(r.e || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
-    r._fa = ' ' + foldAr(ar) + ' ';
+    // the same meaning text repeats across sources: fold each distinct text once (same result, less work at startup)
+    var ek = String(r.e || ''), fe = FECACHE.get(ek); if (fe === undefined) { fe = ' ' + ek.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim() + ' '; FECACHE.set(ek, fe); }
+    r._fe = fe;
+    var ak = ar == null ? '' : String(ar), fa = FACACHE.get(ak); if (fa === undefined) { fa = ' ' + foldAr(ak) + ' '; FACACHE.set(ak, fa); }
+    r._fa = fa;
     r._fd = ' ' + String(r.d || '').toLowerCase() + ' ';
     r._fg = ' ' + String(r.g || '').toLowerCase().replace(/-/g, ' ') + ' ';
     r._hasAr = !!(ar && String(ar).trim());
