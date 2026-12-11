@@ -1232,7 +1232,7 @@
        and every function (logogram, phonogram, determinative …) with its words, meanings and examples
      - Unicode Unikemet 18.0: description, main function and value (also for the rarer signs)
      The English is the source; the Arabic under it is machine translation (blue). Nothing missing is filled in. */
-  var SI = null, SILOAD = null, SIV = '20261211l';   // bump SIV whenever signinfo.json changes (the device keeps data files by address)
+  var SI = null, SILOAD = null, SIV = '20261211m';   // bump SIV whenever signinfo.json changes (the device keeps data files by address)
   function ensureSI() { if (!SILOAD) SILOAD = fetch('signinfo.json?v=' + SIV).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) { SI = d; return d; }).catch(function () { SILOAD = null; return null; }); return SILOAD; }
   var SIK = { 'Log.': 'رمز لكلمة كاملة (Logogram)', 'Phon.': 'علامة صوتية (Phonogram)', 'Det.': 'مخصص يحدد معنى الكلمة (Determinative)', 'Log. or det.': 'رمز لكلمة أو مخصص', 'Phon. det.': 'صوتية ومخصص', 'Phon. or phon. det.': 'صوتية، أو صوتية ومخصص', 'Typ.': 'علامة نوعية (Typ.)', 'Num.': 'عدد', 'Rebus': 'بطريقة الجناس (Rebus)', 'Abbrev.': 'اختصار' };
   var SIPRE = { 'group-writing': 'في الكتابة المقطعية (group-writing)' };
