@@ -1213,6 +1213,66 @@
     out.push(h('div', { class: 'note', text: 'المصدر: بيانات برنامج JSesh 8.0.8 (رخصة CeCILL)، الرسم والقيم والوصف كما وردت دون تعديل.' }));
     return out;
   }
+
+  /* «شرح العلامة»: what the sign shows and how the Egyptians used it, from two academic sources, shown literally:
+     - St Andrews sign list (M.-J. Nederhof): description with the publication and page (mostly Gardiner, Egyptian Grammar)
+       and every function (logogram, phonogram, determinative …) with its words, meanings and examples
+     - Unicode Unikemet 18.0: description, main function and value (also for the rarer signs)
+     The English is the source; the Arabic under it is machine translation (blue). Nothing missing is filled in. */
+  var SI = null, SILOAD = null;
+  function ensureSI() { if (!SILOAD) SILOAD = fetch('signinfo.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (d) { SI = d; return d; }).catch(function () { SILOAD = null; return null; }); return SILOAD; }
+  var SIK = { 'Log.': 'رمز لكلمة كاملة (Logogram)', 'Phon.': 'علامة صوتية (Phonogram)', 'Det.': 'مخصص يحدد معنى الكلمة (Determinative)', 'Log. or det.': 'رمز لكلمة أو مخصص', 'Phon. det.': 'صوتية ومخصص', 'Phon. or phon. det.': 'صوتية، أو صوتية ومخصص', 'Typ.': 'علامة نوعية (Typ.)', 'Num.': 'عدد', 'Rebus': 'بطريقة الجناس (Rebus)', 'Abbrev.': 'اختصار' };
+  var SIPRE = { 'group-writing': 'في الكتابة المقطعية (group-writing)' };
+  function siAr(en) { var a = SI && SI.ar && SI.ar[en]; return a ? h('div', { class: 'siar mtr', text: a }) : null; }
+  function siTr(t) {   // source transliteration (MdC) → Egyptological letters + Arabic reading, as elsewhere in the app
+    var u = mdcTr(String(t).replace(/\^/g, '')), E = window.HieroEngine;
+    return h('span', { class: 'sitr' }, h('b', { dir: 'ltr', text: u }), (E && E.readAr && /[a-zꜣꜥḥḫẖšṯḏḳỉ]/i.test(u) && !/\./.test(u) && !/\d/.test(u)) ? h('span', { class: 'sitra', text: ' (' + E.readAr(u) + ')' }) : null);
+  }
+  function siFuncEl(e) {
+    var row = h('div', { class: 'sifn' });
+    var head = h('div', { class: 'sifh' });
+    if (e.pre) head.append(h('span', { class: 'sipre', text: SIPRE[e.pre] || ('(' + e.pre + ')') }));
+    if (e.k) head.append(h('span', { class: 'sik', text: SIK[e.k] || e.k }));
+    if (e.u) head.append(h('span', { class: 'sik', text: 'تُستعمل مثل العلامة ' + (e.un ? e.un + '× ' : '') + e.u }));
+    row.append(head);
+    if (e.t) row.append(h('div', { class: 'siw' }, e.t.map(siTr)));
+    (e.m || []).forEach(function (m) { row.append(h('div', { class: 'sim' }, h('span', { dir: 'ltr', text: '“' + m + '”' }), siAr(m))); });
+    if (e.x) row.append(h('div', { class: 'sim' }, h('span', { dir: 'ltr', text: e.x }), siAr(e.x)));
+    if (e.n) row.append(h('div', { class: 'note', dir: 'ltr', text: e.n }));
+    var exs = (e.ex || []).filter(function (x) { return x.t; });
+    if (exs.length) row.append(h('div', { class: 'siex' }, h('span', { class: 'sixl', text: 'أمثلة: ' }), exs.map(function (x) {
+      return h('span', { class: 'sixi' }, siTr(x.t), h('span', { dir: 'ltr', text: ' “' + x.m + '”' }), SI.ar[x.m] ? h('span', { class: 'mtr', text: ' — ' + SI.ar[x.m] }) : null);
+    })));
+    return row;
+  }
+  function signInfo(code, ch) {
+    var box = h('div', { class: 'siwrap' });
+    function fill() {
+      box.textContent = '';
+      if (!SI) { box.append(h('div', { class: 'note', text: 'تعذّر تحميل شرح العلامات الآن.' })); return; }
+      var sa = code && SI.sa[code], cp = ch ? ch.codePointAt(0).toString(16).toUpperCase() : '', uk = (code && SI.ui[code] && SI.uk[SI.ui[code]]) || (cp && SI.uk[cp]) || null;
+      box.append(h('div', { class: 'sgrd-h', text: '📜 شرح العلامة' }));
+      if (!sa && !uk) { box.append(h('div', { class: 'note', text: 'غير موثق في المصدر: لا يوجد لهذه العلامة شرح في قائمة سانت أندروز ولا في قاعدة Unicode.' })); return; }
+      if (sa && sa.d) {
+        box.append(h('div', { class: 'sisec' }, h('div', { class: 'sit', text: 'ماذا ترسم' }),
+          h('div', { dir: 'ltr', class: 'sien', text: sa.d }), siAr(sa.d),
+          sa.r ? h('div', { class: 'note', dir: 'ltr', text: 'Ref.: ' + sa.r + (sa.c ? ' — ' + sa.c : '') }) : null));
+      }
+      if (sa && sa.f && sa.f.length) {
+        box.append(h('div', { class: 'sisec' }, h('div', { class: 'sit', text: 'كيف استخدمها المصري القديم' }), sa.f.map(siFuncEl)));
+      }
+      if (sa) box.append(h('div', { class: 'note', text: 'المصدر: قائمة العلامات — Mark-Jan Nederhof، جامعة سانت أندروز (الوصف ووظائف العلامة ومعانيها). النص الإنجليزي كما ورد؛ العربي بالأزرق ترجمة آلية.' }));
+      if (uk) {
+        var u = h('div', { class: 'sisec' }, h('div', { class: 'sit', text: 'في قاعدة Unicode' }));
+        if (uk.d) u.append(h('div', { dir: 'ltr', class: 'sien', text: uk.d }), siAr(uk.d) || '');
+        if (uk.f) u.append(h('div', { class: 'sim' }, h('span', { text: 'الوظيفة: ' }), h('span', { dir: 'ltr', text: uk.f }), uk.v ? h('span', { text: ' — ' }) : null, uk.v ? siTr(uk.v.replace(/ꜣ/g, 'A').replace(/ꜥ/g, 'a').replace(/ḥ/g, 'H').replace(/ḫ/g, 'x').replace(/ẖ/g, 'X').replace(/š/g, 'S').replace(/ṯ/g, 'T').replace(/ḏ/g, 'D')) : null), siAr(uk.f) || '');
+        u.append(h('div', { class: 'note', text: 'المصدر: Unicode Unikemet 18.0' + (uk.k ? ' (' + uk.k + ')' : '') + ' — قاعدة بيانات Unicode الرسمية للهيروغليفية.' + (uk.d && !SI.ar[uk.d] ? ' الترجمة العربية لهذا الوصف لم تُضف بعد.' : '') }));
+        box.append(u);
+      }
+    }
+    if (SI) fill(); else { box.append(h('div', { class: 'note', text: 'جاري تحميل شرح العلامة…' })); ensureSI().then(fill); }
+    return box;
+  }
   function catLine(code) { var c = String(code).replace(/\d.*$/, ''); return c + (CATN[c] ? ' — ' + CATN[c] : ''); }
   function openSign(e) {
     var o = BOOKBY[e.c]; if (o) signModal(o); else glyphModal(e.ch, e.c);
@@ -1316,6 +1376,7 @@
     });
     openModal([
       h('div', { class: 'sgbig' }, code ? signEl(code, ch, null, 240, 200) : HIERO_OK ? hieroEl('bighi', ch, 7) : h('div', { class: 'bighi', text: ch })),
+      signInfo(code, ch),
       code ? descEl(code, 300) : null,
       code ? bookNote(code) : null,
       code ? h('div', { class: 'note', text: 'التصنيف: ' + catLine(code) }) : null,
@@ -1376,6 +1437,7 @@
       h('div', { class: 'sgp big', text: p || '—' }),
       h('div', { class: 'sgm big', text: m || 'بانتظار البيانات' }),
       n ? h('div', { class: 'note', text: n }) : null,
+      signInfo(o.c, o.ch),
       o.c ? h('div', { class: 'note', style: 'direction:ltr;text-align:left', text: 'Gardiner ' + o.c }) : null,
       o.c ? h('div', { class: 'note', text: 'التصنيف: ' + catLine(o.c) }) : null,
       o.c ? descEl(o.c, 300) : null,

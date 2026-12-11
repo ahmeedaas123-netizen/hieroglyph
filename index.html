@@ -344,6 +344,12 @@ html:not([data-theme]) #toast{background:rgba(40,26,8,.94);border:1px solid rgba
 .elist{display:flex;flex-direction:column;gap:6px}
 .ecard{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:12px;background:var(--card);border:2px solid var(--line);color:inherit;font:inherit;cursor:pointer;min-width:0}
 .ecard.sel{border-color:var(--ochre);box-shadow:0 0 0 2px var(--ochre)}
+.siwrap{margin:8px 0 4px}.sisec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 12px;margin-bottom:8px}
+.sit{font-weight:800;color:var(--ochre-d);margin-bottom:4px}.sien{text-align:left;font-size:1rem}.siar{font-size:1rem;margin-top:2px}
+.sifn{border-top:1px solid var(--line);padding:6px 0}.sifn:first-of-type{border-top:0}.sifh{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:2px}
+.sik{font-weight:700;font-size:.85rem;background:var(--sand);border:1px solid var(--line);border-radius:8px;padding:1px 8px}.sipre{font-size:.8rem;color:var(--ink-2)}
+.siw{display:flex;flex-wrap:wrap;gap:10px;font-size:1.05rem}.sitra{color:var(--ink-2);font-size:.92rem}.sim{margin:2px 0}
+.siex{font-size:.86rem;margin-top:3px;display:flex;flex-wrap:wrap;gap:4px 12px}.sixl{color:var(--ink-2)}.sixi{white-space:normal}
 .jsinfo{margin-top:6px}.sgrd-h{font-weight:700;margin:10px 0 6px;font-size:.9rem}.sgrds{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}.sgrd{display:flex;align-items:baseline;gap:8px;background:var(--chip,rgba(0,0,0,.06));border:1px solid var(--line);border-radius:10px;padding:5px 10px}.sgrd-l{direction:ltr;font-weight:700}.sgrd-a{font-size:1.02rem}.sgrd-t{font-size:.72rem;color:var(--ink-2)}button.lnk{background:none;border:0;color:var(--ochre-d);font:inherit;font-weight:700;text-decoration:underline;padding:2px 6px;cursor:pointer}
 .ebox{height:62px;width:100%;display:flex;align-items:center;justify-content:center;background:#f0ce86;border-radius:8px;overflow:hidden}
 .ec{font-size:.72rem;direction:ltr;opacity:.75}
@@ -623,7 +629,7 @@ else navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(fun
 try{if(!HOMECOPY&&window.caches)caches.keys().then(function(k){k.forEach(function(n){if(/^hd-shell-/.test(n))caches.delete(n)})}).catch(function(){})}catch(e){}})();</script>
 <script>/* load the three scripts of ONE update, in order: «name?v=build» so a new page never runs with old code;
    if a host ever refused the ?v= form, the plain name is used instead */
-window.__BUILD="202612102130";
+window.__BUILD="202612112215";
 (function(){var L=['engine.js','app.js','lab.js'];function go(i){if(i>=L.length)return;var tried=0;
 function add(src){var s=document.createElement('script');s.src=src;s.async=false;
 s.onload=function(){go(i+1)};s.onerror=function(){s.remove();if(!tried++)add(L[i]);else go(i+1)};document.body.appendChild(s)}
