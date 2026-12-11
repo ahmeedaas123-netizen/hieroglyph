@@ -973,9 +973,9 @@
     }
     RC.drawnKey = key; RC.drawn = 0;
     box.textContent = '';
-    var label = q ? (MEAN ? 'نتائج البحث بالمعنى' : APPROX ? 'نتائج البحث التقريبي' : LOCKW ? 'نفس اللفظ بالضبط' : 'نتائج المطابقة الحرفية') : (tab === 'search' && !anyFilter() ? 'كلمات لها هيروغليفي وترجمة عربية' : '');
+    var label = q ? (MEAN ? 'نتائج البحث بالمعنى' : APPROX ? 'نتائج البحث التقريبي' : LOCKW ? 'نفس اللفظ بالضبط' : 'نتائج المطابقة الحرفية') : (tab === 'search' && !anyFilter() ? 'بطاقات لها هيروغليفي وترجمة عربية' : '');
     $('summary').textContent = current.length
-      ? (label ? label + ': ' : '') + current.length.toLocaleString('ar-EG') + ' كلمة' + (CAT !== 'all' && tab === 'search' && !GROUPY[CAT] ? ' (المصنّفة في المصدر)' : '')
+      ? (label ? label + ': ' : '') + current.length.toLocaleString('ar-EG') + (inDict ? ' بطاقة' : ' كلمة') + (CAT !== 'all' && tab === 'search' && !GROUPY[CAT] ? ' (المصنّفة في المصدر)' : '')
       : '';
     if (!current.length) { box.append(h('div', { class: 'empty', text: emptyText() })); renderMore(); return; }
     drawMore(box);
