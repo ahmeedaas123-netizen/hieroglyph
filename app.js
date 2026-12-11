@@ -1148,7 +1148,8 @@
   }
   function ensureEnc() {
     if (ENC) return Promise.resolve();
-    if (!ENCLOAD) ENCLOAD = Promise.all([fetch('sg_meta.json').then(function (r) { return r.json(); }).catch(function () { return null; }), fetch('js_signs.json').then(function (r) { return r.json(); }).catch(function () { return null; }), fetch('ab_signs.json').then(function (r) { return r.json(); }).catch(function () { return null; })]).then(function (rs) {
+    if (!ENCLOAD) ENCLOAD = Promise.all([ensureSI(), fetch('sg_meta.json').then(function (r) { return r.json(); }).catch(function () { return null; }), fetch('js_signs.json').then(function (r) { return r.json(); }).catch(function () { return null; }), fetch('ab_signs.json').then(function (r) { return r.json(); }).catch(function () { return null; })]).then(function (rs) {
+      rs = rs.slice(1);
       var meta = rs[0]; JSM = rs[1] && rs[1].c ? rs[1] : null; ABM = rs[2] && rs[2].c ? rs[2] : null;
       SGM = meta && meta.g ? meta : null;
       var m = GCMAP;
@@ -1174,6 +1175,18 @@
         var mm = /^([A-Za-z]+?)(\d+)([A-Za-z]*)$/.exec(c), cat = mm && CAT_ORDER_G.indexOf(mm[1]) !== -1 ? mm[1] : 'misc';
         ENC.push({ c: c, ch: '', cat: cat, n: mm ? +mm[2] : 0, sfx: mm ? mm[3] : c, ab: 1 });
       });
+      /* signs the encyclopedia did not list yet (mostly the Unicode 16 extension): catalogue code from Unicode Unikemet,
+         drawing from the NewGardiner font (St Andrews, OFL); a sign already listed by code or by its character is skipped */
+      if (SI && SI.x) {
+        var haveCh = {}; ENC.forEach(function (e) { if (e.ch) haveCh[e.ch] = 1; });
+        SI.x.forEach(function (x) {
+          var c = x[0], ch = String.fromCodePoint(parseInt(x[1], 16));
+          if (have[c] || haveCh[ch]) return;
+          var mm = /^([A-Za-z]+?)(\d+)([A-Za-z]*)$/.exec(c); if (!mm) return;
+          var cat = CAT_ORDER_G.indexOf(mm[1]) === -1 ? 'misc' : mm[1];
+          have[c] = 1; haveCh[ch] = 1; ENC.push({ c: c, ch: ch, cat: cat, n: +mm[2], sfx: mm[3], u16: 1 });
+        });
+      }
       ENC.sort(function (a, b) { return CAT_ORDER_G.indexOf(a.cat) - CAT_ORDER_G.indexOf(b.cat) || a.n - b.n || (a.sfx < b.sfx ? -1 : a.sfx > b.sfx ? 1 : 0); });
       SIGNS.forEach(function (o) { if (o.c && !BOOKBY[o.c]) BOOKBY[o.c] = o; });
     }).catch(function () { ENCLOAD = null; });
@@ -1219,7 +1232,7 @@
        and every function (logogram, phonogram, determinative …) with its words, meanings and examples
      - Unicode Unikemet 18.0: description, main function and value (also for the rarer signs)
      The English is the source; the Arabic under it is machine translation (blue). Nothing missing is filled in. */
-  var SI = null, SILOAD = null, SIV = '20261211d';   // bump SIV whenever signinfo.json changes (the device keeps data files by address)
+  var SI = null, SILOAD = null, SIV = '20261211e';   // bump SIV whenever signinfo.json changes (the device keeps data files by address)
   function ensureSI() { if (!SILOAD) SILOAD = fetch('signinfo.json?v=' + SIV).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) { SI = d; return d; }).catch(function () { SILOAD = null; return null; }); return SILOAD; }
   var SIK = { 'Log.': 'رمز لكلمة كاملة (Logogram)', 'Phon.': 'علامة صوتية (Phonogram)', 'Det.': 'مخصص يحدد معنى الكلمة (Determinative)', 'Log. or det.': 'رمز لكلمة أو مخصص', 'Phon. det.': 'صوتية ومخصص', 'Phon. or phon. det.': 'صوتية، أو صوتية ومخصص', 'Typ.': 'علامة نوعية (Typ.)', 'Num.': 'عدد', 'Rebus': 'بطريقة الجناس (Rebus)', 'Abbrev.': 'اختصار' };
   var SIPRE = { 'group-writing': 'في الكتابة المقطعية (group-writing)' };
@@ -1261,6 +1274,7 @@
       if (sa && sa.f && sa.f.length) {
         box.append(h('div', { class: 'sisec' }, h('div', { class: 'sit', text: 'كيف استخدمها المصري القديم' }), sa.f.map(siFuncEl)));
       }
+      if (cp && parseInt(cp, 16) >= 0x13460) box.append(h('div', { class: 'note', text: 'رسم العلامة: خط NewGardiner — جامعة سانت أندروز (رخصة SIL OFL 1.1)، من علامات Unicode 16.' }));
       if (sa) box.append(h('div', { class: 'note', text: 'المصدر: قائمة العلامات — Mark-Jan Nederhof، جامعة سانت أندروز (الوصف ووظائف العلامة ومعانيها). النص الإنجليزي كما ورد؛ العربي بالأزرق ترجمة آلية.' }));
       if (uk) {
         var u = h('div', { class: 'sisec' }, h('div', { class: 'sit', text: 'في قاعدة Unicode' }));
@@ -1318,7 +1332,7 @@
   }
   function renderSigns() {
     var q = query.trim(), ql = q.toLowerCase();
-    var codeQ = /^[a-z]{1,2}\d{1,3}[a-z]?$/i.test(q), hq = Array.from(q).filter(function (c) { return /[\u{13000}-\u{1342F}]/u.test(c); });
+    var codeQ = /^[a-z]{1,2}\d{1,3}[a-z]?$/i.test(q), hq = Array.from(q).filter(function (c) { return /[\u{13000}-\u{1342F}\u{13460}-\u{143FF}]/u.test(c); });
     var box = $('list');
     if (SG.cat === 'book' && !q) { box.textContent = ''; renderSignTools(box); renderBookSigns(); pickBarSafe(); return; }
     if (!ENC) { box.textContent = ''; $('summary').textContent = ''; box.append(h('div', { class: 'empty', text: 'جارٍ تحميل قائمة العلامات…' })); ensureEnc().then(function () { if (tab === 'signs') render(); }); return; }

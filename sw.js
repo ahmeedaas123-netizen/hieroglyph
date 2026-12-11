@@ -11,7 +11,7 @@ self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return (/^hd-shell-/.test(k) && k !== SHELL) || (/^hd-img-/.test(k) && k !== IMG); }).map(function (k) { return caches.delete(k); })); })
     .then(function () { return self.clients.claim(); }));
 });
-var PIC = /\.(webp|png|jpe?g|gif|svg|ico)$/i;
+var PIC = /\.(webp|png|jpe?g|gif|svg|ico|woff2?)$/i;
 self.addEventListener('fetch', function (e) {
   var r = e.request;
   if (r.method !== 'GET') return;

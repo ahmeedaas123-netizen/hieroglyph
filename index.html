@@ -15,6 +15,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+Egyptian+Hieroglyphs&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
+/* drawings for the Unicode 16 signs (U+13460–143FF) only: NewGardiner, University of St Andrews, SIL OFL 1.1 (ngext-OFL.txt) */
+@font-face{font-family:"NewGardinerExt";src:url("ngext.woff2") format("woff2");unicode-range:U+13460-143FF;font-display:swap}
+
 :root {
   --fs: 1;
   /* Original app palette "Saqqara" (extracted from the Android app resources) */
@@ -35,7 +38,7 @@
   --onchip: #fff8e6;
   --accent: #9c3c2c;
   --ok: #3f5f2a;
-  --hiero: "Noto Sans Egyptian Hieroglyphs", "Segoe UI Historic", "Apple Symbols", serif;
+  --hiero: "Noto Sans Egyptian Hieroglyphs", "NewGardinerExt", "Segoe UI Historic", "Apple Symbols", serif;
   --ar: "Amiri", "Geeza Pro", "Traditional Arabic", serif;
   --ui: "Tajawal", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
@@ -369,7 +372,7 @@ html:not([data-theme]) .ebox{background:linear-gradient(180deg,#f7e8bd,#f0dba3)}
 .stn{opacity:.6;font-size:.7rem}
 .spr{display:block;margin:0 auto;max-width:100%}
 .dsc{margin:6px auto;border-radius:6px;image-rendering:auto}
-.sgch{font-size:1.4rem}
+.sgch{font-size:1.4rem;font-family:var(--hiero)}.sgt{font-family:var(--hiero)}
 .elist .em{display:flex;flex-direction:column;gap:2px;align-items:flex-start}
 .vars{margin-top:4px;border-top:1px dashed #bbb;padding-top:3px}.vline{font-size:1rem;line-height:1.4;overflow-wrap:anywhere}.vline .vp{direction:ltr;unicode-bidi:isolate;margin-inline-end:2px}.vline.big{padding:6px 0;font-size:1.1rem;cursor:pointer}.vmore{font-size:.85rem;opacity:.7}
 .card .body{display:flex;flex-direction:column;gap:5px}
@@ -629,7 +632,7 @@ else navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(fun
 try{if(!HOMECOPY&&window.caches)caches.keys().then(function(k){k.forEach(function(n){if(/^hd-shell-/.test(n))caches.delete(n)})}).catch(function(){})}catch(e){}})();</script>
 <script>/* load the three scripts of ONE update, in order: «name?v=build» so a new page never runs with old code;
    if a host ever refused the ?v= form, the plain name is used instead */
-window.__BUILD="202612112350";
+window.__BUILD="202612120010";
 (function(){var L=['engine.js','app.js','lab.js'];function go(i){if(i>=L.length)return;var tried=0;
 function add(src){var s=document.createElement('script');s.src=src;s.async=false;
 s.onload=function(){go(i+1)};s.onerror=function(){s.remove();if(!tried++)add(L[i]);else go(i+1)};document.body.appendChild(s)}
