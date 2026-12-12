@@ -152,7 +152,7 @@
   /* Writings for entries whose source record has no hieroglyph string (hx, from ha.json, never replaces h):
      s='a' = most frequent writing attested for the same TLA id in the TLA v18/v19 sentence corpora */
   function disp(r) { return r.h || r.hx || ''; }
-  var LEMQ = [], WDSRC = null, LEMQF = {}; var LEMO = [], ORSRC = null, LEMT = [], TNSRC = null, TNMT = null; var TLASRC = null, AAEWSRC = null, HRWSRC = null, MLSRC = null, VGSRC = null, DKSRC = null, DKMT = null;
+  var LEMQ = [], WDSRC = null, LEMQF = {}; var LEMO = [], ORSRC = null, LEMT = [], TNSRC = null, TNMT = null; var TLASRC = null, AAEWSRC = null, HRWSRC = null, MLSRC = null, VGSRC = null, DKSRC = null, DKMT = null, VEGASRC = null, VEGAMT = null;
   var VGREP = null, VGMT = null;   // report of the Vygus 2018 import: { file, added, dup, ex, noGlyph }
   var HXLEM = 'كتابة من قائمة TLA Lemmata 2024 (مصدر المدخل نفسه)';
   var HXKK = 'كتابة من ويكيقاموس (Wiktionary) المصري القديم، مطابقة بالنطق'; var KKSRC = null, KKSV = {}, WMSRC = null;
@@ -215,13 +215,13 @@
     var tlx = (!String(t0 || '').trim() && r.hf && r.tl && !r.ar && !r.im) ? E.convMdc(String(r.tl).trim()) : '';
     if (tlx) r.t = tlx;
     r._tlx = tlx ? 1 : 0;
-    var pf = (r.im || r.ar) ? null : E.pronFlag(r);
+    var pf = ((r.im && !r.vga) || r.ar) ? null : E.pronFlag(r);
     r._pf = pf; r._pt = pf ? '' : E.mdcTail(r);
     if (r.ml && !pf && t0) r.t = E.convMdc(t0);   /* source convention (a=ꜥ, x=ḫ, capitals); r.t itself is never changed */
     E.index(r, effAr(r));
     if (r.t !== t0) { r.t = t0; r._xt = String(tlx ? r.tl : t0).replace(/\s+/g, ' ').trim().toLowerCase().normalize('NFC'); }
     if (pf && pf !== 'ph') { r._pl = ''; r._pa = ''; r._xs = ''; r._xa = ''; r._xt = ''; r._fr = ''; r._fw = ''; r._ft = ''; r._fp = ''; r._rd = ''; }
-    if (r.im || r.ar) { /* book entries and user-typed Arabic pronunciations: the pronunciation is the book's own Arabic, searched as written */
+    if ((r.im && !r.vga) || r.ar) { /* book entries and user-typed Arabic pronunciations: the pronunciation is the book's own Arabic, searched as written */
       var p = String(r.t || ''); r._pl = ''; r._pa = p; r._xa = p.replace(/[\u064B-\u0652\u0670\u0640]/g, '').replace(/[آٱ]/g, 'ا').replace(/[ىی]/g, 'ي').replace(/ک/g, 'ك').replace(/[^ء-ي\u067E\u0686\u06AF]/g, '');
       var _xf = r._xa.replace(/[أإ]/g, 'ا');
       r._fr = _xf.replace(/[^ء-ي]/g, ''); r._fw = r._fr.replace(/[اويى]/g, ''); r._ft = _xf; r._xt = _xf; r._xs = ''; r._fp = '';
@@ -292,7 +292,7 @@
     var res = await res0;
     if (!res.ok) throw new Error('HTTP ' + res.status);
     var arr = await res.json();
-    ['app_new.json', 'apk2_new.json', 'aaew_new.json', 'hrw_new.json', 'ml_new.json', 'vg_new.json', 'dk_new.json'].forEach(function (n) { PF[n] = fetch(n).catch(function () { return null; }); });
+    ['app_new.json', 'apk2_new.json', 'aaew_new.json', 'hrw_new.json', 'ml_new.json', 'vg_new.json', 'dk_new.json', 'vega_new.json'].forEach(function (n) { PF[n] = fetch(n).catch(function () { return null; }); });
     arr.forEach(function (r) { r.h = r.h || ''; BYID.set(r.i, r); });
     ALL = arr; INDEXING = true; /* search fields are built after the first screen is shown: finishIndex() */
     try { var mr = await PF['ar_meta.json']; if (mr && mr.ok) { META = await mr.json(); MT1 = new Set(META.mt1 || []); MT2 = new Set(META.mt2 || []); MT3 = new Set(META.mt3 || []); MT4 = new Set(META.mt4 || []); MT5 = new Set(META.mt5 || []); MT6 = new Set(META.mt6 || []); MT7 = new Set(META.mt7 || []); } } catch (e) { /* provenance file optional */ }
@@ -365,6 +365,7 @@
     try { if (!BK_ON) throw 0; var br = await fetch('bk_new.json'); if (br.ok) { var BK = await br.json(); BKSRC = BK.src || null; (BK.w || []).forEach(function (r) { if (BYID.has(r.i)) return; r.h = ''; reindex(r); ALL.push(r); BYID.set(r.i, r); }); } } catch (e) { /* optional layer */ }
     try { var vr = await (PF['vg_new.json'] || fetch('vg_new.json')); if (vr.ok) { var VG = await vr.json(); VGSRC = VG.src || null; VGMT = VG.mt || null; await addVygus(VG.w || [], !!VG.pre); } } catch (e) { /* optional layer */ }
     try { var dkr = await (PF['dk_new.json'] || fetch('dk_new.json')); if (dkr.ok) { var DK = await dkr.json(); DKSRC = DK.src || null; DKMT = DK.mt || null; await addDickson(DK.w || []); } } catch (e) { /* optional layer */ }
+    try { var vgr = await (PF['vega_new.json'] || fetch('vega_new.json')); if (vgr.ok) { var VA = await vgr.json(); VEGASRC = VA.src || null; VEGAMT = VA.mt || null; await addVega(VA.w || [], VA.tr || {}); } } catch (e) { /* optional layer */ }
     applySvgSigns(); fixPlaceholders(); DV++;
     dedupe();
     BROWSE = ALL.filter(function (r) { return (disp(r) || r.im) && (r.a || (r.n === 6 && r.e) || (r.n === 8 && r.e)) && !r.o; });
@@ -386,6 +387,14 @@
     if (DKMT) { META = META || { groups: {} }; META.groups = META.groups || {}; META.groups.mt13 = DKMT; }
     var add = list.filter(function (r) { return !BYID.has(r.i); });
     add.forEach(function (r) { if (r.a) TRG[r.i] = 'mt13'; });
+    await pushChunks(add);
+  }
+  /* VÉgA layer: validated entries that were new to the dictionary; the hieroglyphs are VÉgA's own drawings (r.im, an SVG data URI).
+     Arabic is VÉgA's own; where VÉgA has none, a machine translation (group mt21) is used. */
+  async function addVega(list, tr) {
+    if (VEGAMT) { META = META || { groups: {} }; META.groups = META.groups || {}; META.groups.mt21 = VEGAMT; }
+    var add = list.filter(function (r) { return !BYID.has(r.i); });
+    add.forEach(function (r) { if (!r.a && tr[r.i]) { r.a = tr[r.i]; TRG[r.i] = 'mt21'; } });
     await pushChunks(add);
   }
   async function addVygus(list, pre) {
@@ -702,7 +711,7 @@
   function bkImg(r, cls) {
     var Z = r.iz || 1, ew = r.iw / Z, eh = r.ih / Z;
     var sc = cls === 'bighi' ? Math.min(1.8, (Math.min(window.innerWidth, 520) - 90) / ew) : Math.min(1.25, (Math.min(window.innerWidth, 520) - 100) / ew);
-    var d = h('div', { role: 'img', 'aria-label': 'الكلمة الهيروغليفية كما وردت في الكتاب', style: 'width:' + Math.round(ew * sc) + 'px;height:' + Math.round(eh * sc) + 'px;margin:0 auto;border-radius:6px;background:#ecd082 no-repeat;background-size:' + Math.round(r.iW / Z * sc) + 'px ' + Math.round(r.iH / Z * sc) + 'px;background-position:0 -' + Math.round(r.iy / Z * sc) + 'px' });
+    var d = h('div', { role: 'img', 'aria-label': r.vga ? 'الكتابة الهيروغليفية كما رسمها معجم VÉgA' : 'الكلمة الهيروغليفية كما وردت في الكتاب', style: 'width:' + Math.round(ew * sc) + 'px;height:' + Math.round(eh * sc) + 'px;margin:0 auto;border-radius:6px;background:' + (r.vga ? '#fbf8f1' : '#ecd082') + ' no-repeat;background-size:' + Math.round(r.iW / Z * sc) + 'px ' + Math.round(r.iH / Z * sc) + 'px;background-position:0 -' + Math.round(r.iy / Z * sc) + 'px' });
     bkSheet(r.im).then(function (u) { if (u) d.style.backgroundImage = 'url(' + u + ')'; });
     return h('div', { class: cls + ' bkimg' }, d);
   }
@@ -2473,6 +2482,7 @@
   function srcName(r) {
     function nm(x, d) { return (x && x.name) || d; }
     if (r.u) return 'كلمة أضفتها أنت';
+    if (r.vga) return nm(VEGASRC, 'VÉgA — Vocabulaire de l\'Égyptien Ancien');
     if (r.dk) return nm(DKSRC, 'Paul Dickson, Dictionary of Middle Egyptian (2006)');
     if (r.vg) return nm(VGSRC, 'Mark Vygus, Middle Egyptian Dictionary (2018)');
     if (r.n === 4) return 'كتاب القاموس الملوّن (PDF)';
