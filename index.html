@@ -612,7 +612,7 @@ html:not([data-theme]) .labhead{background:linear-gradient(180deg,#6a4415 0%,#4e
 <script>try{var __t=localStorage.getItem('hdict.theme');if(__t)document.documentElement.setAttribute('data-theme',__t)}catch(e){}</script>
 <script>/* data files are stored gzip-compressed; unpack them transparently. After the first open they are kept on the device
    (Cache Storage, keyed by HDV) so later opens are fast and work without internet. Bump HDV whenever data files change. */
-(function(){var F=window.fetch;if(!F)return;var HDV='hd-data-2026-12-12g';var C=null;
+(function(){var F=window.fetch;if(!F)return;var HDV='hd-data-2026-12-12h';var C=null;
 try{if(window.caches){C=caches.open(HDV).catch(function(){return null});caches.keys().then(function(k){k.forEach(function(n){if(/^hd-data-/.test(n)&&n!==HDV)caches.delete(n)})}).catch(function(){})}}catch(e){C=null}
 function unpack(b,st){var v=new Uint8Array(b,0,Math.min(2,b.byteLength));var H={status:st||200,headers:{'Content-Type':'application/json'}};
 if(v[0]===0x1f&&v[1]===0x8b&&typeof DecompressionStream!=='undefined')return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip')),H);return new Response(b,H)}
@@ -632,7 +632,7 @@ else navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(fun
 try{if(!HOMECOPY&&window.caches)caches.keys().then(function(k){k.forEach(function(n){if(/^hd-shell-/.test(n))caches.delete(n)})}).catch(function(){})}catch(e){}})();</script>
 <script>/* load the three scripts of ONE update, in order: «name?v=build» so a new page never runs with old code;
    if a host ever refused the ?v= form, the plain name is used instead */
-window.__BUILD="202612120530";
+window.__BUILD="202612120540";
 (function(){var L=['engine.js','app.js','lab.js'];function go(i){if(i>=L.length)return;var tried=0;
 function add(src){var s=document.createElement('script');s.src=src;s.async=false;
 s.onload=function(){go(i+1)};s.onerror=function(){s.remove();if(!tried++)add(L[i]);else go(i+1)};document.body.appendChild(s)}
