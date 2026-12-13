@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="هيروغليف">
-<meta name="theme-color" content="#1f2a44">
+<meta name="theme-color" content="#5c3d1a">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="manifest" href="manifest.json">
@@ -294,6 +294,51 @@ html:not([data-theme]) .sgtile{background:linear-gradient(180deg,#f7e8bd,#efd89c
 html:not([data-theme]) .sgword{background:#fffdf6;border-radius:12px}
 html:not([data-theme]) mark{background:rgba(217,169,63,.5);color:inherit}
 html:not([data-theme]) #toast{background:rgba(40,26,8,.94);border:1px solid rgba(217,169,63,.5);border-radius:16px;box-shadow:var(--sh2)}
+/* ===== Colour refresh 2026-12-13 (colours only, from the user's reference: flat deep brown header, light cream page, off-white cards) ===== */
+:root{ --sand:#f4efe4; --card:#fbf8f1; --sand-2:#ede2c4; --line:#e3d5b4; --tab:#5c3d1a; --ochre:#a07a32; --ochre-d:#7d5a1c; --gold:#d6b46a; --ink:#1e1810; --ink-2:rgba(30,24,16,.62); --btn:#f0e2c0; }
+html:not([data-theme]) body{background:var(--sand)}
+html:not([data-theme]) #sheet{background:var(--sand)}
+html:not([data-theme]) header.top{background:#5c3d1a;box-shadow:0 4px 16px rgba(40,26,8,.25)}
+html:not([data-theme]) header.top::after{background:linear-gradient(90deg,transparent,#c9a45a,transparent);opacity:.55}
+html:not([data-theme]) .titlebar h1{color:#fff6e6;text-shadow:none}
+html:not([data-theme]) .titlebar .sub{color:#f1e3c4}
+html:not([data-theme]) .iconbtn{background:transparent;border:1.5px solid rgba(240,226,192,.75);color:#f6ead0}
+html:not([data-theme]) .iconbtn:active{background:rgba(240,226,192,.18)}
+html:not([data-theme]) .searchbox input{background:#fffdf8;border-color:#efe3c6;box-shadow:inset 0 1px 2px rgba(0,0,0,.06)}
+html:not([data-theme]) .searchbox input:focus{border-color:#d6b46a;box-shadow:0 0 0 3px rgba(214,180,106,.3)}
+html:not([data-theme]) .searchbox .clear{background:#ece3d0}
+html:not([data-theme]) .keys button{background:#7a5a35;border:1px solid #7a5a35;color:#f6ead0}
+html:not([data-theme]) .keys button:active{background:#f0e2c0;color:#3a2a14}
+html:not([data-theme]) .filters button{background:#75552f;border:1px solid #75552f;color:#f3e6c8}
+html:not([data-theme]) .filters button.on{background:#f0e2c0;color:#3a2a14;border-color:#f0e2c0;box-shadow:none}
+html:not([data-theme]) .filters .sep{color:#e6d4ac}
+html:not([data-theme]) #summary{color:var(--ink-2)}
+html:not([data-theme]) .card{background:#fbf8f1;border:1.5px solid #e6d8b8;box-shadow:none}
+html:not([data-theme]) .card::before{background:#c9a45a}
+html:not([data-theme]) .card:active{background:#f7f2e6}
+html:not([data-theme]) .card .hi{background:#ede2c4;border:1.5px solid #dccb9f;box-shadow:none}
+html:not([data-theme]) .card .tr{color:var(--ink)}
+html:not([data-theme]) .card .ar{color:var(--ink)}
+html:not([data-theme]) .card .en{color:var(--ink-2)}
+html:not([data-theme]) .tag{background:rgba(160,122,50,.12);color:#7d5a1c}
+html:not([data-theme]) .more{background:#fbf8f1;border:1.5px solid #e6d8b8;box-shadow:none;color:#7d5a1c}
+html:not([data-theme]) nav.bottom{background:rgba(251,248,241,.95);border-top:1px solid #e6d8b8;box-shadow:0 -4px 14px rgba(60,40,10,.08)}
+html:not([data-theme]) nav.bottom button{color:rgba(30,24,16,.55)}
+html:not([data-theme]) nav.bottom button.on{background:#5c3d1a;color:#fff6e6;box-shadow:0 2px 8px rgba(60,40,10,.25)}
+html:not([data-theme]) .sheethead{background:#5c3d1a;color:#fff6e6}
+html:not([data-theme]) .sheethead .back{background:transparent;border:1.5px solid rgba(240,226,192,.75);color:#f6ead0}
+html:not([data-theme]) .bighi{background:#ede2c4;border:1.5px solid #dccb9f;box-shadow:none}
+html:not([data-theme]) .panel{background:#fbf8f1;border:1.5px solid #e6d8b8;box-shadow:none}
+html:not([data-theme]) .panel .lab{color:#a07a32}
+html:not([data-theme]) .codes span{background:rgba(160,122,50,.12);color:#7d5a1c}
+html:not([data-theme]) .btn{background:#fbf8f1;border:1.5px solid #e6d8b8;box-shadow:none}
+html:not([data-theme]) .btn.pri{background:#5c3d1a;color:#fff6e6;border-color:#5c3d1a}
+html:not([data-theme]) .seg button.on,html:not([data-theme]) .schips button.on{background:#5c3d1a;color:#fff6e6;border-color:#5c3d1a}
+html:not([data-theme]) .modal{background:#fbf8f1;border-top-color:#d6b46a}
+html:not([data-theme]) .scard{background:#fbf8f1}
+html:not([data-theme]) .sgcard{background:#fbf8f1}
+html:not([data-theme]) .sgbox,html:not([data-theme]) .sgbig,html:not([data-theme]) .sgtile{background:#ede2c4}
+html:not([data-theme]) #toast{background:rgba(52,36,14,.95);border-color:rgba(214,180,106,.5)}
 ::-webkit-scrollbar{width:0;height:0}
 @media (prefers-reduced-motion:no-preference){.card,.btn,nav.bottom button{will-change:transform}}
 .card .hi.tl{flex-direction:column;flex-wrap:nowrap;gap:4px}
@@ -632,7 +677,7 @@ else navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(fun
 try{if(!HOMECOPY&&window.caches)caches.keys().then(function(k){k.forEach(function(n){if(/^hd-shell-/.test(n))caches.delete(n)})}).catch(function(){})}catch(e){}})();</script>
 <script>/* load the three scripts of ONE update, in order: «name?v=build» so a new page never runs with old code;
    if a host ever refused the ?v= form, the plain name is used instead */
-window.__BUILD="202612130520";
+window.__BUILD="202612130530";
 (function(){var L=['engine.js','app.js','lab.js'];function go(i){if(i>=L.length)return;var tried=0;
 function add(src){var s=document.createElement('script');s.src=src;s.async=false;
 s.onload=function(){go(i+1)};s.onerror=function(){s.remove();if(!tried++)add(L[i]);else go(i+1)};document.body.appendChild(s)}
