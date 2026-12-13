@@ -942,25 +942,139 @@
       }
     }
   }
+  /* ---------- search by drawing ----------
+     A panel of Gardiner signs: tapping signs builds a sequence; the dictionary shows the words whose code list
+     (r.g) holds those signs — in the same order, next to each other (default), or anywhere in the word (toggle).
+     Words with no Gardiner codes (picture-only spellings) cannot be found this way. Arrangement (stacking) is not
+     compared; the drawings in the results are shown exactly as in their source. */
+  var DR = { open: false, seq: [], any: false, cat: 'top', q: '' }, DRCOUNT = null, DRUP = null, DRCH = {};
+  function codesOf(r) { return r._gc || (r._gc = String(r.g || '').toUpperCase().split(/[-:*\s]+/).filter(Boolean)); }
+  function drCounts() {
+    if (DRCOUNT) return DRCOUNT;
+    DRCOUNT = {}; DRUP = {}; DRCH = {};
+    // every code with a known glyph: the Unicode map, the sign-book list (common signs such as X1, N35, G1) and the extra list
+    SIGNS.forEach(function (o) { var c = sgv(o, 'c'); if (c && o.ch && !DRCH[c]) DRCH[c] = o.ch; });
+    [GCMAP, NOIMG].forEach(function (m) { Object.keys(m).forEach(function (c) { if (!DRCH[c]) DRCH[c] = m[c]; }); });
+    Object.keys(DRCH).forEach(function (c) { DRUP[c.toUpperCase()] = c; });
+    ALL.forEach(function (r) { codesOf(r).forEach(function (c) { if (DRUP[c]) DRCOUNT[c] = (DRCOUNT[c] || 0) + 1; }); });
+    return DRCOUNT;
+  }
+  function drawSearch(base) {
+    var seq = DR.seq.map(function (c) { return c.toUpperCase(); }), n = seq.length, out = [];
+    var need = {}; seq.forEach(function (c) { need[c] = (need[c] || 0) + 1; });
+    base.forEach(function (r) {
+      var cs = codesOf(r); if (cs.length < n) return;
+      var at = -1;
+      for (var i = 0; i + n <= cs.length && at < 0; i++) { var ok = true; for (var k = 0; k < n; k++) if (cs[i + k] !== seq[k]) { ok = false; break; } if (ok) at = i; }
+      var tier;
+      if (at === 0) tier = cs.length === n ? 1 : 2;
+      else if (at > 0) tier = 3;
+      else if (DR.any) {
+        var have = {}; cs.forEach(function (c) { have[c] = (have[c] || 0) + 1; });
+        for (var c in need) if ((have[c] || 0) < need[c]) return;
+        tier = 4;
+      } else return;
+      r._tier = tier; r._mt = null; out.push(r);
+    });
+    return out.sort(function (a, b) { return (a._tier - b._tier) || (codesOf(a).length - codesOf(b).length); });
+  }
+  function drGlyph(code, cls) {
+    var ch = DRCH[code] || GCMAP[code], v = svgFor(code, ch);
+    if (v) return svgImg(v, cls || 'drimg');
+    return h('span', { class: 'drtxt', text: ch || code });
+  }
+  function drSounds(code) {
+    var e = SI && SI.sa && SI.sa[code], out = [];
+    if (e) (e.f || []).forEach(function (f) { (f.t || []).forEach(function (t) { var a = E.arReading(E.convMdc(String(t).replace(/^\^/, ''))); if (a && out.indexOf(a) < 0) out.push(a); }); });
+    return out;
+  }
+  function drawPanel() {
+    var p = $('drawpanel');
+    if (!p) { p = h('div', { id: 'drawpanel', role: 'dialog', 'aria-label': 'البحث بالرسم' }); document.body.append(p); }
+    p.textContent = '';
+    if (!DR.open) { p.classList.remove('open'); document.body.classList.remove('drawing'); return; }
+    p.classList.add('open'); document.body.classList.add('drawing');
+    var cnt = drCounts();
+    function changed() { shown = PAGE; DV++; drawPanel(); render(); try { window.scrollTo(0, 0); } catch (e) {} }
+    var seqRow = h('div', { class: 'drseq' },
+      h('div', { class: 'drpicked' }, DR.seq.length ? DR.seq.map(function (c, i) { return h('button', { class: 'drpk', 'aria-label': 'إزالة ' + c, onclick: function () { DR.seq.splice(i, 1); changed(); } }, drGlyph(c, 'drpkimg')); }) : [h('span', { class: 'drhint', text: 'اضغط العلامات تحت لتركيب الكلمة' })]),
+      h('button', { class: 'drbtn', text: '⌫', 'aria-label': 'حذف آخر علامة', onclick: function () { DR.seq.pop(); changed(); } }),
+      h('button', { class: 'drbtn', text: 'مسح', onclick: function () { DR.seq = []; changed(); } }),
+      h('button', { class: 'drbtn', text: '✕', 'aria-label': 'إغلاق البحث بالرسم', onclick: function () { DR.open = false; DR.seq = []; changed(); } }));
+    var inp = h('input', { class: 'drq', type: 'search', placeholder: 'لفظ أو كود: خ، D21', value: DR.q, autocomplete: 'off', spellcheck: 'false' });
+    inp.addEventListener('input', function () { DR.q = inp.value; drawGrid(); });
+    var opt = h('div', { class: 'dropt' },
+      h('button', { class: 'drmode' + (DR.any ? '' : ' on'), text: 'بنفس الترتيب', onclick: function () { if (DR.any) { DR.any = false; changed(); } } }),
+      h('button', { class: 'drmode' + (DR.any ? ' on' : ''), text: 'في أي مكان', onclick: function () { if (!DR.any) { DR.any = true; changed(); } } }),
+      inp);
+    var letters = {}; Object.keys(cnt).forEach(function (c) { var m = /^(AA|NL|NU|[A-Z])/.exec(c); if (m) letters[m[1]] = 1; });
+    var order = 'A B C D E F G H I K L M N O P Q R S T U V W X Y Z AA NL NU'.split(' ').filter(function (l) { return letters[l]; });
+    var cats = h('div', { class: 'drcats' }, [['top', 'الأكثر استعمالًا']].concat(order.map(function (l) { var k = l === 'AA' ? 'Aa' : l; return [l, k + ' ' + (CATN[k] || '')]; })).map(function (x) {
+      return h('button', { class: 'drcat' + (DR.cat === x[0] ? ' on' : ''), text: x[1], onclick: function () { DR.cat = x[0]; DR.q = ''; drawPanel(); } });
+    }));
+    var grid = h('div', { class: 'drgrid', id: 'drgrid' });
+    p.append(seqRow, opt, cats, grid);
+    drawGrid();
+    if (!SI) ensureSI().then(function () { if (DR.open) drawGrid(); });
+  }
+  function drawGrid() {
+    var g = $('drgrid'); if (!g) return;
+    var cnt = drCounts(), q = DR.q.trim(), list;
+    var codes = Object.keys(cnt);
+    if (q) {
+      var qu = q.toUpperCase(), isCode = /^[A-Za-z]{1,2}\d*[A-Za-z]?$/.test(q);
+      list = codes.filter(function (c) {
+        if (isCode) return c.indexOf(qu) === 0;
+        return drSounds(DRUP[c]).some(function (a) { return a === q || a.indexOf(q) === 0; });
+      }).sort(function (a, b) {
+        var ea = isCode ? (a === qu ? 0 : 1) : (drSounds(DRUP[a]).indexOf(q) >= 0 ? 0 : 1), eb = isCode ? (b === qu ? 0 : 1) : (drSounds(DRUP[b]).indexOf(q) >= 0 ? 0 : 1);
+        return (ea - eb) || (cnt[b] - cnt[a]);
+      }).slice(0, 120);
+    } else if (DR.cat === 'top') {
+      list = codes.sort(function (a, b) { return cnt[b] - cnt[a]; }).slice(0, 60);
+    } else {
+      var re = new RegExp('^' + DR.cat + '\\d');
+      list = codes.filter(function (c) { return re.test(c) && !(DR.cat === 'A' && /^AA/.test(c)) && !(DR.cat === 'N' && /^N[LU]/.test(c)); })
+        .sort(function (a, b) { var x = /^\D+(\d+)(.*)$/.exec(a), y = /^\D+(\d+)(.*)$/.exec(b); return (+x[1] - +y[1]) || (x[2] < y[2] ? -1 : x[2] > y[2] ? 1 : 0); });
+    }
+    g.textContent = '';
+    if (!list.length) { g.append(h('div', { class: 'drhint', text: q ? 'ما لقيت علامة بهذا اللفظ أو الكود' : '' })); return; }
+    var frag = document.createDocumentFragment();
+    list.forEach(function (cu) {
+      var c = DRUP[cu], snd = drSounds(c)[0] || '';
+      frag.append(h('button', { class: 'drtile', 'aria-label': 'العلامة ' + c, onclick: function () { DR.seq.push(c); shown = PAGE; DV++; drawPanel(); render(); try { window.scrollTo(0, 0); } catch (e) {} } },
+        drGlyph(c), h('span', { class: 'drcode', text: snd || c })));
+    });
+    g.append(frag);
+  }
   function render() {
     var box = $('list'), q = query.trim();
     if (!ALL.length) return;
     var onSigns = tab === 'signs', onHome = tab === 'home', inDict = tab === 'search';
     ['keys', 'filters', 'cats'].forEach(function (id) { var el = $(id); if (el) el.style.display = inDict ? '' : 'none'; });
+    var dpn = $('drawpanel'); if (dpn) { dpn.style.display = inDict ? '' : 'none'; document.body.classList.toggle('drawing', inDict && DR.open); }
     renderSubbar();
     if (onHome) { RC.drawnKey = null; $('summary').textContent = ''; $('morewrap').textContent = ''; renderHome(); return; }
     if (onSigns) { RC.drawnKey = null; renderSigns(); return; }
     if (INDEXING && (q || (inDict && anyFilter()) || !inDict)) { RC.drawnKey = null; box.textContent = ''; $('summary').textContent = ''; box.append(h('div', { class: 'empty', text: 'جاري تجهيز البحث… لحظات' })); return; }
     // Same search, same data → reuse the results and the cards already on screen (no new search, no rebuild):
     // «عرض المزيد» only appends the next cards, coming back from a word or re-rendering keeps the list as it is.
-    var bkey = [tab, MEAN, APPROX, LOCKW, FILTER, CAT, SUBCAT, ALL.length, BROWSE.length, DV, HIERO_OK, SVGN, S.fs, DUP.on].join('\u0001');
+    var drawOn = inDict && DR.open && DR.seq.length > 0;
+    var bkey = [tab, MEAN, APPROX, LOCKW, FILTER, CAT, SUBCAT, ALL.length, BROWSE.length, DV, HIERO_OK, SVGN, S.fs, DUP.on, drawOn ? 'DR' + (DR.any ? 1 : 0) + DR.seq.join('-') : ''].join('\u0001');
     var key = bkey + '\u0001' + q;
     if (RC.key === key && RC.drawnKey === key && box.childElementCount) { current = RC.list; drawMore(box); return; }
     var base;
     if (RC.key === key) current = RC.list;
     else {
-      base = inDict ? ((q || anyFilter()) ? ALL : BROWSE) : sourceFor(tab);
+      base = inDict ? ((q || anyFilter() || drawOn) ? ALL : BROWSE) : sourceFor(tab);
       if (inDict && anyFilter()) base = base.filter(passes);
+      if (drawOn) {
+        current = drawSearch(base);
+        var DT = new Map(); current.forEach(function (r) { var pp = r.gp || r; if (!DT.has(pp) || DT.get(pp) > r._tier) DT.set(pp, r._tier); });
+        HITS.forEach(function (r) { r._hit = null; }); HITS = [];
+        current = tierSort(collapse(current), DT);
+        RC.key = key; RC.list = current; RC.raw = null;
+      } else {
       current = q ? (MEAN ? meaningSearch(base, q) : E.search(narrowBase(base, bkey, q), q, APPROX ? 'approx' : 'exact', LOCKW && !APPROX)) : base;
       if (q && !MEAN && !APPROX) { RC.raw = current; RC.rawQ = q; RC.rawB = bkey; } else RC.raw = null;
     // match tier of each shown card (1 exact, 2 prefix, 3 contains); a merged card takes the tier of its best matching spelling
@@ -979,10 +1093,11 @@
     }
     if (q && APPROX) current.forEach(function (r) { r._mt = null; });
       RC.key = key; RC.list = current;
+      }
     }
     RC.drawnKey = key; RC.drawn = 0;
     box.textContent = '';
-    var label = q ? (MEAN ? 'نتائج البحث بالمعنى' : APPROX ? 'نتائج البحث التقريبي' : LOCKW ? 'نفس اللفظ بالضبط' : 'نتائج المطابقة الحرفية') : (tab === 'search' && !anyFilter() ? 'بطاقات لها هيروغليفي وترجمة عربية' : '');
+    var label = drawOn ? 'نتائج البحث بالرسم' + (DR.any ? ' (في أي مكان)' : ' (بنفس الترتيب)') : q ? (MEAN ? 'نتائج البحث بالمعنى' : APPROX ? 'نتائج البحث التقريبي' : LOCKW ? 'نفس اللفظ بالضبط' : 'نتائج المطابقة الحرفية') : (tab === 'search' && !anyFilter() ? 'بطاقات لها هيروغليفي وترجمة عربية' : '');
     $('summary').textContent = current.length
       ? (label ? label + ': ' : '') + current.length.toLocaleString('ar-EG') + (inDict ? ' بطاقة' : ' كلمة') + (CAT !== 'all' && tab === 'search' && !GROUPY[CAT] ? ' (المصنّفة في المصدر)' : '')
       : '';
@@ -2426,6 +2541,7 @@
       else { q.value = q.value.slice(0, s) + c + q.value.slice(e); s += c.length; }
       q.focus(); q.setSelectionRange(s, s); onQuery();
     }
+    keys.append(h('button', { class: 'drawkey', text: '𓀀 بالرسم', 'aria-label': 'البحث بالرسم', onclick: function () { DR.open = !DR.open; if (!DR.open) DR.seq = []; shown = PAGE; DV++; drawPanel(); render(); } }));
     'أ إ ا ى ب پ ت ث ج چ ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك گ ل م ن ه و ي'.split(' ').forEach(function (c) {
       keys.append(h('button', { text: c, 'aria-label': 'حرف ' + c, onclick: function () { typeKey(c); } }));
     });
