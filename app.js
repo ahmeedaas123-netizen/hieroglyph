@@ -947,7 +947,7 @@
      (r.g) holds those signs — in the same order, next to each other (default), or anywhere in the word (toggle).
      Words with no Gardiner codes (picture-only spellings) cannot be found this way. Arrangement (stacking) is not
      compared; the drawings in the results are shown exactly as in their source. */
-  var DR = { open: false, seq: [], any: false, cat: 'top', q: '' }, DRCOUNT = null, DRUP = null, DRCH = {};
+  var DR = { open: false, seq: [], any: false, cat: 'top', q: '', mini: false }, DRCOUNT = null, DRUP = null, DRCH = {}, DRSCROLL = false, DRY0 = null;
   function codesOf(r) { return r._gc || (r._gc = String(r.g || '').toUpperCase().split(/[-:*\s]+/).filter(Boolean)); }
   function drCounts() {
     if (DRCOUNT) return DRCOUNT;
@@ -992,12 +992,33 @@
     var p = $('drawpanel');
     if (!p) { p = h('div', { id: 'drawpanel', role: 'dialog', 'aria-label': 'البحث بالرسم' }); document.body.append(p); }
     p.textContent = '';
-    if (!DR.open) { p.classList.remove('open'); document.body.classList.remove('drawing'); return; }
+    var bar = $('drawbar');
+    if (!bar && $('hin')) {
+      bar = h('div', { class: 'drawbar', id: 'drawbar' },
+        h('span', { class: 'drawbar-t', text: 'البحث بالرسم' }),
+        h('button', { class: 'drawbar-b', text: 'رجوع للبحث العادي', onclick: function () { DR.open = false; DR.seq = []; DR.mini = false; shown = PAGE; DV++; drawPanel(); render(); } }));
+      $('hin').append(bar);
+    }
+    if (!DR.open) { p.classList.remove('open', 'mini'); document.body.classList.remove('drawing', 'drmini'); DR.mini = false; return; }
     p.classList.add('open'); document.body.classList.add('drawing');
+    p.classList.toggle('mini', !!DR.mini); document.body.classList.toggle('drmini', !!DR.mini);
+    if (!DRSCROLL) {
+      // the panel folds to one line (the chosen signs) when the results are scrolled; a tap on that line opens it again
+      DRSCROLL = true; var y0 = 0;
+      window.addEventListener('scroll', function () {
+        if (!DR.open) return;
+        var y = window.scrollY || 0;
+        if (!DR.mini && y - y0 > 40) { DR.mini = true; var pp = $('drawpanel'); pp.classList.add('mini'); document.body.classList.add('drmini'); }
+        if (DR.mini || y < y0) y0 = y;
+      }, { passive: true });
+      DRY0 = function () { y0 = window.scrollY || 0; };
+    }
+    function expand() { DR.mini = false; if (DRY0) DRY0(); p.classList.remove('mini'); document.body.classList.remove('drmini'); }
     var cnt = drCounts();
     function changed() { shown = PAGE; DV++; drawPanel(); render(); try { window.scrollTo(0, 0); } catch (e) {} }
     var seqRow = h('div', { class: 'drseq' },
-      h('div', { class: 'drpicked' }, DR.seq.length ? DR.seq.map(function (c, i) { return h('button', { class: 'drpk', 'aria-label': 'إزالة ' + c, onclick: function () { DR.seq.splice(i, 1); changed(); } }, drGlyph(c, 'drpkimg')); }) : [h('span', { class: 'drhint', text: 'اضغط العلامات تحت لتركيب الكلمة' })]),
+      h('div', { class: 'drpicked', onclick: function (ev) { if (DR.mini) { ev.stopPropagation(); expand(); } } }, DR.seq.length ? DR.seq.map(function (c, i) { return h('button', { class: 'drpk', 'aria-label': 'إزالة ' + c, onclick: function (ev) { if (DR.mini) return; DR.seq.splice(i, 1); changed(); } }, drGlyph(c, 'drpkimg')); }) : [h('span', { class: 'drhint', text: 'اضغط العلامات تحت لتركيب الكلمة' })]),
+      h('button', { class: 'drbtn drexp', text: '⌃', 'aria-label': 'فتح لوحة العلامات', onclick: function () { expand(); } }),
       h('button', { class: 'drbtn', text: '⌫', 'aria-label': 'حذف آخر علامة', onclick: function () { DR.seq.pop(); changed(); } }),
       h('button', { class: 'drbtn', text: 'مسح', onclick: function () { DR.seq = []; changed(); } }),
       h('button', { class: 'drbtn', text: '✕', 'aria-label': 'إغلاق البحث بالرسم', onclick: function () { DR.open = false; DR.seq = []; changed(); } }));
@@ -2541,7 +2562,7 @@
       else { q.value = q.value.slice(0, s) + c + q.value.slice(e); s += c.length; }
       q.focus(); q.setSelectionRange(s, s); onQuery();
     }
-    keys.append(h('button', { class: 'drawkey', text: '𓀀 بالرسم', 'aria-label': 'البحث بالرسم', onclick: function () { DR.open = !DR.open; if (!DR.open) DR.seq = []; shown = PAGE; DV++; drawPanel(); render(); } }));
+    keys.append(h('button', { class: 'drawkey', text: 'بالرسم', 'aria-label': 'البحث بالرسم', onclick: function () { DR.open = !DR.open; if (!DR.open) DR.seq = []; shown = PAGE; DV++; drawPanel(); render(); } }));
     'أ إ ا ى ب پ ت ث ج چ ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك گ ل م ن ه و ي'.split(' ').forEach(function (c) {
       keys.append(h('button', { text: c, 'aria-label': 'حرف ' + c, onclick: function () { typeKey(c); } }));
     });
