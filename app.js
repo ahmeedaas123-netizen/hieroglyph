@@ -985,7 +985,7 @@
   }
   function drSounds(code) {
     var e = SI && SI.sa && SI.sa[code], out = [];
-    if (e) (e.f || []).forEach(function (f) { (f.t || []).forEach(function (t) { var a = E.arReading(E.convMdc(String(t).replace(/^\^/, ''))); if (a && out.indexOf(a) < 0) out.push(a); }); });
+    if (e) (e.f || []).forEach(function (f) { (f.t || []).forEach(function (t) { var a = String(E.readAr(E.convMdc(String(t).replace(/^\^/, ''))) || '').replace(/[\u064B-\u0652\u0670\u0640\s-]/g, ''); /* same letters as the dictionary's readings: ꜣ أ, i إ */ if (a && out.indexOf(a) < 0) out.push(a); }); });
     return out;
   }
   function drawPanel() {
@@ -1026,7 +1026,7 @@
       h('button', { class: 'drbtn', text: '⌫', 'aria-label': 'حذف آخر علامة', onclick: function () { DR.seq.pop(); changed(); } }),
       h('button', { class: 'drbtn', text: 'مسح', onclick: function () { DR.seq = []; changed(); } }),
       h('button', { class: 'drbtn', text: '✕', 'aria-label': 'إغلاق البحث بالرسم', onclick: function () { DR.open = false; DR.seq = []; changed(); } }));
-    var inp = h('input', { class: 'drq', type: 'search', placeholder: 'لفظ أو كود: خ، D21', value: DR.q, autocomplete: 'off', spellcheck: 'false' });
+    var inp = h('input', { class: 'drq', type: 'search', placeholder: 'لفظ أو كود: خ، D21، چ-أ', value: DR.q, autocomplete: 'off', spellcheck: 'false' });
     inp.addEventListener('input', function () { DR.q = inp.value; drawGrid(); });
     inp.addEventListener('focus', function () { DR.ft = Date.now(); });
     inp.addEventListener('blur', function () { DR.ft = Date.now(); });
@@ -1046,32 +1046,47 @@
   }
   function drawGrid() {
     var g = $('drgrid'); if (!g) return;
-    var cnt = drCounts(), q = DR.q.trim(), list;
-    var codes = Object.keys(cnt);
-    if (q) {
-      var qu = q.toUpperCase(), isCode = /^[A-Za-z]{1,2}\d*[A-Za-z]?$/.test(q);
-      list = codes.filter(function (c) {
-        if (isCode) return c.indexOf(qu) === 0;
-        return drSounds(DRUP[c]).some(function (a) { return a === q || a.indexOf(q) === 0; });
+    var cnt = drCounts(), q = DR.q.trim(), codes = Object.keys(cnt);
+    // one sound or code → the signs that match it (exact matches first, then those that start with it)
+    function find(part, exact) {
+      var qu = part.toUpperCase(), isCode = /^[A-Za-z]{1,2}\d*[A-Za-z]?$/.test(part);
+      return codes.filter(function (c) {
+        if (isCode) return exact ? c === qu : c.indexOf(qu) === 0;
+        return drSounds(DRUP[c]).some(function (a) { return a === part || (!exact && a.indexOf(part) === 0); });
       }).sort(function (a, b) {
-        var ea = isCode ? (a === qu ? 0 : 1) : (drSounds(DRUP[a]).indexOf(q) >= 0 ? 0 : 1), eb = isCode ? (b === qu ? 0 : 1) : (drSounds(DRUP[b]).indexOf(q) >= 0 ? 0 : 1);
+        var ea = isCode ? (a === qu ? 0 : 1) : (drSounds(DRUP[a]).indexOf(part) >= 0 ? 0 : 1), eb = isCode ? (b === qu ? 0 : 1) : (drSounds(DRUP[b]).indexOf(part) >= 0 ? 0 : 1);
         return (ea - eb) || (cnt[b] - cnt[a]);
       }).slice(0, 120);
-    } else if (DR.cat === 'top') {
-      list = codes.sort(function (a, b) { return cnt[b] - cnt[a]; }).slice(0, 60);
-    } else {
+    }
+    function tile(cu, want) {
+      var c = DRUP[cu], ss = drSounds(c), snd = (want && ss.indexOf(want) >= 0) ? want : (ss[0] || '');
+      return h('button', { class: 'drtile', 'aria-label': 'العلامة ' + c, onclick: function () { DR.seq.push(c); shown = PAGE; DV++; drawPanel(); render(); try { window.scrollTo(0, 0); } catch (e) {} } },
+        drGlyph(c), h('span', { class: 'drcode', text: snd || c }));
+    }
+    g.textContent = '';
+    var frag = document.createDocumentFragment();
+    // a dash between sounds keeps them apart: «چ-أ» shows the signs for چ and, separately, the signs for أ
+    // (without a dash the letters are read together as one sound, e.g. «چأ»)
+    var parts = q ? q.split(/\s*[-–—ـ]\s*/).filter(Boolean) : [];
+    if (parts.length > 1) {
+      parts.forEach(function (part) {
+        // with a dash each part is one exact sound (چ means the sign read چ, not چأ); prefix matches only if none is exact
+        var l = find(part, true); if (!l.length) l = find(part);
+        frag.append(h('div', { class: 'drgrp', text: part + (l.length ? '' : ' — ما لقيت علامة بهذا اللفظ') }));
+        l.forEach(function (cu) { frag.append(tile(cu, part)); });
+      });
+      g.append(frag); return;
+    }
+    var list;
+    if (q) list = find(parts[0] || q);
+    else if (DR.cat === 'top') list = codes.sort(function (a, b) { return cnt[b] - cnt[a]; }).slice(0, 60);
+    else {
       var re = new RegExp('^' + DR.cat + '\\d');
       list = codes.filter(function (c) { return re.test(c) && !(DR.cat === 'A' && /^AA/.test(c)) && !(DR.cat === 'N' && /^N[LU]/.test(c)); })
         .sort(function (a, b) { var x = /^\D+(\d+)(.*)$/.exec(a), y = /^\D+(\d+)(.*)$/.exec(b); return (+x[1] - +y[1]) || (x[2] < y[2] ? -1 : x[2] > y[2] ? 1 : 0); });
     }
-    g.textContent = '';
     if (!list.length) { g.append(h('div', { class: 'drhint', text: q ? 'ما لقيت علامة بهذا اللفظ أو الكود' : '' })); return; }
-    var frag = document.createDocumentFragment();
-    list.forEach(function (cu) {
-      var c = DRUP[cu], snd = drSounds(c)[0] || '';
-      frag.append(h('button', { class: 'drtile', 'aria-label': 'العلامة ' + c, onclick: function () { DR.seq.push(c); shown = PAGE; DV++; drawPanel(); render(); try { window.scrollTo(0, 0); } catch (e) {} } },
-        drGlyph(c), h('span', { class: 'drcode', text: snd || c })));
-    });
+    list.forEach(function (cu) { frag.append(tile(cu, q)); });
     g.append(frag);
   }
   function render() {

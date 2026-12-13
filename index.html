@@ -367,6 +367,8 @@ body.drawing #morewrap{padding-bottom:52vh}
 .drimg{height:36px;width:auto;max-width:48px}
 .drtxt{font-family:var(--hiero);font-size:30px;line-height:1}
 .drcode{font-size:.66rem;color:var(--ochre-d);direction:ltr}
+.drgrp{grid-column:1/-1;font-weight:700;color:var(--ochre-d);padding:4px 4px 0;font-size:.9rem;border-top:1px dashed var(--line)}
+.drgrp:first-child{border-top:0}
 .drawbar{display:none;align-items:center;justify-content:space-between;gap:8px;padding:2px 2px 4px}
 .drawbar-t{color:#fff6e6;font-weight:700;font-size:1.05rem}
 .drawbar-b{border:1.5px solid rgba(240,226,192,.75);background:transparent;color:#f6ead0;border-radius:16px;height:34px;padding:0 12px;font-size:.82rem}
@@ -714,7 +716,7 @@ else navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(fun
 try{if(!HOMECOPY&&window.caches)caches.keys().then(function(k){k.forEach(function(n){if(/^hd-shell-/.test(n))caches.delete(n)})}).catch(function(){})}catch(e){}})();</script>
 <script>/* load the three scripts of ONE update, in order: «name?v=build» so a new page never runs with old code;
    if a host ever refused the ?v= form, the plain name is used instead */
-window.__BUILD="202612131010";
+window.__BUILD="202612131035";
 (function(){var L=['engine.js','app.js','lab.js'];function go(i){if(i>=L.length)return;var tried=0;
 function add(src){var s=document.createElement('script');s.src=src;s.async=false;
 s.onload=function(){go(i+1)};s.onerror=function(){s.remove();if(!tried++)add(L[i]);else go(i+1)};document.body.appendChild(s)}
