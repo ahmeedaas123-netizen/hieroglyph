@@ -959,17 +959,19 @@
     ALL.forEach(function (r) { codesOf(r).forEach(function (c) { if (DRUP[c]) DRCOUNT[c] = (DRCOUNT[c] || 0) + 1; }); });
     return DRCOUNT;
   }
-  function drawSearch(base) {
-    var seq = DR.seq.map(function (c) { return c.toUpperCase(); }), n = seq.length, out = [];
+  function drawSearch(base, sets) {
+    // sets: optional list of code sets (one per position) — used by the spaced pronunciation search («چ أ»)
+    var seq = sets ? [] : DR.seq.map(function (c) { return c.toUpperCase(); }), n = sets ? sets.length : seq.length, out = [];
     var need = {}; seq.forEach(function (c) { need[c] = (need[c] || 0) + 1; });
+    var any = sets ? false : DR.any;
     base.forEach(function (r) {
       var cs = codesOf(r); if (cs.length < n) return;
       var at = -1;
-      for (var i = 0; i + n <= cs.length && at < 0; i++) { var ok = true; for (var k = 0; k < n; k++) if (cs[i + k] !== seq[k]) { ok = false; break; } if (ok) at = i; }
+      for (var i = 0; i + n <= cs.length && at < 0; i++) { var ok = true; for (var k = 0; k < n; k++) if (sets ? !sets[k][cs[i + k]] : cs[i + k] !== seq[k]) { ok = false; break; } if (ok) at = i; }
       var tier;
       if (at === 0) tier = cs.length === n ? 1 : 2;
       else if (at > 0) tier = 3;
-      else if (DR.any) {
+      else if (any) {
         var have = {}; cs.forEach(function (c) { have[c] = (have[c] || 0) + 1; });
         for (var c in need) if ((have[c] || 0) < need[c]) return;
         tier = 4;
@@ -983,10 +985,20 @@
     if (v) return svgImg(v, cls || 'drimg');
     return h('span', { class: 'drtxt', text: ch || code });
   }
-  function drSounds(code) {
+  function drSounds(code, main) {
+    // main = only the sign's usual readings (a value used only in group writing and the like is left out)
     var e = SI && SI.sa && SI.sa[code], out = [];
-    if (e) (e.f || []).forEach(function (f) { (f.t || []).forEach(function (t) { var a = String(E.readAr(E.convMdc(String(t).replace(/^\^/, ''))) || '').replace(/[\u064B-\u0652\u0670\u0640\s-]/g, ''); /* same letters as the dictionary's readings: ꜣ أ, i إ */ if (a && out.indexOf(a) < 0) out.push(a); }); });
+    if (e) (e.f || []).forEach(function (f) { if (main && f.pre) return; (f.t || []).forEach(function (t) { var a = String(E.readAr(E.convMdc(String(t).replace(/^\^/, ''))) || '').replace(/[\u064B-\u0652\u0670\u0640\s-]/g, ''); /* same letters as the dictionary's readings: ꜣ أ, i إ */ if (a && out.indexOf(a) < 0) out.push(a); }); });
     return out;
+  }
+  /* «چ أ» in the pronunciation search: a space between sounds means one sign per sound (here the cobra, then the vulture);
+     letters written together («چأ») stay one reading, as before. Each part must be a sound of the sign exactly. */
+  function soundSets(q) {
+    var parts = q.split(/\s+/).filter(Boolean);
+    if (parts.length < 2 || !SI) return null;
+    var cnt = drCounts(), codes = Object.keys(cnt);
+    var sets = parts.map(function (p) { var o = {}, n = 0; codes.forEach(function (c) { if (drSounds(DRUP[c], true).indexOf(p) >= 0) { o[c] = 1; n++; } }); return n ? o : null; });
+    return sets.some(function (x) { return !x; }) ? false : sets;
   }
   function drawPanel() {
     var p = $('drawpanel');
@@ -1026,7 +1038,7 @@
       h('button', { class: 'drbtn', text: '⌫', 'aria-label': 'حذف آخر علامة', onclick: function () { DR.seq.pop(); changed(); } }),
       h('button', { class: 'drbtn', text: 'مسح', onclick: function () { DR.seq = []; changed(); } }),
       h('button', { class: 'drbtn', text: '✕', 'aria-label': 'إغلاق البحث بالرسم', onclick: function () { DR.open = false; DR.seq = []; changed(); } }));
-    var inp = h('input', { class: 'drq', type: 'search', placeholder: 'لفظ أو كود: خ، D21، چ-أ', value: DR.q, autocomplete: 'off', spellcheck: 'false' });
+    var inp = h('input', { class: 'drq', type: 'search', placeholder: 'لفظ أو كود: خ، D21، چ أ', value: DR.q, autocomplete: 'off', spellcheck: 'false' });
     inp.addEventListener('input', function () { DR.q = inp.value; drawGrid(); });
     inp.addEventListener('focus', function () { DR.ft = Date.now(); });
     inp.addEventListener('blur', function () { DR.ft = Date.now(); });
@@ -1054,7 +1066,7 @@
         if (isCode) return exact ? c === qu : c.indexOf(qu) === 0;
         return drSounds(DRUP[c]).some(function (a) { return a === part || (!exact && a.indexOf(part) === 0); });
       }).sort(function (a, b) {
-        var ea = isCode ? (a === qu ? 0 : 1) : (drSounds(DRUP[a]).indexOf(part) >= 0 ? 0 : 1), eb = isCode ? (b === qu ? 0 : 1) : (drSounds(DRUP[b]).indexOf(part) >= 0 ? 0 : 1);
+        var ea = isCode ? (a === qu ? 0 : 1) : (drSounds(DRUP[a], true).indexOf(part) >= 0 ? 0 : drSounds(DRUP[a]).indexOf(part) >= 0 ? 1 : 2), eb = isCode ? (b === qu ? 0 : 1) : (drSounds(DRUP[b], true).indexOf(part) >= 0 ? 0 : drSounds(DRUP[b]).indexOf(part) >= 0 ? 1 : 2);
         return (ea - eb) || (cnt[b] - cnt[a]);
       }).slice(0, 120);
     }
@@ -1067,7 +1079,7 @@
     var frag = document.createDocumentFragment();
     // a dash between sounds keeps them apart: «چ-أ» shows the signs for چ and, separately, the signs for أ
     // (without a dash the letters are read together as one sound, e.g. «چأ»)
-    var parts = q ? q.split(/\s*[-–—ـ]\s*/).filter(Boolean) : [];
+    var parts = q ? q.split(/\s*[-–—ـ]\s*|\s+/).filter(Boolean) : [];
     if (parts.length > 1) {
       parts.forEach(function (part) {
         // with a dash each part is one exact sound (چ means the sign read چ, not چأ); prefix matches only if none is exact
@@ -1102,7 +1114,9 @@
     // Same search, same data → reuse the results and the cards already on screen (no new search, no rebuild):
     // «عرض المزيد» only appends the next cards, coming back from a word or re-rendering keeps the list as it is.
     var drawOn = inDict && DR.open && DR.seq.length > 0;
-    var bkey = [tab, MEAN, APPROX, LOCKW, FILTER, CAT, SUBCAT, ALL.length, BROWSE.length, DV, HIERO_OK, SVGN, S.fs, DUP.on, drawOn ? 'DR' + (DR.any ? 1 : 0) + DR.seq.join('-') : ''].join('\u0001');
+    var spaced = (!drawOn && inDict && !MEAN && /\S\s+\S/.test(q) && /^[\u0600-\u06FF\s]+$/.test(q)) ? soundSets(q) : null;
+    if (spaced === null && !drawOn && inDict && !MEAN && /\S\s+\S/.test(q) && /^[\u0600-\u06FF\s]+$/.test(q) && !SI) ensureSI().then(function () { DV++; render(); });
+    var bkey = [tab, MEAN, APPROX, LOCKW, FILTER, CAT, SUBCAT, ALL.length, BROWSE.length, DV, HIERO_OK, SVGN, S.fs, DUP.on, drawOn ? 'DR' + (DR.any ? 1 : 0) + DR.seq.join('-') : '', spaced ? 'SP' : ''].join('\u0001');
     var key = bkey + '\u0001' + q;
     if (RC.key === key && RC.drawnKey === key && box.childElementCount) { current = RC.list; drawMore(box); return; }
     var base;
@@ -1110,8 +1124,8 @@
     else {
       base = inDict ? ((q || anyFilter() || drawOn) ? ALL : BROWSE) : sourceFor(tab);
       if (inDict && anyFilter()) base = base.filter(passes);
-      if (drawOn) {
-        current = drawSearch(base);
+      if (drawOn || spaced) {
+        current = drawSearch(spaced ? ALL : base, spaced || null);
         var DT = new Map(); current.forEach(function (r) { var pp = r.gp || r; if (!DT.has(pp) || DT.get(pp) > r._tier) DT.set(pp, r._tier); });
         HITS.forEach(function (r) { r._hit = null; }); HITS = [];
         current = tierSort(collapse(current), DT);
@@ -1139,7 +1153,7 @@
     }
     RC.drawnKey = key; RC.drawn = 0;
     box.textContent = '';
-    var label = drawOn ? 'نتائج البحث بالرسم' + (DR.any ? ' (في أي مكان)' : ' (بنفس الترتيب)') : q ? (MEAN ? 'نتائج البحث بالمعنى' : APPROX ? 'نتائج البحث التقريبي' : LOCKW ? 'نفس اللفظ بالضبط' : 'نتائج المطابقة الحرفية') : (tab === 'search' && !anyFilter() ? 'بطاقات لها هيروغليفي وترجمة عربية' : '');
+    var label = drawOn ? 'نتائج البحث بالرسم' + (DR.any ? ' (في أي مكان)' : ' (بنفس الترتيب)') : spaced ? 'كلمات بالعلامات: ' + q.split(/\s+/).join(' + ') : (spaced === false ? 'ما فيه علامة لفظها أحد هذه الأجزاء: ' + q.split(/\s+/).join(' + ') + ' —' : '') + (q ? (MEAN ? 'نتائج البحث بالمعنى' : APPROX ? 'نتائج البحث التقريبي' : LOCKW ? 'نفس اللفظ بالضبط' : 'نتائج المطابقة الحرفية') : (tab === 'search' && !anyFilter() ? 'بطاقات لها هيروغليفي وترجمة عربية' : ''));
     $('summary').textContent = current.length
       ? (label ? label + ': ' : '') + current.length.toLocaleString('ar-EG') + (inDict ? ' بطاقة' : ' كلمة') + (CAT !== 'all' && tab === 'search' && !GROUPY[CAT] ? ' (المصنّفة في المصدر)' : '')
       : '';
