@@ -999,8 +999,8 @@
         h('button', { class: 'drawbar-b', text: 'رجوع للبحث العادي', onclick: function () { DR.open = false; DR.seq = []; DR.mini = false; shown = PAGE; DV++; drawPanel(); render(); } }));
       $('hin').append(bar);
     }
-    if (!DR.open) { p.classList.remove('open', 'mini'); document.body.classList.remove('drawing', 'drmini'); DR.mini = false; return; }
-    p.classList.add('open'); document.body.classList.add('drawing');
+    if (!DR.open) { p.classList.remove('open', 'mini'); document.body.classList.remove('drawing', 'drmini'); DR.mini = false; if (window.__hdrRefresh) window.__hdrRefresh(); return; }
+    p.classList.add('open'); document.body.classList.add('drawing'); if (window.__hdrRefresh) window.__hdrRefresh();
     p.classList.toggle('mini', !!DR.mini); document.body.classList.toggle('drmini', !!DR.mini);
     if (!DRSCROLL) {
       // the panel folds to one line (the chosen signs) when the results are scrolled; a tap on that line opens it again
@@ -2599,7 +2599,8 @@
       var cs = getComputedStyle(top);
       if (cs.paddingTop !== M.pt || cs.paddingBottom !== M.pb) { measure(); return; }
       var y = window.scrollY || window.pageYOffset || 0;
-      var c = (focus || !COLLAPSE) ? 0 : Math.max(0, Math.min(M.range, y));
+      // while searching by drawing the header is already a slim bar: it stays whole instead of folding
+      var c = (focus || !COLLAPSE || document.body.classList.contains('drawing')) ? 0 : Math.max(0, Math.min(M.range, y));
       if (c === lastC) return; lastC = c;
       var k = M.range ? c / M.range : 0;
       top.style.height = (M.full - c) + 'px';
@@ -2624,6 +2625,7 @@
     if (window.visualViewport) window.visualViewport.addEventListener('resize', function () { lastC = -1; apply(); });
     [300, 1000, 2500].forEach(function (t) { setTimeout(function () { lastC = -1; apply(); }, t); });
     measure(); wrap.classList.add('ready');
+    window.__hdrRefresh = function () { lastC = -1; measure(); };
     window.__hdr = function () { return { full: M.full, range: M.range, height: top.offsetHeight, k: +wrap.style.getPropertyValue('--hc') || 0 }; };
   }
 
