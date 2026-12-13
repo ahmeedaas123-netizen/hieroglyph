@@ -1390,7 +1390,7 @@
     });
     box.append(wrap);
     var mw = $('morewrap'); mw.textContent = '';
-    if (list.length > shown * 2) mw.append(h('button', { class: 'more', text: 'عرض المزيد (' + (list.length - shown * 2).toLocaleString('ar-EG') + ' متبقية)', onclick: function () { shown += PAGE; render(); } }));
+    if (list.length > shown * 2) mw.append(autoMore(h('button', { class: 'more', text: 'عرض المزيد (' + (list.length - shown * 2).toLocaleString('ar-EG') + ' متبقية)', onclick: function () { shown += PAGE; render(); } })));
     pickBarSafe();
   }
   function pickBarSafe() { pickBar(); }
@@ -1496,13 +1496,25 @@
         h('button', { class: 'btn', text: 'إلغاء', onclick: function () { signModal(o); } }))
     ]);
   }
+  /* Endless list: the next page is added on its own when the «عرض المزيد» button comes near the screen
+     (the button stays as a fallback where IntersectionObserver is missing). */
+  var MOREOBS = null;
+  function autoMore(btn) {
+    if (typeof IntersectionObserver === 'undefined') return btn;
+    if (MOREOBS) MOREOBS.disconnect();
+    MOREOBS = new IntersectionObserver(function (en) {
+      en.forEach(function (x) { if (x.isIntersecting && btn.isConnected) { MOREOBS.disconnect(); btn.click(); } });
+    }, { rootMargin: '1200px 0px' });
+    setTimeout(function () { if (btn.isConnected) MOREOBS.observe(btn); }, 60);
+    return btn;
+  }
   function renderMore() {
     var w = $('morewrap'); w.textContent = '';
     if (current.length > shown) {
-      w.append(h('button', {
+      w.append(autoMore(h('button', {
         class: 'more', text: 'عرض المزيد (' + (current.length - shown).toLocaleString('ar-EG') + ' متبقية)',
         onclick: function () { shown += PAGE; render(); }
-      }));
+      })));
     }
   }
 
