@@ -1008,6 +1008,10 @@
       window.addEventListener('scroll', function () {
         if (!DR.open) return;
         var y = window.scrollY || 0;
+        // typing in the panel's finder: the keyboard opening scrolls the page (home-screen app), which must not fold the panel
+        var ae = document.activeElement;
+        if (ae && ae.classList && ae.classList.contains('drq')) { y0 = y; return; }
+        if (Date.now() - (DR.ft || 0) < 900) { y0 = y; return; }
         if (!DR.mini && y - y0 > 40) { DR.mini = true; var pp = $('drawpanel'); pp.classList.add('mini'); document.body.classList.add('drmini'); }
         if (DR.mini || y < y0) y0 = y;
       }, { passive: true });
@@ -1024,6 +1028,8 @@
       h('button', { class: 'drbtn', text: '✕', 'aria-label': 'إغلاق البحث بالرسم', onclick: function () { DR.open = false; DR.seq = []; changed(); } }));
     var inp = h('input', { class: 'drq', type: 'search', placeholder: 'لفظ أو كود: خ، D21', value: DR.q, autocomplete: 'off', spellcheck: 'false' });
     inp.addEventListener('input', function () { DR.q = inp.value; drawGrid(); });
+    inp.addEventListener('focus', function () { DR.ft = Date.now(); });
+    inp.addEventListener('blur', function () { DR.ft = Date.now(); });
     var opt = h('div', { class: 'dropt' },
       h('button', { class: 'drmode' + (DR.any ? '' : ' on'), text: 'بنفس الترتيب', onclick: function () { if (DR.any) { DR.any = false; changed(); } } }),
       h('button', { class: 'drmode' + (DR.any ? ' on' : ''), text: 'في أي مكان', onclick: function () { if (!DR.any) { DR.any = true; changed(); } } }),
