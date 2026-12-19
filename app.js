@@ -290,14 +290,14 @@
   }
   async function loadData() {
     var res0 = fetch('words.json');
-    ['ar_meta.json', 'ha.json', 'tla_new.json', 'ext_new.json', 'usr_new.json', 'lem_new.json', 'kk_new.json', 'wm_new.json', 'cd_new.json', 'ba_ar.json'].forEach(function (n) { PF[n] = fetch(n).catch(function () { return null; }); });
+    ['ar_meta.json', 'ha.json', 'tla_new.json', 'ext_new.json', 'usr_new.json', 'lem_new.json', 'kk_new.json', 'wm_new.json', 'cd_new.json'].forEach(function (n) { PF[n] = fetch(n).catch(function () { return null; }); });
     var res = await res0;
     if (!res.ok) throw new Error('HTTP ' + res.status);
     var arr = await res.json();
     ['app_new.json', 'apk2_new.json', 'aaew_new.json', 'hrw_new.json', 'ml_new.json', 'vg_new.json', 'dk_new.json', 'vega_new.json', 'pn_new.json'].forEach(function (n) { PF[n] = fetch(n).catch(function () { return null; }); });
     arr.forEach(function (r) { r.h = r.h || ''; BYID.set(r.i, r); });
     ALL = arr; INDEXING = true; /* search fields are built after the first screen is shown: finishIndex() */
-    /* Library of Alexandria (Hieroglyphs Step by Step) Arabic, linked to dictionary words; the dictionary's own Arabic is never changed */
+    /* Library of Alexandria Arabic (ba_ar.json): turned off at the user's request (2026-12-20) — machine translation only; file kept, not loaded */
     try { var bar = await PF['ba_ar.json']; if (bar && bar.ok) { var BX = await bar.json(); BASRC = BX.src || null; BAAR = {}; Object.keys(BX.m || {}).forEach(function (id) { BAAR[id] = BX.t[BX.m[id]]; }); } } catch (e) { /* optional layer */ }
     try { var mr = await PF['ar_meta.json']; if (mr && mr.ok) { META = await mr.json(); MT1 = new Set(META.mt1 || []); MT2 = new Set(META.mt2 || []); MT3 = new Set(META.mt3 || []); MT4 = new Set(META.mt4 || []); MT5 = new Set(META.mt5 || []); MT6 = new Set(META.mt6 || []); MT7 = new Set(META.mt7 || []); } } catch (e) { /* provenance file optional */ }
     try { var hr = await PF['ha.json']; if (hr && hr.ok) { var hx = await hr.json(); Object.keys(hx).forEach(function (id) { var r = BYID.get(id); if (r && !r.h) { r.hx = hx[id].h; r.hs = hx[id]; } }); } } catch (e) { /* optional */ }
