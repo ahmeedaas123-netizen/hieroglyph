@@ -152,7 +152,7 @@
   /* Writings for entries whose source record has no hieroglyph string (hx, from ha.json, never replaces h):
      s='a' = most frequent writing attested for the same TLA id in the TLA v18/v19 sentence corpora */
   function disp(r) { return r.h || r.hx || ''; }
-  var LEMQ = [], WDSRC = null, LEMQF = {}, LXSRC = null; var LEMO = [], ORSRC = null, LEMT = [], TNSRC = null, TNMT = null; var TLASRC = null, AAEWSRC = null, HRWSRC = null, MLSRC = null, VGSRC = null, DKSRC = null, DKMT = null, VEGASRC = null, VEGAMT = null, PNSRC = null, PNMT = null;
+  var LEMQ = [], WDSRC = null, LEMQF = {}, LXSRC = null, BAAR = null, BASRC = null; var LEMO = [], ORSRC = null, LEMT = [], TNSRC = null, TNMT = null; var TLASRC = null, AAEWSRC = null, HRWSRC = null, MLSRC = null, VGSRC = null, DKSRC = null, DKMT = null, VEGASRC = null, VEGAMT = null, PNSRC = null, PNMT = null;
   var VGREP = null, VGMT = null;   // report of the Vygus 2018 import: { file, added, dup, ex, noGlyph }
   var HXLEM = 'كتابة من قائمة TLA Lemmata 2024 (مصدر المدخل نفسه)';
   var HXLX = 'كتابة من قائمة كلمات TLA الحالية (v19، واجهة LexFCS) — الشكل المعجمي للكلمة نفسها';
@@ -219,7 +219,8 @@
     var pf = ((r.im && !r.vga) || r.ar) ? null : E.pronFlag(r);
     r._pf = pf; r._pt = pf ? '' : E.mdcTail(r);
     if (r.ml && !pf && t0) r.t = E.convMdc(t0);   /* source convention (a=ꜥ, x=ḫ, capitals); r.t itself is never changed */
-    E.index(r, effAr(r));
+    if (BAAR && BAAR[r.i]) r.ba = BAAR[r.i];
+    E.index(r, r.ba ? (effAr(r) || '') + ' ' + r.ba : effAr(r));
     if (r.t !== t0) { r.t = t0; r._xt = String(tlx ? r.tl : t0).replace(/\s+/g, ' ').trim().toLowerCase().normalize('NFC'); }
     if (pf && pf !== 'ph') { r._pl = ''; r._pa = ''; r._xs = ''; r._xa = ''; r._xt = ''; r._fr = ''; r._fw = ''; r._ft = ''; r._fp = ''; r._rd = ''; }
     if ((r.im && !r.vga) || r.ar) { /* book entries and user-typed Arabic pronunciations: the pronunciation is the book's own Arabic, searched as written */
@@ -289,13 +290,15 @@
   }
   async function loadData() {
     var res0 = fetch('words.json');
-    ['ar_meta.json', 'ha.json', 'tla_new.json', 'ext_new.json', 'usr_new.json', 'lem_new.json', 'kk_new.json', 'wm_new.json', 'cd_new.json'].forEach(function (n) { PF[n] = fetch(n).catch(function () { return null; }); });
+    ['ar_meta.json', 'ha.json', 'tla_new.json', 'ext_new.json', 'usr_new.json', 'lem_new.json', 'kk_new.json', 'wm_new.json', 'cd_new.json', 'ba_ar.json'].forEach(function (n) { PF[n] = fetch(n).catch(function () { return null; }); });
     var res = await res0;
     if (!res.ok) throw new Error('HTTP ' + res.status);
     var arr = await res.json();
     ['app_new.json', 'apk2_new.json', 'aaew_new.json', 'hrw_new.json', 'ml_new.json', 'vg_new.json', 'dk_new.json', 'vega_new.json', 'pn_new.json'].forEach(function (n) { PF[n] = fetch(n).catch(function () { return null; }); });
     arr.forEach(function (r) { r.h = r.h || ''; BYID.set(r.i, r); });
     ALL = arr; INDEXING = true; /* search fields are built after the first screen is shown: finishIndex() */
+    /* Library of Alexandria (Hieroglyphs Step by Step) Arabic, linked to dictionary words; the dictionary's own Arabic is never changed */
+    try { var bar = await PF['ba_ar.json']; if (bar && bar.ok) { var BX = await bar.json(); BASRC = BX.src || null; BAAR = {}; Object.keys(BX.m || {}).forEach(function (id) { BAAR[id] = BX.t[BX.m[id]]; }); } } catch (e) { /* optional layer */ }
     try { var mr = await PF['ar_meta.json']; if (mr && mr.ok) { META = await mr.json(); MT1 = new Set(META.mt1 || []); MT2 = new Set(META.mt2 || []); MT3 = new Set(META.mt3 || []); MT4 = new Set(META.mt4 || []); MT5 = new Set(META.mt5 || []); MT6 = new Set(META.mt6 || []); MT7 = new Set(META.mt7 || []); } } catch (e) { /* provenance file optional */ }
     try { var hr = await PF['ha.json']; if (hr && hr.ok) { var hx = await hr.json(); Object.keys(hx).forEach(function (id) { var r = BYID.get(id); if (r && !r.h) { r.hx = hx[id].h; r.hs = hx[id]; } }); } } catch (e) { /* optional */ }
     try { var tr = await PF['tla_new.json']; if (tr && tr.ok) { var TL = await tr.json(); TLASRC = TL.src || null;
@@ -311,7 +314,7 @@
     try { var kr = await PF['kk_new.json']; if (kr && kr.ok) { var KX = await kr.json(); KKSRC = KX.src || null; KKSV = KX.sv || {};
       (KX.w || []).forEach(function (r) { if (BYID.has(r.i)) return; reindex(r); ALL.push(r); BYID.set(r.i, r); });
       Object.keys(KX.fill || {}).forEach(function (id) { var r = BYID.get(id); if (r && !r.h && !r.hx) { r.hx = KX.fill[id].h; r.mdcx = KX.fill[id].m || null; r.hs = { src: 'kk', c: KX.fill[id].c, k: KX.fill[id].k }; } }); } } catch (e) { /* optional layer */ }
-    BROWSE = ALL.filter(function (r) { return (disp(r) || r.im) && (r.a || (r.n === 6 && r.e) || (r.n === 8 && r.e)) && !r.o; });
+    BROWSE = ALL.filter(function (r) { return (disp(r) || r.im) && (r.a || (BAAR && BAAR[r.i]) || (r.n === 6 && r.e) || (r.n === 8 && r.e)) && !r.o; });
     buildGroups(); BROWSE = collapse(BROWSE);
     rebuildUser();
     $('count').textContent = ALL.length.toLocaleString('ar-EG') + ' كلمة — يُحمَّل الباقي…';
@@ -374,7 +377,7 @@
       var padd = (PNX.w || []).filter(function (r) { return !BYID.has(r.i); }); padd.forEach(function (r) { if (r.a) TRG[r.i] = 'mt22'; }); await pushChunks(padd); } } catch (e) { /* optional layer */ }
     applySvgSigns(); fixPlaceholders(); DV++;
     dedupe();
-    BROWSE = ALL.filter(function (r) { return (disp(r) || r.im) && (r.a || (r.n === 6 && r.e) || (r.n === 8 && r.e)) && !r.o; });
+    BROWSE = ALL.filter(function (r) { return (disp(r) || r.im) && (r.a || (BAAR && BAAR[r.i]) || (r.n === 6 && r.e) || (r.n === 8 && r.e)) && !r.o; });
     buildGroups(); BROWSE = collapse(BROWSE);
     rebuildUser();
     LOADED = true;
@@ -831,7 +834,9 @@
     var body = h('div', { class: 'body' },
       (plEl || paEl) ? h('div', { class: 'prow' }, plEl, paEl) : h('div', { class: 'prow' }, h('span', { class: 'ptl', text: '—' })),
       (mt && mt.f !== 'pl' && mt.f !== 'pa') ? h('div', { class: 'mt', text: mt.txt || ('تطابق حرفي في ' + FLABEL[mt.f] + ' · الموضع ' + (mt.p + 1)) }) : null,
-      ar && String(ar).trim()
+      (r.ba && (!String(ar || '').trim() || isMT(r)))
+        ? h('div', { class: 'ar bar', text: r.ba })
+        : ar && String(ar).trim()
         ? h('div', { class: 'ar' + (isMT(r) ? ' mtr' : ''), text: ar })
         : h('div', { class: 'ar fallback', text: E.cleanE(r) || r.d || '' }),
       cardVars(r)
@@ -1899,15 +1904,19 @@
         h('div', { class: 'ebl', text: 'النطق' }),
         h('div', { class: 'ebp', style: col ? 'color:' + col : '' }, h('span', { class: 'ebpl', text: pl || '—' }), pa ? h('span', { class: 'ebpa', text: pa }) : null),
         arT ? h('div', { class: 'ebl', text: 'الترجمة' }) : null,
-        arT ? h('div', { class: 'ebt' + (mtf ? ' mtr' : ''), style: (col && !mtf) ? 'color:' + col : '', text: arT }) : null,
-        arT && mtf ? h('div', { class: 'ebm', text: 'ترجمة آلية' }) : null,
+        arT ? h('div', { class: 'ebt' + (mtf === 'ba' ? ' bar' : mtf ? ' mtr' : ''), style: (col && !mtf) ? 'color:' + col : '', text: arT }) : null,
+        arT && mtf && mtf !== 'ba' ? h('div', { class: 'ebm', text: 'ترجمة آلية' }) : null,
+        arT && mtf === 'ba' ? h('div', { class: 'ebm2', text: 'ترجمة مكتبة الإسكندرية' }) : null,
         en ? h('div', { class: 'ebe', text: en }) : null,
         typ ? h('div', { class: 'ebk', text: typ }) : null);
       if (onclick) { bl.style.cursor = 'pointer'; bl.addEventListener('click', onclick); }
       return bl;
     }
-    var mainAr = hasAr ? ar : '';
-    var blocks = [entryBlock(r._pl, r._pa, mainAr || (r.e ? '' : ''), mainAr ? (r.e ? E.cleanE(r) : '') : (r.e ? E.cleanE(r) : ''), typeTxt, null, hasAr && isMT(r))];
+    var useBa = !!(r.ba && (!hasAr || isMT(r)));
+    var mainAr = useBa ? r.ba : hasAr ? ar : '';
+    var blocks = [entryBlock(r._pl, r._pa, mainAr || (r.e ? '' : ''), mainAr ? (r.e ? E.cleanE(r) : '') : (r.e ? E.cleanE(r) : ''), typeTxt, null, useBa ? 'ba' : (hasAr && isMT(r)))];
+    if (r.ba) panels.unshift(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'ترجمة مكتبة الإسكندرية' + (useBa && hasAr ? ' (معروضة بدل الترجمة الآلية)' : '') }), h('div', { class: 'bar', style: 'font-size:1.05rem', text: r.ba }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: BASRC ? BASRC.citation + ' ' + (BASRC.url || '') : '' }),
+      useBa && hasAr ? h('div', { class: 'lab', style: 'margin-top:8px', text: 'الترجمة الآلية السابقة' }) : null, useBa && hasAr ? h('div', { class: 'mtr', text: ar }) : null));
     dv.forEach(function (v) {
       var mem = BYID.get(v.id);
       blocks.push(entryBlock(v.kind === 'p' ? v.p : (r._pl || ''), v.kind === 'p' ? v.pa : (r._pa || ''), v.m, '', mem && (mem.yt || (mem.y && TYPES[mem.y])) || '', v.col, v.mt, function () { openRel(v.id); }));
