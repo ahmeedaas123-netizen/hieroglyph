@@ -152,7 +152,7 @@
   /* Writings for entries whose source record has no hieroglyph string (hx, from ha.json, never replaces h):
      s='a' = most frequent writing attested for the same TLA id in the TLA v18/v19 sentence corpora */
   function disp(r) { return r.h || r.hx || ''; }
-  var LEMQ = [], WDSRC = null, LEMQF = {}, LXSRC = null; var LEMO = [], ORSRC = null, LEMT = [], TNSRC = null, TNMT = null; var TLASRC = null, AAEWSRC = null, HRWSRC = null, MLSRC = null, VGSRC = null, DKSRC = null, DKMT = null, VEGASRC = null, VEGAMT = null;
+  var LEMQ = [], WDSRC = null, LEMQF = {}, LXSRC = null; var LEMO = [], ORSRC = null, LEMT = [], TNSRC = null, TNMT = null; var TLASRC = null, AAEWSRC = null, HRWSRC = null, MLSRC = null, VGSRC = null, DKSRC = null, DKMT = null, VEGASRC = null, VEGAMT = null, PNSRC = null, PNMT = null;
   var VGREP = null, VGMT = null;   // report of the Vygus 2018 import: { file, added, dup, ex, noGlyph }
   var HXLEM = 'كتابة من قائمة TLA Lemmata 2024 (مصدر المدخل نفسه)';
   var HXLX = 'كتابة من قائمة كلمات TLA الحالية (v19، واجهة LexFCS) — الشكل المعجمي للكلمة نفسها';
@@ -293,7 +293,7 @@
     var res = await res0;
     if (!res.ok) throw new Error('HTTP ' + res.status);
     var arr = await res.json();
-    ['app_new.json', 'apk2_new.json', 'aaew_new.json', 'hrw_new.json', 'ml_new.json', 'vg_new.json', 'dk_new.json', 'vega_new.json'].forEach(function (n) { PF[n] = fetch(n).catch(function () { return null; }); });
+    ['app_new.json', 'apk2_new.json', 'aaew_new.json', 'hrw_new.json', 'ml_new.json', 'vg_new.json', 'dk_new.json', 'vega_new.json', 'pn_new.json'].forEach(function (n) { PF[n] = fetch(n).catch(function () { return null; }); });
     arr.forEach(function (r) { r.h = r.h || ''; BYID.set(r.i, r); });
     ALL = arr; INDEXING = true; /* search fields are built after the first screen is shown: finishIndex() */
     try { var mr = await PF['ar_meta.json']; if (mr && mr.ok) { META = await mr.json(); MT1 = new Set(META.mt1 || []); MT2 = new Set(META.mt2 || []); MT3 = new Set(META.mt3 || []); MT4 = new Set(META.mt4 || []); MT5 = new Set(META.mt5 || []); MT6 = new Set(META.mt6 || []); MT7 = new Set(META.mt7 || []); } } catch (e) { /* provenance file optional */ }
@@ -368,6 +368,10 @@
     try { var vr = await (PF['vg_new.json'] || fetch('vg_new.json')); if (vr.ok) { var VG = await vr.json(); VGSRC = VG.src || null; VGMT = VG.mt || null; await addVygus(VG.w || [], !!VG.pre); } } catch (e) { /* optional layer */ }
     try { var dkr = await (PF['dk_new.json'] || fetch('dk_new.json')); if (dkr.ok) { var DK = await dkr.json(); DKSRC = DK.src || null; DKMT = DK.mt || null; await addDickson(DK.w || []); } } catch (e) { /* optional layer */ }
     try { var vgr = await (PF['vega_new.json'] || fetch('vega_new.json')); if (vgr.ok) { var VA = await vgr.json(); VEGASRC = VA.src || null; VEGAMT = VA.mt || null; await addVega(VA.w || [], VA.tr || {}); } } catch (e) { /* optional layer */ }
+    /* PNM (Persons and Names of the Middle Kingdom): personal names absent from the dictionary and from TLA; each spelling is its own entry; Arabic = machine translation (group mt22) */
+    try { var pnr = await (PF['pn_new.json'] || fetch('pn_new.json')); if (pnr.ok) { var PNX = await pnr.json(); PNSRC = PNX.src || null; PNMT = PNX.mt || null;
+      if (PNMT) { META = META || { groups: {} }; META.groups = META.groups || {}; META.groups.mt22 = PNMT; }
+      var padd = (PNX.w || []).filter(function (r) { return !BYID.has(r.i); }); padd.forEach(function (r) { if (r.a) TRG[r.i] = 'mt22'; }); await pushChunks(padd); } } catch (e) { /* optional layer */ }
     applySvgSigns(); fixPlaceholders(); DV++;
     dedupe();
     BROWSE = ALL.filter(function (r) { return (disp(r) || r.im) && (r.a || (r.n === 6 && r.e) || (r.n === 8 && r.e)) && !r.o; });
@@ -1851,7 +1855,8 @@
     if (r.e) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'English — المعنى الأصلي في المصدر الأكاديمي' }), h('div', { class: 'latin', text: r.e })));
     if (r.d) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'Deutsch — المعنى الأصلي في المصدر الأكاديمي' }), h('div', { class: 'latin', text: r.d })));
     if (r.w) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'المرجع' }), h('div', { class: 'latin', text: r.w })));
-    if (r.dk && DKSRC) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مدخل جديد — من قاموس Paul Dickson 2006 (طبقة مستقلة' + (r.a ? '، الترجمة العربية آلية' : '') + ')' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'المصدر: ' + DKSRC.name + ' — صفحة ' + r.pg + ' — النقل في المصدر (MdC): ' + r.tl + ' — الرموز كما في المصدر: ' + (r.gs || r.g) + ' — ترتيب العلامات: ' + (r.mdc || r.g) + (r.yt ? ' — النوع: ' + r.yt : '') + '. ' + DKSRC.citation })));
+    if (r.pn && PNSRC) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مدخل جديد — اسم شخص من قاعدة PNM (طبقة مستقلة، الترجمة العربية آلية)' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'المصدر: ' + PNSRC.name + ' — ' + (PNSRC.version || '') + ' — رقم الاسم في PNM: ' + r.pn + ' (' + (PNSRC.url || '') + r.pn + ') — رموز Gardiner: ' + r.g + (r.mdc ? ' — الترتيب: ' + r.mdc : '') + '. الرخصة: ' + (PNSRC.license || '') + '. ' + (PNSRC.citation || '') })));
+    else if (r.dk && DKSRC) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مدخل جديد — من قاموس Paul Dickson 2006 (طبقة مستقلة' + (r.a ? '، الترجمة العربية آلية' : '') + ')' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'المصدر: ' + DKSRC.name + ' — صفحة ' + r.pg + ' — النقل في المصدر (MdC): ' + r.tl + ' — الرموز كما في المصدر: ' + (r.gs || r.g) + ' — ترتيب العلامات: ' + (r.mdc || r.g) + (r.yt ? ' — النوع: ' + r.yt : '') + '. ' + DKSRC.citation })));
     else if (r.vg && VGSRC) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مدخل جديد — من قاموس Mark Vygus 2018 (طبقة مستقلة' + (r.a ? '، الترجمة العربية آلية' : '، بانتظار الترجمة العربية') + ')' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'المصدر: ' + VGSRC.name + ' — صفحة ' + r.pg + ' — النقل في المصدر (MdC): ' + r.tl + ' — الرموز كما في المصدر: ' + (r.gs || r.g) + (r.yt ? ' — النوع: ' + r.yt : '') + (r.nt ? ' — ملاحظة المصدر: ' + r.nt : '') + '. ' + VGSRC.citation })));
     else if (r.n === 4 && BKSRC) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مدخل جديد — من الكتاب (صورة الكلمة الأصلية)' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'المصدر: ' + BKSRC.name + ' — ' + (r.w || '') + '. ' + BKSRC.citation })));
     else if (r.n === 6 && r.ml && MLSRC) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مدخل جديد — من المجموعة المعجمية (طبقة مستقلة' + (r.a ? '' : '، بانتظار الترجمة العربية') + ')' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'المصدر: ' + ({ vygus_2018: 'Vygus 2018', dickson_2006: 'Dickson 2006', ancient_egypt_co_uk: 'ancient-egypt.co.uk' }[r.ml] || r.ml) + ' (' + r.mid + ') — رموز Gardiner: ' + (r.g || 'بلا رموز') + '. ' + MLSRC.citation })));
@@ -2671,6 +2676,7 @@
   function srcName(r) {
     function nm(x, d) { return (x && x.name) || d; }
     if (r.u) return 'كلمة أضفتها أنت';
+    if (r.pn) return nm(PNSRC, 'PNM — Persons and Names of the Middle Kingdom');
     if (r.vga) return nm(VEGASRC, 'VÉgA — Vocabulaire de l\'Égyptien Ancien');
     if (r.dk) return nm(DKSRC, 'Paul Dickson, Dictionary of Middle Egyptian (2006)');
     if (r.vg) return nm(VGSRC, 'Mark Vygus, Middle Egyptian Dictionary (2018)');
