@@ -152,12 +152,14 @@
   /* Writings for entries whose source record has no hieroglyph string (hx, from ha.json, never replaces h):
      s='a' = most frequent writing attested for the same TLA id in the TLA v18/v19 sentence corpora */
   function disp(r) { return r.h || r.hx || ''; }
+  var XF2 = null, XF2SRC = null, WMLATE = {};
   var LEMQ = [], WDSRC = null, LEMQF = {}, LXSRC = null, BAAR = null, BASRC = null; var LEMO = [], ORSRC = null, LEMT = [], TNSRC = null, TNMT = null; var TLASRC = null, AAEWSRC = null, HRWSRC = null, MLSRC = null, VGSRC = null, DKSRC = null, DKMT = null, VEGASRC = null, VEGAMT = null, PNSRC = null, PNMT = null;
   var VGREP = null, VGMT = null;   // report of the Vygus 2018 import: { file, added, dup, ex, noGlyph }
   var HXLEM = 'كتابة من قائمة TLA Lemmata 2024 (مصدر المدخل نفسه)';
   var HXLX = 'كتابة من قائمة كلمات TLA الحالية (v19، واجهة LexFCS) — الشكل المعجمي للكلمة نفسها';
   var HXKK = 'كتابة من ويكيقاموس (Wiktionary) المصري القديم، مطابقة بالنطق'; var KKSRC = null, KKSV = {}, WMSRC = null;
-  function hxLabel(r) { return r.hs && r.hs.src === 'lx' ? HXLX : r.hs && r.hs.src === 'kk' ? HXKK : r.hs && r.hs.src === 'lem' ? HXLEM : HXLABEL; }
+  var HXAED = 'كتابة مشهودة لنفس الكلمة في AED (Ancient Egyptian Dictionary، مستخرجة من نصوص TLA)', HXX = 'كتابة الكلمة نفسها (نفس النطق والمعنى) في مدخل آخر بالقاموس';
+  function hxLabel(r) { return r.hs && r.hs.src === 'aed' ? HXAED : r.hs && r.hs.src === 'x' ? HXX : r.hs && r.hs.src === 'lx' ? HXLX : r.hs && r.hs.src === 'kk' ? HXKK : r.hs && r.hs.src === 'lem' ? HXLEM : HXLABEL; }
   var HXLABEL = 'كتابة مشهودة في نصوص TLA (v18/v19) — ليست كتابة المعجم';
 
   /* ---------- documentation of the Arabic translation ----------
@@ -308,7 +310,7 @@
       (EX.w || []).forEach(function (r) { if (BYID.has(r.i)) return; reindex(r); ALL.push(r); BYID.set(r.i, r); }); } } catch (e) { /* optional layer */ }
     try { var ur = await PF['usr_new.json']; if (ur && ur.ok) { var UX = await ur.json(); USRSRC = UX.src || null;
       (UX.w || []).forEach(function (r) { if (BYID.has(r.i)) return; reindex(r); ALL.push(r); BYID.set(r.i, r); }); } } catch (e) { /* optional layer */ }
-    try { var lr = await PF['lem_new.json']; if (lr && lr.ok) { var LX = await lr.json(); LEMSRC = LX.src || null; LEMO = LX.o || []; ORSRC = LX.src2 || null; LEMQ = LX.q || []; WDSRC = LX.src4 || null; LEMQF = LX.qf || {}; LEMT = LX.t || []; TNSRC = LX.src3 || null; TNMT = LX.mt3 || null; LXSRC = LX.src5 || null;
+    try { var lr = await PF['lem_new.json']; if (lr && lr.ok) { var LX = await lr.json(); LEMSRC = LX.src || null; LEMO = LX.o || []; ORSRC = LX.src2 || null; LEMQ = LX.q || []; WDSRC = LX.src4 || null; LEMQF = LX.qf || {}; LEMT = LX.t || []; TNSRC = LX.src3 || null; TNMT = LX.mt3 || null; LXSRC = LX.src5 || null; XF2 = LX.xf2 || null; XF2SRC = LX.src6 || null;
       Object.keys(LX.xf || {}).forEach(function (id) { var r = BYID.get(id); if (r && !r.h && !r.hx) { r.hx = LX.xf[id]; r.hs = { src: 'lx' }; } });
       (LX.w || []).forEach(function (r) { if (BYID.has(r.i)) return; reindex(r); ALL.push(r); BYID.set(r.i, r); }); } } catch (e) { /* optional layer */ }
     try { var kr = await PF['kk_new.json']; if (kr && kr.ok) { var KX = await kr.json(); KKSRC = KX.src || null; KKSV = KX.sv || {};
@@ -348,7 +350,7 @@
       Object.keys(TRD.groups || {}).forEach(function (k) { META.groups[k] = TRD.groups[k]; });
       Object.keys(TRD.t || {}).forEach(function (gk) { var m = TRD.t[gk]; Object.keys(m).forEach(function (id) { var r = BYID.get(id); if (r && !r.a) { r.a = m[id]; TRG[id] = gk; if (r.im || r.ar) reindex(r); else { r._fa = ' ' + E.foldAr(r.a) + ' '; r._hasAr = !!String(r.a).trim(); } } }); }); } } catch (e) { /* optional layer */ }
     try { var wr = await PF['wm_new.json']; if (wr && wr.ok) { var WMX = await wr.json(); WMSRC = WMX.src || null;
-      Object.keys(WMX.m || {}).forEach(function (id) { var m = WMX.m[id], r = BYID.get(id), sr = BYID.get(m.s); if (!r || !sr || r.t || r.e) return;
+      Object.keys(WMX.m || {}).forEach(function (id) { var m = WMX.m[id], r = BYID.get(id), sr = BYID.get(m.s); if (r && !sr && !r.t) WMLATE[id] = m; if (!r || !sr || r.t) return; if (r.e) { if (!m.p) return; r.t = m.t; r.wm = { s: m.s, t: m.t, k: m.k || 1, o: 0, c: m.c || 0, p: 1 }; reindex(r); return; }
         r.t = m.t; r.e = m.e; if (m.d) r.d = m.d; r.a = m.a; if (m.y) r.y = m.y; r.wm = { s: m.s, t: m.t, k: m.k || 1, o: m.o || 0, c: m.c || 0 };
         if (TRG[m.s]) TRG[id] = TRG[m.s]; [MT1, MT2, MT3, MT4, MT5, MT6, MT7].forEach(function (S) { if (S.has(m.s)) S.add(id); });
         reindex(r); }); } } catch (e) { /* optional layer */ }
@@ -375,6 +377,11 @@
     try { var pnr = await (PF['pn_new.json'] || fetch('pn_new.json')); if (pnr.ok) { var PNX = await pnr.json(); PNSRC = PNX.src || null; PNMT = PNX.mt || null;
       if (PNMT) { META = META || { groups: {} }; META.groups = META.groups || {}; META.groups.mt22 = PNMT; }
       var padd = (PNX.w || []).filter(function (r) { return !BYID.has(r.i); }); padd.forEach(function (r) { if (r.a) TRG[r.i] = 'mt22'; }); await pushChunks(padd); } } catch (e) { /* optional layer */ }
+    try { Object.keys(WMLATE).forEach(function (id) { var m = WMLATE[id], r = BYID.get(id), sr = BYID.get(m.s); if (!r || !sr || r.t) return; if (r.e) { if (!m.p) return; r.t = m.t; r.wm = { s: m.s, t: m.t, k: m.k || 1, o: 0, c: m.c || 0, p: 1 }; reindex(r); return; }
+        r.t = m.t; r.e = m.e; if (m.d) r.d = m.d; r.a = m.a; if (m.y) r.y = m.y; r.wm = { s: m.s, t: m.t, k: m.k || 1, o: m.o || 0, c: m.c || 0 };
+        if (TRG[m.s]) TRG[id] = TRG[m.s]; [MT1, MT2, MT3, MT4, MT5, MT6, MT7].forEach(function (S) { if (S.has(m.s)) S.add(id); });
+        reindex(r); }); WMLATE = {}; } catch (e) { /* optional layer */ }
+    try { if (XF2) Object.keys(XF2).forEach(function (id) { var r = BYID.get(id), v = XF2[id]; if (r && !r.h && !r.hx) { r.hx = v[0]; r.hs = v[1] === 'aed' ? { src: 'aed', n: v[2] } : { src: 'x', f: v[2] }; } }); } catch (e) { /* optional layer */ }
     applySvgSigns(); fixPlaceholders(); DV++;
     dedupe();
     BROWSE = ALL.filter(function (r) { return (disp(r) || r.im) && (r.a || (BAAR && BAAR[r.i]) || (r.n === 6 && r.e) || (r.n === 8 && r.e)) && !r.o; });
@@ -819,7 +826,7 @@
     var tags = [];
     if (r.yt) tags.push(h('span', { class: 'tag', text: r.yt })); else if (r.y && TYPES[r.y]) tags.push(h('span', { class: 'tag', text: TYPES[r.y] }));
     if (subLabel(r)) tags.push(h('span', { class: 'tag', text: subLabel(r), title: r.s }));
-    if (!r.h && r.hx) tags.push(h('span', { class: 'tag', text: (r.hs && r.hs.src === 'lx') ? 'كتابة قائمة TLA (v19)' : (r.hs && r.hs.src === 'kk') ? 'كتابة ويكيقاموس' : (r.hs && r.hs.src === 'lem') ? 'كتابة قائمة TLA 2024' : 'كتابة مشهودة (v18/v19)', title: hxLabel(r) }));
+    if (!r.h && r.hx) tags.push(h('span', { class: 'tag', text: (r.hs && r.hs.src === 'aed') ? 'كتابة AED' : (r.hs && r.hs.src === 'x') ? 'كتابة من مدخل مطابق' : (r.hs && r.hs.src === 'lx') ? 'كتابة قائمة TLA (v19)' : (r.hs && r.hs.src === 'kk') ? 'كتابة ويكيقاموس' : (r.hs && r.hs.src === 'lem') ? 'كتابة قائمة TLA 2024' : 'كتابة مشهودة (v18/v19)', title: hxLabel(r) }));
     else if (!r.h && !r.im) tags.push(h('span', { class: 'tag old', text: 'بدون رمز في المصدر' }));
     if (effAr(r) && prov(r).st !== 'unreviewed') tags.push(h('span', { class: 'tag mine', text: (prov(r).st === 'confirmed' ? '✓ ' : '') + STATUS[prov(r).st] }));
     if (r._pf && r._pf !== 'ph') tags.push(h('span', { class: 'tag old', text: 'منطوق غير موثوق (خطأ استخراج)', title: PFNOTE[r._pf] }));
@@ -1153,7 +1160,7 @@
       if (hq) {
         var seen = new Set(current.map(function (r) { return r.i; }));
         var xs = base.filter(function (r) { return !r.h && r.hx && !seen.has(r.i) && r.hx.indexOf(hq) !== -1; });
-        xs.forEach(function (r) { r._mt = { f: 'hx', p: r.hx.indexOf(hq), len: hq.length, txt: (r.hs && r.hs.src === 'lx') ? 'تطابق في كتابة قائمة TLA (v19)' : (r.hs && r.hs.src === 'kk') ? 'تطابق في كتابة ويكيقاموس' : (r.hs && r.hs.src === 'lem') ? 'تطابق في كتابة قائمة TLA Lemmata 2024' : 'تطابق في كتابة مشهودة في نصوص TLA (v18/v19) — ليست كتابة المعجم' }; });
+        xs.forEach(function (r) { r._mt = { f: 'hx', p: r.hx.indexOf(hq), len: hq.length, txt: (r.hs && r.hs.src === 'aed') ? 'تطابق في كتابة AED' : (r.hs && r.hs.src === 'x') ? 'تطابق في كتابة من مدخل مطابق' : (r.hs && r.hs.src === 'lx') ? 'تطابق في كتابة قائمة TLA (v19)' : (r.hs && r.hs.src === 'kk') ? 'تطابق في كتابة ويكيقاموس' : (r.hs && r.hs.src === 'lem') ? 'تطابق في كتابة قائمة TLA Lemmata 2024' : 'تطابق في كتابة مشهودة في نصوص TLA (v18/v19) — ليست كتابة المعجم' }; });
         xs.forEach(function (r) { TIER.set(r, r.hx === hq ? 1 : r.hx.indexOf(hq) === 0 ? 2 : 3); });
         current = tierSort(current.concat(xs), TIER);
       }
@@ -1842,7 +1849,7 @@
     var tags = [];
     if (r.yt) tags.push(h('span', { class: 'tag', text: r.yt })); else if (r.y && TYPES[r.y]) tags.push(h('span', { class: 'tag', text: TYPES[r.y] }));
     if (subLabel(r)) tags.push(h('span', { class: 'tag', text: subLabel(r), title: r.s }), h('span', { class: 'tag old', text: 'المصدر: ' + r.s }));
-    if (!r.h && r.hx) tags.push(h('span', { class: 'tag', text: (r.hs && r.hs.src === 'lx') ? 'كتابة قائمة TLA (v19)' : (r.hs && r.hs.src === 'kk') ? 'كتابة ويكيقاموس' : (r.hs && r.hs.src === 'lem') ? 'كتابة قائمة TLA 2024' : 'كتابة مشهودة (v18/v19)', title: hxLabel(r) }));
+    if (!r.h && r.hx) tags.push(h('span', { class: 'tag', text: (r.hs && r.hs.src === 'aed') ? 'كتابة AED' : (r.hs && r.hs.src === 'x') ? 'كتابة من مدخل مطابق' : (r.hs && r.hs.src === 'lx') ? 'كتابة قائمة TLA (v19)' : (r.hs && r.hs.src === 'kk') ? 'كتابة ويكيقاموس' : (r.hs && r.hs.src === 'lem') ? 'كتابة قائمة TLA 2024' : 'كتابة مشهودة (v18/v19)', title: hxLabel(r) }));
     else if (!r.h && !r.im) tags.push(h('span', { class: 'tag old', text: 'بدون رمز في المصدر' }));
     if (effAr(r) && prov(r).st !== 'unreviewed') tags.push(h('span', { class: 'tag mine', text: (prov(r).st === 'confirmed' ? '✓ ' : '') + STATUS[prov(r).st] }));
     if (r.u) tags.push(h('span', { class: 'tag mine', text: 'كلمتي' }));
@@ -1877,6 +1884,8 @@
     else if (r.n && TLASRC) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مدخل جديد — طبقة مستقلة' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'المصدر: ' + TLASRC.name + ' — ' + TLASRC.version + ' — ' + TLASRC.license + ' — معرّف TLA: ' + r.i + (r.tl ? ' — النقل الأصلي في المصدر: ' + r.tl : '') + (r.hr ? ' — الكتابة في المصدر (بعلامات إضافية): ' + r.hr : '') + '. ' + TLASRC.citation })));
     if (r.wm && WMSRC) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'النطق والمعنى منقولان بالمطابقة الحرفية للكتابة' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'هذا المدخل (من قاموس الأندرويد) ' + (r.wm.o ? 'علاماته الهيروغليفية هي نفسها في مدخل آخر لكن بترتيب مختلف' : 'كتابته الهيروغليفية مطابقة تمامًا لكتابة مدخل آخر') + (r.wm.c ? ' (تسلسل الأكواد نفسه) في مدخل أو أكثر تعود للكلمة نفسها بنطق أو معنى متقارب (' + r.wm.t + ')، فنُقل نطق أرجحها' + (r.wm.k > 1 ? ' وجُمعت معانيها المتميزة (' + r.wm.k + ') وبينها «|»' : ' ومعناها') : r.wm.k > 1 ? ' بنفس النطق (' + r.wm.t + ') وله في القاموس ' + r.wm.k + ' معانٍ مختلفة، فجُمعت هنا وبينها «|»، ويبقى لك اختيار الأنسب' : ' (' + r.wm.t + '، رقم ' + r.wm.s + ')، فنُقل منه النطق والمعنى والترجمة كما هي') + '. حالة الترجمة تبقى كما في المدخل المصدر، ولم تُغيَّر أي بيانات أصلية.' })));
     if (r.n === 8 && KKSRC) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مدخل جديد — من ويكيقاموس المصري القديم (طبقة مستقلة، المعنى بالإنجليزية بلا ترجمة عربية)' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'المصدر: ' + KKSRC.name + ' — ' + KKSRC.license + '. ' + KKSRC.citation })));
+    if (!r.h && r.hx && r.hs && r.hs.src === 'aed') panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مصدر الكتابة الهيروغليفية' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'سجل هذا المدخل لا يتضمن كتابة هيروغليفية. الكتابة المعروضة هي أكثر كتابة وردت لنفس الكلمة (رقم ' + r.i + ') في ' + (XF2SRC ? XF2SRC.aed : 'AED') + ' — عدد مرات ورودها: ' + (r.hs.n || 1) + '. ترتيب العلامات خطي (بدون تنسيق المجموعات). لم تُغيَّر أي بيانات أصلية.' })));
+    if (!r.h && r.hx && r.hs && r.hs.src === 'x') panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مصدر الكتابة الهيروغليفية' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'سجل هذا المدخل لا يتضمن كتابة هيروغليفية. الكتابة المعروضة منقولة من مدخل آخر في القاموس (رقم ' + r.hs.f + ') له النطق نفسه ومعنى متطابق. لم تُغيَّر أي بيانات أصلية.' })));
     if (!r.h && r.hx && r.hs && r.hs.src === 'lx') panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مصدر الكتابة الهيروغليفية' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'سجل هذا المدخل لا يتضمن كتابة هيروغليفية. الكتابة المعروضة هي الشكل المعجمي للكلمة نفسها (رقم TLA ' + r.i + ') في ' + (LXSRC ? LXSRC.name : 'قائمة كلمات TLA') + '. لم تُغيَّر أي بيانات أصلية.' })));
     if (!r.h && r.hx && r.hs && r.hs.src === 'kk') panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مصدر الكتابة الهيروغليفية' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'سجل هذا المدخل لا يتضمن كتابة هيروغليفية. الكتابة المعروضة من مدخل «' + r.hs.k + '» في ويكيقاموس المصري القديم (CC BY-SA 4.0)، طابقتها بالنطق' + (r.hs.c ? ' ومعها تطابق المعنى الإنجليزي لأن النطق يتكرر في المعجم' : ' وهو نطق فريد في المعجم') + '. لم تُغيَّر أي بيانات أصلية.' })));
     else if (!r.h && r.hx && r.hs && r.hs.src === 'lem') panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مصدر الكتابة الهيروغليفية' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'سجل هذا المدخل في المعجم الأصلي بلا كتابة هيروغليفية. الكتابة المعروضة وردت لنفس رقم TLA (' + r.i + ') في قائمة TLA Lemmata in Wikidata 2024 (CC BY-SA 4.0)، ولم تُغيَّر أي بيانات أصلية.' })));
