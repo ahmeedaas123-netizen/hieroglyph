@@ -1947,8 +1947,47 @@
     var menuBtn = h('button', { class: 'iconbtn', 'aria-label': 'المزيد', text: '⋯' });
     menuBtn.addEventListener('click', function (ev) { ev.stopPropagation(); menu.style.display = menu.style.display === 'none' ? 'block' : 'none'; });
     head.querySelector('.acts').append(menuBtn);
-    sheet.append(head, menu, h('div', { class: 'detail fadein' }, big, gline, blocks, more));
+    sheet.append(head, menu, h('div', { class: 'detail fadein' }, big, gline, blocks, attBlock(r), more));
     sheet.classList.add('open'); sheet.scrollTop = 0; document.body.style.overflow = 'hidden';
+  }
+
+  /* Attestations: sentences from the TLA corpus (AED-TEI, CC BY-SA 4.0) that contain this word. Loaded per shard on demand. */
+  var ATT = {};
+  function attLemma(r) {
+    var c = (r.n === 5 && r.lm) ? r.lm : (r.wm && r.wm.s) ? r.wm.s : (r.lm || r.i);
+    c = String(c || ''); return /^\d{1,7}$/.test(c) ? c : '';
+  }
+  function attShard(lm) {
+    var k = parseInt(lm, 10) % 64, f = 'att/' + (k < 10 ? '0' : '') + k + '.json';
+    if (!ATT[f]) ATT[f] = fetch(f).then(function (x) { if (!x.ok) throw 0; return x.json(); }).catch(function () { delete ATT[f]; return null; });
+    return ATT[f];
+  }
+  function attBlock(r) {
+    var lm = attLemma(r); if (!lm) return null;
+    var box = h('div', { class: 'attbox' });
+    var btn = h('button', { class: 'attbtn', text: 'جمل من النصوص فيها هذه الكلمة ›' });
+    box.append(btn);
+    attShard(lm).then(function (d) { var e = d && d.l && d.l[lm]; if (!e) { box.remove(); return; } btn.textContent = 'جمل من النصوص فيها هذه الكلمة (' + e.n.toLocaleString('ar-EG') + ') ›'; });
+    btn.onclick = function () {
+      btn.disabled = true;
+      attShard(lm).then(function (d) {
+        var e = d && d.l && d.l[lm]; btn.remove();
+        if (!e) { box.append(h('div', { class: 'attnote', text: 'لا توجد جمل لهذه الكلمة في النصوص المتاحة.' })); return; }
+        box.append(h('div', { class: 'attnote', text: 'وردت في ' + e.n.toLocaleString('ar-EG') + ' جملة في نصوص TLA' + (e.n > e.s.length ? ' — تُعرض ' + e.s.length.toLocaleString('ar-EG') + ' منها (الأوضح والأكمل، من نصوص مختلفة)' : '') + '. الكلمة مظللة في كل جملة.' }));
+        e.s.forEach(function (x) {
+          var hw = x[0].split(' '), tw = x[1].split(' '), p = x[4], T = d.t[x[3]] || ['', '', ''];
+          var hl = h('div', { class: 'atthi' });
+          hw.forEach(function (w, ix) { var el = (w && w !== '…' && HIERO_OK) ? hieroEl('attw', w, 1.55) : h('span', { class: 'attw miss', text: '…' }); if (ix === p) el.classList.add('atton'); hl.append(el); });
+          var tl = h('div', { class: 'atttl latin' });
+          tw.forEach(function (w, ix) { tl.append(h('span', { class: ix === p ? 'atton' : '', text: w }), document.createTextNode(' ')); });
+          box.append(h('div', { class: 'attcard' }, hl, tl,
+            x[2] ? h('div', { class: 'atttr', text: x[2] }) : null,
+            h('div', { class: 'attsrc', text: (T[0] || '') + (x[5] ? ' — سطر ' + x[5] : '') + (T[1] ? ' — ' + T[1] : '') })));
+        });
+        box.append(h('div', { class: 'attnote', text: 'المصدر: نصوص Thesaurus Linguae Aegyptiae (BBAW/SAW) كما نشرها Simon D. Schweitzer في AED-TEI (CC BY-SA 4.0). الترجمة ألمانية من المصدر كما هي. «…» = علامة غير مسجلة في المصدر أو بلا مقابل في Unicode. العلامات بترتيبها في المصدر (بدون تنسيق المربعات).' }));
+      });
+    };
+    return box;
   }
 
   function relatedBySigns(r) {
