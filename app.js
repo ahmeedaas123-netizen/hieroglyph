@@ -1999,7 +1999,7 @@
             hw.forEach(function (w, ix) { var el = (w && w !== '…' && HIERO_OK) ? hieroEl('attw', w, 1.55) : h('span', { class: 'attw miss', text: '…' }); if (ix === p) el.classList.add('atton'); hl.append(el); });
             var tl = h('div', { class: 'atttl latin' });
             tw.forEach(function (w, ix) { tl.append(h('span', { class: ix === p ? 'atton' : '', text: w }), document.createTextNode(' ')); });
-            box.insertBefore(h('div', { class: 'attcard' }, hl, tl, x[2] ? h('div', { class: 'atttr', text: x[2] }) : null,
+            box.insertBefore(h('div', { class: 'attcard' }, hl, tl, x[5] ? h('div', { class: 'attar' }, h('span', { class: 'attmt', text: 'ترجمة آلية' }), document.createTextNode(' ' + x[5])) : null, x[2] ? h('div', { class: x[5] ? 'atttr attde' : 'atttr', text: x[2] }) : null,
               h('div', { class: 'attsrc', text: (T[0] || '') + (x[4] ? ' — سطر ' + x[4] : '') + (T[1] ? ' — ' + T[1] : '') })), more);
           });
           shown += part.length; more.disabled = false;
@@ -2012,7 +2012,7 @@
           list = (v[0] && v[0][lm]) || []; texts = v[1]; btn.remove();
           box.append(h('div', { class: 'attnote', text: 'كل الجمل التي وردت فيها الكلمة في نصوص TLA: ' + list.length.toLocaleString('ar-EG') + ' جملة، مرتبة من الأوضح والأكمل. الكلمة مظللة في كل جملة.' + (L.via ? ' (هذا المدخل من قاموس آخر؛ الجمل للكلمة المطابقة له نطقًا ومعنى: ' + L.via.t + ' — ' + (L.via.e || '') + ')' : '') }));
           box.append(more);
-          box.append(h('div', { class: 'attnote', text: 'المصدر: نصوص Thesaurus Linguae Aegyptiae (BBAW/SAW) كما نشرها Simon D. Schweitzer في AED-TEI (CC BY-SA 4.0). الترجمة ألمانية من المصدر كما هي. «…» = كلمة بلا علامات مسجلة في المصدر أو بلا مقابل في Unicode. العلامات بترتيبها في المصدر (بدون تنسيق المربعات).' }));
+          box.append(h('div', { class: 'attnote', text: 'المصدر: نصوص Thesaurus Linguae Aegyptiae (BBAW/SAW) كما نشرها Simon D. Schweitzer في AED-TEI (CC BY-SA 4.0). الترجمة الألمانية من المصدر كما هي. الترجمة العربية آلية من الألمانية (نموذج OPUS-MT من جامعة هلسنكي) وقد تخطئ؛ الألمانية هي الأصل. «…» = كلمة بلا علامات مسجلة في المصدر أو بلا مقابل في Unicode. العلامات بترتيبها في المصدر (بدون تنسيق المربعات).' }));
           page();
         });
       };
