@@ -152,7 +152,7 @@
   /* Writings for entries whose source record has no hieroglyph string (hx, from ha.json, never replaces h):
      s='a' = most frequent writing attested for the same TLA id in the TLA v18/v19 sentence corpora */
   function disp(r) { return r.h || r.hx || ''; }
-  var XF2 = null, XF2SRC = null, WMLATE = {};
+  var XF2 = null, XF2SRC = null, WMLATE = {}, LEMA = [], AEDSPSRC = null;
   var LEMQ = [], WDSRC = null, LEMQF = {}, LXSRC = null, BAAR = null, BASRC = null; var LEMO = [], ORSRC = null, LEMT = [], TNSRC = null, TNMT = null; var TLASRC = null, AAEWSRC = null, HRWSRC = null, MLSRC = null, VGSRC = null, DKSRC = null, DKMT = null, VEGASRC = null, VEGAMT = null, PNSRC = null, PNMT = null;
   var VGREP = null, VGMT = null;   // report of the Vygus 2018 import: { file, added, dup, ex, noGlyph }
   var HXLEM = 'كتابة من قائمة TLA Lemmata 2024 (مصدر المدخل نفسه)';
@@ -310,7 +310,7 @@
       (EX.w || []).forEach(function (r) { if (BYID.has(r.i)) return; reindex(r); ALL.push(r); BYID.set(r.i, r); }); } } catch (e) { /* optional layer */ }
     try { var ur = await PF['usr_new.json']; if (ur && ur.ok) { var UX = await ur.json(); USRSRC = UX.src || null;
       (UX.w || []).forEach(function (r) { if (BYID.has(r.i)) return; reindex(r); ALL.push(r); BYID.set(r.i, r); }); } } catch (e) { /* optional layer */ }
-    try { var lr = await PF['lem_new.json']; if (lr && lr.ok) { var LX = await lr.json(); LEMSRC = LX.src || null; LEMO = LX.o || []; ORSRC = LX.src2 || null; LEMQ = LX.q || []; WDSRC = LX.src4 || null; LEMQF = LX.qf || {}; LEMT = LX.t || []; TNSRC = LX.src3 || null; TNMT = LX.mt3 || null; LXSRC = LX.src5 || null; XF2 = LX.xf2 || null; XF2SRC = LX.src6 || null;
+    try { var lr = await PF['lem_new.json']; if (lr && lr.ok) { var LX = await lr.json(); LEMSRC = LX.src || null; LEMO = LX.o || []; ORSRC = LX.src2 || null; LEMQ = LX.q || []; WDSRC = LX.src4 || null; LEMQF = LX.qf || {}; LEMT = LX.t || []; TNSRC = LX.src3 || null; TNMT = LX.mt3 || null; LXSRC = LX.src5 || null; XF2 = LX.xf2 || null; XF2SRC = LX.src6 || null; LEMA = LX.a || []; AEDSPSRC = LX.src7 || null;
       Object.keys(LX.xf || {}).forEach(function (id) { var r = BYID.get(id); if (r && !r.h && !r.hx) { r.hx = LX.xf[id]; r.hs = { src: 'lx' }; } });
       (LX.w || []).forEach(function (r) { if (BYID.has(r.i)) return; reindex(r); ALL.push(r); BYID.set(r.i, r); }); } } catch (e) { /* optional layer */ }
     try { var kr = await PF['kk_new.json']; if (kr && kr.ok) { var KX = await kr.json(); KKSRC = KX.src || null; KKSV = KX.sv || {};
@@ -381,6 +381,11 @@
         r.t = m.t; r.e = m.e; if (m.d) r.d = m.d; r.a = m.a; if (m.y) r.y = m.y; r.wm = { s: m.s, t: m.t, k: m.k || 1, o: m.o || 0, c: m.c || 0 };
         if (TRG[m.s]) TRG[id] = TRG[m.s]; [MT1, MT2, MT3, MT4, MT5, MT6, MT7].forEach(function (S) { if (S.has(m.s)) S.add(id); });
         reindex(r); }); WMLATE = {}; } catch (e) { /* optional layer */ }
+    /* AED: other attested spellings of dictionary words, each its own entry. Pronunciation, meaning and Arabic come from the word itself. */
+    try { var aadd = []; LEMA.forEach(function (r) { if (BYID.has(r.i)) return; var L = BYID.get(r.lm); if (!L || !L.t) return;
+        r.n = 5; r.sx = 'a'; r.t = L.t; if (L.e) r.e = L.e; if (L.d) r.d = L.d; if (L.y) r.y = L.y; if (L.s) r.s = L.s; if (L.w) r.w = L.w; if (L.a) r.a = L.a;
+        if (TRG[r.lm]) TRG[r.i] = TRG[r.lm]; [MT1, MT2, MT3, MT4, MT5, MT6, MT7].forEach(function (S) { if (S.has(r.lm)) S.add(r.i); });
+        aadd.push(r); }); LEMA = []; await pushChunks(aadd); } catch (e) { /* optional layer */ }
     try { if (XF2) Object.keys(XF2).forEach(function (id) { var r = BYID.get(id), v = XF2[id]; if (r && !r.h && !r.hx) { r.hx = v[0]; r.hs = v[1] === 'aed' ? { src: 'aed', n: v[2] } : { src: 'x', f: v[2] }; } }); } catch (e) { /* optional layer */ }
     applySvgSigns(); fixPlaceholders(); DV++;
     dedupe();
@@ -1876,6 +1881,7 @@
     else if (r.n === 6 && APPSRC) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: r.vy === 2 ? 'مدخل جديد — من قوائم كلمات Hierowords (طبقة مستقلة' + (r.a ? '' : '، بانتظار الترجمة العربية') + ')' : r.vy ? 'مدخل جديد — من قاموس Mark Vygus (طبقة مستقلة' + (r.a ? '' : '، بانتظار الترجمة العربية') + ')' : r.lm ? 'مدخل جديد — كتابة أخرى مربوطة بمدخل TLA (طبقة مستقلة)' : r.a ? 'مدخل جديد — من تطبيق الأندرويد (الرسم والنطق والمعنى كما زوّد بها المستخدم)' : 'مدخل جديد — رسم فقط (بانتظار النطق والمعنى)' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'المصدر: ' + APPSRC.name + ' — رموز Gardiner: ' + r.g + (r.mdc ? ' — الترميز الأصلي في المصدر: ' + r.mdc : '') + '. ' + APPSRC.citation + (r.lm ? ' — ربط الكتابة بالمدخل: ذكرت قائمة كتابات AED (Ancient Egyptian Dictionary، TLA، CC BY-SA 4.0) هذه الكتابة ضمن كتابات المدخل رقم TLA ' + r.lm + '، ومنه نُقلت النقحرة والمعنى والنوع (كما في المدخل الأصلي).' : '') + (r.vy === 2 ? ' — الرموز والنقحرة والمعنى الإنجليزي من قائمة كلمات في صيغة Hierowords (اسم الملف في الملاحظة)؛ للدراسة الشخصية فقط. النقحرة محوَّلة من ترميز MdC.' : r.vy ? ' — الرموز والنقحرة والمعنى الإنجليزي والنوع من قاموس Mark Vygus (ملف Hierowords، يُستخدم للدراسة الشخصية غير التجارية فقط؛ لا تشارك هذه الصفحة علناً). النقحرة محوَّلة من ترميز MdC.' : '') + (r.nt ? ' ملاحظة: ' + r.nt : '') })));
     else if (r.n === 5 && r.sx === 't' && TNSRC) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مدخل جديد — كلمة من قائمة TLA الحالية (طبقة مستقلة' + (r.as ? '، الترجمة العربية من TLA' : '، الترجمة العربية آلية') + ')' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'المصدر: ' + TNSRC.name + ' — رقم الكلمة في TLA: ' + r.lm + (r.k ? ' — عدد مرات ورود هذه الكتابة: ' + r.k : ' — الكتابة: الشكل المعجمي للكلمة في القائمة') + ' — رموز Gardiner: ' + r.g + '. ' + TNSRC.citation })));
     else if (r.n === 5 && r.sx === 'q' && WDSRC) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مدخل جديد — كتابة الكلمة كما في قائمة كلمات TLA الحالية (طبقة مستقلة)' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'المصدر: ' + WDSRC.name + ' — ' + WDSRC.license + ' — رقم الكلمة في TLA: ' + r.lm + ' — رموز Gardiner: ' + r.g + '. ' + WDSRC.citation })));
+    else if (r.n === 5 && r.sx === 'a' && AEDSPSRC) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مدخل جديد — كتابة أخرى للكلمة وردت في النصوص (AED)' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'المصدر: ' + AEDSPSRC.name + ' — ' + AEDSPSRC.license + ' — رقم الكلمة: ' + r.lm + ' — عدد مرات ورود هذه الكتابة: ' + (r.k || 1) + ' — رموز Gardiner: ' + r.g + '. ' + AEDSPSRC.citation })));
     else if (r.n === 5 && r.sx === 'o' && ORSRC) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مدخل جديد — كتابة أخرى للكلمة وردت في النصوص (طبقة مستقلة)' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'المصدر: ' + ORSRC.name + ' — ' + ORSRC.license + ' — رقم الكلمة في TLA: ' + r.lm + (r.k ? ' — عدد مرات ورود هذه الكتابة: ' + r.k : ' — الكتابة: الشكل المعجمي للكلمة في القائمة') + ' — رموز Gardiner: ' + r.g + '. ' + ORSRC.citation })));
     else if (r.n === 5 && LEMSRC) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مدخل جديد — كتابة أخرى لنفس المدخل (طبقة مستقلة)' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'المصدر: ' + LEMSRC.name + ' — ' + LEMSRC.license + ' — رقم TLA: ' + r.lm + ' — هذه كتابة مختلفة لنفس المدخل وردت في هذا المصدر، فأُضيفت مدخلاً منفصلاً ولم يُغيَّر المدخل الأصلي (رموز: ' + r.g + '). ' + LEMSRC.citation })));
     else if (r.n === 3 && USRSRC) panels.push(h('div', { class: 'panel' }, h('div', { class: 'lab', text: 'مدخل جديد — أضافه المستخدم' }), h('div', { class: 'latin', style: 'direction:rtl;text-align:right', text: 'المصدر: ' + USRSRC.name + (r.lm ? ' — رقم المدخل في مصدره: ' + r.lm : '') + (r.mdc ? ' — MdC: ' + r.mdc : '') + ' — رموز Gardiner: ' + r.g + '. ' + USRSRC.citation + (r.nt ? ' ملاحظة: ' + r.nt : '') })));
@@ -2705,6 +2711,7 @@
     if (r.n === 5 && r.sx === 't') return nm(TNSRC, 'قائمة TLA الحالية');
     if (r.n === 5 && r.sx === 'q') return nm(WDSRC, 'TLA Lemmata 2024 — كتابة الكلمة');
     if (r.n === 5 && r.sx === 'o') return nm(ORSRC, 'ORAEC — كتابات TLA');
+    if (r.n === 5 && r.sx === 'a') return nm(AEDSPSRC, 'AED — كتابات الكلمات');
     if (r.n === 5) return nm(LEMSRC, 'TLA Lemmata 2024');
     if (r.n === 3) return nm(USRSRC, 'مدخلات المستخدم');
     if (r.n === 2) return nm(EXTSRC, 'قواميس مجمّعة');
