@@ -1951,42 +1951,73 @@
     sheet.classList.add('open'); sheet.scrollTop = 0; document.body.style.overflow = 'hidden';
   }
 
-  /* Attestations: sentences from the TLA corpus (AED-TEI, CC BY-SA 4.0) that contain this word. Loaded per shard on demand. */
-  var ATT = {};
+  /* Attestations: every sentence from the TLA corpus (AED-TEI, CC BY-SA 4.0) that contains this word.
+     att/lemmas.json = which words occur; att/i/NN.json = sentence list per word; att/s/NNN.json = the sentences; all loaded on demand. */
+  var ATTF = {}, ATTN = null, ATTX = null;
+  function attGet(f) { if (!ATTF[f]) ATTF[f] = fetch(f).then(function (x) { if (!x.ok) throw 0; return x.json(); }).catch(function () { delete ATTF[f]; return null; }); return ATTF[f]; }
+  function attNt(t) {
+    t = String(t || '').normalize('NFC').toLowerCase();
+    [['ỉ', 'j'], ['ꞽ', 'j'], ['i̯', 'j'], ['ı͗', 'j'], ['i', 'j'], ['ḳ', 'q'], ['č', 'ṯ'], ['ʾ', '']].forEach(function (p) { t = t.split(p[0]).join(p[1]); });
+    t = t.normalize('NFD').replace(/[\u0300-\u036f]/g, function (c) { return '\u0331\u0323\u032e\u0302\u030c\u0306'.indexOf(c) >= 0 ? c : ''; }).normalize('NFC');
+    return t.replace(/[\s.\-=,;:()\[\]〈〉⸢⸣\/?'"_\d]/g, '');
+  }
+  var ATSTOP = ' the a an of to in on for be by with and or as is his her its from one who which at kind type sort particle noun verb gen ';
+  function attTok(s) { var o = {}; (String(s || '').toLowerCase().match(/[a-z]+/g) || []).forEach(function (w) { if (w.length > 2 && ATSTOP.indexOf(' ' + w + ' ') < 0) o[w] = 1; }); return o; }
   function attLemma(r) {
-    var c = (r.n === 5 && r.lm) ? r.lm : (r.wm && r.wm.s) ? r.wm.s : (r.lm || r.i);
-    c = String(c || ''); return /^\d{1,7}$/.test(c) ? c : '';
+    if (!ATTN) return null;
+    var c = String((r.n === 5 && r.lm) ? r.lm : (r.wm && r.wm.s) ? r.wm.s : (r.lm || r.i) || '');
+    if (ATTN[c]) return { lm: c };
+    if (r._also) for (var q = 0; q < r._also.length; q++) { var aid = String(r._also[q] && r._also[q].i || r._also[q]); if (ATTN[aid]) return { lm: aid }; }
+    if (!r.t || !r.n || r.n === 5) return null;   /* a TLA/AAEW word with no sentences of its own never borrows another word's */
+    if (!ATTX) { ATTX = new Map(); ALL.forEach(function (x) { if (!x.n && x.t && ATTN[x.i]) { var k = attNt(x.t), a = ATTX.get(k); if (a) a.push(x); else ATTX.set(k, [x]); } }); }
+    var cand = ATTX.get(attNt(r.t)) || [], et = attTok((r.e || '') + ' ' + (r.d || ''));
+    var ne = Object.keys(et).length;
+    var ok = ne ? cand.filter(function (x) { var xt = attTok((x.e || '') + ' ' + (x.d || '')), nx = Object.keys(xt).length, ov = 0; for (var w in et) if (xt[w]) ov++; var mn = Math.min(ne, nx); return mn > 0 && ov / mn >= 0.5 && (ov >= 2 || mn === 1); }) : [];
+    if (ok.length === 1) return { lm: String(ok[0].i), via: ok[0] };
+    return null;
   }
-  function attShard(lm) {
-    var k = parseInt(lm, 10) % 64, f = 'att/' + (k < 10 ? '0' : '') + k + '.json';
-    if (!ATT[f]) ATT[f] = fetch(f).then(function (x) { if (!x.ok) throw 0; return x.json(); }).catch(function () { delete ATT[f]; return null; });
-    return ATT[f];
-  }
+  window.__HDATT = { lemma: function (r) { return attLemma(r); }, set: function (n) { ATTN = n; } };
   function attBlock(r) {
-    var lm = attLemma(r); if (!lm) return null;
     var box = h('div', { class: 'attbox' });
-    var btn = h('button', { class: 'attbtn', text: 'جمل من النصوص فيها هذه الكلمة ›' });
-    box.append(btn);
-    attShard(lm).then(function (d) { var e = d && d.l && d.l[lm]; if (!e) { box.remove(); return; } btn.textContent = 'جمل من النصوص فيها هذه الكلمة (' + e.n.toLocaleString('ar-EG') + ') ›'; });
-    btn.onclick = function () {
-      btn.disabled = true;
-      attShard(lm).then(function (d) {
-        var e = d && d.l && d.l[lm]; btn.remove();
-        if (!e) { box.append(h('div', { class: 'attnote', text: 'لا توجد جمل لهذه الكلمة في النصوص المتاحة.' })); return; }
-        box.append(h('div', { class: 'attnote', text: 'وردت في ' + e.n.toLocaleString('ar-EG') + ' جملة في نصوص TLA' + (e.n > e.s.length ? ' — تُعرض ' + e.s.length.toLocaleString('ar-EG') + ' منها (الأوضح والأكمل، من نصوص مختلفة)' : '') + '. الكلمة مظللة في كل جملة.' }));
-        e.s.forEach(function (x) {
-          var hw = x[0].split(' '), tw = x[1].split(' '), p = x[4], T = d.t[x[3]] || ['', '', ''];
-          var hl = h('div', { class: 'atthi' });
-          hw.forEach(function (w, ix) { var el = (w && w !== '…' && HIERO_OK) ? hieroEl('attw', w, 1.55) : h('span', { class: 'attw miss', text: '…' }); if (ix === p) el.classList.add('atton'); hl.append(el); });
-          var tl = h('div', { class: 'atttl latin' });
-          tw.forEach(function (w, ix) { tl.append(h('span', { class: ix === p ? 'atton' : '', text: w }), document.createTextNode(' ')); });
-          box.append(h('div', { class: 'attcard' }, hl, tl,
-            x[2] ? h('div', { class: 'atttr', text: x[2] }) : null,
-            h('div', { class: 'attsrc', text: (T[0] || '') + (x[5] ? ' — سطر ' + x[5] : '') + (T[1] ? ' — ' + T[1] : '') })));
+    attGet('att/lemmas.json').then(function (n) {
+      ATTN = n; var L = n && attLemma(r); if (!L) { box.remove(); return; }
+      var lm = L.lm, total = n[lm], shown = 0, list = null, texts = null, PAGE = 20;
+      var btn = h('button', { class: 'attbtn', text: 'جمل من النصوص فيها هذه الكلمة (' + total.toLocaleString('ar-EG') + ') ›' });
+      box.append(btn);
+      var more = h('button', { class: 'attbtn attmore', text: '' }); more.style.display = 'none';
+      function page() {
+        more.disabled = true;
+        var part = list.slice(shown, shown + PAGE), need = {};
+        part.forEach(function (x) { var f = 'att/s/' + ('00' + Math.floor(x[0] / 400)).slice(-3) + '.json'; need[f] = 1; });
+        Promise.all(Object.keys(need).map(attGet)).then(function () {
+          return Promise.all(part.map(function (x) { return attGet('att/s/' + ('00' + Math.floor(x[0] / 400)).slice(-3) + '.json').then(function (sh) { return [sh && sh[x[0] % 400], x[1]]; }); }));
+        }).then(function (rows) {
+          rows.forEach(function (rr) {
+            var x = rr[0], p = rr[1]; if (!x) return;
+            var hw = x[0].split(' '), tw = x[1].split(' '), T = (texts && texts[x[3]]) || ['', ''];
+            var hl = h('div', { class: 'atthi' });
+            hw.forEach(function (w, ix) { var el = (w && w !== '…' && HIERO_OK) ? hieroEl('attw', w, 1.55) : h('span', { class: 'attw miss', text: '…' }); if (ix === p) el.classList.add('atton'); hl.append(el); });
+            var tl = h('div', { class: 'atttl latin' });
+            tw.forEach(function (w, ix) { tl.append(h('span', { class: ix === p ? 'atton' : '', text: w }), document.createTextNode(' ')); });
+            box.insertBefore(h('div', { class: 'attcard' }, hl, tl, x[2] ? h('div', { class: 'atttr', text: x[2] }) : null,
+              h('div', { class: 'attsrc', text: (T[0] || '') + (x[4] ? ' — سطر ' + x[4] : '') + (T[1] ? ' — ' + T[1] : '') })), more);
+          });
+          shown += part.length; more.disabled = false;
+          if (shown < list.length) { more.style.display = ''; more.textContent = 'عرض المزيد (' + (list.length - shown).toLocaleString('ar-EG') + ' باقية) ›'; } else more.style.display = 'none';
         });
-        box.append(h('div', { class: 'attnote', text: 'المصدر: نصوص Thesaurus Linguae Aegyptiae (BBAW/SAW) كما نشرها Simon D. Schweitzer في AED-TEI (CC BY-SA 4.0). الترجمة ألمانية من المصدر كما هي. «…» = علامة غير مسجلة في المصدر أو بلا مقابل في Unicode. العلامات بترتيبها في المصدر (بدون تنسيق المربعات).' }));
-      });
-    };
+      }
+      btn.onclick = function () {
+        btn.disabled = true;
+        Promise.all([attGet('att/i/' + ('0' + (parseInt(lm, 10) % 64)).slice(-2) + '.json'), attGet('att/texts.json')]).then(function (v) {
+          list = (v[0] && v[0][lm]) || []; texts = v[1]; btn.remove();
+          box.append(h('div', { class: 'attnote', text: 'كل الجمل التي وردت فيها الكلمة في نصوص TLA: ' + list.length.toLocaleString('ar-EG') + ' جملة، مرتبة من الأوضح والأكمل. الكلمة مظللة في كل جملة.' + (L.via ? ' (هذا المدخل من قاموس آخر؛ الجمل للكلمة المطابقة له نطقًا ومعنى: ' + L.via.t + ' — ' + (L.via.e || '') + ')' : '') }));
+          box.append(more);
+          box.append(h('div', { class: 'attnote', text: 'المصدر: نصوص Thesaurus Linguae Aegyptiae (BBAW/SAW) كما نشرها Simon D. Schweitzer في AED-TEI (CC BY-SA 4.0). الترجمة ألمانية من المصدر كما هي. «…» = كلمة بلا علامات مسجلة في المصدر أو بلا مقابل في Unicode. العلامات بترتيبها في المصدر (بدون تنسيق المربعات).' }));
+          page();
+        });
+      };
+      more.onclick = page;
+    });
     return box;
   }
 
