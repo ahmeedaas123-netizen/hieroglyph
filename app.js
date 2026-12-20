@@ -1952,7 +1952,7 @@
   }
 
   /* Attestations: every sentence from the TLA corpus (AED-TEI, CC BY-SA 4.0) that contains this word.
-     att/lemmas.json = which words occur; att/i/NN.json = sentence list per word; att/s/NNN.json = the sentences; all loaded on demand. */
+     att/lemmas.json = which words occur; att/i/NN.json = sentence list per word; att/t/NNN.json = the sentences (800 each); all loaded on demand. */
   var ATTF = {}, ATTN = null, ATTX = null;
   function attGet(f) { if (!ATTF[f]) ATTF[f] = fetch(f).then(function (x) { if (!x.ok) throw 0; return x.json(); }).catch(function () { delete ATTF[f]; return null; }); return ATTF[f]; }
   function attNt(t) {
@@ -1988,9 +1988,9 @@
       function page() {
         more.disabled = true;
         var part = list.slice(shown, shown + PAGE), need = {};
-        part.forEach(function (x) { var f = 'att/s/' + ('00' + Math.floor(x[0] / 400)).slice(-3) + '.json'; need[f] = 1; });
+        part.forEach(function (x) { var f = 'att/t/' + ('00' + Math.floor(x[0] / 800)).slice(-3) + '.json'; need[f] = 1; });
         Promise.all(Object.keys(need).map(attGet)).then(function () {
-          return Promise.all(part.map(function (x) { return attGet('att/s/' + ('00' + Math.floor(x[0] / 400)).slice(-3) + '.json').then(function (sh) { return [sh && sh[x[0] % 400], x[1]]; }); }));
+          return Promise.all(part.map(function (x) { return attGet('att/t/' + ('00' + Math.floor(x[0] / 800)).slice(-3) + '.json').then(function (sh) { return [sh && sh[x[0] % 800], x[1]]; }); }));
         }).then(function (rows) {
           rows.forEach(function (rr) {
             var x = rr[0], p = rr[1]; if (!x) return;
