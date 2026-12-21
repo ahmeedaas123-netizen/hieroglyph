@@ -1,0 +1,41 @@
+name: translate-attestations
+# Runs the German->Arabic translation of the attestation sentences with the Claude API.
+# The API key is read only from the repository secret ANTHROPIC_API_KEY (never stored in the repo).
+# Results go to tools/study/runs/<stage>/ (append-only, resumable). The live dictionary is NOT changed here.
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: 'sample = 300-sentence test, all = remaining sentences'
+        required: true
+        default: sample
+        type: choice
+        options: [sample, all]
+permissions:
+  contents: write
+concurrency:
+  group: translate
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - name: Translate in chunks, committing after each chunk
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          STAGE: ${{ inputs.stage }}
+        run: |
+          set -e
+          cd tools/study
+          if [ "$STAGE" = sample ]; then IN=sample300.jsonl; CH=300; else IN=remaining.jsonl; CH=500; fi
+          git config user.name "translate-bot"; git config user.email "actions@users.noreply.github.com"
+          for i in $(seq 1 40); do
+            python3 pipeline.py --input $IN --engine claude-review --run runs/$STAGE --workers 4 --batch 20 --limit $CH || true
+            python3 pipeline.py --verify --input $IN --run runs/$STAGE | tee runs/$STAGE/verify.json
+            git add runs/$STAGE
+            git commit -qm "translate $STAGE: chunk $i" || true
+            git pull -q --rebase origin main && git push -q origin HEAD:main
+            if python3 -c "import json,sys;d=json.load(open('runs/$STAGE/verify.json'));sys.exit(0 if d['missing']==0 else 1)"; then echo done; break; fi
+          done

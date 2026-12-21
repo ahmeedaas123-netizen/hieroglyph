@@ -142,11 +142,15 @@ class GoogleEngine(Engine):
             outs.append(unprotect(H.unescape(s), p[1]))
         return outs
 
-REVIEW_PROMPT = """You are revising Arabic translations of German Egyptological attestation sentences.
-Rules: keep every scholarly bracket [ ] ( ) (?) ⸢ ⸣ 〈 〉 { } and ⏎ exactly; keep $...$ transliterations as ‹...›;
-use the glossary forms exactly; render LHG as «(له الحياة والرخاء والصحة)»; never add or drop content;
-Egyptian names follow standard Egyptological Arabic (أوزير، رعمسيس، سنوسرت...).
-Return JSON: {"items":[{"sid":..., "ar":...}]} with the same sids in the same order."""
+REVIEW_PROMPT = """You translate German (sometimes English) Egyptological attestation sentences into precise Modern Standard Arabic.
+Each item has the source sentence, a rough machine draft and glossary hits. Translate from the SOURCE; use the draft only as a hint.
+Rules:
+- Keep every scholarly bracket exactly where it is and with the same count: [ ] ⸢ ⸣ 〈 〉 {{ }} [[ ]] (?) and the ⏎ markers; keep 𓍹...𓍺 cartouches.
+- Render $...$ transliterations as ‹...› in plain Arabic letters (e.g. $nḥḥ$ -> ‹نحح›).
+- Use the glossary forms exactly: أوزير، رع، التاسوع، الكا، الـ‹با›، المبرَّأ؛ LHG / l.h.g. / "er lebe, sei heil und gesund" -> «(له الحياة والرخاء والصحة)».
+- Egyptian personal and place names in standard Egyptological Arabic, words separated (e.g. ني عنخ خنوم، رعمسيس، سنوسرت، منف، هليوبوليس).
+- Keep alternatives, glosses (wörtl. -> حرفيًا، oder -> أو، var. -> رواية أخرى) and question marks; never add, explain or drop content; if the source is cut off, stop where it stops.
+Return JSON only: {"items":[{"sid":..., "ar":...}]} with the same sids in the same order."""
 
 class ClaudeReviewEngine(Engine):
     """Contextual review: German + machine draft + glossary hits -> corrected Arabic."""
@@ -157,7 +161,7 @@ class ClaudeReviewEngine(Engine):
     def available(self):
         return bool(self.key)
     def translate_rows(self, rows):
-        items = [{'sid': r['sid'], 'de': r['de'], 'draft': r.get('ar', ''),
+        items = [{'sid': r['sid'], 'de': r['de'], 'draft': r.get('ar') or r.get('opus_ar', ''),
                   'glossary': dict(glossary_hits(r['de'], self.g))} for r in rows]
         body = {'model': self.model, 'max_tokens': 16000, 'system': REVIEW_PROMPT,
                 'messages': [{'role': 'user', 'content': json.dumps(items, ensure_ascii=False)}]}
