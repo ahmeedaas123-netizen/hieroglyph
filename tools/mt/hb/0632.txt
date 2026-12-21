@@ -1,0 +1,100 @@
+63200	Nehmt ihn zum Himmel mit!
+63201	Reicht diesem Pepi eure Hand!
+63202	Erdmandeln des Abeb
+63203	[Die (Domäne) ?_? des Kai-em-neferet.]
+63204	Der Senior-Vorsteher der Schreiber Anchu.
+63205	[O Große Neunheit, die in Heliopolis ist!]
+63206	[Ihr werdet veranlassen, daß Nemti-em-za-ef Merenre dauert, und werdet veranlassen, daß diese Pyramide dauert, ewiglich, wie der Name des Atum, der an der Spitze der Großen Neunheit ist, dauert.]
+63207	Wie der Name der Tefnut, der Herrin vom Unteren Menset, fortdauert in Heliopolis, [so wird der Name des Nemti-em-za-ef Merenre fortdauern und wird diese  Pyramide ebenso fortdauern, ewiglich.]
+63208	Wie der Name des Osiris im Thinitischen Gau dauert, so wird der Name des Nemti-em-za-ef Merenre dauern und [wird diese Pyramide ebenso] dauern, [ewiglich].
+63209	[Wie der Name des Osiris als Chontamenti dauert, so wird der Name des Nemti-em-za-ef Merenre dauern und wird diese Pyramide ebenso dauern, ewiglich.]
+63210	[Wie der Name des Seth] in Ombos [dauert], so wird der Name des Nemti-em-za-ef Merenre dauern und wird diese Pyramide ebenso dauern, ewiglich.
+63211	Wie der Name des Horus in Djebaut dauert, so wird der Name des Nemti-em-za-ef Merenre dauern und wird diese Pyramide ebenso dauern, ewiglich.
+63212	Wie der Name des Re am Horizont dauert, so wird der Name des Nemti-em-za-ef Merenre dauern und wird diese Pyramide ebenso dauern, ewiglich.
+63213	Wie der Name des Chenti-irti in Letopolis fortdauert, so wird der Name des Nemti-em-za-ef Merenre dauern und wird diese Pyramide ebenso dauern, ewiglich.
+63214	Wie der Name der Wadjet in Dep dauert, so wird der Name des Nemti-em-za-ef Merenre dauern und wird diese Pyramide ebenso dauern, ewiglich.
+63215	Jungtier von der Gazelle: 10.000.
+63216	Tausend und tausend an Brot, Fladen und Bier, tausenmd an Kleidung, tausend an Alabastergefäßen.
+63217	Folgendes: ⏎ Man hat mir gesagt, daß du die Schriften/das Schreiben aufgegeben hast, ⏎ und daß du dich in Vergnügungen herumgewälzt (?) hast.
+63218	Der Geruch/Gestank von Bier bleibt jedesmal (zurück), wenn du dich verirrst/verziehst (?; oder: wenn du vertrieben/zurückgewiesen wirst).
+63219	Bier vertreibt einen (wörtl.: ihn) als Menschen (d.h. läßt einen aufhören, einen vernünftigen Menschen zu sein).
+63220	Es (das Bier, Mask.!) läßt deinen Ba 〈herumziehen/durchs Land wandern〉.
+63221	Du bist wie ein schiefes Ruder in einem Schiff, ⏎ das nach keiner Seite hin (dem Ruder) gehorcht.
+63222	Du bist wie ein Schrein ohne seinen Gott, ⏎ wie ein(e) Haus(halt) ohne Brot.
+63223	Man hat dich beim Springen über die Mauer entdeckt, ⏎ nachdem 〈du〉 gebrochen hast die Holzfessel (?), ⏎ wobei die Menschen vor dir her (weg)rennen, ⏎ nachdem du ihnen klaffende Wunden zugebracht (wörtl.: aufgebrochen) hast.
+63224	Wenn du doch erkennen würdest, daß Wein ein Greuel ist, ⏎ und wenn du doch dem Schedeh-Wein abschwören würdest, ⏎ und wenn du den Tschab-(Bier)becher doch nicht in dein Herz setzen würdest, ⏎ und wenn du doch das Tschenerek-Bier ignorieren würdest!
+63225	... und salbst dich mit Dreck/Schmutz (oder: Exkrementen).
+63226	Der Himmel ist ausgeblutet(?), Sothis lebt.
+63227	Pepi soll also emporsteigen [...]
+63228	[...] im(?)/als(?) Aufenthaltsort/Meschenet [...]
+63229	Nut die Große hat ihre Arme für Pepi entblößt, die Morgenbarke ist für Pepi gerudert worden, [...]
+63230	[...] die an der Spitze der Bas von Heliopois sind [...]
+63231	Es gibt kein Wort gegen Pepi am Himmel beim Gott;
+63232	[dieser] Pepi kann nicht für schuldig befunden werden [auf Erden bei den Menschen].
+63233	[...] (richten) [...]
+63234	Pepi ist einer, der fliegt [...]
+63235	Das Ausgiessen des Wassers --Zerstörung--
+63236	[...] [die Versorgte] bei Min, dem Herrn [von Achmim], [...] Anchnes-[Pepi].
+63237	Der Vorsteher jeder königlichen Arbeit Anch-em-a-Hor, sein Kosename ist Zezi.
+63238	Der Großwesir und königliche Aktenschreiber Zezi (ist) sein Kosename.
+63239	[Der Schreiber Kawiser informiert] seinen [Herrn, den Schreiber] Bakenpta[h]:
+63240	Dies ist eine Sendung, um [meinen Herrn] in Kenntnis zu setzen:
+63241	Ziehbehälter für Nebes-Brot.
+63242	Der Verwalter des Königsvermögens Iri-ru.
+63243	Der Versorgte bei Min, dem Herrn von Achmim, Iuu.
+63244	[Das Betrachten ...] und das Fangen/Herauslösen der Vögel seitens der Vogelfänger seiner Totenstiftung.
+63245	Einziger Freund und Vorlesepriester Jschefi.
+63246	Der Vorsteher des Platzes der Chentuschi [...]w (PN).
+63247	Vorsteher der... Nebseni.
+63248	Ein Opfer, das der König gibt, 〈〈ein Opfer〉〉, das Anubis, der auf seinem Berge ist, der Balsamierer, Herr der Nekropole, 〈〈gibt〉〉:
+63249	Er möge anlanden und das eherne Himmelsgewässer überqueren.
+63250	Ein Totenopfer für ihn am Neujahrsfest, am Thot-Fest, am Wag-Fest, (und) an jedem schönen Fest.
+63251	Die Begräbnisstätte möge ihm ihren Arm reichen.
+63252	Der Diener des Königs im Palast, Tjetu.
+63253	Der Kammerdiener des Königs im Palast und Versorgte beim Großen Gott Tjetu.
+63254	Tausend an Brot, tausend an Bier, tausend an Gans, tausend an Gans, tausend an Gans, tausend an Gans, tausend an Alabastergegenstand und Kleidung.
+63255	Der Versorgte beim Großen Gott Tjetu.
+63256	Senenu, der Vorlesepriester
+63257	Folgendes: Als ich an der Scheune der Maat arbeitete, wurde ich bettlägerig, da ich krank geworden war.
+63258	(Der) Vorsteher der Totenpriester Nachti opfert.
+63259	Das Totenopfer als Speisebedarfs (durch) den Schreiber Idu.
+63260	Das tägliche Wirksam machen durch den Balsamierer, täglich.
+63261	(Der) Vorlesepriester ... --Zerstörung--.
+63262	[...] geliebt von (Gott) [...].
+63263	Sein Sohn, sein Geliebter, der Vorsteher der Aktenschreiber des Königs Seschem-nefer.
+63264	Pehu-en-Ptah und sein Sohn Seschem-nefer, der Jüngere.
+63265	Der Wesir des Landes (Ägypten) [schreibt?]...
+63266	Laß nicht zu, daß einer von den Leuten zögert.
+63267	Ich will sie aufrufen gemäß ihrer Namensliste, die als Schriftstück in meiner Hand ist, erst wenn Du zurückgekommen bist und wenn du den Zustand der Meschwesch-Leute wirklich nach Wunsche vorgefunden hast.
+63268	Sei nicht müde du für deinen Teil.
+63269	Sei positiv diesem gegenüber.
+63270	Bitte nimm es zur Kenntnis.
+63271	1 $sw.t$-Fleischstück.
+63272	Beginn eines Liedes der Herzensfreude.
+63273	Die Schönheit deiner Liebsten, der Geliebten deines Herzens, stammt von den Blumen.
+63274	Liebster, mein Geliebter, mein Herz (sehnt sich) nach der Liebe (zu) dir, (nach) allem, was du hervorgebracht hast.
+63275	Ich sagte zu dir:
+63276	"Sie, was getan wurde!"
+63277	Alle Vögel von Punt, die fliegen nach Ägypten.
+63278	Ein mit Myrrhen Gesalbter kommt als Erster.
+63279	Sein Duft wurde aus Punt herbeigebracht.
+63280	Seine Fänge sind voller Harz.
+63281	Mein Sinn (steht aber) nach dir,
+63282	(also) wollen wir ihn zusammen freilassen, (damit) ich allein bei dir bin.
+63283	Ich will dich meine laute Stimme hören lassen wegen (?) meines 〈mit〉 guter Myrrhe Gesalbten, während du dort bei mir bist.
+63284	Aufs Feld (zu) gehen, (ist) das (wahre) Glück für den, der es möchte (wörtl.: Das Perfekte ist das Gehen aufs Feld für den, der es möchte (?)). (Pausezeichen: Strophenende, Sichtvermerk)
+63285	(Aber) deine Liebe treibt mich zurück.
+63286	Ich kann sie nicht loslassen.
+63287	Ich werde meine Netze öffnen.
+63288	Die Liebe (zu) dir hat mich ergriffen. (Pausezeichen: Strophenende)
+63289	Die gewöhnlichen Vögel ziehen (ihre) Kreise.
+63290	Ich eil[e ---]
+63291	Ich will nicht fern sein von deiner Schönheit. (Pausezeichen: Strophenende)
+63292	[Ich] ging [zu --- für deine] Liebe.
+63293	Möge das Herz in mir stille stehen!
+63294	(Wenn) ich süße Kuchen sehe, [ist das (trotzdem), als ob (ich)] Salz [sähe].
+63295	Ich habe (jetzt) für immer und ewig das, was mir Amun gegeben hat. (Pausezeichen: Strophenende)
+63296	Schönes ist passiert.
+63297	Mein Herz [(steht) danach ---] dich in deiner Laube, wobei dein Arm auf meiner Brust (oder: meinem Arm) liegt.
+63298	Die Liebe (zu) dir wird dir zuteil (?).
+63299	Ich sage in meinem Herzen: "(Bleib) in deinem Inneren!", mit den Bitten, [mir me]inen Prinzen heute Nacht [zu bringen].

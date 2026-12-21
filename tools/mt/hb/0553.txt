@@ -1,0 +1,100 @@
+55300	pxA-Getränk: zwei Näpfe, 2;
+55301	Feigen: zwei Näpfe, 2;
+55302	Wein von Unterägypten, 1;
+55303	(Wein im) abS-Weinkrug, 1;
+55304	(Wein) von Buto, 1;
+55305	(Wein) von Ham, 1;
+55306	jSd-Frucht: zwei Näpfe, 4;
+55307	weiße und grüne Gerste, 2;
+55308	Röstgut von Gerste und Weizen, 2;
+55309	jedes Hnkt-Opfer, 2;
+55310	für den Hatia und Einzigen Freund Meri.
+55311	[$ḏsr.t$-Bier], 2.
+55312	Das Herbeibringen des Opfers durch seinen Bruder.
+55313	Er sei bestattet in der westlichen Begräbnisstätte, indem er sehr schön alt beim großen Gott ist.
+55314	Er möge friedlich wandeln auf dem schönen Weg, auf dem der Ehrwürdige wandelt.
+55315	Ein Totenopfer für ihn an jedem Fest täglich und ewiglich, an jedem Ort, an dem man opfert für den Würdigen Achet-hetepu.
+55316	Ein Totenopfer für ihn am Neujahrstag (Fest), Jahresanfang (ein Fest), Thot-Fest, Wag-Fest (Totenfest), Großen Fest (ein Totenfest),  Brand (ein Fest), Aufstellen des Feuerbeckens (ein Fest), Heraustreten des Min (Fest), Sadj (Fest), Ersten des Monats (Fest zum Monatsanfang) und am Tepi-Semdet (Halbmonatsfest am 15. Tag des Monats).
+55317	Osiris, es kommt doch dieser Unas, $ḫwrr$ der Neunheit, ein unvergänglicher Ach.
+55318	Es kommt doch dieser Unas, $ḫwrr$ der Neunheit, ein unvergänglicher Ach, der dich übertroffen hat, der dich übertrifft, der müder ist als du, der größer ist als du, der gedeihender ist als du, der lauter brüllt als du.
+55319	Die Westlichen in der Erde gehören diesem Unas.
+55320	Die Östlichen in der Erde gehören diesem Unas.
+55321	Die Südlichen in der Erde gehören diesem Unas.
+55322	Die Nördlichen in der Erde gehören diesem Unas.
+55323	Die im Unteren Himmel gehören diesem Unas.
+55324	Einziger Freund (des Königs) und Vorsteher der Balsamierungsstätte/Werkstatt.
+55325	Eine Mitteilung wie folgt: Der Diener da läßt die zwei Gefolgsleute zum [Herrn], [l.]h.g., kommen ... um diese Dienerin zu bringen, die unter der Aufsicht des Gutsvorstehers Iu-seneb ist, ...  ... dich  sie(?) zu(?) mir ...
+55326	... Herr, l.h.g., um sie zu ihm zu bringen, dann ist es gut.
+55327	Gut ist, wenn der Herr, l.h.g., (es) [hört.]
+55328	Er hat den See überquert und ist einer, der verklärt wird seitens des Balsamierers.
+55329	Wein, Isched-Frucht, Wer-Brot, Natron, Weihrauch, grauer Kranich, weiße Säbelantilope, Graugans und Bläßgans (als Opfergaben).
+55330	[Mögest du] verlassen, [...].
+55331	Der Gott ist vom Himmel auf den Armen des Schu und der Tefnut, auf (meinen ?) Armen geboren worden.
+55332	(Du) der aufgeht und groß wird, den die Götter nennen, höre es, dieses Wort, das zu dir gesagt wird, und sei froh darüber: Was diesen Pepi angeht, Pepi ist ein Großer, Sohn eines Großen.
+55333	Nimm diesen Pepi - um Leben und Wohlergehen in Ewigkeit willen - mit dir.
+55334	Chepri, höre es, dieses Wort, das zu dir gesagt wird, und sei froh darüber: Was diesen Pepi angeht, Merire ist ein Großer, Sohn eines Großen.
+55335	Dieser Merire ist mit dir.
+55336	Nun, höre es, dieses Wort, das zu dir gesagt wird, und sei froh darüber: Was diesen Pepi angeht, Pepi ist ein Großer, Sohn eines Großen.
+55337	Atum, höre es, dieses Wort, das zu dir gesagt wird, und sei froh {deinetwegen} 〈darüber〉: Was diesen Merire angeht, Pepi ist ein Großer, Sohn eines Großen.
+55338	Pepi ist mit dir.
+55339	Steige zu diesem Pepi auf in deinem Namen 'Re' und [vertreibe] die Trübung des Himmels, bis Harachte sich gezeigt hat, [damit er] seinen [Ruhm] und seinen Lobpreis aus dem Mund der Beiden Neunheiten [höre]:
+55340	Dieser Pepi verschluckt nicht das Horusauge, so daß die Menschen sagen könnten: "Er stirbt deswegen."
+55341	Dieser Merire verschluckt keinen Körperteil von Osiris, [ so daß die Götter sagen könnten: "Er stirbt deswegen."]
+55342	[Mögest du ihn schützen, Nechbet!]
+55343	Und du hast {mich} 〈Pepi〉 geschützt, Nechbet {Pepi}, die im Fürstenhaus wohnt, das in Heliopolis ist, und hast ihn an den 'Der in seinem Dienst(?) ist' überwiesen, damit dieser Pepi ausgestattet werde.
+55344	Dieser Merire ist seinem todbringenden Tag entgangen, [wie Seth] seinem todbringenden [Tag entging].
+55345	[Dieser Merire] ist seinen [todbringenden] Mittmonatsfesten entgangen, ⸢wie⸣ [Seth] seinen todbringenden [Mittmonatsfesten] ⸢entgangen ist⸣.
+55346	Dieser Pepi ist seinen todbringenden Monatsfesten entgangen, wie Seth seinen todbringenden Monatsfesten entgangen ist.
+55347	Dieser Pepi ist 〈seinem〉 todbringenden Jahr entgangen, wie Seth seinem todbringenden Jahr entgangen ist.
+55348	Dringt nicht [in die Erde ein, Arme des Pepi, die Nut hochheben] ⸢wie⸣ [Schu], ⸢eherne⸣ Knochen dieses Pepi, [seine] unvergänglichen ⸢Glieder⸣.
+55349	Pepi ist ein Stern, der den Himmel (mit Licht) bestreut.
+55350	Mögest du zu diesem Pepi aufsteigen, Gott, damit Pepi geschützt werde.
+55351	Der Himmel wird nicht leer sein von diesem Pepi, dieses Land wird nicht leer sein von diesem Pepi, in Ewigkeit.
+55352	Dieser Pepi [lebt] ein Leben an eurem/r $ꜥ.w$, (ihr) Götter vom Gegenhimmel, (ihr) Nicht-Untergehenden, die das [Land] der Libyer durchziehen, die [mit] ihren $ḏꜥm$-Szeptern steuern(?).
+55353	Pepi ist euer Vierter, (ihr) Götter vom Gegenhimmel, (ihr) Nicht-Untergehenden, die das Land der Libyer durchziehen, die mit ihren $ḏꜥm$-Szeptern steuern(?).
+55354	Pepi ist euer ⸢Fünfter⸣, (ihr) Götter vom Gegenhimmel, (ihr) Nicht-Untergehenden, die das [Land] der Libyer durchziehen, die [mit] ihren $ḏꜥm$-Szeptern steuern(?)
+55355	der den Raum im Tempel betritt, der zuerst hineingeht und zuletzt herauskommt, mit gefestigtem Fuß am geheimen Ort;
+55356	mit reinen Händen beim Ritualvollzug, mit dessen Stimme Gott zufrieden ist;
+55357	Möge ich von allen Dingen/Speisen probieren, ohne dass ich die Opferstücke meines Gottes beschädige.
+55358	Ich bin froh in der Nekropole.
+55359	Ungehindertes und freudiges Eintreten in die Tore des Iunmutef in der Gunst des Horus Behdeti durch den 〈Vorlese〉priester Juf, den der 〈Vorlese〉priester Juf gezeugt hat, den die Herrin des Hauses Juf geboren hat.
+55360	Der Einzige Freund, Vorlesepriester, Versorgter durch den Großen Gott Chui.
+55361	Osiris Neith, lass ihn sich nicht von dir entfernen.
+55362	... in Leben-Heil-und-Gesundheit, gegeben sei, daß du gesund bist, daß du lebst und daß du jugendlich frisch bist, gegeben sei, daß ich dich lebendig und gesund sehe und möge ich mein Auge täglich mit deinem Anblick erfreuen.
+55363	... und laß ihn erzählen ... mein Eintreten.
+55364	Und du sollst veranlassen ... daß man seinen Vater bestattet ...
+55365	... ? ... wie das, was die Leute des Landes/Ortes gemacht haben ...
+55366	... dein Personal, um kommen zu lassen ...
+55367	... gegeben sei, daß du gesund bist, daß du lebst und jugendlich frisch bist, gegeben sei, daß ich dich lebendig und gesund erblicke und möge ich meine Auge täglich mit deinem Anblick erfreuen.
+55368	Und ich werde die Sängerin schicken ..., [lass?] sie kommen erst im 3. Monta der Peret-Zeit.
+55369	Richtet eure(?) Aufmerksamkeit [auf sie?] ...
+55370	... das alles, damit du es machen wirst (und) dein(?) ...
+55371	[Leih mir dein Ohr! Höre auf die Sachen,] die gesagt worden sind! ⏎ [Setz dein Herz (d.h deinen Verstand) ein, um sie zu verstehen!]
+55372	Nützlich sind die herrlichen Sachen. (?) ⏎ [Ein Schaden haftet dem an, der sie übergangen hat.]
+55373	[Laß] sie [ru]hen im Innern 〈deines〉 Leibes, ⏎ [damit sie eine Schwelle in deinem Herzen bilden.]
+55374	[Und auch wenn es einen Wirbelsturm von Wörtern gibt, ⏎ sie werden einen Pflo]ck für deine Zunge [bilden].
+55375	Du sollst [deine Zeit] verbringen, [während dies in deinem Herzen ist;]
+55376	[dann wirst du sie als eine erfolgreiche Sache empfinden,] ⏎ [dann wirst du] 〈meine〉 Worte als Wohlsein und Leben empfinden, ⏎ [dann wird dein Körper auf Erden gedeihen.]
+55377	[Strecke deine Hand] nicht [aus, um einem Greis zu nahe zu treten, ⏎ und nimm einem Großen/Alten nicht das Wort!]
+55378	Laß dich nicht mit einem [gefährlichen/widerlichen] Auftrag ausschicken, ⏎ [und sehne dich nicht nach dem, der es getan hat (oder: der sie aufgetragen hat)!]
+55379	[Gib dich nicht schwach/nachlässig] gegenüber dem, der [dich?] angegriffen hat (?), ⏎ [und/aber rufe ihn (d.h. den Angreifer) nicht persönlich (oder: für dich selbst) zur Verantwortung!]
+55380	[...] lieben(?) Pepi [...].
+55381	Er, der Würdige, möge sich mit dem Land vereinen und das eherne Himmelsgewässer überqueren.
+55382	... ihn senden (?) ...
+55383	... was er bringt (?) ...
+55384	[Ein Opfer, das der König gibt, ein Opfer, das Anubis, der vor der] Gotteshalle [ist,] der Imiut, [gibt]:
+55385	Er möge bestattet werden in der Nekropole der westlichen Bestattungsstätte, indem er alt ist.
+55386	[Ein Opfer, das der König gibt, ein Opfer, das Osiris, der Herr von Busiris, gibt]:
+55387	Tausend an Brot, tausend an Bier, tausend an weißer Säbelantilope, tausend an Geflügel.
+55388	Der Hüter des Geheimnisses des Morgenhauses, Vorlesepriester, Großer der Räucherung, der von seinem Herrn Geliebte und im Herzen seines Herrn Befindlicher, der einzige Freund (des Königs) Tjy.
+55389	〈〈Ein Opfer, das der König gibt, ein Opfer, das Anubis〉〉, der vor der Gotteshalle ist, der auf seinem Berge ist, der Herr der Nekropole, 〈〈gibt〉〉:
+55390	Er möge bestattet werden in der Nekropole in der westlichen Begräbnisstätte, indem er sehr schön alt ist, der Versorgte beim großen Gott, beliebter einziger Freund, der Liebling seines HerrnTjy.
+55391	König v. OÄ u. UÄ Neferkare
+55392	der Herrscher, der Sohn des Tatenen wie Atum, der die Beiden Länder (= Ägypten) durch sein Königtum verknüpft wie der Allherr (= Atum), der alle Fremdländer durch Tapferkeit und Stärke erobert, der König von OÄ und UÄ Usermaatre-setepenre, der Sohn des Re Ramses-meriamun, dem Leben gegeben ist;
+55393	Krieger der Anat, ein starker Stier so wie Seth, ein Month, der Sohn des Month (= Kriegsgott), der den Neunbogenvölkern entgegentritt, starker Herrscher, wachsam wie der Horizontische (= ein Falkengott), Sonne des Landes (= Ägypten), Mond Ägyptens, glänzende Sonnenscheibe für die rechit-Leute, die beim Anblick seiner Strahlen leben, der Langlebige, mit großartigem Königtum, vielen Sedfesten und zahlreichen Wundern, nützlich für Oberägypten, geliebt von Unterägypten, der die Beiden Länder (= Ägypten) durch seine Speisen versorgt, der König von OÄ und UÄ Usermaatre-setepenre, der Sohn des Re Ramses-meriamun, dem Leben gegeben ist.
+55394	Seine Majestät ist also der Herrscher der Neunbogenvölker und der große Herr aller Länder.
+55395	Der Himmel zitterte und die Erde bebte, als er das Kö[nigtum] des Re antrat.
+55396	Der König von OÄ und UÄ Usermaatre-setepenre, der Sohn des Re Ramses-meriamun, dem Leben gegeben ist, göttlicher Same eines jeden Gottes, den jede Göttin geboren hat, den sein 〈Vater〉 ... im großen Hutaat (= Tempel in Heliopolis) von Heliopolis aufgezogen hat;
+55397	kaum war er geboren (wörtl.: aus dem Leib herauskommen), war ihm Tapferkeit überwiesen und ihm (= Ramses II.) die Hälften der Beiden Herren (= Horus und Seth) vereinigt worden;
+55398	Sein (= Ramses II.) Leib war aus Gold,
+55399	seine Knochen waren aus Silber

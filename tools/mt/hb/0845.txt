@@ -1,0 +1,100 @@
+84500	O Pepi Neferkare, dein Ka hat dich erkannt gegen deine Feinde.
+84501	Der ... (und) einziger Freund (des Königs) Ra-wer.
+84502	Spruch, um sich in eine Schwalbe zu verwandeln.
+84503	Oh Götter, wie süß ist euer Duft, die Flamme, die aus dem Horizont hervorgegangen ist!
+84504	Oh, der im Ort ist, bringe mir den Wächter der Kurve!
+84505	Reiche mir deinen Arm!
+84506	Ich gehe/ging mit einem Auftrag.
+84507	Mit einer Meldung bin ich gekommen.
+84508	Öffne mir, damit ich sage, was ich gesehen habe!
+84509	Horus ist Leiter der Barke.
+84510	Der Thron seines Vaters ist ihm übergeben.
+84511	Jener Seth, Nuts Sohn, weicht, da er gegen ihn handelt.
+84512	Ich habe den geprüft, der in Letopolis ist.
+84513	Ich habe meine Arme für Osiris gebeugt.
+84514	Ich gehe/ging mit meinem Auftrag.
+84515	Ich bin gekommen um zu sprechen.
+84516	Laß mich vorübergehen, daß ich melde!
+84517	Ich bin einer, der bewertet eingetreten und gezählt aus jenem Tor des Allherrn hervorgetreten ist.
+84518	Meine Reinheit ist auf 〈jenem〉 großen Bezirk.
+84519	Ich habe mein Unheil verjagt.
+84520	Unrecht kenne ich nicht.
+84521	Ich vernichte das Unheil, das an mir ist, zu Boden.
+84522	Ich bin doch euresgleichen!
+84523	Ich bin am Tage herausgegangen.
+84524	Ich komme und gehe auf meinen Füßen, indem ich über den Lauf des "Glanzes" verfüge.
+84525	Ich kenne die geheimen Wege an den Toren des Binsengefildes, worin ich existiere.
+84526	Meine Feinde sind auf Erden niedergeworfen.
+84527	Mein Leichnam wird bestattet.
+84528	Wer diese Buchrolle kennt, der kann am Tag aus dem Totenreich herausgehen.
+84529	Nachdem er herausgegangen ist, wird er (auch wieder) hereingehen.
+84530	Wer diesen Spruch nicht kennt, der wird nicht hereingehen, nachdem er herausgegangen ist, da er nicht am Tag herausgehen kann.
+84531	Gemacht von ihrem Sohn, der ihren Namen leben lässt, der Bürgermeister von Neferusi Mah.
+84532	Teti aber ist Horus, das kleine Kind mit seinem Finger in seinem Mund.
+84533	Weil {ich} Teti ein Kind ist, ist er auf dich getreten.
+84534	Wäre Teti erfahren gewesen, wäre er nicht auf dich getreten.
+84535	Schützt Teti und er wird euch schützen.
+84536	Der Sem-Priester, Leiter des Schurzes ... Priester der Wadjet von Dep und Pe ... Oberhaupt von El-Kab ...
+84537	Erdmandel: 100 Portion(en).
+84538	Das Bearbeiten der Ruhebretter(?).
+84539	Schön ist, dass ihr arbeitet, ohne das man ruft (o.ä.).
+84540	Der mittlere Holzzapfen.
+84541	Bier, 2 Portionen.
+84542	Gesamtheit:
+84543	[Objektklasse = Gefäße] - vorhanden sind Nu-Topf 3 (Stück), Neb-Schale 3 (Stück) und Nemeset-Krug 1 (Stück).
+84544	[Objekt] 1 (Stück): Bruchstück (von) 2 Fingerbreiten 1 Mal und 1 Mal (von) 1 Fingerbreite.
+84545	Seine Siegelung ist abgehackt.
+84546	Die Erde ist für dich aufgehackt worden, ein Opfer ist für dich vor dir niedergelegt worden.
+84547	Wende dich um und sieh dieses Opfer, das der König für dich bereitet hat, das Chontamenti für dich bereitet hat.
+84548	[---] Künstler.
+84549	Er gab mir [---]
+84550	[---] auf dich (?), um dich zu erfreuen [---]
+84551	[---] an deinem Hals; das Meeresufer liegt [---]
+84552	[---] auf ihm; liegen/sich legen [---]
+84553	...] dies geschieht/ist geschehen [...
+84554	...] mit gewichtiger Rede.
+84555	Jedermann [...
+84556	...] es wie Türkis einschätzen (wörtl.: finden).
+84557	Von ihrer Arbeit lebt [man];
+84558	wenn man sie(?) ver[kennt](?), stirbt [man ...
+84559	...] in der südlichen Hälfte von Nubien [...
+84560	...] er/seine [...] seine Grenze(n) ist/sind (?) festgesetzt bis (?) [...
+84561	Weshalb [... ... ...]?
+84562	Ein Weiser [... ... ... die] Majestät [des ...
+84563	...] Ptah [...] ihr Mund/ihre Sprache (?) [...
+84564	... Gott NN] zusammen mit den Göttern [von ...].
+84565	Die Neunheit gab ihm [...
+84566	... in/von] diesem ganzen Land.
+84567	Die Städte [...] ihre [...] zusätzlich [zu ...
+84568	...] Tempel der Neunheit [... ... Son]nenscheibe [...
+84569	...], als ihm die Natur/das Wesen [von ... in] diesem Land in seiner Anwesenheit mitgeteilt wurde.
+84570	...] Sohn des Re 𓍹Apries𓍺, der (?) [aus/als ...] herausgekommen ist.
+84571	Er gab ihm den Thron [...
+84572	... rau]ben (?) unter/von ihnen [...] den Thron des Horus beim Leiten [...
+84573	...] vor jedermann.
+84574	Jeder Unwissende ist [... ...] alles, was bei/vor Gott geschehen ist [...
+84575	...]. Es/Sie ist [...] des Fremdlandes (?) [... ...] sein (des Fremdlandes?) Herr [...
+84576	Es/er ist ihr Herrscher;
+84577	[ihn ehren sie (?)].
+84578	[E]s/[e]r (?) ist [d]er Atem des [Lebens (?) für ... ...].
+84579	Es/er ist ihr Brunnen;
+84580	aus ihm [schöpfen sie Wasser (?)].
+84581	Um zu verhindern, daß sein (des Brunnens?) Grundriß bekannt wird, drängt man sie von ihm (dem Brunnen?) zurück.
+84582	Alle seine (des Brunnens?) Wege wurden aus Feuerstein [gemacht], ⏎ wobei sie schärfer als ein Messer/Schwert sind, ⏎ wobei sie Mangel an Wasser haben, ⏎ und wobei sie aussichtslos sind was Nahrung angeht.
+84583	Jeder, der auf ihrem (d.h. das der Wege) Wasser fährt: er erleidet (oder: wird  erleiden) Schiffbruch;
+84584	er kann den (Ufer)rand nicht erreichen.
+84585	Ihre (d.h. der Mauer) Bastionen sind aus Feuerstein;
+84586	[ihre] Riegel [sind aus Bronze/Kupfer?].
+84587	Jeder, der sie (die Mauer?) dort (d.h. am Tor) erreicht und über ihren Boden schreitet auf [dem Weg (?)] zu ihm (dem Brunnen?), um (sich) an ihm zu vergehen: [von] seiner Stellung (wörtl.: Stelle seiner Füße) muß er hinab[steigen] (oder: fä[llt] er hinunter);
+84588	er wird sich nicht in seine [frühere(?)] Position zurück begeben können.
+84589	Es gibt keinen, der zu ihm (dem Brunnen?) hineinzugehen weiß, (genauso wenig) wie (in) den Horizont des Himmels.
+84590	Die Geschöpfe des Re: Pharaoh, l.h.g., ist ihr Hir[te].
+84591	Sein Stab ist der Treibstock der zahlreichen (?) Stiere.
+84592	Nicht (mal) eine Million von Soldaten können [s]ie durch Raub an sich ne[hmen];
+84593	Beim Anblick eines Starken/Siegreichen fallen sie um.
+84594	Der, der sich auf dem Weg [des ...] befindet: er [pflegt] (ans Ziel) zu gelangen (?), wenn er hinausgeht.
+84595	Er pflegt Millionen von Soldaten, die ohne Befehlshaber sind, zu töten.
+84596	[Ein Star]ker/Sieger ist ein Hund. (?)
+84597	Wenn er kämpft, [dann, indem er ...].
+84598	Wenn er ein Gemetzel anrichtet, dann, indem er [mit Feuer] verbrennt.
+84599	Ein Heer ist ein Schwächling (oder: ist schwach) (?), wenn sein Herr nicht b[ei ihm] ist;

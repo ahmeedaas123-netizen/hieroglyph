@@ -1,0 +1,100 @@
+79800	Der Uräus ist an deinem Kopf.
+79801	Atem wird an deine Nase dargebracht. - zweimal
+79802	Oh, schön bist du auf den Himmelsstützen mit dem Schmuck deines Vaters Re! - zweimal
+79803	Oh, schön bist du mit der Doppelfeder, Ka, mit Schmuck von Ansehen! - zweimal
+79804	Oh, die Beiden Kapellenreihen kommen zu dir zur Weiten Halle, um deine Schönheit zu schauen! - zweimal
+79805	Oh, es wird deine Schönheit geschaut, wenn du aufgehst, wenn du in der Gestalt des Re erscheinst! - zweimal
+79806	Oh, der Hapi fließt zu dir zu seiner Zeit, um deine Speisen wachsen zu lassen! - zweimal
+79807	Oh, erschlossen ist dir das Wassergebiet mit Überfluß an (gefangenen) Vögeln, um deinen Tempel(?) zu versorgen ("bekleiden")! - zweimal
+79808	Oh, Uadjyt kommt zu dir!
+79809	Sie bringt dir Taits Handarbeit. - zweimal
+79810	Oh, es kommen die Bezirke mit ihren Erzeugnissen zu dir und die Götter mit Leben(szeichen) und Glück(s-Szepter). - zweimal
+79811	Oh, es kommen die Beiden Länder mit ihren Abgaben zu dir!
+79812	Ihr Großer küßt die Erde. - zweimal
+79813	Oh, es kommen die fremden Länder zu dir und die ḥꜣ.w-nb.w und die Inseln, die mitten im Großen Grünen liegen! - zweimal
+79814	Oh, zu dir kommen ja die, die es gibt, und der, den es nicht gibt! - zweimal
+79815	Es veranlaßt Re die Speisung aller! - zweimal
+79816	Oh, Horus kommt zu dir!
+79817	Er hat die Frevler niedergeschlagen.
+79818	Er hat die Empörer gefällt. - zweimal
+79819	Oh, mein Herr kommt zu dir!
+79820	Er hat die Frevler niedergeworfen. - zweimal
+79821	Oh, es wirft dein Ka die Frevler und Empörer nieder! - zweimal
+79822	Oh, kommt aus Ober- und Unterägypten!
+79823	Oh, ihr sollt diesen erhabenen Gott lieben, den Re täglich liebt!
+79824	Oh Osiris-Chontamenti, das ist Horus, der die Schlacht der Beiden Länder entscheidet! - zweimal
+79825	Oh, der Tag wird nicht sein, da sich der Ort mit ihm aufhört (zu sein)! - zweimal
+79826	Oh, deine Knochen sind (die) des Falken, des lebendigen Horus!
+79827	Sie leiten dich zum göttlichen Weg. - zweimal
+79828	Oh, er feiert Millionen von Sed-Festen! - zweimal
+79829	Oh komm!
+79830	Mögest du dem Osiris beim Herrn der Ewigkeit Leben(szeichen) und Glück(s-Szepter) verleihen!
+79831	Sei gegrüßt, Atum, sei gegrüßt, Chepri!
+79832	Aus dir bleiben ja die Werke aller Götter übrig und entsteht überhaupt alles!
+79833	Sei gegrüßt, da du beschützt und lebendig bist!
+79834	Sei gegrüßt, du Ka des Osiris NN, den du mit deinen Armen* zufriedenstellst, so wie du über deinen eigenen Ka zufrieden bist!
+79835	Stelle diesen Ka des Osiris NN inmitten dieser deiner Feste zufrieden!
+79836	Es tanzt, wer in deiner Gesellschaft ist, du Ka dieses Osiris NN.
+79837	Die Große Neunheit liebt es, Re den Himmel abzusondern und die Erde für Geb in Schutz zu nehmen.
+79838	Sie stellen für diesen Osiris NN die Beiden Länder zufrieden (als) sein Gefolge zu seinem schönen Platz im Horizont.
+79839	Sie vertreiben sein Unheil*.
+79840	Dieser Ka des Osiris NN scheint gemeinsam mit der Neunheit.
+79841	Er ist gemeinsam mit dem Doppellöwen geehrt.
+79842	Er soll nicht v〈on〉 den Vorschnellen (Wächtern) mit dem scharfen Dolch bedrängt werden, die über der Schlachtbank sind, der Gerechtfertigte*, der Kas ergreift und ihre Kraft fortnimmt.
+79843	Sei gegrüßt, du Ka dieses Osiris NN!
+79844	"Sei gegrüßt" (sagen), die nach/hinter dir kommen.
+79845	"Sei gegrüßt", sagt, der kommt, um dich anzubeten.
+79846	"Sei gegrüßt", sagt, der in deinem Gefolge kommt.
+79847	"Sei gegrüßt", (sagt) der kommt, um dich an den Ort, wohin dein Ka möchte, zu fahren.
+79848	Dieser Ka des Osiris NN, soll dauerhaft mit seinem Ka sein!
+79849	Er soll für sehr, sehr lange Lebenszeit jubelnd wach sein!
+79850	Dieser Ka des Osiris NN soll Oberhaupt von Res Arbeiten sein!
+79851	Es ist veranlaßt, daß die Großen deinetwegen von ihren Matten aufstehen.
+79852	Die trefflichen Edlen, ihre Arme sind (ehrend) gebeugt beim Nahen dieses Ka des Osiris NN an dem Festtag, den sich der gute und gelobte Ka wünscht.
+79853	Ende der Abschrift
+79854	... Inneres (Hausrat ?) ...
+79855	... der von ...
+79856	... Mitteilung ...
+79857	... Herr, l.h.g., der spricht ...
+79858	... [Totenopfer für ihn am] Neujahrstag (Fest), Thot-Fest ... dem Senior-Verwalter der Provinz Seschem-nefer.
+79859	Der Älteste des Hauses Ptah-schepsesu.
+79860	Ein anderes, zweites Heilmittel:
+79861	Ein anderes, drittes Heilmittel:
+79862	werde zu einer Wundsalbe gemacht.
+79863	Dann sollst du ihn am ersten Tag mit/über frischem Fleisch verbinden.
+79864	Danach sollst du ihn mit Öl/Fett und Honig behandeln, so dass er sich wohlfühlt.
+79865	Danach sollst du Öl/Fett und Wachs applizieren (wörtl.: geben), so dass er sich sofort wohlfühlt.
+79866	Du bist der Sohn eines Großen.
+79867	Du wirst dich im Duat-See reinigen und deinen Sitz im Binsengefilde einnehmen.
+79868	Die [---] deines Streitwagens: Isis und Nephthys (sind sie).
+79869	Tausend an Brot, tausend an Bier, tausend an Geflügel, tausend an Rind.
+79870	... Liebling des Königs an jedem seiner Plätze, der Versorgte beim großen Gott Ibi.
+79871	Hüte dich vor dem großen (doppelflügeligem ?) Tor!
+79872	Der ... Sem-Priester, der angenehm an Arm ist, einziger Freund (des Königs) und Versorgter beim großen Gott Min-inu.
+79873	(An) ... jeden Vorlesepriester, der kommen wird zu diesem Grab, um für mich den verklärenden Ritus gemäß der geheimen Schrift zur Kunst des Vorlesepriesters zu machen.
+79874	... [ich bin] ein trefflicher Geist, den der König (mit) seinem Namen kannte.
+79875	Rezitiere die ausstattenden Sprüche für mich!
+79876	... ausstattene (Sprüche).
+79877	Rezitiere die Sprüche für mich!
+79878	... niemals sagte ich irgendeine böse Sache zum König.
+79879	Der ... Versorgte beim Gott und [(Beamte) des] Königs am großen Haus Min-inu.
+79880	Der einzige Freund (des Königs), Oberhaupt von El-Kab, Liebling seines Herrn, Vorsteher der edlen Stätten des Palastes, der von seinem Herrn Geliebte Debeheni.
+79881	Der Güterverwalter von (der Anlage) Stern des Horus, Erster des Himmels, und Hüter des Diadems Debeheni.
+79882	Ein kleiner Affe (Meerkatze).
+79883	Der Versorgte beim Großen Gott Meru-ka.
+79884	Er möge bestattet sein in der Nekropole, indem er sehr schön alt ist, der Versorgte beim großen Gott Kai-em-neferet.
+79885	Das Umhergehen der Spießente(n) nach dem Füttern.
+79886	Ich mache (gerade) diese Nudel.
+79887	Das Füttern der Spießente.
+79888	Das Ergreifen der Teigware.
+79889	Das Kommen (der Gänse zum Fütterer).
+79890	Sei gegrüßt, [Pepi mit verborgenen(?) Plätzen]!
+79891	Ich habe [Gerste] geerntet und Emmer gemäht und habe deine Jahresopfer davon gemacht.
+79892	Du sollst also leben.
+79893	Weiche doch, Pepi!
+79894	Er wird dich (und) die ⸢...⸣ [nicht] sehen.
+79895	Wie groß ist das, was mein Gesicht gesehen hat;
+79896	wie gewaltig ist das, was meine Augen gesehen haben:
+79897	Er ist es, der als Horus aufgestanden ist auf dem Ufer, [seine] beiden Schwestern [an seiner Seite, (nämlich) Isis und Nephthys].
+79898	[Richte dich auf], Pepi, da deine Knochen dir zusammengesammelt und deine Glieder dir zusammengefügt worden sind.
+79899	Richte dich auf, Pepi, da du deinen Kopf empfangen hast.

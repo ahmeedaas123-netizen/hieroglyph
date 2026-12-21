@@ -1,0 +1,100 @@
+46300	? "Großes Grünes"
+46301	Hotep/Speisen-Messer(?)-Stätte
+46302	Tausend "Meilen" beträgt seine Länge.
+46303	In ihm gibt es keine Fische.
+46304	In ihm gibt es keine Inseln.
+46305	In ihm gibt es keine Schlangen.
+46306	Überfluß spenden.
+46307	Osiris 〈NN〉, gerechtfertigt
+46308	Hapi, Vater der Götter
+46309	Ort der "Verklärten"
+46310	der Gott darin: Re
+46311	Sie (die "Verklärten") sind 7 Ellen groß ("ihre Länge ist...").
+46312	Der 3 Ellen (hohe) Emmer, es sind treffliche "Würdige", die ihn ernten.
+46313	Der zu denen gehört, die ihn geschaffen haben (?)
+46314	Schu, Tefnut, Geb
+46315	(Name der rechten Barke:) "Zerstörender, Vertreibender"(?)
+46316	Der Gott in ihr (Barke): Wennefer
+46317	Barke des Re-Harachte, wenn er zum Binsengefilde übersetzt
+46318	"Schlachten" (Insel)
+46319	"Starke" (Insel)
+46320	Ein Totenopfer dem Hatia (Rangtitel) und Vorsteher von Oberägypten Ibi.
+46321	Er, der Vorlesepriester und Oberhaupt Ibi, möge bestattet sein.
+46322	Gerste der Im, der Tochter der Meri-es
+46323	Niemals sagte ich irgendeine böse Sache.
+46324	Der Wab-Priester des Königs und Chentischi (Pächter ?)  Ni-su-qed.
+46325	Ein Totenopfer für ihn am Fest, täglich, für den einzigen Freund (des Königs) Tjy.
+46326	Ra-Gans und Tjerep-Ente.
+46327	Das Ausschütten der Kranich-Gerste unter sie (den Kranichen).
+46328	Das Essen seitens des Kranichs.
+46329	Das Essen seitens der Ra-Gans und der Tjerep-Ente.
+46330	Ein Opfer, das der König gibt, ein Opfer, das Anubis, der vor der Gotteshalle ist, Herr der Nekropole, der an der Spitze von Sepa ist, gibt:
+46331	Ein Totenopfer für sie an jedem Fest, täglich und ewiglich, für die Verwalterin des Königsvermögens, Priesterin der Hathor, Priesterin der Neith, die nördlich der Mauer ist, die Versorgte bei dem großen Gott, Verwalterin des Königsvermögens Nefer-hetepes, die Versorgte bei ihrem Ehemann.
+46332	Der Vorsteher des Palastes Iteti.
+46333	1000 (an) Brot, 1000 (an) Bier, 1000 (an) Alabaster, 1000 (an) Gewand, 1000 (an) Geflügel und Rind.
+46334	Wirklicher Hatia (Rangtitel), beliebt bei Onuris, Ibi
+46335	[Der König von Ober- und Unterägypten, der Herr der Beiden Länder, Nefer-cheperu-Re-Wa-en-Re, Sohn des Re], Echnaton, der groß in [seiner] Zeit ist.
+46336	... Die leibliche [Königstochter], die er liebt, Anchesenpaaton, die die große königliche Gemahlin Nofretete, sie lebe, geboren hat.
+46337	... Die leibliche König[stochter], die er liebt, Nefer[neferu]aton [die Kleine].
+46338	... Der große lebende Aton, Herr des Jubiläumsfestes, Herr von allem, was die Sonne umkreist, Herr des Himmels, Herr der Erde, im Atontempel des [Aton].
+46339	Sei gegrüßt, o Hapi,  ⏎ der aus [der Erde] hervorgegangen ist, gekommen, um Ägypten (wieder)zubeleben;
+46340	als den Dunklen (oder: Dunkelheit/Finsternis) am Tage verbirgt er {deine} 〈seine〉 Erscheinungsform (wieder), ⏎ nachdem (?) 〈sein〉 Gefolge für ihn gesungen hat;
+46341	der die Felder/Feldpflanzen, die Re erschaffen hat, befeuchtet; ⏎ der jegliches (Klein)vieh am Leben erhält;
+46342	Das Fremdland und die Ferne (?) des Himmels sind satt (?): ⏎ das ist das Wasser, das 〈vom〉 Himmel herunterkommt.
+46343	geliebt von (dem Erdgott) Geb, der (den Korngott) Nepri leitet/herbeiführt; ⏎ der die Handwerke [des (Handwerksgottes) Ptah] gedeihen läßt.
+46344	der die Gerste erschafft, der den Emmerweizen entstehen läßt, ⏎ damit er die Tempel festlich macht.
+46345	Verzögert [er] sich (oder: bleibt er aus; wörtl.: ist er faul, nachlässig), dann verstopft (zwangsläufig) {seine} 〈die〉 Nase, ⏎ [dann ist jedermann (zwangsläufig)] verwaist (oder: arm/verarmt).
+46346	Wenn man (demzufolge etwas) [an] den Opferkuchen der Götter verringert, ⏎ dann sind (schon?) unendlich Viele unter den Menschen zugrundegegangen.
+46347	(O Hapi,) der Raub betreibt/verursacht, bis das ganze Land leidet, ⏎ (wobei) Groß und Klein (das Land) durchstreifen,
+46348	(erst) wenn er sich nähert, [(d.h.) als (?) Chnum ihn formt], versammeln/vermischen sich (?) die Menschen.
+46349	(O Hapi), der Nahrung herbeibringt, groß an Speisen, ⏎ der [seine ganzen] Wohltaten erschafft;
+46350	[Herr von Ansehen], mit süßem Duft, ⏎ der befriedet, wenn er kommt;
+46351	er ist in der Unterwelt, (aber) Himmel und Erde sind ihm unterstellt, ⏎ (ihm,) der zwei Länder erobert;
+46352	der die Magazine füllt, [der die Scheunen erweitert], ⏎ der dem Armen/Waisen Besitz gibt.
+46353	(O Hapi,) der Holz und alles, was {aufhört} 〈erwünscht ist〉, wachsen läßt, ⏎ - man hat keinen Mangel daran -;
+46354	das bedeutet, daß ein Schiff durch 〈seine〉 Kraft (d.h. die Kraft, die Bäume wachsen läßt) entsteht: ⏎ - man kann (ja) nicht in/aus Stein zimmern! -;
+46355	〈die Berge werden〉 dank [seines Re]gens in Besitz genommen, ⏎ [- (und doch) kann/wird er nicht beobachtet werden -;]
+46356	[der arbeitet, ohne daß] er geführt/angeleitet worden ist; ⏎ der ernährt (?; oder: aufgezogen wird) im Geheimen;
+46357	man kennt nicht den Ort, 〈wo〉 er ist; ⏎ man fin[det ihn nicht] in seiner Höhle in den Schriften.
+46358	Der die Hügel befährt: er kann nicht eingedämmt werden, ⏎ er kann sein Herz nicht lenken.
+46359	[Eine Truppe von] Kindern (?) soll [ihn begleiten (oder: ihm dienen)]; ⏎ (dann) wird man 〈ihn〉 als König begrüßen;
+46360	(ihn, der) mit festem [Regelmaß, der zu seiner Zeit kommt,] ⏎ der Ober- und Unterägypten füllt (oder: flutet?).
+46361	(O Hapi,) der mit Sobek schwanger war, der die Flut geboren hat, ⏎ - die Neunheit, die in ihm ist, ist heilig/unnahbar -;
+46362	der den einen mächtig/reich macht, um (?) [den anderen ins Elend zu stürzen;] ⏎ [- es gibt keinen, der gegen ihn prozessieren kann -;]
+46363	[der] seinen [Frieden bewirkt]: ihm [kann nicht getrotzt werden]; ⏎ (ihm,) dem keine 〈Grenze〉 gesetzt werden kann.
+46364	(O Hapi,) der {die Häuser gegen mich} 〈die〉 erleuchtet, die in ihrer Dunkelheit 〈hinausgehen〉, ⏎ mit dem Fett [der Herde] (d.h. mit Talgkerzen oder Fettlampen);
+46365	jeglicher Zuwachs ist seine Leistung (d.h. geschieht dank seiner Kraft). ⏎ Es gibt kein Gebiet, das ohne ihn wohlbehalten sein und leben kann.
+46366	(O Hapi,) der [die Menschen] bekleidet [mit dem Flachs, das er geschaffen (wörtl.: angefangen) hat;] ⏎ der dafür sorgt, daß Hedjhotep seine Arbeit macht, ⏎ nachdem (?) Schesmu [sein] Öl gemacht hat;
+46367	der, mit [dessen] Erbrechen (?) Ptah zimmert (?).
+46368	[der alle Arbeit] aus/durch sich [entstehen läßt];
+46369	jede Schrift der Gottesworte: ⏎ (das ist) sein Geschäft (?) in Unterägypten.
+46370	(O Hapi), [der in die Unterwelt eintritt, der an die Oberfläche (?) hervorgeht;] ⏎ der 〈...〉 aufmacht (oder: sich offenbart) (?), der aus dem Geheimnis hervorgeht;
+46371	Es gibt kein Schmücken der Kinder der Edlen (oder: Es gibt keinen, der die Kinder der Edlen schmückt). ⏎ Es gibt keine Augenschminke [für ihr Gesicht].
+46372	(O Hapi,) der die Wahrheit [festigt] in [den Herzen] der Menschen, ⏎ in denen (?), die lügen nach dem Verarmen;
+46373	der sich vermischt mit dem Großen Grünen (Meer), das den Korngott nicht führen kann;
+46374	der, den alle Götter lobpreisen; ⏎ der dafür sorgt, daß der (Zug)vogel aus seinem Fremdland (nach Ägypten) herabsteigen.
+46375	〈Es gibt keinen〉, dessen Hand mit Gold webt. (?) ⏎ 〈Es gibt keinen Mann〉, der von Silber betrunken wird.
+46376	〈Für〉 ihn fängt man an, mit der Harfe zu singen und auf der Hand zu singen (d.h. den Takt anzugeben);
+46377	(O Hapi,) der mit Kostbarkeiten kommt, der das Land schmückt, ⏎ der die Hautfarbe der Menschen wieder frisch macht;
+46378	Wenn er für die hungernden Stadtbewohner erscheint, ⏎ dann sättigt man sich mit den Produkten des Feldes:
+46379	Eine $ḥn$-Pflanze (Zyperngras?; oder: ein Krug) ist am Mund, eine Lotosblume ist am Nasenloch; ⏎ alle Sachen sind auf den Boden übergelaufen (d.h. überreichlich vorhanden).
+46380	Jedes Gemüse ist in der Hand der Kinder, ⏎ nachdem die Essenden (?) es vergessen haben.
+46381	(Sobald) Hapi fließt, dann opfert man ihm; ⏎ dann schlachtet man für ihn Langhornrinder/Mastrinder;
+46382	dann richtet man für ihn ein großes Festopfer an; ⏎ dann rührt (?) man für ihn Geflügel/Gänse an;
+46383	dann fängt man für ihn Löwen in der Wüste ein; ⏎ dann vergeltet man ihm die Güte/Wohltaten.
+46384	Man opfert für jeden Gott, ⏎ gemäß wie (es) 〈für〉 Hapi getan wird:
+46385	Weihrauch und feines Salböl, Langhornrinder und Kurzhornrinder, (sowie) Geflügel sind (?) das Brandopfer für (?) Hapi in seiner mächtigen (?) Höhle.
+46386	Man kennt seinen [Namen] in der Unterwelt nicht. ⏎ [(Und) die Götter können nicht mit ihm (dem Namen) hervorkommen (d.h. können ihn nicht offenbaren/verraten)].
+46387	[O Menschheit, die die Neunheit verherrlicht,] ⏎ habt Angst vor dem Ansehen (des Hapi), das sein Sohn, der Allherr, der die beiden Länder grünen läßt, einrichtet (?)!
+46388	Gedeihe! [Und dann sollst Du bitte kommen!] ⏎ [Gedeihe! Und dann sollst Du bitte kommen!] ⏎ O Hapi, gedeihe! Und dann sollst Du bitte kommen!
+46389	[Belebe die Menschen und das Vieh] von [deinen] Produkten [der Wiesen]!
+46390	Gedeihe! [Und dann sollst Du bitte kommen!] ⏎ [Gedeihe! Und dann sollst Du bitte kommen!] ⏎ [O Hapi, gedeihe! Und dann sollst Du bitte kommen!]
+46391	[Dies(er Satz) bedeutet, daß er (d.h. der Text) gut und] zufriedenstellend [an(s Ende) kommt].
+46392	[Für den Ka des ... ... ...] ⏎ Vorzeichner [... ... ... ...] ⏎ Vorzeichner [... ... ...] im Regierungsjahr 6, [3. Monat der Überschwemmungszeit, Tag] 10 (oder 11?) [... ... ...].
+46393	Vierter Monat der Überschwemmungszeit, Tag 11. ⏎ (An) diesem Tag ist der Schreiber Taui gekommen (d.h. fertig geworden?).
+46394	Der Aufseher der Chentuschi des Palastes Hezi.
+46395	... der Gefolgsmann: Ja ich habe sie/es zu ihm gegeben, der sich einsetzt (?) ...
+46396	... mit den Worten: Rufe zu ihm
+46397	Ach, möge der Herr, l.h.g., hingehen zu ...
+46398	(Adresse?): ... [-]Seneb
+46399	Der Würdige Anch-haf.

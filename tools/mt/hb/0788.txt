@@ -1,0 +1,100 @@
+78800	Jeder Mann verbringt seine Lebenszeit innerhalb einer (einzigen) Stunde."
+78801	Erziehung ist gut.
+78802	Ein Sohn sollte mit den Maximen seines Vaters antworten.
+78803	Was deiner Meinung nach richtig ist, sollst du tun.
+78804	Der Verwalter des Königsvermögens, Vorsteher der neuen Dörfer, der Versorgte Anchu.
+78805	Init-iti-es ..Sp...
+78806	... kommen in ... [zur Zeit des Morgens] ... (als ?) sie Handel [getrieben haben].
+78807	[Gehandelt wurde das, was sie gebracht hatten.]
+78808	(Sie)[fuhren stromabwärts zu dem Ort, von dem sie gekommen waren] und (als) ihnen Brote und [Bier-Rationen] [gegeben wurde] wie ... [an diesem Tag].
+78809	[Alle Dienste des Königshauses, l.h.g. sind wohlbehalten] und unversehrt.
+78810	[Alle Dienste des Herrn, l.h.g. sind wohlbehalten und unversehrt].
+78811	... Min-Amun, der Bürger Rensi (?)
+78812	Spruch, um am Tage herauszugehen und nach dem Sterben zu leben
+78813	Oh, Einziger, der als Mond aufgeht, oh, Einziger, der als Mond scheint, möge NN in jener deiner Volksmenge nach draußen heraustreten!
+78814	NN ist nämlich am Tage herausgetreten, um unter den Lebenden alles zu tun, was er mag.
+78815	Sein ältester Sohn, der Verwalter des Königsvermögens Sechem-ka-Re.
+78816	" . . . (des?) Hof(es) ist dein Name, Nut . . . mögest du das Unheil vertreiben (und) mögest du jede unheilige Unreinheit von mir entfernen!"
+78817	["Treibe [du?] (auch) zurück (die) . . . !"]
+78818	". . . ich bin rein (und) [meine Reinheit ist die Reinheit der Götter]!"
+78819	" . . . - zwei Mal - mit/von Männern wie (auch) Frauen, deren Kopf abgetrennt (und) [deren Herz?] herausgeschnitten ist!"
+78820	"Ein Hetep-[di-nisut]-Opfer; (denn) ich bin rein"!
+78821	"Ihr möget (aber) jeden männlichen Totengeist (und) jeden weiblichen Totengeist, jeden Feind (und) jede Feindin, 〈jeden Widersacher〉 (und) jede Widersacherin vertreiben . . . [von? Sobek], dem Herrn von Beten (Tebtynis), (denn) er lebt [von der Maat]!"
+78822	"O Sobek, Herr von Beten (Tebtynis), das Horusauge ist gekommen in seiner (eigenen?) Erscheinungsform!"
+78823	Spruch des Anzündens eines Feuers; Rezitation: "O wirkungsmächtiges Horusauge, O erquickendes Horussauge, O Horusauge willkommen, (wenn) es (das Horusauge) [wie Re am Horizont] leuchtet, [verbirgt sich die Macht des Seth] vor dem Horusauge!"
+78824	"Er hatte es genommen (und) er hatte es (weg)gebracht, (doch) (zu) heiß war sein Gluthauch für ihn!"
+78825	"Sobek, Herr von Beten (Tebtynis), nimm dir das Horusauge, rund sei dir dein Bauch davon, (denn) wirkungsvoll (nützlich) ist es für dich!"
+78826	"Ein Hetep-di-nisut-Opfer . . . (wobei) es dauerhaft (und) behütet ist, (weil) du es begünstigst!"
+78827	"[I (Thot)?] ist gekommen [(und) er hat] dazu seine Krallen [herausgestreckt]!"
+78828	"Oh, (auch) ich habe dazu meine Krallen herausgestreckt!"
+78829	"Ein Hetep-di-nisut-Opfer; (denn) ich [bin rein]!"
+78830	[Spruch des . . .; Rezitation]: "Heil dir, verehrungswürdiges Libationsgefäß, Überschwemmungsflut des Nun (und) der Naunet, die Herzen der Götter erfreuen sich an seinem Anblick!"
+78831	"Meine Arme sind auf dir als (seien es die des) Horus [meine Hände sind auf dir als (seien es die des) I (Thot), meine Finger sind an dir als (seien es die des) Anubis, 'der der Gotteshalle vorsteht']!"
+78832	Spruch des Schreitens mit dem Libationsgefäß zur Anlegestelle (am Nil) . . .; Rezitation: "Heil dir, verehrungswürdiges Libationsgefäß des Sobek, des Herrn von Beten (Tebtynis), [und] seiner Götterneunheit!"
+78833	"Sie empfangen die Libation von dir (und) sie sind rein (und) kühl, [ihr Herz ist] . . . auf meinen Händen!"
+78834	"Es (das Libationsopfer) wird nicht vergehen (und) ich werde nicht [vergehen]!" - (und) in umgekehrter Reihenfolge zu rezitieren! -
+78835	"[Das Auge? des] Gottes, es kommt in Frieden, (wie auch) ich damit wahrhaftig in Frieden gekommen bin!"
+78836	"Rein, (ja) rein ist das Libationsgefäß [für Sobek, den Herrn von Beten (Tebtynis) und seine Götterneunheit]!"
+78837	Spruch des Herantretens an den Kanal; Rezitation: "Ich bin zu dir gekommen, Nun, [ich bin zu dir] gekommen, [Wasserflut] . . .!"
+78838	". . . diese nähern sich (?), (denn) sie sind rein . . . dort(?) für Sobek, den Herrn von Beten (Tebtynis) und seine Götterneunheit, die . . . !"
+78839	[Spruch des ⸮Waschens des Libationsgefäßes im?] Wasser (des Nils); 〈Rezitation〉: "Sei gegrüßt Wasserflut, großer Nun [ohne] Makel, der hervorquillt aus der Erde unter mir, [⸮ich bin zu dir? von dort] gekommen, [um das Libationsgefäß für Sobek, den Herrn von Beten (Tebtynis), zu waschen]!"
+78840	"[Ein Hetep-di-nisut-Opfer]; (denn) ich bin rein!"
+78841	Spruch des Darbringens [einer Libation]; Rezitation: "Sei gegrüßt Nun in deinem Namen Nun!"
+78842	"Sei gegrüßt [Wasserflut in deinem Namen] Wasserflut!"
+78843	"[Du bringst/brachtest die ⸮Reinheit? hervor] . . . an den entsprechenden [⸮Platz?]!"
+78844	"Ich gab das Gesicht dem Horus (zurück) und die Hoden [dem] Seth!"
+78845	"[Ich] beseitige das Schlechte, das über dem Wasser ist, (und) ich beseitige das Schlechte, das unter dem Wasser ist!"
+78846	"Jeder Gott ist in Jubel!"
+78847	"Die gesamte Götterneunheit ist gekommen, um eine Libation darzubringen (und) sie haben [Leben, Wohlergehen (und) die Opfergaben, die sie gewähren,] gebracht!"
+78848	"Ich bin zu dir gekommen Nil, [ich] bin [zu dir] gekommen [Osiris]!"
+78849	"Zufrieden sind die Götter darüber, zufrieden sind Sobek, der Herr von Beten (Tebtynis), und seine Götterneunheit damit!"
+78850	"Du reinigst als Horusauge, um das Kultopfer mit dir zu vollziehen für Sobek, den Herrn von Beten (Tebtynis), und seine Götterneunheit!"
+78851	[Spruch des Entfachens eines Feuers; Rezitation: "Willkommen, willkommen], wirkungsmächtiges, unversehrtes, junges Horusauge, willkommen!"
+78852	"(Wenn) es (das Horusauge) wie Re am Horizont leuchtet, verbirgt sich die Macht [des Seth vor dem Horusauge]!"
+78853	"[Das Horusauge] vertreibt den Feind des Sobek, des Herrn von Beten (Tebtynis), und seiner Götterneunheit!"
+78854	"Meine Arme sind auf dir als (seien es die des) Horus, meine Hände sind auf dir als (seien es die des) I (Thot), meine Finger sind an dir als (seien es die des) Anubis, 'der der Gottehalle vorsteht'!"
+78855	"Ich bin der Reine (Wab-Priester), (denn) ich bin gereinigt [(und) meine Reinheit ist die Reinheit der Götter]!"
+78856	"[Sie (die zuvor genannten Götter) reinigen mich] (und) sie schmücken mich!"
+78857	"Ihr Duft kommt zu mir (und) ich bin erhaben . . .!"
+78858	[Spruch des ⸮Räucherns? mit Weihrauch; Rezitation]: "Horus ist rein, er hat sich mit seinem eigenen Auge (zur Reinigung) beräuchert!"
+78859	"Ich bin [rein], (denn) ich habe mich mit dem Horusauge von seinem eigenen Leibe (zur Reinigung) beräuchert!"
+78860	"Ich bin rein . . . !"
+78861	"Ich habe mich damit (zur Reinigung) beräuchert in jenem seinem Namen Weihrauch!"
+78862	"Ich habe mich damit gereinigt wie Re sich damit reinigt (und) wie [⸮er sich? damit] (zur Reinigung) ⸢beräuchert⸣!"
+78863	". . . [durch?] reinen Weihrauch, angenehm an Duft, (gemäß dem), was in der (entsprechenden) Schriftrolle des "I" (Thot) im Gottesarchiv (geschrieben) ist!"
+78864	"Meine Hände, sie geben die Überschwemmung (und) sie reinigen [das Opfer jeder guten Sache für Sobek, den Herrn von Beten (Tebtynis), und seine Götterneunheit]!"
+78865	Spruch des Reinigens [der Gottesopfer mit Libation und Weihrauch; Rezitation: "Rein, (ja) rein sind die Gottesopfer für Sobek, den Herrn von Beten (Tebtynis) vor] dem Himmel, vor der Erde, vor Re-Harachte, vor der großen Götterneunheit, vor der kleinen Götterneunheit, vor den Heiligtümern Oberägyptens, vor den Heiligtümern [Unterägyptens durch reinen Weihrauch, angenehm an Duft, (gemäß dem), was in der (entsprechenden) Schriftrolle des I (Thot) im Gottesarchiv (geschrieben) ist]!"
+78866	"Meine [Hände], sie geben die Überschwemmung (und) [sie] reinigen das Opfer jeder guten Sache für Sobek, den Herrn von Beten (Tebtynis), und [seine] Götterneunheit!"
+78867	" . . . für deinen Ka(?), (denn) sie sind rein!"
+78868	"Jede Opfergabe, die man in den Tempel des Sobek, des Herrn von Beten (Tebtynis), und seiner Götterneunheit hineinbringt, sie sind rein!"
+78869	"Ich habe diese beiden Türflügel geöffnet, (nachdem) ich [alles Übel], [das an mir ist (und) von der Erde] entfernt hatte!"
+78870	"[Ich bin gekommen (und) ich habe dir] diese deine Opfergabe (und?) . . . [gebracht]!"
+78871	" . . . das Land (und) das Herz des Re erstrahlt (zum) Zeitpunkt des Hervorkommens der Sonnenstrahlen!"
+78872	"Alle Götter erheben dir (zum Gruß) ihre Arme . . . !"
+78873	"Ich bin gekommen, 'Goldene' . . . !"
+78874	" . . . wie [schön(?)] ist das Leuchten der 'Goldenen'!"
+78875	" . . . dir/für dich auf den Armen/Händen der Götter!"
+78876	"Wie schön ist dein erhabenes Antlitz . . . !"
+78877	" . . . (als) sie ihren Horus geboren hatte, (da) schien das Sonnenlicht im Innern . . . !"
+78878	" . . . [um(?)] seine Schönheit zu sehen!"
+78879	"Sie wissen . . . !"
+78880	" . . . in seinem eigenen Leib!"
+78881	"Sein Auge lebt(?) . . . !"
+78882	" . . . Speisen für ihn . . . !"
+78883	"Die beiden Länder (und) die Uferländer, [sie? wissen]  . . . !"
+78884	" . . . [die Sonnenscheibe in/mit ihr]!"
+78885	" . . . [durch die Macht seines Herrn, des 'Glänzenden'], der mit seinen beiden Udjat-Augen leuchtet (und) der . . . erhellt . . . !"
+78886	"[Erhaben ist Sobek, der Herr von Beten (Tebtynis), auf seinem großen Thron, erhaben ist die Große Götterneunheit auf] ihrem [Thron]!"
+78887	"Deine Vollkommenheit gehört dir Sobek, Herr von Beten (Tebtynis), [was entblößt war ist verhüllt, was zu bekleiden war ist bekleidet]!"
+78888	"[Ihre?] Arme [sind unter/tragen] . . . !"
+78889	"[Willkommen, Willkommen zu] deinem schönen Fest, [Sobek, Herr von Beten (Tebtynis)] . . . !"
+78890	" . . . [Sobek der Herr von] Beten (Tebtynis)!"
+78891	Spruch für das "Sei gegrüßt Sobek, [Herr von Beten (Tebtynis)"; Rezitation: "Sei gegrüßt Sobek, Herr von Beten (Tebtynis), ich habe dir dein Herz in deinen Leib gebracht, (um) es an seine Stelle zu setzen, ebenso wie Isis das Herz ihres Sohnes Horus zu ihm brachte, (um) es an seine Stelle zu setzen" - (und) in umgekehrter Reihenfolge zu lesen (ebenso wie Horus das Herz seiner Mutter Isis zu ihr brachte etc.) -] "(oder) wie "I" (Thot) das Herz der Nasret [zu ihr brachte, so (daß) diese Göttin gnädig sei zu "I" (Thot)]!"
+78892	["Sei gegrüßt Sobek, Herr von Beten (Tebtynis), die Furcht vor dir ist in meinem Leib, deine majestätische Erscheinung durchdringt meinen Körper!"]
+78893	"Lobpreis deinem Namen, [Lobpreis deinem Leibe, Lobpreis der großen Götterneunheit, die in deinem Gefolge ist]!"
+78894	["Ich huldige dir (küsse die Erde für dich) wie (für) den Allherrn!"]
+78895	Year 46.
+78896	It is (my) good name that you should remember on the monthly festival, on the half-monthly festival, on the Wag-festival and on every festival of Abydos,
+78897	One dignified in front of the great god, lord of Abydos, overseer of the treasury Meru, justified.
+78898	An offering which the king gives and Osiris Khontamenti, lord of Abydos: an invocation offering (of) bread, beer, bulls and fowls for him in Abydos in the Thinite nome and at every place on which the god stands.
+78899	as you say: "A thousand of bread, a thousand of beer, a thousand of bulls, a thousand of birds, a thousand of alabaster, a thousand of linen, a thousand of all good things from that which Osiris Khontamenti gives

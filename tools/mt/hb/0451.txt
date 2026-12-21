@@ -1,0 +1,100 @@
+45100	Mein Mund/Spruch ist stark.
+45101	Meine Ach-Macht ist wirksam.
+45102	Sie werden nicht mächtig über mich sein.
+45103	Ich kenne die Gewässer und Ortschaften des Opfergefildes.
+45104	Ich bin in ihm rein.
+45105	Ich bin in ihm stark.
+45106	Ich rege mich in ihm.
+45107	Ich pflüge in ihm.
+45108	Ich ernte in ihm.
+45109	Ich verkehre (geschlechtlich) in ihm.
+45110	Ich rudere in ihm in seinen Gewässern.
+45111	Ich gelange zu seinen Ortschaften.
+45112	Ich befinde mich im Opfergefilde.
+45113	Hiermit komme ich, mit meinem Ba hinter und meiner Nahrung vor mir, als Herr Beider Länder.
+45114	(Ich) habe meinen "Zauber" verborgen.
+45115	Ich erinnere mich an das, was ich davon vergessen hatte, so daß ich lebe.
+45116	Ich habe Freude und Zufriedenheit verbreitet ("gegeben"), so daß ich (selbst) zufrieden bin.
+45117	Ich setze Segel  ("Wind empfangen").
+45118	Ich befinde mich friedlich als Herr des Windes.
+45119	Hiermit gelange ich dorthin.
+45120	Ich bin erwacht, da Hesat schien.
+45121	Ich bin in meiner Ortschaft.
+45122	Ich bin einer, der Gerechtigkeit ausübt.
+45123	Ich werde kein Unrecht tun.
+45124	Ich bin einer, der (an) seinem Rest(?) in der Erde landet, jederzeit durch alle Schriften der Erde, seit die Erde entstand auf Befehl des --Lücke-- Erhabenen.
+45125	Das Durchziehen der Sümpfe und das sehr reichhaltige Speeren der Fische.
+45126	{{Seine Ehefrau ...}}tj.
+45127	'Lass das Herz schnell(indem es eilig ist) herauskommen!'
+45128	... sein [⸮_?] im Tempel.
+45129	[---] deine Liebe tags und nachts, stunden(lang), wobei ich bis zum Morgengrauen wach daliege [---]
+45130	Dein Charme [belebt] die Herzen.
+45131	Wünsch[---] [---] deine Stimme, die [meinen] L[eib] festigt.
+45132	[---] er ist müde (?).
+45133	Also sage ich, sooft [---] ist seinem Herzen/Wunsch gewogen, außer mir allein. (Pausezeichen: Strophenende)
+45134	Deine Liebe ist [mit meinem Leib] verbun[den wie] [---], wie Fett mit Honig [---]
+45135	[Es ist wie] [---] an den Körpern der Edlen, wie Kleidung an den Körpern der Götter, wie Weihrauch an der Nase [---], wenn (?) er eintritt in [---].
+45136	[Es ist wie ein kleiner Ring] am Finger, wie [---].
+45137	Es ist wie Mandragora in der Hand eines Mannes.
+45138	Es ist wie Dattelbrei (?), den er in Bier gerührt hat.
+45139	Es ist wie [---] in Brot.
+45140	Wir werden [---] [---] wir sind zusammen.
+45141	Mögen doch die Tage des Ruhestandes kommen, während (derer) ich jeden Tag bei dir bin.
+45142	Mein Gott, mein Lotos [---]!
+45143	[---] im Nordwind [---] ich [---].
+45144	Angenehm ist (es), (zu) kommen, um [---] zu erreichen.
+45145	Ich wünsche hinabzusteigen, um mich vor dir zu waschen.
+45146	Ich will mit dir zum Wasser hinabsteigen.
+45147	Ich will zu dir (aus dem Wasser) herauskommen mit einem roten Barsch, der vortrefflich auf meinen Fingern (liegt?).
+45148	Ich will ihn vor dich legen, wobei (ich) auf [deine Schönheit (?)] sch[aue]; meine [---]
+45149	Liebster, komm, du sollst mich anschauen.
+45150	Die Liebe der Liebsten ist auf jener, auf der (anderen) Seite.
+45151	Der Fluss verschlingt meinen Leib.
+45152	Der Gott des uranfänglichen Wassers ist zur Zeit mächtig [---]
+45153	Ich stieg (trotzdem) ins Wasser.
+45154	Mein Herz trotzte (wörtl.: ist tapfer o.ä.) dem Kanal.
+45155	Wie eine Maus (emp)fand ich den "Gierigen", wie Land unter meinen Füßen die Flut.
+45156	Ihre Liebe ist das, was mich stark sein lässt,
+45157	und ich sehe die Liebste meines Herzens vor mir stehen (?).
+45158	Die Liebste ist gekommen!
+45159	Mein Herz jubelt,
+45160	meine beiden Arme sind ausgebreitet, sie zu umarmen.
+45161	O Nacht, du gehörst immer mir, weil (meine) Prinzessin zu mir kam.
+45162	Ich will sie umarmen.
+45163	[---] ihr Duft [---] Ladanum-Öl. (Pausezeichen: Strophenende)
+45164	Ach, ich will sie küssen.
+45165	Ihre Lippen sind geöffnet.
+45166	Ich bin erfreut,
+45167	(auch) ohne Bier (zu trinken).
+45168	O perfekte Zeit!
+45169	[---] ihr Bett.
+45170	Tritt heran, damit ich dir sage(n kann):
+45171	Der Würdige Ibi.
+45172	Osiris Unas, nimm dir die Brust des Horus, die sie darreichen.
+45173	Sich in einen Reiher verwandeln:
+45174	Von NN, gerechtfertigt, "Pensionär", zu sprechen:
+45175	〈...〉 zum Himmel, sein Schrecken reicht zur Erde und umgekehrt
+45176	Meine Stärke hat die Höhe des Himmels erreicht ("Ich habe Stärke bis zur Höhe des Himmels gemacht").
+45177	Respekt herrscht vor mir.
+45178	Ich habe die Breite des Erde zurückgelegt ("gemacht").
+45179	Denn mein Gang führt zu meiner Stadt,
+45180	nachdem ich in ... gegangen bin, ein Bewohner von Hermopolis.
+45181	Ich habe die Götter auf ihrem Weg gepackt.
+45182	Kenne ich nicht Tatenen, den Blicker(?) ?
+45183	Ich habe ihre Reinheit hergeschleppt.
+45184	Kenne ich nicht den, dessen Rede gehört wird?
+45185	Rede der Götter zu ihrem Unheil:
+45186	Der frühe Morgen (aber) ist ohne eure Bewachung.
+45187	Der Rest ist in meinem Leib.
+45188	Ich werde nichts aussprechen ("keinen Ausspruch sagen").
+45189	(Ich) habe nicht gestern Unrecht gesagt und (erst) heute Wahrheit, die (nun) über die Balken eilt.
+45190	Der Vordere ist südwärts gefahren und ist gefeiert.
+45191	Der Wab-Priester des Königs und Aufseher der Chentuschi (Pächter) Kai-huief.
+45192	Spruch, um einen "Verklärten" im Totenreich zu speisen, seinen Ba auf die Erde setzen, veranlassen, daß er ewig lebendig sei.
+45193	Böse Dinge haben keine Macht über ihn gewonnen.
+45194	Sei gegrüßt, Der durch seine Sonnenscheibe scheint, Lebendiger, der aus dem Horizont herausgetreten ist!
+45195	Ich kenne dich, kenne deinen Namen und kenne den Namen der 7 Kühe und des Stieres, der zu ihnen gehört.
+45196	Die den Lebenden Brot geben und die Westbewohner speisen, möget ihr mir Brot und Bier geben!
+45197	Möget ihr mir NN speisen!
+45198	Möget ihr ihm "Verklärung" verleihen!
+45199	Er ist aus euren Hinterteilen entstanden.

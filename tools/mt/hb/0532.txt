@@ -1,0 +1,100 @@
+53200	Tausend an Jungtier des Steinbocks.
+53201	Tausend an Jungtier der Gazelle.
+53202	[Das Betrachten] ?der? ?Urkunde? aus der Totenstiftung.
+53203	Reines Brot des Ptah für Tjefu.
+53204	Tausend an Alabastergefäßen, tausend an Kleidung, tausend an Salböl, tausend an Graugans, tausend an Bläßgans, tausend an Zet-Ente, tausend an Brot, tausend an Bier, tausend an Rind für den Siegler des Königs von Unterägypten und Vorsteher der Arbeitsverwaltung Hetep-kai.
+53205	1 (Einheit); Djam-Gold
+53206	...[Name]'s Sohn [Name], geboren von [Name]...
+53207	Er, Set-kai, möge bestattet sein in der Nekropole der schönen Begräbnisstätte.
+53208	'Ich bin der Maler, der dekorierte [...].'
+53209	Ein Opfer, das der König gibt, 〈〈ein Opfer〉〉, des Osiris, Herr von Busiris (Osiris, Horus u.a.), Chontamenti ("der an der Spitze der Westlichen ist"), Herr von Abydos (Osiris u.a. Götter) an all seinen Plätzen, 〈〈gibt〉.
+53210	Der ... Tjy.
+53211	Die ... Nefer-hetepes.
+53212	Der Versorgte beim großen Gott Schepses-Achtj.
+53213	Geöffnet war der Mund der Erde für diesen Osiris Pepi, Geb hat zu ihm gesprochen:
+53214	"Zieh in Frieden" (schallte) Pepi entgegen von den beiden Neunheiten. (?)
+53215	Sie wird Merire säugen, sie wird ihn nicht entwöhnen.
+53216	Sie wird ihn sich zum Himmel mitnehmen, sie wird ihn nicht auf die Erde niederwerfen.
+53217	Er wird in die Barke einsteigen wie Re auf den Ufern des 'Messer'-Kanals.
+53218	Dieser Pepi wird in der $ḥnb.w$-Sonnenbarke fahren.
+53219	Er beginnt die Fahrt darin zum Gefilde der beiden Unteren Himmel/des Bewohners des Unteren Himmels, zu der Spitze jenes Landes des Binsengefildes.
+53220	Sein Arm wird von Re ergriffen werden;
+53221	sein Kopf wird von Atum hochgehoben werden.
+53222	{Der Arm} sein Vordertau wird von Isis ergriffen werden;
+53223	Osiris Neith, öffne deine Augen, damit du mit ihnen sehen kannst.
+53224	(Das) ist erfreulich ("Freude") für den Richtenden.
+53225	Erzähle keine Lüge gegen mich im Beisein des Gottes!
+53226	[Deine Arme sind (die des)] Wepiu;
+53227	dein Gesicht [ist] (das des) Upuaut.
+53228	O Neith, [ein Königs-Opfer]:
+53229	[Mögest du auf dem] ⸢ehernen⸣ [Thron sitzen] und ihre Angelegenheiten vor der [Großen] Neunheit, die in ⸢Heliopolis⸣ ist, entscheiden.
+53230	Chenti-irti, [dein Hirt], der um deine Kälber ist, wird dich schützen.
+53231	Wisse, [daß du] dieses dein Gottesopfer [für dich empfangen] und dadurch 〈jeden〉 Tag zufrieden sein wirst, [Tausend] an Brot, Tausend an Bier, Tausend an [Ochsen, Tausend an Geflügel, Tausend an allen süßen Dingen, Tausend an jeglichen Gewändern].
+53232	[O Neith]!
+53233	... ... ... .Sobald er das (Anlege?)-Seil (die Halteleine) einzieht (oder: die Schot anzieht), ⏎ da fängt (?) er ...-Vögel, ⏎ da reißt er] $Srj$-Pflanzen an den Ufern aus, ⏎ [(und) da schneidet er durch den feuchten Boden. ⏎ ... ... ...
+53234	Die Türflügel des Himmels öffnen sich, die Türflügel des Wassergebiets (des Himmels) [gehen auf] vor den Göttern, [die diesen Pepi zum Himmel mitnehmen werden], lebend und dauernd.
+53235	Jeder Gott, der diesen Pepi zum Himmel mitnehmen wird, lebend und dauernd, der wird mächtig sein, der wird ba-mächtig sein, der wird $pꜣq$-Gebäck riechen, der wird zum Haus des Horus, das zum Himmel gehört, emporsteigen.
+53236	Jeder Gott, der diesen Pepi zum Himmel mitnehmen wird, lebend und dauernd, für den werden Stiere geschlachtet werden, für den werden Vorderschenkel ausgelöst werden, der wird zum Haus des Horus, das zum Himmel gehört, emporsteigen.
+53237	Jeder Gott, der ihn nicht zum Himmel mitnehmen wird,  der wird nicht mächtig sein, der wird nicht ba-mächtig sein, der wird nicht $pꜣq$-Gebäck riechen, der wird nicht zum Haus des Horus, das zum Himmel gehört, emporsteigen an jenem Tag des Hörens der Angelegenheit, wenn [die Angelegenheit (zwischen) Horus] und Seth ⸢gehört wird⸣, Re am Platz [...] am Platz des Re.
+53238	Horus, bring [diesen] Pepi mit dir fort.
+53239	Horus, laß ihn nicht schifflos/hilflos sein, (wenn) er [...] zu Re, vor ihn (?).
+53240	Horus, nimm diesen Pepi mit dir, lebend und dauernd.
+53241	Horus, laß diesen Pepi nicht schifflos/hilflos.
+53242	Pepi ist zu dir gekommen, Vater, Pepi ist zu dir gekommen, Geb.
+53243	Mögest du diesem Pepi deine Hand reichen, damit dieser Pepi zum Himmel zu seiner Mutter Nut emporsteige.
+53244	Er hat ihn auf seine Seite gelegt gefunden.
+53245	Die beiden Neunheiten sind es, die zu/für(?) Seth sprachen vor/gegen(?) ihn, (sagen) [...] sein [Vater] Geb eine Million Zaubersprüche.
+53246	Die Beiden Neunheiten haben einen Schützer neben ihn gesetzt.
+53247	Er hat ihn auf seine Seite gelegt gefunden in Geheset.
+53248	Osiris, stehe für deinen Vater Geb auf, damit er dich vor Seth rette.
+53249	Horus, nimm ihn mit dir zusammen zum Himmel.
+53250	Ich bin dieser, der deinen ⸢Vater⸣ schützen wird, {der gekommen ist} der Osiris vor seinem Bruder Seth schützen wird.
+53251	Horus auf dem Standartenwulst des Himmels, reiche deinen Arm diesem Pepi, damit dieser Pepi zum Himmel  emporsteige, zu Nut (?).
+53252	〈Nut〉, reiche deinen Arm dem Pepi in Leben und Wohlergehen.
+53253	Mögest du seine Knochen zusammenfügen.
+53254	Mögest du seine Glieder verbinden.
+53255	Mögest du seine Knochen an [seinen Kopf] fügen, mögest du seinen Kopf an seine Knochen fügen.
+53256	Er wird nicht verfaulen.
+53257	Er wird nicht verwesen.
+53258	Er wird nicht ...(?).
+53259	Sein Geruch wird nicht hervorkommen.
+53260	Jeder Gott, [der ?] ⸢schützt⸣ [...] in(?) ihm/als(?) er [...] Pepi, ...(?) Gott.
+53261	Möge er doch emporsteigen, möge er sich doch zum Himmel erheben als der große Stern inmitten des Ostens.
+53262	Oh, was soll dein Verharren in diesem schlechte Zustand, in welchem du dich befindest, so daß nicht mal die Rede irgendeines Menschen in dein Ohr dringt, (die) wegen deinen hohen (=hochmütigen) Charakter besorgt sind.
+53263	Du bist kein Mann.
+53264	Wahrlich - du hast nicht vermocht, deine Frau schwanger werden zu lassen nach der Art deiner Gefährten.
+53265	Und noch etwas - du bist sehr reich - bis zur (Ober-)Grenze, aber du gibst nie Etwas an einen Einzigen.
+53266	Was eine solchen (Mann) betrifft, der bei sich keinen Jungen hat, so soll er für sich einen Anderen - einen Waisen  - holen, den er aufzieht.
+53267	Er wird Wasser auf die Hand von dir gießen wie ein ältester Sohn von seinem Leib (=leiblicher Sohn).
+53268	Geb hat dir Horus gebracht, damit 〈er〉 dich schütze.
+53269	"Wie schön ist doch der Anblick, wie befriedigend ist es doch zu sehen", sagt Isis, "wie dieser Gott zum Himmel emporsteigt, sein Ba auf ihm, sein Schrecken neben ihm, seine Zauberkräfte vor ihm."
+53270	Es wird für diesen Pepi durch Atum getan werden wie das, was für ihn getan wurde.
+53271	Diesem Pepi wurden die zum Himmel gehörigen Götter gebracht, er (= Atum) hat für ihn die zur Erde gehörigen Götter versammelt, damit sie ihre Hände unter ihn legen, nachdem sie eine Leiter für Merire gemacht haben, damit er auf ihr zum Himmel hinaufsteige.
+53272	Die Türflügel des Himmels werden für diesen Pepi geöffnet werden, die Türflügel des Sternenzelts werden für ihn aufgetan werden.
+53273	Atum hat die Gaue für diesen Pepi vereint und er hat diesem Pepi die Städte des Geb gegeben, der dafür sprach/eintrat, die Hügel - die Hügel des Horus und die Hügel des Seth - und das Binsengefilde.
+53274	Pepi ist Rahes, der an der Spitze von Oberägypten ist.
+53275	Pepi ist Dedwen, der an der Spitze von Nubien ist.
+53276	Pepi ist Sopdu, der unter seinen $ksb.t$-Bäumen ist.
+53277	Habt ihr gegen ihn gehandelt, nachdem ihr gesagt habt, daß er sterben solle?
+53278	Er wird nicht sterben; dieser Pepi wird ewig leben.
+53279	Dieser Pepi wird gegen sie zum Dauernden der Wildstiere werden.
+53280	Der Kapitän der Schiffsmannschaft Iihor..., der Kapitän der Schiffsmannschaft, Vorsteher der.... ...Hetep, der Kapitän der Schiffsmannschaft Uben... und der Kapitän der Schiffsmannschaft und Bildhauer Meri, sein schöner Name (ist) Nefer.
+53281	Osiris-Chontamenti, Herr von Abydos.
+53282	Upuaut.
+53283	An offering which the king gives (to) Osiris Khentamenti, great god, lord of Abydos, so that he may give an invocation offering of milk (?), bulls and fowl, akh-hood and power in the necropolis to the ka of the overseer of phyles of Abydos, Amenyseneb, justified, begotten of Waemkau, born of the lady of the house, Nebetit; he says:
+53284	I went with him, and I found the overseer of the city, the vizier, Ankhu, in his office.
+53285	Then this official placed an order in front of me, saying:
+53286	"See, it is ordered that you clean this temple of Abydos; artisans have been assigned to you for its need, and hour-priesthood of the temple of this nome and (of) the magazines of the god's offering(s)."
+53287	Then he thanked me more than anything, saying:
+53288	"How fortunate is he who had done this for his god!"
+53289	These works were inspected.
+53290	And one rejoiced over them more than anything.
+53291	Der Versorgte beim Großen Gott, der Kammerdiener des Königs Kaiaperu.
+53292	--Zerstörung-- sein Sohn, der Aufseher der Chentuschi des Palastes Pehu-en-Ptah.
+53293	Seine Frau [...] Isi.
+53294	Streckst du deinen Arm nach Westen, so streckst du deinen Arm zu Teti, streckst du deinen Arm nach Osten, so streckst du deinen Arm zu Teti - wie das, was du für Benti, deinen ältesten Sohn, getan hast.
+53295	Der Siegler Nebsen
+53296	Neith, nimm dir das Horusauge, das du schmecken sollst.
+53297	1 $dp.t$-Gebäck.
+53298	...Und er sieht mich/der mich sieht(?),
+53299	(der)  leben läßt(?)...[und geht] auf/mit dem Fuß (?),

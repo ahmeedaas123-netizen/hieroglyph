@@ -1,0 +1,100 @@
+63100	Schiebe keinen Diener Gottes beiseite [, um einem anderen einen Vorteil zu verschaffen!]
+63101	Der morgige Tag ist angebrochen; der heutige Tag ist vergangen.
+63102	Pepi Neferkare ist die (personifizierte) Gunst.
+63103	Pepi Neferkare ist das (personifizierte) Ansehen.
+63104	Pepi Neferkare [ist Hapi].
+63105	Pepi Neferkare ist Duamutef.
+63106	Pepi Neferkare ist Amset.
+63107	Pepi Neferkare ist [Qebehsenuef].
+63108	Pepi Neferkare ist Dewen-anwi.
+63109	Pepi Neferkare ist diese großen Götter, die an der Spitze des Sees sind.
+63110	[Was getan wurde], ruht [getan] und was befohlen wurde, befohlen. (?)
+63111	Pepi Neferkare wird für den handeln, der Gutes tut, und Pepi Neferkare wird für den befehlen, der Gutes befiehlt.
+63112	(Denn) die Lippen [des Pepi Neferkare] sind die beiden Neunheiten.
+63113	Menschen, Götter, eure Arme seien unter Pepi Neferkare, damit ihr Pepi Neferkare emporhebt und damit ihr Pepi Neferkare hochhebt zum Himmel, wie die Arme des Schu unter dem Himmel sind, wenn er ihn hochhebt.
+63114	Die {leise} 〈schreiende〉 Stimme dessen, der in Kusch weilt, (ist dies):
+63115	Die Tanne ist gewachsen 〈in?〉 [---]; [---] [---] Ägypten.
+63116	Die Barke des [---] ihn im Neuland, während das Land (Ägypten) [---] herbeizieht (?).
+63117	Die [---] seiner beiden [---] sind erschöpft (?).
+63118	[---] die Stadt (Theben), die Schöne, während man jeden Gott verließ.
+63119	[---] [---] beugte vor ihm [die ---] nieder (oder: niedergebeugt vor ihm; oder: er beugte [---] nieder).
+63120	[---] jedes Land ist zu ihm ihn Verbeugung gekommen [---] während jeder Gott ihm Schutz (oder: Stärke) überweist.
+63121	... Oberhaupt, Sem-Priester ... Hem-Re.
+63122	... Kammerdiener des Königs Hem-Re.
+63123	Du zerhackst mein Bein!
+63124	Nimm ihn!
+63125	Setz ihn ins Boot!
+63126	[Nimm (oder: sieh?) das Horusauge, das er zugewiesen hat.]
+63127	Horus [hat] (es) dir [gegeben].
+63128	⸢$npꜣ.t$-Kuchen⸣, [2 Portionen].
+63129	Ich werde dich auf Vater Pepi Neferkares Scheitel setzen, wie Horus dich auf den Scheitel seines Vaters Osiris gesetzt hat.
+63130	Der Schreiber Pawehem erfreut das Herz seines Herrn (oder: teilt seinem Herrn mit), den Schreiber der Waffenschmiede Pharaohs LHG, Mahu.
+63131	Der Wesir hat 3 Burschen/Jünglinge mitgebracht mit den Worten:
+63132	Und/aber dann hat man sie festgenommen;
+63133	Und dann hat man sie nach Norden verschleppt/fortgenommen mit den Worten:
+63134	Du sollst bitte (hin)gehen; ⏎ Und du sollst bei ihnen vorbeigehen;
+63135	Und du sollst mir (einen Brief über) ihren Zustand schicken.
+63136	Desgleichen sollst du den Händler suchen;
+63137	Und du sollst nachsehen, ob er (schon) aus Charu/Palästina (zurück)gekommen ist.
+63138	Desgleichen sollst du hier in Memphis vorbeikommen, ⏎ (und zwar) weil mein Herz sich grämt (wörtl.: verfault) und ich nicht in der Lage bin, dir (einen Brief) zu schicken.
+63139	Du sollst bitte den Diener Ta-ineni aussenden;
+63140	Und du sollst mir bitte (einen Brief über) deinen Zustand schicken durch Vermittlung von irgendeinem, der von dir hierher kommt.
+63141	Sei gegrüßt, Seth in den sethischen Stätten.
+63142	Seid gegrüßt, ihr beiden Einträchtigen, Töchter der vier Götter, die an der Spitze des Großen Gutes sind, die ihr die Stimme für Neith hervorkommen laßt, entblößt.
+63143	Neith hat auf euch geschaut, wie Horus auf Isis schaute.
+63144	Neith hat auf euch geschaut, wie {Sobek} Nehebu-kau auf Selkis schaute.
+63145	Neith hat auf euch geschaut, wie Sobek 〈auf〉 Neith schaute.
+63146	Hirt der Totenstiftung.
+63147	(Für) Osiris NN, gerechtfertigt, stehen die Türen des Himmels offen.
+63148	Für mich stehen die Türen der Erde offen.
+63149	Für ihn stehen die Riegel des Geb offen.
+63150	Es kommt Osiris NN, gerechtfertigt.
+63151	Ich bin es, der ihn löst/gelöst hat.
+63152	Der seinen Arm an ihn heftet ist es, der gegen ihn zur Erde hin schießt (?).
+63153	Für Osiris 〈NN〉, gerechtfertigt, steht der Mund des Pelikan offen.
+63154	Der Mund des Pelikan ist ihm geöffnet.
+63155	Osiris NN, gerechtfertigt, gehe heraus zu jedem Ort, den sein Herz begehrt!
+63156	Er verfügt über alle seine Glieder.
+63157	Er verfügt über die, die ihm Totenreich gegen ihn handeln.
+63158	Er verfügt über das, was er für sich auf Erden zu tun befahl (?).
+63159	Schließlich ist (es) wie gesagt:
+63160	Osiris NN, gerechtfertigt, er lebt ja von dem Brot des Geb.
+63161	Sein Abscheu, den wird er nicht essen.
+63162	Er lebt von Brot aus dem roten Emmer der Flut am reinen Ort.
+63163	Osiris NN, gerechtfertigt, setzt sich zu den Heliopolitanern auf (sic!) {.?.} den Zweig des(?) jmꜣ-Baumes der Hathor, die vor Seiner weiten Sonnenscheibe in ihr ist.
+63164	Sie begibt sich nach Heliopolis mit den Schriften der Gottesworte, der Buchrolle des Thot.
+63165	Osiris NN, gerechtfertigt, verfügt über sein Herz.
+63166	Er verfügt über seinen Mund.
+63167	Er verfügt über seine Glieder.
+63168	Er verfügt über seine Füße.
+63169	Er verfügt über Luft.
+63170	Er verfügt über den Fluß.
+63171	Er verfügt über die Ufer.
+63172	Er verfügt über die, die im Totenreich gegen ihn handeln.
+63173	Er verfügt über das, was er befohlen hat, daß er (es) tue auf Erden.
+63174	Osiris NN, gerechtfertigt, erhebe sich auf seine rechte Seite!
+63175	Er erhebe sich auf seine linke Seite! - und umgekehrt
+63176	Er kann sich setzen und aufstehen.
+63177	Die "Dinge" sind gesucht(?).
+63178	Das Niederlegen des Opfers durch den Balsamierer
+63179	Das Opfern des Opfers durch den Vorlesepriester.
+63180	Das Wirksammachen des Opfers durch den Vorlesepriester.
+63181	Das [Ausgießen] des Wassers.
+63182	Das Entfernen der Fußspur (des/seitens des) Vorlesepriesters.
+63183	[Er möge bestattet sein in der] westlichen B[egräbnisstätte], indem er [sehr] schön alt ist ... der [Versorgte] beim großen Gott Chenu.
+63184	[... ... ... das Alter (?)].
+63185	Mein Körper ist verstopft, ohne milde zu sein (?).
+63186	Jeder [Geschmack] ist verschwunden.
+63187	[... daß mein Sohn an] allen meinen Positionen [steht], mein Sohn an [...
+63188	Der Vorsteher der Aktenschreiber des Königs und ein von seinem Herrn Geliebter Seschem-nefer.
+63189	Tausend an Brot, tausend an Bier, tausend an Rind, tausend an Alabaster, tausend an Kleidung.
+63190	Sie sind bereits abgereist.
+63191	... jenes... mit den Worten: Wenn mein Brief dich [erreicht?] sollst du die [Mannschaft] der Werft zusammentreiben und den ... [vorzubereiten?] 20 der Transportschiffe auf der Werft.
+63192	Siehe (ich?) belade für dich ... für / zu dir.
+63193	Denn siehe, die Scheune ist unter deiner Kontrolle.
+63194	Was den betrifft, dessen Bug gefüllt ist mit Sachen, nicht (soll) ...
+63195	... [Ich?] schickte zu dir, denn ich bin in starkem Maße geschädigt.
+63196	Iren-Ptah, Totenpriester.
+63197	Horus, eile!
+63198	Der Rücken dieses Pepi ist der Rücken des Thot.
+63199	Pepis Füße sind Schus Füße.

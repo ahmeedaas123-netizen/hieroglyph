@@ -1,0 +1,100 @@
+68200	(Das Heilmittel) werde daran (d.h. an das Auge) gegeben, so dass es gesund wird.
+68201	Ein anderes Heilmittel zum Verhindern, dass (wieder) ein Haar in(s) Auge wächst, nachdem es heraus(ge)rissen (wurde):
+68202	Es kann nicht wieder wachsen.
+68203	werde aufs Feuer gegeben.
+68204	Werde an die Stelle des Haares gegeben.
+68205	Ein anderes (Heilmittel) zum Verhindern, dass (wieder) ein Haar in(s) Auge wächst, nachdem es heraus(ge)rissen (wurde):
+68206	Propolis (?, wörtl.: Kot der Fliege): 1, Roter Ocker: 1, Harn.
+68207	$snn$-Mineral: 1, Bleiglanz: 1, „Fauliges-Holz“-Droge: 1.
+68208	Werde in Pflanzenbrei zerstoßen.
+68209	Werde viele Male daran gegeben.
+68210	["Wie schön ist es doch zu sehen, wie befriedigend ist es anzusehen", sagen sie], die Götter, "wie dieser Gott also zum Himmel emporsteigt, wie Vater Pepi Neferkare also zum Himmel emporsteigt, mit seiner Ba-Macht auf ihm, [seinem] Schrecken [neben ihm, seinen Zauberkräften vor ihm (lit.: zu seinen Füßen)]."
+68211	[Es kommen zu ihm(?) (= Geb)/dir(?) die Götter, Bas von Pe], und die Götter, Bas von Hierakonpolis, die Götter, die zum Himmel gehören, und die Götter, die zur Erde gehören, damit sie für dich auf ihren Armen Tragestangen errichten.
+68212	[Mögest du auf ihm hinaufsteigen in] ⸢diesem⸣ seinem [Namen] ⸢'Leiter'⸣.
+68213	[Wer] deswegen [sprach], ist Geb.
+68214	Die Hügel des Horus, die Hügel des Seth, die Binsengefilde, sie preisen dich, Pepi [Neferkare, in diesem deinem Namen $Dwꜣ.w$], ⸢wie⸣ [Sopdu], der unter [seinen] $ksb.t$-Bäumen ist.
+68215	[Mögest du fortdauernd sein an ihrer Spitze, (du) der an der Spitze der Achs ist,] in Ewigkeit.
+68216	Der Iri-pat, leiblicher Königssohn, ... Nebi-em-achet.
+68217	Der Wesir ... Nebi-em-achet.
+68218	... Nebi-em-achet.
+68219	Vornehmer des Königs Nefer.
+68220	[Beischrift über 3. Gruppe eines ägyptischen Soldaten mit zum Gruß erhobenem Arm, der 5 gefesselte Kriegsgefangene herbeiführt; Westwand, Südhälfte der Hofmauer am IX. Pylon, unteres Subregister] ⏎ [§56] "Wie ... bist du, [du] starker Herrscher, [sei]t du [die] (feindlichen) Truppen [durch] deine [Stä]rke bekämpft hast."
+68221	[Beischrift über 2. Gruppe eines ägyptischen Soldaten mit zum Gruß erhobenem Arm und gepackten Gefangenen, der Gefangene vorführt; Westwand, Südhälfte Hofmauer am IX. Pylon, unteres Subregister] ⏎ [§57] "[D]u bist ..., [wobei] du wie Month bist.
+68222	Du bekämpfst jedes [Fremdland], o Phara[o LHG], mein guter Herr!"
+68223	[Beischrift über 1. Gruppe eines ägyptischen Soldaten mit spitzem Hut, der Gefangene und Pferdegespanne vorführt; Westwand, Südhälfte der Hofmauer beim IX. Pylon, unteres Subregister] ⏎ [§58] "O Amun, du Gott, [der] den Sieg dem Herrscher befahl ... Pharao LHG die ... für/zu dir? (= Amun).
+68224	(Wahrlich) erfolglos ist das Herz des Landes Chatti.
+68225	Sein (= Land Chatti) Feuer reicht bis zum Himmel, nachdem der Herrscher Macht darüber hatte (und) es für die Ewigkeit zerstörte."
+68226	[Beischrift in Zeile über vorgebeugtem Ägypter, der abgeschlagene Hände aufhäuft und einem Schreiber dahinter, die vor einer Gruppe Höflinge(?) stehen; Westwand, Südhälfte der Hofmauer am IX. Pylon, unteres Subregister] ⏎ [§59] (Das sind) [Rebellen] ... Hand und Körper insgesamt, Pferde und Streitwagen.
+68227	[Beischrift vor und über vorgebeugtem Ägypter, der abgeschlagene Hände aufhäuft und einem Schreiber dahinter; Westwand, Südhälfte der Hofmauer am IX. Pylon, unteres Subregister] ⏎ [§62] Die Beute entgegennehmen (= regiustrieren?) als das, was das starke [Sichelschwert] Seiner Majestät herbeigebracht hat, als er diese Feinde von Chatti zusammen mit jedem [Großen] (= Fürst) jeden Fremdlandes, die mit ihnen (= Feinde von Chatti) gekommen waren, niederschlug, wobei Seine Majestät allein und kein Heer [bei ihm] war, nachdem er [jeden] Führer [seines Heeres] folgendermaßen beauftragt hatte:
+68228	Ernennen der Handwerker des Gelobten des Herrn der Beiden Länder, Vorstehers der Privatgemächer des Königs, [Vorstehers] des Schatzhauses und Hausvorstehers [der] großen königlichen Gemahlin Teje, Huya.
+68229	[Bi]ldhauer
+68230	Steh auf, damit du rein seist, damit dein Ka rein sei und damit dein Ba rein sei.
+68231	Deine Reinigung {deine Reinigung} ist die Reinigung der vier Ach, die hervorkommen, indem sie in Pi jubeln.
+68232	Werde rein, werde rein!
+68233	Neith, du hast deinen Kopf empfangen und deine Knochen sind dir vereinigt worden.
+68234	"Das Übel an diese{m}〈r〉 Neith ist vergangen; das Übel  an {ihm} 〈ihr〉 hat aufgehört", sagt Atum.
+68235	Der König und Anubis, der Vordersten der Nekropole, geben ein Opfer (als) Totenopfer zu jedem Fest (für) den Königssohn Khaef-chufu.
+68236	Erhebe dich, Osiris, Wennefer, Sohn der Nut!
+68237	Siehe, Re gibt dir Lobpreis.
+68238	Jeder Gott ist unter deiner Liebe.
+68239	Vortrefflich ist deine Würde in Gerechtigkeit im Inneren deines Tempels; (vortrefflich ist) deine Göttlichkeit (?) an deinem Tor.
+68240	Lobpreis des Osiris an diesem Tag, zweimal Anbeten.
+68241	Der Diener  ... seinem Herrn [um zu?] ... der Stadt ... des Pharao, l.h.g.
+68242	... darin(?), die mein Herr ihnen gegeben hat, sind in sehr gutem Zustand.
+68243	[Ich?] rufe zu Amun-Re, dem König der Götter, zu Mut ... [zu] Amun und zu Chons in Theben, der den Mond empfängt, dem Herrn des [_] Nefer-hetepu: [In Leben-Heil-und-Gesundheit], [in der Gunst] des Pharao, l.h.g., deines guten Herrn, l.h.g.: Laßt ihn die Lebenszeit der [Berge], des Himmels und des Wassers erreichen, indem er im Hause seines Vaters Re ist, des 〈Herrn〉 der Ewigkeit und des Herrschers der Ewigkeit und mein Herr in Leben-Heil-und-Gesundheit (verweilt?) ...
+68244	Eine andere Mitteilung 〈an〉 meinen Herrn.
+68245	Möge mein Herr seine Aufmerksamkeit der Truppe schenken und ihnen geben ihre ....
+68246	... der Schreiber Za-Imen.
+68247	[(teilzerstörtes, unklares Wort)].
+68248	Ein Opfer, das der König und Osiris, der Herr von Busiris, Chontamenti, der Herr von Abydos, geben, das Anubis, der auf seinem Hügel ist, Imiut, Herr von Tadjeser, gibt.
+68249	Möge er das Firmament durchqueren.
+68250	Möge er den Himmel durchfahren.
+68251	Möge er am westlichen Horizont landen.
+68252	Möge er aufsteigen zu dem großen Gott.
+68253	Möge er empor und hinab steigen mit dem Gefolge, den Herren der Opfergaben in Abydos.
+68254	Mögen ihm die beiden Arme in der Neschmet-Barke gegeben werden.
+68255	Möge ihm "Willkommen" gesagt werden durch die Großen von Abydos, dem Versorgten(?), dem Priester Qemnen, dessen schöner Name Upuautnacht ist, dem Gerechtfertigten.
+68256	Seine Mutter, die Versorgte, Jy.
+68257	Ihre Tochter, die sie liebt, Hepu.
+68258	Der Versorgte Qemnen.
+68259	Seine Ehefrau, die er liebt, die Versorgte, Henet.
+68260	Sein Sohn, den er liebt, Nachti.
+68261	Sein Sohn, den er liebt, Ibi.
+68262	Sein Sohn, den er liebt, Bebikai.
+68263	Der Versorgte, Nacht, der Gerechtfertigte.
+68264	Die Ehefrau, die er liebt, die Versorgte, Henet.
+68265	Der Aufwärter Anchu.
+68266	The Behdite, great god, lord of the sky.
+68267	Horus Ankhmesut, the good god, lord of the two lands, lord of ritual practices 𓍹Kheperkare𓍺, joyful, given life and stability eternally like Re.
+68268	Osiris Khontamenti, Lord of Abydos, may he give life, stability and power like Re.
+68269	Horus Ankhmesut, Two Ladies Ankhmesut, [King of Upper and Lower Egypt] 𓍹Kheper[ka]re𓍺, [the good god, Lord of the Two Lands, son of Re 𓍹Senusret𓍺, given life] eternally and for ever like Re.
+68270	A royal order for the Iri-pat [and Hati-a ... overseer of the treasury Mentuhotep.]
+68271	[The king commanded that] a funerary chapel [be made for] you at the terrace of the great god, Lord of Abydos, so that all your offices and all praises made for you may endure,
+68272	your statues being in the [te]mple, in the following of the great god, [meat offerin]gs [being established for them] and their [offering loaves] being se[t down] in writing.
+68273	[from ... which is before the king, who makes] for you a $ḥtp-ḏi̯-nswt$-offering - like the king does for the one whom he loves -
+68274	his trusted one before the courtiers, who attends to his lord in private,
+68275	[a companion (?) of Horus on the place of the palace], one truly trusted of his lord,
+68276	to whom secret matters are told,
+68277	one who presents a report in the shrine,
+68278	one who finds (the right) phrase, who eases what is difficult,
+68279	one on [whose] voice his lord relies (lit. "stands", "leans"),
+68280	one who is really close, who knows (one's) desire,
+68281	mit nützichem/herrlichem Sprechen nach Meinung seines Herrn,
+68282	great of fear in the royal palace,
+68283	one who seals his mouth at what he hears,
+68284	an official who solves difficulties,
+68285	I made this cenotaph fully consecrated, its site was made efficient,
+68286	I caused [...] the nobles (?) [...] for [them (?)]
+68287	I gave [...] to every god, [as] the great god had alotted (?) for them.
+68288	I caused that every man knew his task in the temple of this god, in order to do justice for him.
+68289	May I be in the following of the god, so that [I might be blessed and strong at the terrace of the lord of Abydos!]
+68290	[...] Atum(?), in order to be in his following.
+68291	I shall be in [... ... ...]
+68292	[... ... ...] of the house of life, one good of arms in adorning [the god], stable of fingers in embellishing ornaments,
+68293	the unique one who protects good speech (??; oder: einmalig von Wesen, vollkommen von Handfertigkeit), [overseer of the treasury, Mentuhotep], he says:
+68294	The overseer of the treasury Mentuhotep says:
+68295	I was one [... ... ...], ⏎ whose [co]ming [is awaited] by the courtiers, one who is united with the body [of the god(?), ... ... ...]
+68296	[... ... ...] of all things, ..., overseer of all things, [... ... ...]
+68297	[... ... ...] the entire land.
+68298	[... ... ...] ⏎  ⏎ [... ... ...]
+68299	[... ... ... Mentu]hotep, he says:

@@ -1,0 +1,100 @@
+79000	den königlichen Schreiber der Befehle des Heeres des siegreichen Königs,
+79001	- es gibt nicht Seinesgleichen, der Schreiber gewesen ist (Var.: es gibt nicht Seinesgleichen, der unter allen Schreiber〈n〉 existiert hat);
+79002	den von allen Geliebten, der ohne Bosheit ist;
+79003	Schreiber von allem Möglichen (wörtl.: in jeder Zahl); es gibt nichts, was er nicht kennt;
+79004	er wird um seine Antwort gebeten, (und zwar) um etwas Erlesenes vorzufinden;
+79005	[... ... ...] Tag, an dem der Schreiber Neferhotep gekommen ist.
+79006	[---] [der] Musterungs[platz] des Heeres.
+79007	[Ich] fand [die Liebste] [---] Geb.
+79008	[Er] möge zu meiner Fürstin (ein) mit Zyperngras [bepflanztes Feld] bringen, wobei es faulig ist (?).
+79009	Er möge den {Norden} 〈Kranz〉 (?) herbeibringen, den der Knabe gefertigt hat (?).
+79010	[---] zum Bezirk (mit) der Stelle meines Hauses (?), und das zugewiesene Landstück (für) (?) Blumen.
+79011	Er möge den Himmel bringen, wobei dessen Färbung [---]
+79012	[---] ihn/ihm ihre Rede, und ein einzelnes Bein. (Pausezeichen: Strophenende)
+79013	Ich fand die Liebste [---]
+79014	Er brachte (oder: er wird bringen) $Ḫnr$-Früchte [---]
+79015	[---] sein Auge (oder: seine Hand) [---]
+79016	[---] Heilmittel (für) die beiden Augen [---] er/ihn [---]
+79017	Ich fand die Liebste inmitten von (?) Ischedbaumfrüchten [---]
+79018	[---] und [---]
+79019	Liebe [---]
+79020	[---], um die Holzpflöcke (?) zu zerkleinern [---]
+79021	[---] (?) zahlreich sind sie (oder: zahlreiche [---] sie/ihn) [---]
+79022	[---] erfrischen (oder: überweisen) [---]
+79023	Sie gab ihnen Salz [---]
+79024	[---] schwanger in seinem Haus.
+79025	Uschebtis (???) auf ihm [---]
+79026	[---] die 5+4 (?), wobei sein/ihr/e [---] darauf ist [---]
+79027	[Sie] machte(n) (oder: [Sie] werden mache(n)) [---]
+79028	[---] [---] des Wassers (?).
+79029	Sie fertigte für ihn [---] (oder: Sie wird für ihn [---] fertigen)
+79030	[---] sein [H]aar (?) [---]
+79031	Ein Opfer, das der König und Osiris, der große Gott, Herr von Abydos, geben.
+79032	dessen Würde Atum gegeben hat in die Herzen der Menschen, Götter, Ach-Geister und Toten,
+79033	Herr der Mächte im Tjenenet-Heiligtum,
+79034	Herr mit gutem Gedenken im Palast,
+79035	dem Rechtfertigung gegeben wurde in Anwesenheit der versammelten Götterneunheit,
+79036	dem ein Gemetzel angerichtet wurde in der großen Halle, die in Herwer ist,
+79037	zu dem die beiden Landesheiligtümer [in] Ver[beu]gung [kommen(?)].
+79038	Ein solcher ist Osiris, der Fürst der Götter, der große Mächtige am Himmel, der Herrscher der Lebenden.
+79039	Verehren des Osiris, des großen Gottes, Herr von Abydos, bei seinem Auszug; seine Schönheit sehen.
+79040	[... ... ...], der Gerechtfertigte, den die Herrin des Hauses Senu-anch, die Gerechtfertigte, geboren hat.
+79041	Jemand hat sich hingesetzt, um Brot zu essen; Re hat sich hingesetzt, um Brot zu essen.
+79042	Wasser wird von den beiden Neunheiten gegeben werden.
+79043	Die Wasserfülle wird also aufstehen [...]
+79044	[...] zu dir, damit du für [ihn] das Gesicht des Re ⸢heiter stimmst⸣, damit du für ihn die beiden Neunheiten zufriedenstellst.
+79045	Mögest du ihm Brot und Bier geben, wenn er hungrig ist und Durst hat.
+79046	[...] er/sein [...]
+79047	Ein Jungtier des [Langhornrindes].
+79048	Sobald die Sterne aufgehen [---]. (Pausezeichen: Strophenende)
+79049	Ihr Haar ist von [---] Farbe [---]
+79050	[---] die Last hochheben [---]
+79051	Vernachlässige nicht [---]
+79052	Malz des "einzigen Königsfreundes", Vorstehers der Schreiber der zab-Verwaltung Saben
+79053	Ein starker Stier.
+79054	Teti war in(?) deinem/als(?) dein $wr.wt$ und Teti wird in deinem(?)/als(?) dein $wr.wt$ sein.
+79055	Erstes Tor.
+79056	"Mit dem Gesicht nach unten, mit zahlreichen Gestalten" ist der Hüter des ersten Tores.
+79057	"Lauschender" ist der Name dessen, der es bewacht.
+79058	Zweites Tor.
+79059	Drittes Tor.
+79060	"Mit wachsamem Gesicht" ist der Name dessen, der es bewacht.
+79061	"Schmähender" ist der Name dessen, der in ihm anmeldet.
+79062	Viertes Tor.
+79063	"Mit abwehrendem Gesicht, Vielredner" ist der Hüter des vierten Tores.
+79064	"Mit wachsamem Herzen" ist der Name dessen, der es bewacht.
+79065	"Mit großem Gesicht, der den Wüterich abwehrt" ist der Name dessen, der in ihm anmeldet.
+79066	Fünftes Tor.
+79067	"Der von Würmern lebt" ist der Hüter des fünften Tores.
+79068	"Nilpferdgesicht mit rasender Kraft" ist der Name dessen, der in ihm anmeldet.
+79069	Sechstes Tor.
+79070	"Mit holendem Gesicht" ist der Name dessen, der es bewacht.
+79071	Siebtes Tor.
+79072	"Der sie niedermetzelt" ist der Hüter des siebten Tores.
+79073	"Mit lauter Stimme" ist der Name dessen, der es bewacht.
+79074	"Der vor den Angreifern abwehrt" ist der Name dessen, der in ihm anmeldet.
+79075	Oh, ihr Tore und die die Tore über Osiris gebaut haben, die ihre Tore bewachen, die die Angelegenheit der Beiden Länder täglich an Osiris melden, Osiris NN, gerechtfertigt, kennt euch, kennt eure Namen.
+79076	Osiris NN, gerechtfertigt, ist in Rosetau geboren.
+79077	Verklärung ist ihm gegeben, dem Herrn des Horizontes.
+79078	Die Würde des Osiris NN ist in Pe, so wie Osiris rein ist.
+79079	Osiris NN, gerechtfertigt, empfängt die anderen in Rosetau.
+79080	Wenn die Götter über den Horizont als Hofstaat um Osiris geführt werden,
+79081	(so) bin ich einer von ihnen als ihr Leiter.
+79082	Osiris NN, gerechtfertigt, ist ein "Verklärter", Herr der Verklärten", ein erschaffener "Verklärter".
+79083	Osiris NN ist einer, der das Monatsfest ausgeführt und das Halbmonatsfest ausgerichtet hat.
+79084	Oh, Osiris NN, gerechtfertigt, geht umher mit dem Horusauge beladen, ein Gehilfe des Thot in der Nacht.
+79085	Möge er den Himmel in Triumph überqueren.
+79086	Möge Osiris NN, gerechtfertigt, in Frieden vorübergehen!
+79087	Möge er in der Barke des Re fahren!
+79088	Der Schutz des Osiris NN, gerechtfertigt, ist der Schutz der Barke des Re.
+79089	Osiris NN, gerechtfertigt, ist der "Große Name", der euch geschaffen hat, größer als ihr auf den Wegen der Maat.
+79090	Der Abscheu des Osiris NN, gerechtfertigt, ist für das Zerhacken.
+79091	Der Schutz des Osiris NN, gerechtfertigt, ist der Schutz des älteren Horus, Re, der nach seinem Wunsch gehandelt hat.
+79092	Osiris NN, gerechtfertigt, ist nicht gepackt worden.
+79093	Er ist nicht abgewehrt worden von Osiris Toren.
+79094	Osiris NN, gerechtfertigt, ist einer, der Ruti ausgestattet hat, ein Reiner im Gefolge des Osiris-Chontamenti, als täglicher Bedarf jeden Tages.
+79095	Seine Felder liegen im Opfergefilde unter denen, die bescheid wissen, unter den Opfervollziehern für Osiris.
+79096	Anubis, der zu den Opferspeisen gehört, hat befohlen, daß die Opferspeisen des NN ihm gehören sollen.
+79097	Osiris NN, gerechtfertigt, ist wie Horus aus der Abgeschirmtheit des Himmelshorizontes gekommen.
+79098	Osiris NN, gerechtfertigt, kündigt Re an den Toren des Horizontes an.
+79099	So jubeln die Götter beim Nahen des Osiris NN, gerechtfertigt.

@@ -1,0 +1,100 @@
+56500	Dein Gift ist wirkungslos ("matt").
+56501	Du sollst nicht (feindlich) zu mir kommen!
+56502	Dein Gift wird nicht in mich gesandt.
+56503	Deine Lippen seien in der "Höhle".
+56504	Es fällt sein Ka wegen der Sedjeh-Schlange und umgekehrt.
+56505	Hüte dich vor mir!
+56506	Dein Kopf ist von der Mafdet abgeschnitten.
+56507	"Kleid" des Hohen, mit herabsteigenden(?) Speisen
+56508	Oh (du) sehr große "Mit herabsteigenden(?) Speisen", Flut, deren Wasser in ihr man sich nicht bemächtigen kann wegen der Größe ihres Schreckens und der Lautstärke ihres Geschreis!
+56509	Der Gott in ihr, sein Name ist "Hoher mit herabsteigenden(?) Speisen".
+56510	Er ist es, der sie bewacht, daß niemand sich ihr nähere.
+56511	Ich habe die Gaben der Erde (zu) Atum gebracht.
+56512	Mein Ansehen herrscht bei den Herren des Bedarfs.
+56513	Ich werde nicht zur Gottes-Schlachtbank verschleppt werden.
+56514	Man wird nicht ihren Willen an mir vollstrecken.
+56515	Ich bin es, der den nördlichen Horizont leitet.
+56516	Der anblickt, was er packen wird
+56517	Oh du Ikesi-Stätte, geheimer als die Götter, vor der sich die "Verklärten" fürchten, die ihren Namen kennen, ohne Entkommen derer, die sie betreten haben mit Ausnahme jenes vornehmen Gottes, der den Göttern Furcht vor sich einflößt und den "Verklärten" seinen Schrecken.
+56518	Vernichtender Hauch (weht) zu Nasen und Mündern.
+56519	Er hat es gegen seine Gefolgsleute eingerichtet, damit sie nicht seine Luft atmen mit Ausnahme jenes vornehmen Gottes, der in seinem Ei ist.
+56520	Um dein Gefolgsmann zu sein, bin ich zu dir gekommen.
+56521	Möge ich aus der Ikesi-Stätte aus- und eingehen!
+56522	Möge ich über ihre Speisen verfügen!
+56523	die über dem Eingang des (Wasser-)Bereichs ist
+56524	Zu Boden, Bewohner ihrer Städte!
+56525	Werft euch auf eure Bäuche!
+56526	Ich bzw. meine Ach-Macht kann nicht gepackt werden.
+56527	Man hat sich nicht meines Schattens bemächtigt.
+56528	Man füllt mir (das Räuchergefäß?) mit Weihrauch.
+56529	Man schneidet(!) mir Natron.
+56530	Isis ist für mich vor mir.
+56531	Man grenzt für mich den Weg ab.
+56532	Nau-Schlange, Stier, Nut und Neheb-Kau, ich bin zu euch gekommen, ihr Götter.
+56533	〈Möget ihr〉 mir ewiglich Ach-Macht 〈verleihen〉.
+56534	Oh du Stadt, die in diesem Totenreich liegt, Leib(?), der sich der "Verklärten" bemächtigt, aus der die nicht herausgehen können, die sie betreten haben, aus Furcht, zu entdecken, was in ihr ist!
+56535	Die Toten sehen sich in ihm in seinem "Gemetzel",  mit Ausnahme der Götter, die gegen die "Verklärten" in seiner Verborgenheit sind.
+56536	Ich bin der "Mit großem Zauber", der Gewalttätige, der aus Seth hervorgegangen ist.
+56537	Ich bin erschienen und machtvoll durch jenes Auge, das ich, (genauer) mein Herz, nach der Müdigkeit erheben werde.
+56538	(Es ist) wirksam im Himmel.
+56539	(Es ist) machtvoll in der Erde.
+56540	Mir ist gestattet, auf jenen Wasserbereich des Sees niederzuschweben.
+56541	Möge ich auf ihm aufstehen.
+56542	Möge ich mich auf ihm hinsetzen.
+56543	Ich habe von der Nahrung des Opfergefildes gegessen.
+56544	Ich bin zum Ufer des Untergehenden(?) (Sterns) hinabgestiegen.
+56545	Die Türen der Maat sind mir geöffnet.
+56546	Das Himmelswasser ist mir aufgetan.
+56547	Eine Leiter ist mir geknüpft, hin zum Himmel unter die Götter.
+56548	Als Gans habe ich gesprochen, damit die Götter meine Rede hören, die ich der Sothis wiederholen werde.
+56549	Isdjedet(?) im Totenreich
+56550	Oh du Stätte Wenet am Anfang von Rosetau!
+56551	Die Götter können nicht zu ihr aufsteigen.
+56552	Die "Verklärten" können sich nicht zu ihr gesellen.
+56553	Kobras sind auf ihr.
+56554	Oh du Stätte Wenet, ich bin ein Großer, der unter den "Verklärten" weilt, die in dir sind.
+56555	Ich bin einer der Zirkumpolarsterne, die in dir sind.
+56556	Ich bin nicht untergegangen.
+56557	Mein Name ist nicht untergegangen.
+56558	"Es kommt der Götterduft", sagen sie, die Götter, die in der Wenet-Stätte sind.
+56559	Möget ich mich mehr lieben als eure Götter!
+56560	Möge ich ewiglich mit euch sein!
+56561	Gipfel des Bereichs
+56562	"Der sein Maul aufreißt"
+56563	Oh du Stätte der "Verklärten", über die man keine Macht gewinnen kann!
+56564	Ihr Wasser besteht aus Flammen.
+56565	Ihre Brandung besteht aus Feuer.
+56566	Ihr Gluthauch ist von leuchtendem Brand, damit ihr Wasser nicht getrunken wird, um ihren ("Verklärte") Durst zu löschen mit dem, was in ihnen (Gewässern?) ist, wegen der Größe der Furcht vor ihr und der Gewaltigkeit ihres Ansehens.
+56567	Götter und "Verklärte" können ihr Wasser (nur) aus der Ferne sehen.
+56568	Ihr Durst bleibt ungelöscht.
+56569	Ihr Wunsch bleibt unbefriedigt um der Unmöglichkeit willen, sich ihnen (Wasser) zu nähern.
+56570	Möge ich Flutwasser in Überfülle besitzen, so wie jener Gott, der in der Stätte des Wassers ist!
+56571	Möge ich zu dir gelangen!
+56572	Mögest du veranlassen, daß ich über Wasser verfüge, daß (ich) vom Flutwasser trinke, entsprechend dem, was du für jenen Großen Gott getan hast, für den die Überschwemmung gekommen ist, für den das Gemüse entstanden ist, für den die grünen Pflanzen wachsen, der bei seinem Auszug Gleiches (also Pflanzen) den Göttern gibt.
+56573	Ich bin dein leiblicher Sohn, ewiglich.
+56574	zurufen
+56575	Oh du Stätte von Cheraha, die die Überschwemmung von Busiris abhält, die (aber) zuläßt, daß die Überschwemmung/Hapi in Scheffeln gemessen kommt, um sie dem Mund des Essenden zuzuleiten, die den Göttern Gottesopfer und den "Verklärten" Totenopfer gibt!
+56576	Diese Schlange, die zu ihm gehört in den beiden Quellöchern von Elephantine am Eingang der Flut, sie ist mit dem Wasser gekommen.
+56577	Sie stellt sich zu jenen Bereich von Cheraha hin, dem Kollegium über dem Wasser, bis sie zu ihrer Stunde des Beruhigens, dem Abend, gesehen wird.
+56578	Götter in Cheraha, Kollegium über der Flut, öffnet mir eure Kanäle!
+56579	eröffnet mir eure Wasserläufe!
+56580	Ich bin zufrieden über die Flut.
+56581	Ich esse "Nepri" (=Getreide).
+56582	Ich bin zufrieden über eure Nahrung.
+56583	Mein Sinn sei stolz wie (der des) Gottes in Cheraha.
+56584	Man wird eure Opfer bereiten, wenn ich dank des Ausflusses zufrieden bin, der aus Osiris ausgetreten ist.
+56585	Ich werde ewig nicht von ihm gelöst werden!
+56586	Von Anfang bis Ende fertiggestellt wie schriftlich vorgefunden, dabei Zeichen für Zeichen kopiert, kollationiert, geprüft und berichtigt.
+56587	NN, gerechtfertigt
+56588	Der Vorsteher der Totenpriester und Kadett Mersu-anch.
+56589	Der Oberste der Polizeitruppe von Achetaton, Mahu, der wieder lebt.
+56590	Ein Opfer, das Anubis, der vor der Götterhalle ist, der auf seinem Berg ist, der Herr der Nekropole, gibt:
+56591	Er möge gut bestattet werden in der Neekropole, (nämlich) Tjetu.
+56592	[Sein Sohn,] sein Geliebter, der Vorsteher des Leinenzeuges [NN]
+56593	Sein leiblicher Sohn, der Vorsteher des Leinenzeuges [He]ru[-nefer?]
+56594	Sein ältester Sohn [ ... ]
+56595	[Sein] leiblicher [Sohn], der Hausverwalter [...]wa
+56596	Tjetu [ ]
+56597	... Totenpriester (?des?) Ni-maat-Re ...
+56598	... er(!) möge bestattet werden in der westlichen Begräbnisstätte, indem er(!) [sehr] schön alt ist ...
+56599	Der Würdige bei Ptah-Soker-Apis-Osiris --...--

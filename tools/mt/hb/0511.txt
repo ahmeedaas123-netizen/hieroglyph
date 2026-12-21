@@ -1,0 +1,100 @@
+51100	Der Große der Sänfte (ein Priester) Men-hetepu-Kakai: Sut-Fleischstück (vom Rinderschenkel) ...
+51101	Der Senior-Verwalter der Provinz Tjy ...
+51102	Verwalter des Königsvermögens Sechem-kai
+51103	Der Semer [Priestertitel] Beb-ib ...
+51104	Die Chentischi (Pächter ?): Zechen-Opferfleisch
+51105	4. Monat der Achet-Jahreszeit (Überschwemmungszeit), Tag 6: Der Höfling Ni-kau-Re, der Senior-Schreiber Nefer-seschem-Re, der ... Nefer-seschem-Re und Nefer-hetepu.
+51106	Die Königsmutter Chentit-kaues: Sut-Fleischstück ...
+51107	Der Unteraufseher der Priester Wer-ka: Vorderschenkel ...
+51108	Der Friseur am Palast Userkaf-anchu: Iwa-Fleischstück
+51109	Die Höflinge: Iwa-Fleischstück...
+51110	Der Vorsteher der Magazinverwaltung Ni-[⸮_?]-Re: Sut-Fleischstück...
+51111	Der Vorlesepriester Wasch-ka: Zechen-Opferfleisch...
+51112	Der Senior-Verwalter der Provinz Tjy: Bestes vom Vorderschenkel.
+51113	Der Große der Sänfte (ein Priester) Men-hetepu-Kakai: Bestes vom Vorderschenkel.
+51114	Die Chentischi (Pächter ?): Bestes vom Vorderschenkel.
+51115	Priester des Cheops und Hüter des Geheimnisses Kai-ni-nisut.
+51116	Regierungsjahr 2?, Monat ... der Peret-Zeit, Tag 27 unter der Majestät dieses (vollkommenene?) Gottes, des Königs von OÄ und UÄ:  Nefer-cheperu-re-wa-en-re, l.h.g., Sohn des Re: Amenophis-Goott, Herr von Theben, der ewig lebt bis zur Ewigkleit wie sein Vater Re täglich.
+51117	[Osiris Pepi, nimm dir das Horusauge, das] sie von(?) ihm/gegen(?) ihn [...] haben.
+51118	$ḫnms$-Bier.
+51119	Das Totenopfer der Qereret-Opferstelle für ihn an seinem Haus der Ewigkeit, als er [sehr schön] alt ist, [durch Osiris].
+51120	Vater, nimm dir das 〈Horus〉auge, damit du damit siehst.
+51121	Dein Auge ist dir geöffnet worden, damit du damit siehst.
+51122	Der Stiftungsbruder und Senior-Schreiber Achet-hetepu.
+51123	Der Senior-Aufseher der Schreiber Kai-neferu.
+51124	Der Aufseher der Palastfriseure [Anch-em-a-]Re...
+51125	Der Arzt Izi-anchu ...
+51126	Der Vorsteher der Expedition Re[...] ...
+51127	Hebe dein Gesicht, o Unas, der du weggegangen bist, indem du verklärt bist.
+51128	Hebe dein Gesicht, du mächtiger und tüchtiger Unas, damit du auf das schaust, was aus dir hervorkam, indem es den schlägt, der darin gefangen ist.
+51129	Wasche dich, Unas, und öffne deinen Mund mit dem Horusauge.
+51130	Mögest du deinen Ka rufen wie Osiris, damit er dich vor jeglichem Zorn eines Toten bewahre.
+51131	Unas, empfange dieses dein Brot, das das Horusauge ist.
+51132	Der Verwalter des Königsvermögens Kai-em-anch.
+51133	Der Große der Sänfte, der von seinem Herrn Geliebte, der Höfling des (königl.) Hauses Seneb.
+51134	... Schrein-Aufsatz (Tabellen-Kopfzeile)
+51135	1 (Einheit vorhanden)
+51136	(Gesamtmenge) 3 (Einheiten Soll), 3 (Einheiten Ist).
+51137	[2. Tabellenkopfzeile] (Schrein-Aufsatzteil aus) Elektrum.
+51138	Das Objekt selbst: 1 (Stück) - Das, was an ihm fehlt hat eine Länge von 3 Handbreiten und 1 Fingerbreite und eine Breite von 1 Handbreite und 2 Fingerbreiten; 6 Mal (= vorhandene Teilstücke?).
+51139	(Ein spezieller Teil des Objektes) - 1 (Stück Soll) - 1 (Stück Ist).
+51140	Gesamtheit: 3 (Stück Soll) [3 (Stück Ist)]
+51141	[Detailangabe] 1 (Stück Soll) ...
+51142	[Detailangabe] 3 (Stück Soll) ...
+51143	Der Opfergaben-Speisebedarf: Tausend an Geflügel, tausend an Geflügel, tausend an Rind, tausend an Kleidung, tausend an Brot, Bier und Gebäck für Seanchuiptah.
+51144	[...] kommen, um im Totenreich den "Zauber" eines Mannes von ihm zu rauben.
+51145	Von Osiris NN, [gerechtfertigt] in Frieden, zu sprechen:
+51146	Osiris steht auf seinen Füßen.
+51147	Seine Neunheit erhöht ihn.
+51148	Oh Sohn, der zu seines Vaters Gunsten spricht, mögest du [diesen Großen] vor diesen 4 Krokodilen retten, die den Toten fressen und von Zauber leben!
+51149	[...] diese 4 Krokodile.
+51150	Ich bin der, der s[ie] zurückhält. ...
+51151	[Zurück,] Krokodil des Westens, das von den Unermüdlich[en] lebt!
+51152	... Du hast den Hals des Osiris verschlungen.
+51153	Ich bin ja Re.
+51154	Was du verabscheust, ist in meinem Leib.
+51155	(Ich(?)) habe durchlaufen zu(?) Osiris (sic).
+51156	Zurück, Krokodil des Südens, das von Kot lebt!
+51157	Was du verabscheust, ist in meinem Leib!
+51158	Zurück, Krokodil des Nordens, das vom Apophis lebt, der in der Stunde [des Morgens] ist!
+51159	Was du [verabscheust], ist in meinem Leib.
+51160	Dein Feuerspeichel(?)* soll nicht gegen mich geschleudert ("gegeben") werden, den Osiris NN, gerechtfertigt, in Frieden!
+51161	Der Angehörige seiner Stiftung Iu-[...).
+51162	[Wertvoller Leinenstoff] der 2-Faden-Qualität tausend (Einheiten), [wertvoller Leinenstoff] der 3-Faden-Qualität tausend (Einheiten), [wertvoller Leinenstoff der 4-Faden-Qualität tausend (Einheiten), wertvoller Leinenstoff der 5-Faden-Qualität tausend (Einheiten), wertvoller Leinenstoff der 6-Faden-Qualität tausend (Einheiten)].
+51163	Sein ältester Sohn, [...], der Einzige Freund [...] [...].
+51164	...] ihre [...], um dafür zu sorgen, daß [...
+51165	...] auf dem Sumpfhügel (?) [...
+51166	.... Mögest] du [schrei]ten (?) an der [verborgenen (?)] Stätte [...
+51167	...] groß (?) [... ⏎ [ca. 5 Zeilen zerstört]
+51168	...], indem du 〈mit〉 (?) deinem Auge (?) (oder: deiner Hand (?)) [...
+51169	...] geschehen/werden [...
+51170	...] du [...] eilig [...
+51171	[Öffne das Herz nicht] dem, den [du] liebst. (?)
+51172	Man (?) erkennt das Herz an [...
+51173	..., wenn] deine (?) Nahrung/Brotration (?) vor dir [ist].
+51174	Sorge dafür, daß sich sättigt/sättigen [...
+51175	...], indem du gepriesen/begünstigt bist.
+51176	Wer vortrefflich an Gestalt (?) [ist, ...
+51177	Du sollst nicht 〈gegen〉 (?) jemand anderen kämpfen (?), wenn Sachen [...
+51178	...] die Kleinen/Söhne wie (?) er.
+51179	Hüte (dich) [...
+51180	er/sein [...] um zu veranlassen, daß man ißt und daß [man] trinkt [...
+51181	...], um zuzulassen, daß [er] 〈dich (?)〉 verprügelt, während deine Hand [in deinem Schoß liegt, und um zuzulassen, daß er dich beleidigt, während du] schweigst.
+51182	Be[halte] den Geschäftsablauf (?) im Au[ge] (?)!
+51183	Nicht gut (?) ist, [drauflos zu gehen (?)].
+51184	... in der Ant]wort (?), [damit du] aufhörst/vermeidest [... ⏎ ...] ihre/sie [...
+51185	[Schau, ich sage dir diese] vorzüglichen [Taten], die sich in deinem Herzen auszahlen (oder: die in deinem Herzen angemessen sind).
+51186	Wende sie an (oder: erwirb sie), [damit du zu einem Vollkommenen wirst und damit] alles Übel von dir [fern ist].
+51187	Hebe dir das Vollkommene [immer wieder (?)] hervor, um ein gutes Verhalten zu bezeugen (wörtl.: um zu veranlassen, daß ein gutes Verhalten Zeugnis ablegt), damit nicht andere [... über dich (?)] sagen: "Faulheit/Nachlässigkeit ist [für] einen Weisen fehl am Platz."
+51188	Mach dich mit den Worten/Reden vertraut (wörtl.: Gehe in die Worte hinein)!
+51189	Mach [sie] dir zu eigen (wörtl.: ergreife [du sie für] dich (?)), damit alles Übel von dir fern ist und damit keine Armut/Geringheit in einem Amt, der Quelle (wörtl.: Ort) von Reichtum/Macht, entsteht.
+51190	Handle überlegt (wörtl.: laste schwer auf dem Herzen), wenn man redet!
+51191	Mach keine unklare Aussage (?; wörtl.: atme nicht den Spruch (?) ein; oder: mach keine (lockere) Aussage) [als] deine Antwort bei der Beratung einer Sache, damit alles, was du sagst, vorzüglich wird!
+51192	Du wirst [nicht (?)] (auf Mission) geschickt werden, wenn du ungehemmt mal so, mal so handelst (wörtl.: wenn du frei ausschreitend bist beim [Wegnehmen] und Zurückbringen).
+51193	Wenn ein Mann mit seiner Antwort zurückhaltend ist (?; oder: auf sich aufmerksam macht (?)), dann wird seine Zunge vor Verletzung bewahrt bleiben.
+51194	Hüte dich vor Falschaussage (wörtl.: einem Fall des Verfälschens) zum Nachteil eines (wörtl.: gegen einen) hohen Beamten, wenn du Bericht erstattest.
+51195	Verbirg das, was 〈er〉 in {deinem} 〈seinem〉 Haus sagt/gesagt hat!
+51196	Höre auf das (oder: gehorche dem), was ich sage/gesagt habe, damit du seinen Nutzen herausfindest.
+51197	Wirst du es mißachten, wirst du (wie) ein Niemand vorgehen (wörtl.: wirst du (die Rolle) eines Nichtigen spielen).
+51198	Du sollst dich nicht innerlich (wörtl.: im/in (deinem) Leib) gegen einen anderen (zum (Gegen)angriff) vorbereiten, während er auf dich losgeht.
+51199	Der Abscheu Gottes ist es, {einen Augenblick zu ergreifen} 〈in Wut zuzugreifen〉.

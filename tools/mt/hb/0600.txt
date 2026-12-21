@@ -1,0 +1,100 @@
+60000	Jeder Weg wurde zurückgelegt (?).
+60001	[---] in (?) [---] du hast gesprochen (?).
+60002	Dein Mund [---] durch den Sem- und den Vorlesepriester.
+60003	[---] Wenen-nefer [---] gelobt, sich freuend, das, was gemacht wird (?) [---] auf die/der Insel des Gerechten, nachdem er sich mit dem Gottesland vereinigte.
+60004	Du mögest jeden Tag am Morgen früh aufstehen, um Re zu sehen, wenn er sich [am Horizont des Himmels] zeigt (?) [...]
+60005	Öffentlicher königlicher Aktenschreiber, Senior-Schreiber Werbauptach ... ? ...
+60006	.. ?... sein Sech(?) Kühlung geben(?) täglich ... ? ...
+60007	Der Vorsteher der Totenpriester, der Würdige Iren-Re.
+60008	Der Totenpriester Hem-achti.
+60009	Der Senior-Schreibergehilfe Achet-hetepu.
+60010	Der Vorsteher des Leinenzeugs und Totenpriester ...
+60011	Sein geliebter Stiftungsbruder Tjefu und Ipi.
+60012	Dein zufrieden(stellend)er Arm kommt gegen ihn heraus.
+60013	"Horus erscheint am Horizont des Himmels (und) die Götter jubeln, wenn sie ihn sehen!"
+60014	"Dir gehört der Lobpreis!"
+60015	"Dein ist der Lobpreis!"
+60016	"Dir gehört der Triumph!"
+60017	"Dein ist der Triumph!"
+60018	"Beschützt bist du, beschützt bist du!"
+60019	"Du bist erschienen, du bist erhaben ("hoch")!" - zwei Mal -
+60020	"Du bist mächtig, du bist respektiert!" - zwei Mal -
+60021	(Währenddessen) kein Herausgehen durch den König selbst!
+60022	Opfern lassen für sie Gottesopfer (und) so agieren wie beim Darbringen von 7 Opfern.
+60023	Dieser Aanet-Vogel war (zuvor) bei diesem (schon genannten) Opferbrot, auf dem die Hand des Königs ist.
+60024	Er (der Aanet-Vogel) soll Pharao l.h.g. (auch) nicht veranlassen, von seinem Haus (und) 〈von〉 seinem Thron fortzugehen, (und) er soll sich nicht von ihm fernhalten!
+60025	Weiterhin (andauernd) rezitieren (und) das Vordertau (der Barke?) der Sachmet zum Himmel erheben (und) am Pflock in der Barke anbinden.
+60026	[Verlesen?] der Buchrolle seitens des Per-Anch.
+60027	Man agiere (kultisch) in der Kapelle [des] Re (wie folgt): räuchern für ihn (mit) Weihrauch auf der Flamme; (ihn) salben mit Myrrhenöl entsprechend dem Handlungsablauf für einen Gott.
+60028	Der König soll sagen: "Deine Sonnenscheibe vereinige sich 〈mit dir〉!"
+60029	"Deine Mutter hat unsere Jahre erzeugt, mögest du (also) dein Leben dem Pharao l.h.g. geben, (denn) er lebt 〈für〉 deinen Namen (und) er tritt für dein Leben ein!" - (weiter) entsprechend dem Festritual
+60030	Rezitation: Horus, siehe dein Leib ist der [des Pharao l.h.g.]!" (weiter) 〈entsprechend〉 dem Festritual
+60031	"Ich will [den beiden Schwestern] ihre beiden Brüder (wieder)geben!"
+60032	Spruchrezitation: "Ich habe Isis geküsst, ich habe meine Mutter geküsst, die [mir einen] würdigen [Thronfolger?] geschaffen hat, Pharao l.h.g.!"
+60033	Den Körper des Königs mit 〈ihm〉 berühren (und) seine Flügel (seien) über dem Nacken (des Königs).
+60034	Er (der Aanet-Vogel) soll Pharao l.h.g. (auch) nicht veranlassen, von seinem Haus (und) von seinem Thron fortzugehen, (und) er soll sich nicht von ihm fernhalten!
+60035	"Ich werde (dir) (jetzt) die Schaschat-Halskette von Gold anlegen (und) siehe (hier ist) deine Atef-Krone!"
+60036	Rezitation: "Bewahrt ist (nun) ein jeder vor allem Unheilvollen!"
+60037	Ich habe die Schrift(vorlage) gelesen ("gesehen")!
+60038	Dein Lobpreis(?) ist fortgenommen worden, weißer Lochbewohner, von dem, der aus(?) dem/als(?) Wurm hervorkam(?) /der dem Wurm entkam (?).
+60039	Der Unteraufseher der Priester an (der Pyramidenanlage) 'Das Leben des Neferkare dauert' Ibi, der Hatia (Rangtitel), Vorlesepriester, Oberhaupt, Sem-Priester, Leiter des Schurzes und Versorgter beim Gott.
+60040	Das Umhergehen [der Gänse] nach dem Füttern.
+60041	Das Mästen der Gans.
+60042	as Kommen zum Füttern.
+60043	Sein Sohn Wasch-ka.
+60044	Regierungsjahr 3,  ⏎ Monat 3 der Achet-Jahreszeit, (Tag) 8,  ⏎ unter der Majestät des Königs von Ober- und Unterägypten Cheperkare,  ⏎ des Sohnes des Re Sesostris,  ⏎ gerechtfertigt, er lebe ewig und immerdar.
+60045	Seht! Meine Majestät ist gerade beim Planen einer Arbeit,  ⏎ (beim) Nachdenken über ein Werk von Nützlichkeit ⏎ für die Zukunft.
+60046	Ich will Monumente errichten,  ⏎ ich will dauerhafte Befehle erlassen (lit. fest machen) für Harachte.
+60047	Er hat mich gezeugt, [um] auszuführen, was er (einst) getan hat,  ⏎ um entstehen zu lassen das, von dem er befohlen hatte, es zu tun.
+60048	Er hat mich zum Hirten dieses Landes eingesetzt,  ⏎ denn er kennt den, der es für ihn zusammenfügt.
+60049	Er hat mir überantwortet, was er behütet,  ⏎ was das Auge, das in ihm ist, erleuchtet,  ⏎ (mir), der alles tat entsprechend seinem Wunsche, ⏎ denn ich habe erworben, was er bestimmt hat zu erfahren.
+60050	Ich bin / war (schon) ein geborener König,  ⏎ ein Herrscher - er lebe, sei heil und gesund - dem es (=die Herrschaft) nicht (erst) gegeben werden musste.
+60051	Ich habe (schon) als Küken erobert, ich war hoch angesehen ⏎ (schon) im Ei, ich habe (schon) als Kronprinz regiert.
+60052	Er hat mich ernannt zum Herrn der Rechit-Menschen, ⏎ geschaffen im Angesicht des Sonnenvolkes.
+60053	Gegeben wurden [mir] seine Länge und seine Breite, ⏎ indem ich aufgezogen wurde als ein geborener Eroberer.
+60054	Mir wurde das Land gegeben, ich bin sein Herr,  ⏎ indem 〈mein〉 Ruhm die Höhen des Himmels für mich erreicht.
+60055	Exzellent bin ich durch das Tun für den, der mich geschaffen hat,  ⏎ (durch) das den Gott zufriedenstellen mit dem,  ⏎ was er gegeben hat.
+60056	[Ich] bin sein Sohn, sein Beschützer;  ⏎ er hat mir befohlen in Besitz zu nehmen, was er (einst) in Besitz genommen hatte.
+60057	Ich bin gekommen als Horus, nachdem ich herangereift war (lit.: meinen Leib gezählt hatte).
+60058	Ich habe (nun bereits) festgesetzt die Opferbrote der Götter.  ⏎ Ich will (jetzt) eine Arbeit erledigen im Großen Haus für (meinen) Vater Atum;  ⏎ ich will ihn weit (d.h. reich) sein lassen so wie er veranlasst hatte, dass ich Besitz ergreifen konnte;  ⏎ ich will seinen Altar auf Erden speisen.
+60059	Ich will mein Haus in seiner Nachbarschaft bauen,  ⏎ dass man sich meiner Güte in seinem Hause erinnere:
+60060	Mein Ruf ist der Tempel(bezirk),  ⏎ mein Denkmal ist der See,  ⏎ die Ewigkeit ist, was die Exzellenz (lit. Nützlichkeit) bewirkt hat.
+60061	Nicht muss ein König rechnen, der wegen seiner Dinge gerufen wird,  ⏎ nicht weiß ... (?), was er erdacht hat.
+60062	Sein diesbezüglicher Name ist weiterhin / so oder so gerühmt.  ⏎ Nicht vergehen Angelegenheiten der $ḏ.t$-Ewigkeit.
+60063	Das, was getan wird, ist das, was existiert.  ⏎ Es geht darum, nach nützlichen Dingen zu suchen.
+60064	Der (gute) Ruf ist eine vorzügliche Speise.  ⏎ Es bedeutet Wachsamkeit bei den Angelegen[heiten] der $nḥ[ḥ]$-Ewigkeit.
+60065	Darauf sprachen diese Freunde des Königs,  ⏎ indem sie ihrem Gott antworteten:
+60066	Hu ist 〈in〉 deinem Mund, Sia ist hinter dir.  ⏎ Oh Fürst - er lebe, sei heil und gesund - deine Pläne sind das, was zu geschehen pflegt,  ⏎ oh König, nachdem du erschienen bist als "Vereiniger der Beiden Länder",  ⏎ um den "[Strick] zu spannen" in deinem Tempel.
+60067	Etwas Herrliches ist das Erblicken des Morgens,  ⏎ als etwas Nützliches für die Lebenszeit.
+60068	Besonders vollkommen ist es, dass du errichten wirst deine Denkmäler  ⏎ in Heliopolis, dem Sanktuar der Götter,  ⏎ bei deinem Vater, dem Herrn des "Großen Hauses", ⏎ Atum, dem Stier der Neunheit.
+60069	Erschaffe dein Haus und es wird dem Altar schenken,  ⏎ es wird Dienste tun für die Statue,  ⏎ die von deinen Statuen in seinem Zentrum ist (?),  ⏎ für die Dauer (lit. Länge) der $ḏ.t$-Ewigkeit.
+60070	Dein Rat ist es, der veranlasst, dass [jede] Arbeit ausgeführt wird,  ⏎ von der Meine Majestät gewünscht hat, dass sie geschieht.
+60071	Kunstfertigkeit [...] Wachsamkeit,  ⏎ sie entsteht, wenn man frei ist von Faulheit.
+60072	Jede Arbeit, zu ihr gehört Aufmerksamkeit.  ⏎ Ein Mann der Tat ist einer, der Vortreffliches geben kann.
+60073	Deine Stunde ist die Zeit des Handelns  ⏎ ... [...] gemäß deiner Wünsche ⏎ mit Befehlen und Dingen. Handle [am] Ort, (dessen) Entstehung gewünscht ist.
+60074	Befiehl den Ausführenden,  ⏎ zu handeln entsprechend dem, was du entschieden hast.
+60075	Erscheinen des Königs mit dem Doppelfederdiadem, alles Volk hinter ihm.
+60076	Gelegt wurde es (= der Grundstein) in die Erde, es wurde gearbeitet an diesem Haus.
+60077	Darauf veranlasste seine Majestät (die Leute) zu gehen.
+60078	Ein Ort führte Ober- und Unterägypten zusammen, an dem Überfluss war auf Erden.
+60079	Gib ⸢ihn⸣ dir [in deine Hand].
+60080	... Qar ist sein Kosename, Meryre-neferu.
+60081	... [ich habe dir das] Königtum Ägyptens und den Thron von Geb gegeben ...
+60082	⸢Denn⸣ [wovon dieser lebt], ⸢davon⸣ [lebt (auch)] er.
+60083	⸢Wovon⸣ dieser ißt, [davon ißt (auch) er].
+60084	⸢Wovon⸣ [dieser trinkt, davon] trinkt (auch) Pepi.
+60085	[Merire ist die Uräussschlange, die aus Seth hervorkam, die nimmt und] ⸢holt⸣ (d.h. sich hin und her bewegt ?).
+60086	Merire wird fortbringen(?), Merire wird holen.
+60087	Merire ist das Horusauge, das gekaut [und ausgespien wurde, ...].
+60088	Höre es, dieses Wort, Re, das Merire zu dir sagt:
+60089	[Dein Leib ist in Merire], Re, ⸢belebe⸣ [deinen Leib in] ⸢Merire⸣, Re.
+60090	[Merire] ist das Rote, das aus Isis hervorkam, [Merire] ist das Blut, das aus Nephthys hervorkam.
+60091	Merire ist der Federschmuck(?) des Re.
+60092	Höre, [Geb], Iri-pat der Götter; Atum(?), statte ihn [mit] seiner Gestalt aus!
+60093	Merire [ist] durch Horus [... worden], Merire ist durch [Seth] geschützt worden.
+60094	Merire ist auf der östlichen Seite [des Himmels ⸢aufgegangen⸣ [wie] Re, [der] für Merire auf [der östlichen Seite des] ⸢Himmels aufgeht⸣.
+60095	Spruch (um) in den Gerichtshof des Osiris einzutreten und der Götter, die das Jenseits führen, die ihre Tore bewachen, [die an ihren Pforten melden, die Pförtner] der Jenseitseingänge; die Gestalt eines lebendigen Ba anzunehmen, Osiris zu preisen und zum Ältesten [des Gerichtshofes] zu werden.
+60096	[Von] NN [zu sprechen], er sagt:
+60097	Sei gegrüßt, Chontamenti, Wennefer, Herr des "Abgeschirmten Landes"!
+60098	Du bist erhöht und aufgegan[gen wie Re].
+60099	[Sie er] ist gekommen um nach dir zu sehen und ist hoch erfreut über den Anblick deiner Schönheit.

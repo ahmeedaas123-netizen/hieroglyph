@@ -1,0 +1,100 @@
+38000	Mögest du als Re mächtig sein!
+38001	Mögest du deiner Füße mächtig sein!
+38002	Möge Osiris NN seiner Füße mächtig sein, zu jeder Zeit und zu jeder Stunde!
+38003	Du sollst nicht "gezählt" werden!
+38004	Du sollst nicht eingesperrt werden!
+38005	Du sollst nicht (als Gefangener) bewacht werden!
+38006	Du sollst nicht gefangen gehalten werden!
+38007	Du sollst nicht in jene Kammer gelegt werden, in der die Frevler sind!
+38008	Man soll 〈keinen〉 Sand in dein Gesicht streuen!
+38009	Man möge dich vor schwerer Last hüten!
+38010	Man soll kein Abwehren vor dir zulassen!
+38011	Hüte dich, daß du nicht hervorgehst!
+38012	Empfange du deinen sd-Schurz, deine Sandalen, deinen Stab, dein dꜣj.w-Gewand und alle deine Waffen,
+38013	damit du die Köpfe abschneidest und die Hälse umdrehst von diesen deinen Feinden, von den Frevlern, von denen, die dein Sterben verursacht haben!
+38014	Kein Angriff auf dich ("Nahen gegen dich") soll geschehen!
+38015	Der Große Gott hat deinesbezüglich gesagt: "Holt ihn am Tage des Ereignisses!"
+38016	Deinetwegen jauchzt der Falke.
+38017	Deinetwegen schreit die Nilgans.
+38018	Von Re sind dir die Himmelstüren geöffnet.
+38019	Von Geb ist dir die Erde aufgetan.
+38020	Deine ꜣḫ-Macht ist eine Große.
+38021	Sie ist eine Wirksame für den, der deinen Namen kennt.
+38022	Der Ba, der den "Westen" erschlossen hat, dieser wirksame Ba des NN, gerechtfertigt, das ist der Sprecher.
+38023	(Freudige) Vollkommenheit ist im Herzen des Re, Zufriedenheit im Herzen seines Gerichtshofs des Doppelwegs, der (Gerichtshof?) die Menschen bewacht, der Ruti zu dem Ort führt, an dem für ihn sein Ka (friedlich) untergeht.
+38024	"Osiris NN, gerechtfertigt, Netzfang, das ist es, was du tatest", sagen die Beiden Länder allesamt.
+38025	Leben gehöre dir!
+38026	Heil sei deinem Ba!
+38027	Dauer und Größe seien für deinen Leichnam!
+38028	Mögest du die "Fackel" sehen!
+38029	Mögest du Luft atmen!
+38030	Mögest du hellsichtig sein im Haus der Finsternis, die auf dem "Kampfplatz" andauert, so daß die Bewölkung nicht gesehen werden kann!
+38031	Du bist dem Herrscher der Beiden Ufer gefolgt.
+38032	Seschat sitzt vor dir.
+38033	Sia ist Schutz deines Leibes.
+38034	Du hast dich am Wasserzugang von Cheraha gewaschen.
+38035	Die Großen von Pe und Dep mögen dich loben!
+38036	Die Beiden Männer haben für dich zu deinem Jubel mit dir deinen Ka nochmal gemacht und dein Herz für deine Gestalt.
+38037	Deine schönen ??? mögen dich wecken!
+38038	Die Neunheit möge deinen Sinn versüßen!
+38039	4 Brote mögen für dich aus Letopolis hervorgehen, 4 aus Hermupolis.
+38040	4 mögen für dich aus Heliopolis hervorgehen auf dem Altar der Herrin Beider Länder!
+38041	Sternennacht soll dich aufwecken!
+38042	Die Herren von Heliopolis sollen dich loben!
+38043	Hu sein in deinem Mund!
+38044	Deine Füße sollen nicht irre gehen!
+38045	Leben gehöre deinen Gliedern!
+38046	Du hast den Großen Nahrung zukommen lassen, (Opfer-)Schalen den vereinigten Oberen am Fest des Osiris, am Morgen des Uag-Festes über dem Geheimnis.
+38047	Dein Schmuck ist aus Gold.
+38048	Hapi möge über deiner Brust wogen!
+38049	Das ist dir nützlicher als Inschriften auf dem Opferstein.
+38050	Es mögen dich die Götter loben, die dort sind!
+38051	Mögest du mit den Göttern zum Himmel herausgehen, die Re die Maat darbringen!
+38052	Mögest du vor die Neunheit gezogen/geleitet werden!
+38053	Mögest du einem von ihnen vergleichbar gemacht werden!
+38054	Du sollst sie Ptah-südlich-seiner-Mauer opfer, NN, gerechtfertigt!
+38055	Every ruler who arrived there, they then rejoiced over meeting me, because my speech was good.
+38056	[Diese deine] Wasserspenden, [Osiris], diese deine Wasserspenden, o Pepi, [sind] von [deinem] Sohn [gekommen, sind von Horus gekommen].
+38057	Ich bin gekommen, indem ich ⸢dir⸣ das [Horus]auge bringe (/nachdem ... geholt habe), [damit dein Herz] dadurch [kühl sei].
+38058	[Ich habe] es ⸢dir⸣ unter [deine Sohlen gebracht].
+38059	Nimm dir ⸢den Ausfluß⸣, der aus [dir] ⸢hervorgekommen ist⸣; dein Herz wird dadurch nicht müde sein.
+38060	...[Nofretete], sie lebe für immer und ewig. ...
+38061	Die leibliche Königstochter, die er liebt, Meritaton die die große königliche Gemahlin, Nofretete, sie lebe für immer und ewig, geboren hat.
+38062	Die leibliche Königstochter, die er liebt, Meritaton, die die große königliche Gemahlin, die er liebt, die Herrin der beiden Länder, Nofretete, sie lebe für immer und ewig, geboren hat. Die leibliche Königstochter, die er liebt, Meketaton, die die große königliche Gemahlin, die er liebt, die Herrin der beiden Länder, Nofretete, sie lebe für immer und ewig, geboren hat.
+38063	O Große Neunheit, die in Heliopolis ist!
+38064	Ihr werdet veranlassen, daß Pepi Neferkare dauert, und werdet veranlassen, daß diese Pyramide des Pepi Neferkare und dieses sein Werk dauern, ewiglich, wie der Name des Atum, der an der Spitze der Großen Neunheit ist, dauert.
+38065	Wie der Name des Schu, des Herrn vom Oberen Menset, dauert in Heliopolis, so wird 〈der Name des〉 Pepi Neferkare dauern und wird diese seine Pyramide und dieses sein Werk ebenso dauern, ewiglich.
+38066	Wie der Name der Tefnut, der Herrin vom Unteren Menset, fortdauert in Heliopolis, so wird der Name dieses Pepi Neferkare fortdauern und wird diese seine Pyramide ebenso fortdauern, ewiglich.
+38067	Wie der Name der Nut dauert im Schenit-Haus in Heliopolis, so wird der Name dieses Pepi Neferkare dauern, wird diese seine Pyramide dauern und wird dieses sein Werk ebenso dauern, ewiglich.
+38068	Wie der Name des Osiris im Thinitischen Gau dauert, so wird der Name dieses Pepi Neferkare dauern, wird diese Pyramide des Pepi Neferkare dauern und wird dieses sein Werk ebenso dauern, ewiglich.
+38069	Wie der Name des Osiris als Chontamenti dauert, so wird der Name dieses Pepi Neferkare dauern, wird diese Pyramide des Pepi Neferkare dauern und wird dieses sein Werk ebenso dauern, ewiglich.
+38070	Wie der Name des Seth in Ombos dauert, so wird der Name dieses Pepi Neferkare dauern, wird diese Pyramide des Pepi Neferkare dauern und wird dieses sein Werk ebenso dauern, ewiglich.
+38071	Wie der Name des Horus in Djebaut dauert, so wird der Name dieses Pepi Neferkare dauern, wird diese Pyramide des Pepi Neferkare dauern und wird dieses sein Werk ebenso dauern, ewiglich.
+38072	Wie der Name des Re am Horizont dauert, so wird der Name dieses Pepi Neferkare dauern, wird diese Pyramide des Pepi Neferkare dauern und wird dieses sein Werk ebenso dauern, ewiglich.
+38073	Wie der Name des Chenti-irti in Letopolis fortdauert, so wird der Name dieses Pepi Neferkare dauern, wird diese seine Pyramide dauern und wird dieses Werk des Pepi Neferkare ebenso dauern, ewiglich.
+38074	Wie der Name der Wadjet in Dep dauert, so wird der Name dieses Pepi Neferkare dauern, wird diese Pyramide des Pepi Neferkare dauern und wird dieses sein Werk ebenso dauern, ewiglich.
+38075	Buchrolle, um einen "Verklärten" beim Herzen des Re auszuzeichnen, veranlassen, daß er bei Atum mächtig sei, ihn bei Osiris groß sein lassen, veranlassen, daß er beim Vorsteher der Westbewohner wohlhabend ist, sein Ansehen bei der Neunheit veranlassen.
+38076	Man gebrauche diese Buchrolle am zweiten und sechsten Monatstag, am Uag-Fest, am Thot-Fest, am Geburtstag des Osiris (1. Epagomene), am Sokar-Fest und in der Nacht des Haker-Festes.
+38077	Du sollst es stets tun, ohne irgendjemanden zuschauen zu lassen außer deinen wirklich Vertrauten und den Vorlesepriester, ohne jemand anderen zuschauen zu lassen, und ohne einen Diener, der von draußen hereinkommen könnte.
+38078	Du sollst (es) im Innern eines Zeltes aus Stoff gebrauchen, das komplett mit Sternen verziert ist.
+38079	Jeder "Verklärte", für den diese Buchrolle gebraucht wird, dessen Ba geht stets mit den Lebendigen heraus.
+38080	Stets ist er machtvoll unter den Göttern, die nicht abgewehrt werden.
+38081	Diese Götter, sie umringen ihn* und erkennen ihn an.
+38082	Er wird dich wissen lassen, was ihm im Licht widerfährt
+38083	Sein Sohn ...
+38084	Der unteräg. Siegler, Einzige Freund, Stolist des Min, Priestervorsteher Schepes-pu-Min, sein Kosename (ist) Cheni-anchu.
+38085	Spruch um im Totenreich einem Mann seinen "Zauber" zu bringen ("den "Zauber" eines Mannes ihm zu bringen").
+38086	Ich bin Chepri, der Selbstentstandene, der auf dem Schoß seiner Mutter ist, der Denen im Nun die Schakale (oder Sg.?) gegeben hat, Denen im Gerichtshof den Phönix.
+38087	Ich habe nämlich diesen Zauber versammelt aus jedem Ort, wo er war und von jedem Mann, der bei ihm war, flüchtiger als Windhunde und schneller - Variante von/bei Schu - Licht (?).
+38088	Bringer der Fähre, dein Tau sei fest!
+38089	Deine Fähre schwimme im Totenreich zur Flammeninsel!
+38090	Du hast ja diesen Zauber versammelt, Osiris NN, gerechtfertigt, indem er verstreut(?) ist an jedem Ort, wo er ist und bei jedem Mann, bei dem er ist, flüchtiger als Windhunde und schneller als das Licht als dieser, den die Götter aus dem Schweigen schufen.
+38091	Ermattung ist von diesem für(?) Re gegeben mit warmem Mund für die Götter (?).
+38092	Diesem Osiris NN, gerechtfertigt, ist dieser sein "Zauber" gegeben von diesem Mann, der bei ihm ist, flüchtiger als Windhunde und schneller als das Licht - Variante: bei der Majestät des Schu.
+38093	[Name]
+38094	Sein Sohn, sein Geliebter [Name]
+38095	Christusdorn-Früchte der Königsbekannten Iku
+38096	Osiris Pepi, [nimm dir] die $ḥnq$-Flüssigkeit, die aus dir hervorkommt.
+38097	Der ... Scheschi, der ... Neferseschemre.
+38098	Der ... [Lan]drat von Dep-Buto, Leiter der Häuser von ..., Versorgter durch den Großen Gott [Scheschi/Neferseschemre].
+38099	Der ... [Vorsteher der Arbeits]verwaltung, Kammerdiener des Königs Scheschi ... Versorgter bei Osiris ...

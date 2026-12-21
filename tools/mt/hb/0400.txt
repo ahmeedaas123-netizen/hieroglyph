@@ -1,0 +1,100 @@
+40000	Der Totenpriester Mes-eni.
+40001	Der Totenpriester Mehu.
+40002	Der Totenpriester Pepy-anchu.
+40003	Der Gutsvorsteher Jbi.
+40004	Der Schreiber und Pächter Nikauisesi.
+40005	Das Schießen zusammen mit dem Erschrecken.
+40006	Sieh, dieser Mann - er greift an.
+40007	Ich schieße auf Dich.
+40008	Sein Sohn Qar.
+40009	Sein Sohn Hemi.
+40010	[Osiris Pepi, nimm] das Horusauge, das an [Seths] Antlitz ist.
+40011	[Auftragen] ⸢viermal⸣.
+40012	⸢Brustfleisch⸣, 1.
+40013	Die [leibliche Königstochter], die [er] liebt, [Anchesen]paaton, die ... geboren hat.
+40014	Ein Opfer, das der König gebe, ein Opfer, das Osiris gebe, der Herr von Busiris, der Herr von Abydos, (nämlich) daß er gehe auf den Wegen [...], der Gelobte seines Herrn, [...], [...] in Frieden zum schönen Westen, der Versorgte beim König, [...], der Imiut, Herr [...].
+40015	[Ein Totenopfer für ihn am Neujahrstag], Jahres[anfang], Wag-Fest, Großes Fest, Brand (ein Fest), Heraustreten des Min (Fest), [Monatsfest des Sa]dj, [?Aufstellen des Feuerbeckens?], Abedu (Fest am 2. Tag nach Neumond), Semdet (Halbmonatsfest am 15. Tag des Monats) und jedem [Fest, täg]lich (für) den Königssohn [Ra-hetepu].
+40016	Jener ist hingestreckt, dieser steht.
+40017	Der Feind diese{s}〈r〉 Neith ist hingestreckt, diese{r} Neith steht.
+40018	Osiris Neith, nimm dir das Horusauge, dein $pꜣ.t$-Brot, und iß.
+40019	[$pꜣ.t$-Gebäck, 4.]
+40020	Der Seniorschreiber Nianchmin ...(?)
+40021	(Revisionsdatum:) 2. Monat der Schemu-Jahreszeit; Sommerzeit ...
+40022	Ich bin ein Vortrefflicher für seine Geschwister, ein Tüchtiger für seine Sippe.
+40023	Wenn es der Fall ist, dass ein [guter Charakter] nützlich sei [...]
+40024	Nehmt eure Hände/Arme zu euch!
+40025	Runter zu mir!
+40026	Das Erhöhende soll fallen.
+40027	--- --- ---] seinen [...].
+40028	Belange keinen wegen seiner (Acker)grenze!
+40029	Mache [... ... ... ...].
+40030	Du sollst deinen Besitz deinen Kindern [über]tragen, bevor du erreichst [... ... ...].
+40031	[Lästere/verfluche nicht]! (?)
+40032	Achte auf deine Worte (wörtl.: Hüte dich in Bezug auf Worte/Reden)!
+40033	[Gib für sie (d.h. für die (Nutzung der) Fähre) einen Fährlohn!]
+40034	Entlohne den Handwerker, damit 〈er〉 (weiterhin?) für dich tätig ist!
+40035	Was die Art und Weise angeht, wie das Herz dich aufruft, (so) wird dein Name/Ruf [... ...
+40036	... ...] deine Fälle/Taten.
+40037	Mach alle deinen Pläne vorzüglich [... ...
+40038	Du sollst dein Verhalten nicht leichtfertig sein lassen, damit 〈du〉 respektiert wirst als ein Mann [von ... ...
+40039	...] einer, der durchhält (?), (mehr) als einer, der müde ist.
+40040	Was den angeht, der nach der Müdigkeit (?) durchhält (?), [...
+40041	Du sollst (nur) mit einer gerechten Tat auftreten.
+40042	Sei aufrichtig! Dreh kein krummes Ding!
+40043	[... ... ...] deine vorzüglichen Taten.
+40044	Höre doch den Spruch [... ...
+40045	... ...] Menschen.
+40046	Mach deine Pläne/Richtlinien vorzüglich!
+40047	Höre doch auf die Sachen [... ...
+40048	[Begib?] dich zu einem hohen Beamten, damit er wegen deines Verhaltens nach dir verlangt, damit er dich (mit einem Auftrag) aussendet, wobei er Vertrauen [zu dir] hat (wörtl.: indem sein Herz [mit dir] erfüllt ist).
+40049	[... ... ...] vorzüglich.
+40050	Sei (so) nützlich für ihn wie seine Hausherrin!
+40051	Werde ihm wie sein Sohn!
+40052	Sei nicht einen Augenblick fern von ihm!
+40053	Hüte [dich, ... ...]!
+40054	Wenn du reich bist und dir Macht zugefallen ist, weil/nachdem dein Gott dich aufgebaut hat, dann spiele nicht den Unwissenden gegenüber Leuten, die du kennst.
+40055	Grüß jeden!
+40056	Erlöse einen anderen, wenn du ihn gefesselt vorgefunden hast!
+40057	Sei der Beschützer für den, der in Not ist.
+40058	Über den, der in keinerlei Weise den Unwissenden spielt, wird man sagen: "Ein Guter!"
+40059	Wenn ein Armer/eine Waise sich (mit einer Bitte) an dich wendet, einer, dem es Elend geht, indem/weil ein anderer (mit einem finanziellen Anspruch) hinter ihm her ist, damit er ihn in den Ruin treibt (?), (dann) fliege zu ihm!
+40060	Gib ihm etwas!
+40061	Begleiche (die Schulden) für ihn, der sich (somit) gerettet weiß, weil, so wie es nach Meinung des Gottes etwas Gutes ist, so werden die Menschen es loben.
+40062	Was einen (wohlhabenden) Mann angeht: sein Gott hat ihn aufgebaut und da hat er (konsequenterweise) vielen das Leben zu retten.
+40063	"Mutter dieses Pepi!", sagte ich (Pepi).
+40064	"Gib deine Brust diesem Pepi, damit dieser Pepi daran sauge!"
+40065	"(Mein) Sohn Pepi!", sagte sie.
+40066	"Nimm dir meine Brust und sauge sie!", sagte sie.
+40067	"Mögest du leben", sagte sie.
+40068	"Mögest du (wieder) klein sein", sagte sie.
+40069	"Wie Falken steigst du zum Himmel empor, wobei deine Federn (wie die der) Vögel sind", sagte sie.
+40070	Laß diesen Pepi passieren!", sagte dieser Pepi.
+40071	"Wohin geht er?"
+40072	"Dieser Pepi geht zum Himmel um jeglichem Leben und Wohlergehen willen, damit dieser Pepi seinen Vater sehe, damit dieser Pepi Re sehe", sagte ich (Pepi).
+40073	Dieser Pepi reinigt sich im Binsengefilde;
+40074	Dieser Pepi kleidet sich im Gefilde des Chepri;
+40075	Pepi findet Re dort.
+40076	Kommt Re im Osten hervor, findet er Pepi im Horizont.
+40077	Kommt Re zum Westen, findet er Pepi dort, lebend und dauernd.
+40078	Die beiden schönen Orte, zu denen Re geht, er findet diesen Pepi dort.
+40079	Spruch, um zu jeder Erscheinungsform zu werden, zu der zu werden gewünscht ist.
+40080	Sei gegrüßt, der du zum Himmel fliegst, der die Weiße Krone erhellt, der die Weiße Krone behütet!
+40081	Ich werde den Großen Gott zusammenfügen.
+40082	Gib mir den Weg frei, damit ich auf ihm vorübergehen kann!
+40083	(Untersuchung:) Wenn du einen Mann (d.h. Patienten) mit einer klaffenden Wunde an seiner Halsvorderseite untersuchst, ⏎  ⏎ wobei sie (d.h. die Wunde) bis zu seiner Luft-Speiseröhre aufgeweicht/eingetieft/ eingesunken(?) ist;
+40084	Wenn er Wasser trinkt, dann würgt (??) er bei (?) dem, was aus der Öffnung seiner Wunde (ständig) herauskommt. ⏎  ⏎ (oder: Wenn er Wasser trinkt, dann 〈muss〉 er 〈folglich〉 würgen (??) / sich (dagegen) sträuben (??). Es ist aus der Öffnung seiner Wunde, dass (es) herauskommt.) ⏎  ⏎ (oder: Wenn er Wasser trinkt, dann 〈muss〉 er 〈folglich〉 das auswählen (??), was aus der Öffnung seiner Wunde herauskommt.)
+40085	Sie (die Wunde) ist häufig (oder: sehr?) $nsr$-entflammt (d.h. entzündet?).
+40086	Aufgrund dessen entwickelt (wörtl.: ergreift) er (d.h. der Patient) (lokale?) $srf$-Hitze.
+40087	Dann musst du folglich jene Wunde durch Nähen/Näharbeit (oder: mit einem Faden?) zusammenfassen/festhalten.
+40088	Danach sollst du ihn täglich 〈mit〉 Öl/Fett, Honig und Wattebausch versorgen/pflegen, bis es ihm besser geht / sodass er sich (wieder) wohl fühlt.
+40089	(2. Untersuchung:) Aber wenn du ((ihn)) vorfindest, indem ihm aufgrund jener Wunde $šm$-heiß ist (d.h. er fiebert?), ⏎  ⏎ dann musst du ihm folglich einen trockenen Wattebausch in die Öffnung seiner Wunde hineinlegen.
+40090	(Titel:) Erfahrungswissen über eine klaffende Wunde an einem Wirbel seines Halses.
+40091	(Untersuchung:) Wenn du einen Mann (d.h. Patienten) mit einer klaffenden Wunde an einem Wirbel seines Halses untersuchst, die bis zum Knochen reicht ⏎  ⏎ – der Wirbel seines Halses ist durchbohrt/durchstoßen –;
+40092	(und) er ist nicht in der Lage, auf seine Schultern und seine Brust zu blicken.
+40093	(Diagnose:) Daraufhin sagst du über ihn: ⏎  ⏎ "〈Einer mit〉 einer Wunde an seinem Hals, die bis zum Knochen hineinreicht ⏎  ⏎ – der Wirbel seines Halses ist durchbohrt/durchstoßen –, ⏎  ⏎ wobei er an einer Steifheit/Steifigkeit in seinem Nacken leidet: ⏎  ⏎ eine Krankheit, mit der ich kämpfen werde."
+40094	Danach werde (er) auf den Boden auf seine Anlegepflöcke(?) / sein Ruhebett(?) gelegt, sodass / bis der Höhepunkt (oder: die kritische Phase) seines $jh$-Leidens vorübergeht.
+40095	(Diagnose:) Daraufhin sagst du über ihn: ⏎  ⏎ "Einer mit einer $nrw.t$-Zerrung/Verstauchung/Zerreißung an einem Wirbel seines Halses: eine Krankheit, die ich behandeln werde."
+40096	Was die Zeit danach angeht, da sollst du 〈ihn/sie〉 {danach} täglich 〈mit〉 $jmr.w$-Verband(?) und Honig versorgen, bis es ihm besser geht / sodass er sich (wieder) wohl fühlt.
+40097	(Titel:) Erfahrungswissen über eine $wnḫ$-Lockerung (d.h. eine Verrenkung, Verschiebung) an einem Wirbel 〈seines〉 Halses.
+40098	(Untersuchung:) Wenn du einen Mann (d.h. Patienten) mit einer $wnḫ$-Lockerung (d.h. eine Verrenkung, Verschiebung) an einem Wirbel seines Halses untersuchst, ⏎  ⏎ (und) wenn du ihn vorfindest, indem er seine Arme und seine Beine aufgrund dessen nicht spürt (wörtl.: nicht kennengelernt hat);
+40099	Ohne dass er es weiß, läuft Urin {in seiner Anwesenheit} <aus seiner $bꜣḥ-Eichel(?)> hinunter;

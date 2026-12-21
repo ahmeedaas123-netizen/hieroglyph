@@ -1,0 +1,100 @@
+33900	(es) werde fein zerrieben mit süßem Bier, 1/16(?) (Oipe = 4 Dja); [... ... ...
+33901	[Rezept zum Vertrei]ben des Hustens der Lunge.
+33902	Ocker, 1/32 (Dja); ⏎  ⏎ Gummiharz, 1/32 (Dja); ⏎  ⏎ Blätter der Dornakazie, 1/32 (Dja); ⏎  ⏎ Weihrauchharz, 1/64 (Dja); [... ... ...
+33903	[... ... ...;] ⏎  ⏎ [Honig(?)], 1/4 (Dja).
+33904	(Es) werde gekocht; (es) werde gegessen an 4 Tagen.
+33905	Rezept zum Vertreiben des Hustens.
+33906	Mehl von $psḏ$-Schoten(?), 1/8 (Dja); ⏎  ⏎ Datteln, [1/_ (Dja); ... ...;
+33907	... ... ...], 1/8 (Dja); ⏎  ⏎ Früchte (d.h. Beeren) des Wacholderbaumes, 1/16 (Dja); ⏎  ⏎ Honig, 1/32 (Dja); ⏎  ⏎ M[ilch]/B[ier] (?), 1/16 + 1/64 (Oipe = 5 Dja).
+33908	(Es) werde gefiltert/durchgeseiht; (es) werde [getrunken] an 4 Tagen.
+33909	(Es) werde ge-...; (es) werde gegessen/getrunken (?)] an 4 [Tagen].
+33910	(es) werde fein zerrieben [... ... ...
+33911	[Ein anderes Heilmittel ...] das Herz.
+33912	frische Datteln, 1/8 (Dja); ⏎  ⏎ Honig, 1/8 (?) (Dja); ⏎  ⏎ Wasser;
+33913	[(Es) werde gefiltert/durchgeseiht; (es) werde getrunken] an 4 Tagen.
+33914	getrocknete Datteln, 1/8 (Dja); ⏎  ⏎ [... ... ...
+33915	Datteln, 1/32 (Dja); ⏎  ⏎ $šnf.t$-Droge, [... (Dja); ...
+33916	...] Fett, wie wenn sie (d.h. die Rezeptzutaten?) frisch sind.
+33917	(Es) werde (heraus- / vom Feuer) genommen;  eines davon werde lauwarm zerkaut.
+33918	[Rezept zum] Vertreiben 〈des Hustens aus (?)〉 der Lunge.
+33919	Wein, 1/2 (Dja) (wörtl.: die Hälfte von 1/64 Oipe); ⏎  ⏎ unterägyptisches Salz, 1/64 (Dja).
+33920	Dann muss er, (d.h.) der unter Hitze ist/leidet, daraufhin davon trinken.
+33921	Ein anderes (Rezept).
+33922	[___], 1/64 (Dja); ⏎  ⏎ Kreuzkümmel, 1/64 (Dja); ⏎  ⏎ Gänsefett, 1/8 (Dja); ⏎  ⏎ süßes Bier, 1/16+1/64 (Oipe = 5 Dja); ⏎  ⏎ Honig, 1/16 (Dja);
+33923	Ocker, 1/64 (Dja); ⏎  ⏎ [... ... ...].
+33924	(Es) werde gefiltert/durchgeseiht; (es) werde getrunken an 4 Tagen.
+33925	$nstj$-Pflanze, 1/8 (Dja); ⏎  ⏎ Weihrauchharz, 1/64 (Dja); ⏎  ⏎ Kreuzkümmel, 1/64 (Dja); ⏎  ⏎ Feigen, 1/8 (Dja); ⏎  ⏎ $jšd$-Frucht [... ... ... ⏎  ⏎ [Honig(?)], 1/8 (Dja).
+33926	(Es) werde fein zerrieben; (es) werde damit verbunden/bandagiert.
+33927	Grütze/Schrot von Emmergetreide, 1/8 (Dja); ⏎  ⏎ $gjw$-Pflanze (ein Zyperngras), 1/8 (Dja); [... ... ...
+33928	Der Verwalter des Königsvermögens des Palastes, ..., ein von seinem Herrn Geliebter, der ... Kai-sedjau.
+33929	Ein Brauer.
+33930	Der Hatia, unteräg. Siegler, Einzige Freund, das Große Oberhaupt des Achmim-Gaues, [...].
+33931	[Merire wird zusammen mit] ⸢dir⸣ grün sein.
+33932	Sns-Gebäck und ein Dwjw-Krug (?), 1;
+33933	Wasser: ein Napf, 2;
+33934	bd-Natron: ein Napf, 2;
+33935	Sns-Gebäck und ein Dwjw-Krug (als) Frühstück, 1;
+33936	[...(HTw-Brot?)], 2;
+33937	nHrw-Brot, [2];
+33938	Das Herbeibringen des Besten von Gold und jeder versiegelten Kostbarkeit für den einzigen Freund (des Königs), den Vorlesepriester und Aufseher der Priester von (der Pyramidenanlage) 'Die Vollkommenheit des Pepj dauert' Mery-Teti.
+33939	Die Verwalterin des Königsvermögens Chentit-kau(es).
+33940	Das Herbeibringen des Auserlesenen seitens der Totenpriester...
+33941	Das Herbeibringen des Gottesopfers.
+33942	Ein Opfer, das der König gebe und Osiris, der Herr von Busiris, und Chontamenti, der Herr von Abydos, (nämlich) ein Totenopfer für sie am Wag-Fest und am Thot-Fest, (für) die Priesterin der Hathor, der Herrin des Sykomorenheiligtums, Hetepet.
+33943	Setkai.
+33944	[§1-24] [§25] ... als seine Krieger [mit] sich ...
+33945	[§26] ... [§27] ... dort ...
+33946	[§29] (Weiter)ziehen ...
+33947	[§30] [Dort] ...
+33948	[§31] Sitzen ...
+33949	[§33] ... [Gefolge] Seiner Majestät (= Ramses II.) ...
+33950	Du bist erwünscht.
+33951	Ein Totenopfer für den Aufseher der Totenpriester Senedjem-ib.
+33952	Der einzige Schmuck des Königs, seine Tochter Chenuti.
+33953	[Er sagt]: ⸢Gegrüßt seiest Du Re - bei seinem Aufgang und Amun - bei [seinem? schönen?] Untergang.
+33954	... [du erglänzt auf dem] ⸢Rücken deiner Mutter⸣, [du bist erschienen als der König der Götterneunheit.]
+33955	[Nut macht eine Neni-Begrüßungsgeste] zu [Dir] und ⸢es umarmt dich⸣ die Maat ⸢Tag und Nacht⸣.
+33956	[Du durchfährst den Himmel und dein Herz] ⸢ist froh.⸣
+33957	[Der Feind ist gefällt], ⸢seine⸣ [Arme] ⸢sind gefesselt und die [Messer] ⸢durchtrennen⸣ [seine Wirbel-(Säule)].
+33958	⸢Und die Götter⸣,[ ihre Herzen] ⸢sind erfreut⸣ [ wenn sie] ⸢dich⸣ [sehen] in der ⸢Morgenbarke.⸣
+33959	Auch Re ⸢ist ebenfalls in gutem (Fahrt)-Wind.⸣
+33960	Die Abendbarke, [sie hat den, der sie angreift vertrieben.]
+33961	⸢Du überquerst deine beiden Himmel im Triumph und die Götterneunheit ist in deinem Gefolge.⸣
+33962	⸢Deine⸣ [Mutter Nut] ⸢umfängt dich und hat dich festgesetzt (= dauernd gemacht)⸣ in ⸢deinem⸣ Zustand ⸢von⸣ Gestern.
+33963	[Er sagt:] ⸢Ich betet⸣ dich ⸢an⸣, deine ⸢Schönheit ist auf meinem Antlitz und dein Lichtglanz entsteht auf meiner Brust.⸣
+33964	Ein Opfer, das der König gebe und Osiris, der Herr von Busiris, und Chontamenti, der Herr von Abydos, (nämlich) ein Totenopfer für ihn am Wag-Fest, Thot-Fest und dem schönen Fest des Gottes.
+33965	Der Versorgte bei dem großen Gott, dem Herrn des Himmels, Qeri.
+33966	Er ist Osiris, Bruder der Isis.
+33967	〈Ihn〉 beschützt der Sohn der Isis mit seiner Mutter Isis vor seinen Feinden, die ihm arg und böse irgendetwas antun.
+33968	Er ist Osiris, der Große der 5 Götter, der Erbe seines Vaters Geb.
+33969	Er ist Osiris, Herr der Köpfe, mit lebendigem Vorder- und kräftigem Hinterteil und kräftigem Phallus im Bereich des Volkes.
+33970	Osiris NN, gerechtfertigt, ist Orion, der {du} die Beiden Länder erreicht, da er vor seinen ꜣḫꜣḫ-Sternen - Variante: den sbꜣ-Sternen - entlanggeht.
+33971	Seine Mutter Nut ist es, die ihn 〈nach〉 ihrem Wunsch empfing und ihn nach ihrem Belieben gebar.
+33972	Er ist Anubis am Tag der Abrechnung.
+33973	Er ist der Stier, der den Gefilden vorsteht.
+33974	Er ist Osiris, für den sein Vater Geb und seine Mutter Nut zuschließen, am Tage der Anrichtung des großen Gemetzels.
+33975	Sein Vater ist Geb.
+33976	Seine Mutter ist Nut, Osiris NN, gerechtfertigt.
+33977	Der Ältere-Horus-Re ist erschienen.
+33978	Er ist Anubis am Tage der Abrechnung.
+33979	Er ist es.
+33980	Der Große, er trete ein - sagen(?) - zu dem Sammler der Akten, dem Pförtner des Osiris!
+33981	Denn Osiris NN, gerechtfertigt, ist bewertet, göttlich und stark.
+33982	Er hat auf diesem Geburtsort seinen eigenen Leib geschützt.
+33983	Osiris, ihm sind sein Leiden und sein Schmerz verjagt.
+33984	Osiris NN, gerechtfertigt, ist stark, da er auf diesem Geburtsort des Osiris göttlich ist.
+33985	Er ist mit ihm gemeinsam geboren worden, verjüngt, da er diesen Schoß unter Osiris Leitung "entblößte".
+33986	Darüber stand der Mund der Götter (staunend) offen.
+33987	Er setze sich neben Thot, den "Heilherzigen"!
+33988	Tausend Brote und Tausend Biere auf den Opfertisch seines Vaters Osiris und von seinen bunten Rindern, von den Langhornrindern, von den roten Rindern, von seinen Gänsen und von seinen Speisen, die er dem Horus schenkt, die er Thot überreicht, die er für den "Obersten der Tinte" trefflich herstellt!
+33989	[Das Schärfen] des Messers.
+33990	[Der] --Zerstörung-- [ein von] seinem Herrn [Geliebter], --Zerstörung-- [Versorgter beim] Großen Gott --Zerstörung-- [Ni-]maat[-Re]
+33991	[...] der [durch] Osiris Versorgte [Meru].
+33992	"Wie schön ist es doch zu sehen, wie befriedigend ist es anzusehen", sagen sie, die Götter, "wie dieser Gott also zum Himmel emporsteigt, wie Vater also zum Himmel emporsteigt, mit seiner Ba-Macht auf ihm, seinem Schrecken neben ihm, seinen Zauberkräften vor ihm (lit.: zu seinen Füßen)."
+33993	Mögest du doch zum Himmel emporsteigen.
+33994	Mögest du auf ihm hinaufsteigen in diesem seinem Namen 'Leiter'.
+33995	"Ihm ist der Himmel gegeben worden und ihm ist die Erde gegeben worden", sagt Atum.
+33996	Die Hügel - mein Hügel, der Hügel des Horus, der Hügel des Seth - und die Binsengefilde, sie preisen dich in diesem deinem Namen $Dwꜣ.w$, wie Sopdu, der unter seinen $ksb.t$-Bäumen ist.
+33997	⸢Mögest⸣ [du] ⸢fortdauernd⸣ sein an ihrer Spitze, (du) der an der Spitze der Achs ist, in Ewigkeit.
+33998	Nimm dir diesen Pepi in Empfang und lasse ihn leben!
+33999	Sei froh/wisse: Was das Fleisch und die Knochen dieses Pepi angeht, das sind junge/die eines Kindes.

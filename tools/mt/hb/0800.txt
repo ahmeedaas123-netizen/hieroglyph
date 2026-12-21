@@ -1,0 +1,100 @@
+80000	Das Bringen der für den Vorsteher der Arbeit ... gebrachten Gabe [...].
+80001	Das Herbeibringen der Gerste und des Geflügels ...
+80002	Der Einzige Freund Jschefi.
+80003	Das Bringen des für den Diener des Königs [...] gebrachten Feld-Erzeugnisses.
+80004	Christusdorn-Samen
+80005	Mischen.
+80006	Christusdorn-Früchte der Meri-es-i
+80007	Der Aufseher der Priester der Pyramidenanlage des Unas ...
+80008	Gib dem Teti reichlich, [denn er ißt, soviel du gibst - reichlich von] seinem Fleisch.
+80009	(Der) die Räucherung machende (Priester):
+80010	[⸮Reines Brot des?] Ptah.
+80011	Ein reines Brot des --Zerstörung-- ist es.
+80012	Für Ihy --Zerstörung--.
+80013	[…] Salz (?) / $ḥmꜣ.yt$-Pflanze (?) [...]
+80014	[...]-Körner: (Es) werde zerrieben auf/mit Honig […];
+80015	(es) werde eingetaucht (?) in / befeuchtet (?) mit Öl/Fett.
+80016	$jbw$-Pflanze (?) / $jsw.t$-Pflanze (?):
+80017	(es) werde gemacht [… ... ...] ein [… ... ...].
+80018	Die Altersschwäche hat eingesetzt (wört.: ist entstanden).
+80019	Das Herz liegt da/schläft, indem es jeden Tag müde ist.
+80020	Der Knochen, er schmerzt (wörtl.: er hat angefangen, zu schmerzen), weil er alt geworden ist.
+80021	Aufzustehen und sich hinzusetzen sind schwierig/schmerzhaft.
+80022	Jeder Geschmack ist verschwunden.
+80023	Unterrichte du ihn zuerst über die Reden, bevor du dich zur Ruhe setzt (wörtl.: hingesetzt haben wirst).
+80024	Dann möge/wird er die Verhaltensweise der Kinder der hohen Beamten annehmen.
+80025	Anfang der Sprüche/Maximen der vollkommenen Rede, die verfaßt hat der Erbfürst und Graf, der Gottesvater und Gottesgeliebte, [der Richter der 6 großen Häuser], der Mund, der beruhigt im ganzen Land, der Stadtvorsteher und Wesir Ptahhotep-der-Ältere, bestehend aus dem Belehren des Unwissenden zur Kenntnis gemäß (oder: und zu) den Regeln der vollkommenen Rede, zum Vorteil (wörtl.: als eine nützliche/wirksame Sache) derer, die zuhören/gehorchen werden, (und) zum Nachteil (wörtl.: als eine schädliche/nutzlose Sache) derer, die (davon) abweichen werden.
+80026	"Mir wurden 30 Aruren Ackerland übertragen, 〈um〉 sie 〈mit〉 Futter für das Gespann Pharaos - LHG - 〈zu〉 bewirtschaften, das in meiner Hand ist.
+80027	Es soll veranlasst werden, dass es schriftlich festgehalten wird in der Verwaltung der Scheune Pharaos - LHG. (Pausezeichen)
+80028	Ein Totenopfer für sie am Neujahrstag, Thot-Fest, Jahresanfang und am Wag-Fest.
+80029	Der Schatzhausschreiber Qa-geba.
+80030	Der Schatzhausschreiber Meri-opet.
+80031	Sechem-Ptah
+80032	Ein Opfer, das der König gibt, ein Opfer, das der Herr des (schönen) Begräbnisses (Anubis) 〈〈gibt〉〉:
+80033	Ein Opfer, das der König (gibt, ein Opfer, das Osiris) gibt:
+80034	Ein Totenopfer für den Versorgten beim Gott, dem Vornehmen des Königs Nachti.
+80035	Du, welcher bei mir ist, fass du doch zu!
+80036	Du sollst deinen Mund nicht zu einem Eid anstoßen (d.h. zwingen).
+80037	Ein Opfer, das der König gibt: Ein Totenopfer an jedem Fest, täglich, dem Totenpriester Medu-nefer.
+80038	Großer der Zehn von Oberägypten, Verwalter des Königsvermögens, Vorlesepriester, Balsamierer des Anubis, der von seinem Herrn Geliebte und ein von seinem Herrn Geliebter, Mer-ib.
+80039	Rede von Osiris NN, gerechtfertigt:
+80040	Siehe, ich (stehe) vor dir, Herr der Ewigkeit!
+80041	Ich bin ohne Böses.
+80042	Ich bin ohne Zeuge (gegen) mich.
+80043	Es gibt keinen, dem ich etwas angetan hätte.
+80044	Ich tat, was die Menschen sagen und worüber die Götter erfreut sind.
+80045	Sei gegrüßt, Vorderster des Westens, Wennefer, Herr von Abydos!
+80046	Mögest du mich den Weg der Finsternis erschließen, mich deinem Gefolge, den Unterweltsbewohnern anschließen, in Rasetjau und der Halle der Beiden Maat ein und ausgehen und Jenseits und Unterwelt durchlaufen lassen!
+80047	Maat, Gebieterin des Westens, sie möge dafür sorgen, daß sein Name in seinem "Tempel" (Grab) ist und daß seine "Höhle" sich zur Unendlichkeit gesellt, Osiris NN, gerechtfertigt.
+80048	Horus
+80049	Der Vorsteher der Gotteshalle (Anubis), er sagt:
+80050	"Das Herz ist richtig, entsprechend seines (Lot) senkrechten Standes.
+80051	Die Waage ist mit Osiris NN, gerechtfertigt, (richtig) gefüllt".
+80052	Rede von Thot, dem Herrn von Hermupolis, Herrn der Gottesworte, Großen Gott, Vorsteher von Heseret:
+80053	"Gebt ihm sein Herz an seinen Platz, dem Osiris (Name fehlt), gerechtfertigt!"
+80054	Schai
+80055	Renenet
+80056	Meskhenet
+80057	Osiris-Wennefer, Lebensherr, Großer Gott, Herrscher der Unendlichkeit, Oberhaupt von Rasetjau und dem Land des Schweigens, Vorderster des Westens, Großer Gott, Herr von Abydos, König der Ewigkeit
+80058	Dem Wedelträger zur rechten Seite des König ...(?)
+80059	... unseren Herrn.
+80060	Eine weitere Mitteilung an unseren Herrn, (darüber) daß wir an dem Arbeitsauftrag arbeiten, den 〈du〉 uns zugewiesen hast, oh Wesir - und ohne daß wir ermattet in Müdigkeit verfallen.
+80061	Unser Herr soll uns rühmen, wenn er kommt, um Amun erscheinen zu lassen am [Fest] ...
+80062	Und wir lassen die Statue anfertigen (?) für ... indem er sagte: 'Fertigt sie!', während eine Statue des Pharao, l.h.g. ... und eine (andere?) Statue des ..., die gleicht der Statue des Pharao, l.h.g. (wie) ihr/ihm selbst.
+80063	Wir ließen sie niedersetzen vor Hathor, der guten Mutter des Pharao, l.h.g.
+80064	Dieser dein Auszug aus deinem Haus, Osiris Merire, ist der Ausug des Horus auf der Suche nach dir, Osiris Pepi.
+80065	Deine Boten gehen, deine Eilboten eilen, deine Herolde flitzen, damit sie dem Re sagen, daß du wie der Sohn des Geb, der auf dem Thron des Verborgenen(?) ist, gekommen bist, Pepi.
+80066	Mögest du auf die östliche Seite des Himmels geraten und in den Beiden Kapellen des Horizonts sitzen.
+80067	Mögest du deine Hand zu ihnen ausstrecken, mögest du deine Hand zu den Göttern ausstrecken.
+80068	Mögen sie dir Lobpreis geben, mögen sie zu dir in Verneigung kommen, wie sie dem Re Lobpreis geben und zu ihm in Verneigung kommen.
+80069	Der Vorsteher jeder Arbeit des Königs Senedjem-ib.
+80070	Der einzige Freund (des Königs), Palastleiter, [Hüter des Geheimnisses] des Morgenhauses, ..., der von seinem Herrn Geliebte, der tagtäglich von seinem Herrn Geliebte, Wep-em-nefret.
+80071	Er ist wiederum Ach geworden bei dir in deinem Namen 'Horizont, aus dem {die Stadt} 〈Re〉 hervorkommt'.
+80072	Sie hat veranlaßt, daß du ein Gott bist für deinen Feind, in deinem Namen '{Natron} 〈Gott〉'.
+80073	Ein Begräbnis in der westlichen Begränisstätte, indem sie sehr schön alt ist, die Herrin der Ehrwürdigkeit beim großen Gott.
+80074	Sieh du doch - setze dieses dein Brot als Sache ... (für) dein [...]
+80075	Du sagst: Vollendet (Tausch) ist es.
+80076	Ich vollende [diesen] sehr schönen [Tausch] (o.ä.).
+80077	Das Bringen des Natron-Kastens für den Fürsten, Bürgermeister, Königssiegler und Einzigen Freund Nikauisesi.
+80078	Sein ältester Sohn Memi.
+80079	Heru-ka-chet-werui-Arbeitstrupp, die Ta-wer-Phyle.
+80080	Das Betrachten der Feldarbeit: Pflügen, Ernten (und) Schlagen des Flaches, das Wegtransportieren (mit) Esel, das Treiben des Tennen-Esels, das Worfeln.
+80081	Diejenigen, die kamen, sind gegangen;
+80082	sie haben ihre Tag〈e〉 vollendet.
+80083	Die Erde war nicht frei von ihnen.
+80084	Sie kennen nicht den schönen Tag, um ihre Wünsch〈e〉 auszuführen (oder: Sie kennen nicht den schönen Tag und das Befolgen ihrer Wünsch〈e〉).
+80085	Ihr Besitz ist an die Anderen gefallen.
+80086	Sie sind gegangen, nachdem sie vorübergeeilt sind (?).
+80087	Du hast die Worte gehört, (denn) was 〈ich〉 [dir] erzä[hlt habe, habe ich gesehen].
+80088	[Vierundzwanzigstes Kapitel:] ⏎ [Lausche nicht die Antwort eines hohen Beamten in 〈seinem〉 Haus,] ⏎ und wiederhole sie nicht einem anderen draußen!
+80089	Laß {für dich?} [deine Aussage] nicht nach draußen gebracht werden, ⏎ damit dein Herz nicht bitter wird.
+80090	Was das Herz eines Menschen angeht, (das ist) ein Geschenk Gottes.
+80091	Tag 4.
+80092	[Verspotte?] nicht hinter (?) einem Mann, der in der Hand des Gottes ist (d.h. ein Besessener?), ⏎ und mache kein wütendes Gesicht gegen ihn, damit er verletzt wird (?)!
+80093	Was den Menschen angeht, (er ist) Lehm und Stroh.
+80094	Tag 8.
+80095	Der Gott ist sein Baumeister.
+80096	Er bricht ab und er baut auf täglich.
+80097	Er macht 1000 abhängige Leute, wie es ihm gefällt.
+80098	Tag 10.
+80099	Tag 12.

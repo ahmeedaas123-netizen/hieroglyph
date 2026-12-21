@@ -1,0 +1,100 @@
+71300	Ich habe (meine) Arbeit an Horus geopfert.
+71301	Der Priester Hor-em-chau-ef.
+71302	Sein Sohn Sobek-nacht.
+71303	(Für diese Stele verantwortlich) als Schreiber (?), der Vorlesepriester Hor-meni.
+71304	Seine Ehefrau, die Hofdame Sobek-nacht.
+71305	Spruch für ein Tit-Amulett aus Jaspis, indem es an die Kehle des "Verklärten" gelegt wird
+71306	Das Blut gehört dir, Isis!
+71307	Der "Zauber" gehört dir (fem.), Osiris (sic)!
+71308	Über ein Tit-Amulett aus Jaspis zu sprechen, das mit Henna-Flüssigkeit gesalbt ist, indem es auf eine Bastschnur aufgezogen und an die Kehle des "Verklärten" gelegt ist.
+71309	Für den man diese Buchrolle ausführt, dessen Schutz wird die "Verklärung" der Isis sein.
+71310	Horus, Sohn der Isis, jubelt, wenn er ihn sieht
+71311	Es gibt niemanden, der irgendeinen Weg von ihm fernhält.
+71312	Wie sein Arm zum Himmel reicht, zu reicht sein Arm zur Erde - erstklassig wirksam.
+71313	Wer diese Buchrolle kennt, der wird im Totenreich im Gefolge des Osiris-Wennefer, gerechtfertigt, sein.
+71314	Man wird ihm im Totenreich die Tore öffnen.
+71315	Man wird ihm im Binsengefilde Gerste und Emmer geben.
+71316	Gleich diesen Göttern, den "Dortigen", wird sein Name fortbestehen ("sein/existieren").
+71317	Es ist das Horusgeleit, das sie (Gerste und Emmer) erntet.
+71318	[Ein Opfer, das der König gibt, ein Opfer, das] Anubis, Herr der Nekropole, der vor der Gotteshalle ist, und Osiris [geben]:
+71319	Er möge friedlich wandeln auf den schönen Wegen, wo der Ehrwürdige beim Großen Gott wandelt.
+71320	[Ein Totenopfer für ihn am Neujahrstag (Fest),] Thot-Fest, Jahresanfang (ein Fest), Wag-Fest (Totenfest), Großes Fest (ein Totenfest), Brand (ein Fest), Heraustreten des Min (Fest), Abedu (Fest am 2. Tag nach Neumond), Sadj (Fest), Aufstellen des Feuerbeckens (ein Fest), Erster des Monats (Fest zum Monatsanfang), Semdet (Halbmonatsfest am 15. Tag des Monats), Jahresanfang (ein Fest) (und) für jedes Fest, täglich und ewiglich, dem Verwalter des Königsvermögens des Palastes Kai-sedjau.
+71321	Der Schreiber Tjary von der großen und erhabenen Königsnekropole mit (Namen) 'Millionen an Jahren' des Pharao. l.h.g., an den Wächter Keri von der großen erhabenen Königsnekropole des Pharao, l.h.g. und an den Schreiber Bu-teh-Imen von der großen erhabenen Königsnekropole: In Leben-Heil-und-Gesundheit des Amun-Re, des Königs der Götter, eurem guten Herrn.
+71322	Folgendes - Ich bete täglich zu Chnum und Anukis: Gegeben sei, daß ihr lebt, gesund und jugendlich seid.
+71323	Ich hatte den Brief, den ich euch bezüglich der Speere schrieb, bereits zu euch geschickt, als eure Botschaft mich noch nicht erreicht hatte.
+71324	Bitte hört nicht auf, mir von eurem Befinden zu schreiben.
+71325	Wenn der Schreiber Pa-en-ta-nacht zu euch kommt, um zu sagen: 'Gebt es Hori, der eingesetzt ist, es (=die Speere) zu (be)arbeiten' - da sollt ihr es ihm nicht gegeben.
+71326	Der General hat gesagt: Laßt ihn die Speere fertigen und gebt ihm Kupfer, damit er die Speere fertigen kann.
+71327	Schön sei eure Gesundheit und Gunst(?).
+71328	Ich bete täglich zu den Göttern der Erde: Gegeben sei daß du lebst, gesund und jugendlich bist.
+71329	Und außerdem - was bedeutet es nur, daß du mir nicht schreibst, was dir am Herzen (liegt).
+71330	Amun sei vor dir: oh wenn doch Hemet-scheri hier versteckt wäre, (so) solltest du (es) mir schreiben.
+71331	Und zögere nicht, mir von deinem Befinden zu schreiben.
+71332	Gut sei deine Gesundheit und Gunst(?).
+71333	Es ist für deinen Ka.
+71334	Die Versorgte durch Osiris Nedjet-em-pet, ihr Kosename ist Tit.
+71335	Tausend an Brot, tausend an Bier, tausend an Rind, tausend an Geflügel, tausend an Leinenzeug, tausend an Kleidung.
+71336	... tausend an [Brot], tausend an [Bier].
+71337	Tausend an Kleidung, tausend an Alabastergefäßen.
+71338	Das Betrachten der Feldarbeit, des Fischens der Fische und des Speerens.
+71339	Der Verwalter des Königsvermögens und Priester, der Versorgte beim großen Gott Ra-hetepu.
+71340	Der Verwalter des Königsvermögens und Priester Ra-hetepu.
+71341	Der Hausvorsteher [...].
+71342	Das Zerlegen des Rindes.
+71343	zwei Näpfe Dsrt-Getränk, 2;
+71344	zwei Näpfe Dsr-Getränk (und) jAtt-Milch, 1+[1];
+71345	Bier (und) sxpt-Getränk, zwei Näpfe, [2];
+71346	zwei Näpfe pxA-Getränk, [1]+1;
+71347	zwei Dwjw-Krüge, 2;
+71348	zwei Näpfe Natron, 2;
+71349	Wein von Unterägypten, [1];
+71350	abS-Weinkrug, 1;
+71351	Butischer Wein, 1;
+71352	Wein von Ham, 1;
+71353	Hbnnwt-Brot, [1]+3;
+71354	zwei Näpfe jSd-Frucht, 2;
+71355	zwei Näpfe weiße und grüne Gerste, 2;
+71356	Röstgut von Gerste, [1], (und) von Weizen, 1;
+71357	zwei Näpfe bAbAt-Körnerfrucht, 2;
+71358	zwei Näpfe Christdorn-Frucht, 2;
+71359	zwei Näpfe nbs-Brot, 1;
+71360	zwei Näpfe Erdmandel, 2;
+71361	jedes Jahresfest, [1];
+71362	alle Brot-Hälften, 1;
+71363	das Erste/Beste, [...], vom Opferständer, 1,
+71364	für die Einzige Schmückerin des Königs Ipi, 1.
+71365	Osiris Unas, öffne deinen Mund damit.
+71366	Unterägyptischer Wein, 2 (Portionen).
+71367	Dein Herz gehört dir, Osiris.
+71368	Deine Beine gehören dir, Osiris.
+71369	Deine Arme gehören dir, Osiris.
+71370	Das Herz des Unas gehört ihm selbst.
+71371	Seine Beine gehören ihm selbst.
+71372	Seine Arme gehören ihm selbst.
+71373	Auf dem Rauch der großen Spende steigt er empor.
+71374	Als Vogel fliegt Unas auf, als Käfer schwebt er nieder.
+71375	Als Vogel fliegt er auf, als Käfer schwebt er nieder, (und zwar) auf den leeren Thron in deiner Barke, Re.
+71376	Dieser Unas wird in deiner Barke vom Land abstoßen, Re, während du aus dem Horizont hervorkommst und er, sein Zepter in seiner Hand, der ist, der deine Barke fährt, Re.
+71377	Du wirst zum Himmel emporsteigen, du wirst dich von der Erde entfernen, indem du fern bist von Frau und Königsschurz.
+71378	Der Arzt Nefer-her-en-Ptah.
+71379	Der Siegler Tjenti.
+71380	Der Bildhauer Chenu.
+71381	Der Leiter der Arbeitermannschaft Inba.
+71382	Worte sprechen durch Amun-Re, Herrn der Throne beider Länder (= Ägypten), der den Reinen (= Piye?) einsetzt, zu seinem geliebten Sohn [Piye]:
+71383	"Ich sprach über dich (als du noch) im Leib deiner Mutter (warst):
+71384	'Du wirst Herrscher Ägyptens sein.'
+71385	Ich (er)kannte (für) dich (bereits) als Same (= Abkömmling), als du (noch) im Ei warst:
+71386	'Du wirst ein Gebieter sein.'
+71387	Ich ließ dich die beiden Herrinnen (= Doppeluräus der kuschitischen Könige) empfangen, die Re am (Zeitpunkt des) vollkommenen Ersten Mals (= Schöpfung der Welt) erscheinen ließ.
+71388	(Denn) ein Vater macht seinen Sohn trefflich.
+71389	Ich war es, der (es = Königtum) dir anbefahl.
+71390	Ich bin der Herr des Himmels.
+71391	Was ich Re übergab, gab er (= Re) an seine Kinder unter den Göttern bis zu den Menschen.
+71392	Ich war es, der dir die Bestimmung gab.
+71393	Kein anderer (Gott oder Mensch) weist einen König zu.
+71394	Ich bin es, der ihn (= König) einsetzt/auswählt nach meinem Wunsch."
+71395	Der Wab-Priester des Königs Ni-su-qed.
+71396	Der Wab-Priester des Königs und Priester des Cheops, der Chentischi (Pächter ?) Kai-her-setef.
+71397	Der Wab-Priester des Königs und Priester des Cheops Ni-su-qed.
+71398	Beginn des Liedes:
+71399	Gedenke, (o) Herz, jenes Tages, an dem man landet (wörtl.: des Landens).

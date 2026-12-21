@@ -1,0 +1,100 @@
+60500	Als er ohne einen Hatia war, da vertrat er vieles/vielfach (oder: das Volk) mit Erfolg.
+60501	Frohen Herzens handelte ich als Leiter,
+60502	[... ...] Ortschaft des Königs (?), [ich errichtete (?)] Mauern, ohne dass Gleiches gemacht worden war.
+60503	Das Herbeibringen von Kleintier der Wüste, das ihm gebracht wird seitens der Totenpriester.
+60504	Pack doch richtig zu!
+60505	Halte ihn trefflich!
+60506	Ein Totenopfer für ihn am Neujahrstag (Fest), am Thot-Fest, am Jahresanfang (ein Fest), am Wag-Fest, Sokar-Fest, am Großen Fest (Totenfest) und an jedem Fest.
+60507	Der Himmel steht [...]
+60508	Mach(t) ihm den Weg frei, damit er sich mit ihren (Pl.) Kas reinige.
+60509	Das Zählen der Sachen der Totenstiftung in der Stadt.
+60510	Das Staken im Sumpfland.
+60511	Anfang der Salbmittel(rezepte) zum Beseitigen des $wḥꜣ$-Leidens:
+60512	"Spitzer-Stein"-Droge, Milch, reines Öl/Fett.
+60513	(Die betroffene Stelle) werde damit gesalbt über 7 Tage hinweg.
+60514	(Die betroffene Stelle) werde damit gesalbt über 8 Tage hinweg.
+60515	(Die betroffene Stelle) werde damit gesalbt über 9 Tage hinweg.
+60516	$šfšf.t$-Droge, $bsbs$-Pflanzen, Früchte der $jbw$-Pflanze, $sskꜣ$-Droge, „Großer-Schutz“-Droge, „Spitzer-Stein“-Droge, Sellerie, getrocknete Myrrhe, süße Myrrhe.
+60517	(Die betroffene Stelle) werde damit gesalbt über 10 Tage hinweg.
+60518	Ein Heilmittel zum Abtöten des $wḥꜣ$-Leidens und zum Herausholen der Krankheitsauslöser (?):
+60519	Galle des Rindes (?): ein halbes Dja (?), unterägyptisches Salz: 1/8 (Dja), Honig: 1/32 (Dja), Wasser: 1/32 (Oipe = 2 Dja).
+60520	Ein anderes (Heilmittel zum) Beseitigen des $wḥꜣ$-Leidens im Leib eines Mannes:
+60521	Ein anderes (Heilmittel) zum Vorbeugen (wörtl.: zum Nicht-Zulassen, dass entsteht) einer $srf.t$-Entzündung (oder) irgendeiner üblen Sache an irgendeinem Körperteil:
+60522	Ein anderes (Rezept) für (?) ein Salbmittel (zum) Beseitigen des $wḥꜣ$-Leidens von irgendeinem Körperteil eines Mannes:
+60523	Ein anderes (Heilmittel) zum Beseitigen des $wḥꜣ$-Leidens und zum Herausholen der Krankheitsauslöser (?):
+60524	Ein anderes (Rezept) für ein Salbmittel (zum) Beseitigen des $wḥꜣ$-Leidens an irgendeinem Körperteil eines Mannes:
+60525	"Erdhaar"-Früchte, Öl/Fett.
+60526	Der Körper werde damit eingerieben.
+60527	Ein anderes (Heilmittel) zum ordnungsgemäßen Beseitigen des $wḥꜣ$-Leidens:
+60528	$ẖsꜣy.t$-Balsam: 1, Roter Ocker: 1, Ocker: 1, Honig: 1, $sskꜣ$-Droge: 1, $mjmj$-Getreide: 1, Gummiharz: 1, $snn$-Mineral: 1, $jbr$-Öl: 1, Fett: 1.
+60529	(Diese) werde daran (d.h. an die betroffene Stelle) gegeben.
+60530	Ein anderes Heilmittel zum Abwehren der Krankheitsauslöser (?) im Mund:
+60531	$sꜥm$-Pflanzen: 1/8 (Dja), $tjꜥm$-Pflanzen: 1/8 (Dja), $ꜥꜥ(ꜣ)m$-Pflanzen: 1/16 (Dja), Früchte der $ḫꜣs.yt$-Pflanze: 1/8 (Dja), Wacholderbeeren: 1/16 (Dja), geritzte Sykomorenfrüchte: 1/8 (Dja), Wüstendatteln (?): 1/16 (Dja), Johannisbrot: 1/8 (Dja), Weihrauch: 1/64 (Dja), Ocker: 1/32 (Dja), $smt$-Droge: 1/64 (Dja), $wt.yt$-Teil der Sykomore: 1/8 (Dja), $ꜥmꜣ$-Pflanzen: 1/16 (Dja).
+60532	Werde $sẖp$-eingenommen über 4 Tage hinweg.
+60533	Frühmorgens einreibend, um sie (d.h. die Leiden) zu beseitigen, soll er aber beim (?) Einreiben berochen werden entsprechend der 10-Tage(-Kur).
+60534	(Dieses Rezept ist) wirklich vortrefflich, Millionen Mal (erprobt)!
+60535	Schale der Schildkröte: 1, Natron: 1, frisches Olivenöl: 1, $sfṯ$-Öl: 1.
+60536	werde erhitzt.
+60537	$jḥ.w$-Pflanzen: ein halbes Dja (?), $šꜣšꜣ$-Früchte: ein viertel (Dja), $mjmj$-Getreide: ein halbes Dja (?), Honig: 1/64 (Oipe = 1 Dja), Wasser: 1/16+1/64 (Oipe = 5 Dja).
+60538	Ein anderes (Heilmittel) zum Beseitigen der Keime (?) der Krankheitsauslöser (?):
+60539	Feigen: 1/8 (Dja), Fladen aus $sw.t$-Emmer: 1/32 (Dja), Wüstendatteln (?): 1/8 (Dja), Ocker: 1/32 (Dja), Wasser: 1/16+1/64 (Oipe = 5 Dja).
+60540	$šnf.t$-Früchte: 1, das Innere des Johannisbrots: 1, Ocker: 1, $šꜣšꜣ$-Früchte: 1, Blätter der Dornakazie: 1, Blätter des $ꜥr.w$-Baums: 1, Kuhmilch: 1.
+60541	Werde zu einer Masse (ver)kocht.
+60542	(Der Unterschenkel / das Schienbein) werde darüber verbunden, damit er sofort gesund wird.
+60543	Ein anderes (Heilmittel) zum Zerbrechen der Krankheitsauslöser (?):
+60544	Mehl des $sw.t$-Emmers: 1, Mehl der Gerste: 1, Mehl des $mjmj$-Getreides: 1, "Stechholz": 1, Honig: 1.
+60545	Ein anderes Heilmittel zum Ausheilen einer $wbn.w$-Wunde, (wenn?) Krankheitsauslöser (?) entstanden sind:
+60546	Eine Beschwörung der Krankheitsauslöser (?):
+60547	Meine beiden Arme sind es, die 〈...〉 (?).
+60548	Ich werde Mendes niederreißen.
+60549	Ich werde zum Himmel kommen.
+60550	Ich werde sehen, was dort getan wird.
+60551	'Speie aus!
+60552	Erbrich!
+60553	Gehe zugrunde, wie (du) entstanden bist!'"
+60554	(Der Spruch ist) viermal zu sprechen, wobei auf das Leiden des Mannes gespien wird.
+60555	(Dieser Spruch ist) wirklich vortrefflich, Millionen Mal (erprobt).
+60556	Ein Heilmittel zum Behandeln des Bauches und (zum) Behandeln des Rektums:
+60557	Milch: 1/32 (Oipe = 2 Dja) und (?) ein viertel (Dja), Gänsefett: 1/8 (Dja), Mehl von Erdmandeln: 1/64 (Oipe = Dja), "Erdhaar"-Früchte: ein viertel (Dja), Weinbeeren/Rosinen: ein viertel (Dja).
+60558	Geritzte Sykomorenfrüchte: 1 (und?) ein halbes (Dja), Mehl von Gerste: ein viertel (Dja), Mehl von Datteln: ein viertel (Dja), Honig: 1/16 (Dja), "Erdhaar"-Früchte: ein viertel (Dja), Gänsefett: 1/8 (Dja).
+60559	Saft vom Johannisbrot: 1/32 (Oipe = 2 Dja), Honig: 1/8 (Dja).
+60560	Wein: 1/64 (Oipe = 1 Dja), Honig: 1/32 (Dja), "Erdhaar"-Früchte: 1/8 (Dja), Saft vom Johannisbrot: ein viertel (Dja), Brei für/aus (?) $šꜥ.yt$-Kuchen: 1/64 (Oipe = Dja), Gänsefett: ein viertel (Dja).
+60561	werde zu $šꜥ.yt$-Kuchen geformt.
+60562	"Erdhaar"-Früchte: 1/8 (Dja), süßes Bier: ein viertel (Dja), Honig: 1/16 (Dja), Weihrauch: 1/64 (Dja), Wacholderbeeren: 1/16 (Oipe = 1 Dja), Weinbeeren: 1/64 (Oipe = 1 Dja), Feigen: 1/8 (Dja).
+60563	Werde getrunken an jedem Tag.
+60564	Ein anderes (Heilmittel) zum Beseitigen der $ꜥꜣꜥ$-Krankheit/Einwirkung in einem Mann, (zum) Zerbrechen von Krankheitsauslösern (?), (zum) Abwehren des Leids, das an einem Mann entstanden ist, (zum) Behandeln des Rektums, (um) es (zu) kühlen:
+60565	$sꜥm$-Pflanzen: 1/8 (Dja), Wacholderbeeren: 1/16 (Dja), Honig: 1/32 (Dja), süßes Bier: 1/32 (Oipe = 2 Dja).
+60566	ohne dass er sie kennt:
+60567	Werde zu einer Masser zermahlen;
+60568	werde zu einem Zäpfchen geformt.
+60569	$ḫpr-wr$-Droge: 1, "Haarfrüchte": 1, Wacholderbeeren: 1, Weihrauch: 1, Ocker: 1, "Teich-Zungen"-Droge: 1, Kreuzkümmel: 1, Honig: 1, Myrrhe: 1, Kampferholz (?): 1.
+60570	Ein anderes (Heilmittel) zum Beseitigen der Krankheitsauslöser (?) am Rektum:
+60571	Ein anderes (Heilmittel) zum Herausholen der Hitze aus dem Rektum:
+60572	Ein Heilmittel zum Kühlen des Rektums:
+60573	Olivenöl: 1, Saft vom Johannisbrot: 1, Öl/Fett: 1, Honig: 1/64 (Oipe = 1 Dja).
+60574	Ein anderes Heilmittel zum Verschaffen von Linderung (am) Hintern:
+60575	Weihrauch: 1, $shr.t$-Harz/-Halbedelstein: 1, $ẖsꜣ.yt$-Balsam: 1, Wacholder: 1, Kreuzkümmel: 1, Bleiglanz: 1, Johannisbrot: 1, $sjꜣ$-Droge: 1, Olivenöl: 1, Fett: 1, Öl/Fett: 1, unterägyptisches Salz: 1.
+60576	Ein anderes (Heilmittel) zum Behandeln des Rektums:
+60577	Milch: 1/64 (Oipe = 1 Dja), Gänsefett: 1/8 (Dja), Mehl von Erdmandeln: ein viertel (Dja), "Erdhaar"-Früchte: ein viertel (Dja), Weinbeeren/Rosinen: ein viertel (Dja).
+60578	Mehl von Gerste: ein viertel (Dja), Mehl von Datteln: ein viertel (Dja), Mehl vom $sw.t$-Emmer: ein viertel (Dja), Honig: 1/16 (Dja), "Erdhaar"-Früchte: ein viertel (Dja), Fett: 1/8 (Dja).
+60579	Werde eingenommen (?) über 1 Tag hinweg.
+60580	Saft vom Johannisbrot: 1, Honig: 1/8 (Dja).
+60581	Wein: 1/64 (Oipe = 1 Dja), Honig: 1/32 (Dja), "Erdhaar"-Früchte: 1/8 (Dja), Saft vom Johannisbrot: ein viertel (Dja), Brei von/für $šꜥ.yt$-Kuchen: ein viertel (Dja), Gänsefett: ein viertel (Dja).
+60582	werde zu einem $šꜥ.yt$-Kuchen geformt
+60583	"Erdhaar"-Früchte: 1/8 (Dja), süßes Bier: ein viertel (Dja), Honig: 1/16 (Dja), Weihrauch: 1/64 (Dja), Wacholderbeeren: 1/16 (Dja): Weinbeeren/Rosinen: 1/64 (Oipe = 1 Dja), Feigen: 1/8 (Dja): Wüstendatteln (?): 1/8 (Dja).
+60584	Das Innere vom Johannisbrot: 1/32 (Dja), frischer $ꜣḥ$-Brei: 1/8 (Dja), Wachs: 1/16 (Dja), Gänsefett: 1/8 (Dja), Wasser: 1/16+1/64 (Oipe = 5 Dja).
+60585	Ein anderes (Heilmittel) zum Beseitigen der Hitze im Rektum:
+60586	Werde zermahlen (und) vermengt.
+60587	Werde getrunken von einem Mann, der an Hitze leidet, oder von einer Frau.
+60588	Ein anderes (Heilmittel) zum Beseitigen der Hitze am Rektum:
+60589	Eingeweide/Hirn des $jwꜣ$-Rindes: 1/64 (Oipe = 1 Dja), Milch, gekocht: ein halbes Dja (?), Honig: 1/64 (Oipe = 1 Dja), $mhwj$-Milchprodukt: ein halbes (Dja).
+60590	Johannisbrot: 1, Konyza (?): 1, Wasser.
+60591	Saft vom Johannisbrot: 1, Blätter der Dornakazie: 1, Blätter des Christdorns: 1, $mhwj$-Milchprodukt.
+60592	Ein anderes (Heilmittel) 〈zum〉 Kühlen des Rektums:
+60593	Ein anderes (Heilmittel) 〈zum〉 Verschaffen von Linderung (an den) Gefäßen des Hinterns:
+60594	Fett: 1/64 (Dja), Blätter der Dornakazie: 1/64 (Dja).
+60595	Ein anderes (Heilmittel) zum Ausheilen des Rektums, wenn es schmerzt:
+60596	$šꜣšꜣ$-Früchte: 1, Mehl vom Johannisbrot: 1, Bodensatz vom Wein: 1, $ḫpr-wr$-Pflanzen: 1, unterägyptisches Salz: 1, Mehl von Gerste: 1, Mehl von Datteln: 1, Honig: 1.
+60597	Werde in das Rektum gegeben.
+60598	Das, was Linderung verschafft (am) Rektum, das, was Linderung verschafft (im) Unterleib:
+60599	werde mit diesem (genannten) Honig vermengt;

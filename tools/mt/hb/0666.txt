@@ -1,0 +1,100 @@
+66600	Er wird den Himmel mit Leben schultern und die Erde mit Freude stützen:
+66601	dieser sein linker Arm, er wird die Erde mit Freude stützen.
+66602	Er wird sich seine Lebensluft empfangen, Freude atmen und Überfülle an Gottesopfern haben.
+66603	Er wird Luft atmen, Überfluß am Nordwind haben und unter den Göttern gedeihen.
+66604	Er soll seine Annalen bei den Menschen plazieren, die Liebe zu ihm bei den Göttern.
+66605	Er soll geschützt werden; du sollst ihn nicht (fälschlich) nennen/verleumden.
+66606	Pepi ist dein Sohn;
+66607	Pepi ist dein Erbe."
+66608	1 Schenes-Gebäck zum Tragen
+66609	1 Aj-Napf zum Tragen
+66610	1 mal Schenes-Gebäck für die Hauptmahlzeit
+66611	2 Abesch-Krüge Wein
+66612	2 Portionen Hebennenut-Brot
+66613	2 Portionen Chenefu-Kuchen
+66614	2 Portionen Isched-Früchte
+66615	Röstgut: 2 Portionen Gerste
+66616	2 mal Babat-Körner
+66617	2 Portionen Cristusdornfrucht-Brot
+66618	Der unteräg. Siegler, Priestervorsteher, Priester/Gefolgsmann des Min, [...] Tjeti-iqer.
+66619	〈Erste Strophe〉, (Isis spricht): "Komm, deine Menge ist bei mir, (denn) ich will dich sehen!"
+66620	"Nicht wird ein Anschlag (auf dein Leben) Macht erlangen über dich!"
+66621	"Dieser Gott (hier), begib dich zu deinem Haus!"
+66622	"(Es) leben die Götter, sobald du kommst (zum Zeitpunkt deines Kommens)!"
+66623	"(Reinigendes) Weihräuchern ist an deinem Haar, Myrrhe an deinem Leibe!
+66624	"(Es) brachte sich nicht fort mein Herz, das die Liebe zu dir ergriffen hat!"
+66625	"Werde also nicht müde, 'Herrlicher Jüngling' (Osiris)!"
+66626	"Was ist (nun) mit dem, der wandelt (geht) in der Einsamkeit, gibt es (denn) kein Verweilen für ihn (keinen Zeitpunkt des Verweilens für ihn)?"
+66627	"(Aber) ich kann den Ort nicht finden, zu dem du gegangen bist!"
+66628	"(Wenn) du (unterwegs) zu deinem Land der 'Weißen Mauer' (Memphis) bist, wird dein Sohn Horus dich begrüßen!"
+66629	"(Göttliches) Kind, werde nicht müde, zu kommen!"
+66630	"Er weiht dir den Vorderschenkel des 'Bösen' (Seth)!"
+66631	"(Und) du triumphierst (so) über den, der gegen dich agierte!"
+66632	"Unser Herr (aber) ist in seinem Haus (und) er hat keine Furcht ("es gibt nicht sein Fürchten")!"
+66633	(Zu Nephthys:) "Meine Schwester, komm, wir machen uns auf die Suche!"
+66634	"(Sonst) läßt sich mein Herr nicht in meinem Herzen nieder!"
+66635	"Ich bin eine Mutter, die ihren Sohn schützt (und) eine wirkungsvolle Ehefrau ihres Mannes!"
+66636	"Ich stehe (dir) bei, mein Herr, ich stehe deinem Erben bei (und) ich werfe deine Feinde nieder unter dir!"
+66637	"Du beschützt 〈ihn〉 (und) er läßt deinen Tempel festlich sein!"
+66638	"'Jüngling von Gold', dein Haupt ist aus Lapislazuli!"
+66639	"Seine Farbe kann sich nicht ablösen!"
+66640	"(Ich) behüte den Sohn, der zu dir gehört!"
+66641	"Die Nilüberschwemmung ist vor ihnen, (doch) sie ermattet 〈über〉 der Erde wegen der Länge (der Zeit) bis du zu ihnen kommst ("bis zu deinem Kommen")!"
+66642	"Komm, eilends - zwei Mal -, mein Sohn, mein ⏎ (göttliches) Kind, nicht soll die Finsternis über uns wandeln!"!"
+66643	"Lang ist 〈die Zeit〉, (darum) eile" - zwei Mal - "Herrscher, eile" - drei Mal!"
+66644	"Mein Bruder, komm (doch), (daß) (ich) dich sehen kann!"
+66645	"Bist du (dann) auch bei uns in deiner wahren Gestalt?"
+66646	"Wie schlimm ist, (daß) wir den Mangel an dir erleiden (müssen)!"
+66647	"Dein (göttliches) Kind tritt vor dich, (sobald) du dein Haus erblickst!"
+66648	"(Denn) Horus tritt (als Anwalt und Nachfolger) für deinen Fall ein!"
+66649	"Mein Herz, das deine Liebe ergriffen hat, kann sich (dem) nicht entziehen gemäß meinem Wunsche, dich zu sehen!"
+66650	"Oh, komm (doch) zu uns, (daß) beendet sei unser Leiden!"
+66651	"(Dann) wirst du aufleuchten (aufgehen) am Morgen (und) dich zur Ruhe begeben (untergehen) am Abend!"
+66652	"Komm (doch), nicht dauere ("laste") deine Zeit 〈fern von mir〉 an, Onnophris der Thriumphierende, 'reich an Volk'!"
+66653	"Gegeben sind dir Brot (und) Wasser, um 〈dich〉 zu beleben!"
+66654	"Ich durchziehe Himmel (und) Erde, (aber) ich kann deine Wege nicht finden!"
+66655	"(Und) ich gehe in die Einsamkeit aus Liebe zu dir, um den Ort, an dem du (wohl) bist, zu suchen!"
+66656	"(Aber) ich kann nicht(s) sehen (und) ich kann nicht(s) hören, (wenn) ich dich (beim Namen) nenne (und wenn) ich dich (beim Namen) rufe!"
+66657	"Aber wir haben den 'Bösen' (doch) aus deiner Umgebung beseitigt!"
+66658	"He, kommet, (daß) ihr (es) sehen könnt!"
+66659	"He, kommet, (daß) ihr (es) hören könnt!"
+66660	"Ich durchziehe Himmel (und) Erde in Einsamkeit auf der Suche nach meinem Herrn!"
+66661	"(Aber) ich kann den Ort, an dem mein Herr (wohl) ist, nicht finden!"
+66662	"Komm, meine Schwester, wir wollen ihn beweinen!"
+66663	"Weder Asch-Krankheit (Fieber?) noch Böses stehen dir im Wege (sind gegen dich)!"
+66664	"Ölig (weich) ist die Myrrhe, sie wird nicht weichen von dir!"
+66665	"Gemeines Volk (und) Oberschicht beten dich an (und) wollen ihr Leben von dir erlangen!"
+66666	"Sie leben (ja erst) zu der Zeit, wenn du kommst (zum Zeitpunkt deines Kommens) in diesem deinem Namen des Hapi (Nil)!"
+66667	"(Und) der Pharao, als Beherrscher deines Thrones (und) der beiden Länder, ist in deinem Gefolge!"
+66668	"Nicht dauere ("laste") deine Zeit fern von uns an!"
+66669	"Götter (und) Göttinnen sind (dann) in Freude - zwei Mal-!"
+66670	"Meine Arme sind erhoben, um deinen Leib zu schützen, aus Liebe zu dir!"
+66671	"Der Frevler an dir ist gefallen, er kann nicht (mehr) existieren!"
+66672	"Die Götter sind als Schutz(kräfte) um dich herum!"
+66673	"Strecke deinen Leib (und) recke deine Glieder!"
+66674	"(Aber), 'vollkommener Gott', du sollst dich (doch) nicht von mir entfernen!"
+66675	"Die Stärke des (göttlichen) Kindes (Horus) wird mir beistehen!"
+66676	"(Mein) Bruder (Osiris) ist in seiner Einsamkeit, seine Schwester (Nephthys) in ihrer Sünde!"
+66677	"Wer wird (aber) auf unseren Ruf (zu unserer Stimme) kommen?"
+66678	"Oh mein Herr, komm zu deinem Haus!"
+66679	Sechste Strophe: "Der Raum deiner Abwesenheit (des ohne dich Seins) reicht bis zur Himmelshöhe!"
+66680	"Das Leiden ist in ihm, unkenntlich (verändert) ist seine Gestalt!"
+66681	"Ich (aber) bin im Reich (Haus) der Finsternis jeden Tag, seit ich mich nach dem Anblick deines herrlichen Gesichtes sehnte (dein herrliches Gesicht zu sehen wünschte)!"
+66682	"Dein Erbe ist in der Hand deines Sohnes!"
+66683	Siebente Strophe: "Oh, komm zu mir, mein Liebling, (denn) du bist deiner göttlichen Mutter Nut zugewiesen!"
+66684	"Weder Mangel noch Asch-Krankheit (Fieber?) sind in dir!"
+66685	"Ich weine um dich" - zwei Mal - "mein Bruder, ich weine um dich wegen des großen Leides (Übels), das dir geschehen ist!"
+66686	"Du hattest mich schwanger werden lassen 〈mit meinem Sohn〉!"
+66687	"(Aber) du bist (fort)gegangen, ohne (daß) du ihn hättest sehen können!"
+66688	"(Denn) 'Jener' (war es), der die Untat beging!"
+66689	"Mein Herz fände (beinahe) mehr Ruhe beim Tode als beim Leben wegen der Länge (der Zeit) bis (ich) 〈ihm〉 beistehen kann (bis zum 〈ihm〉 Beistehen)!"
+66690	"Ich könnte nicht ertragen, wenn (auch) seine (letzte) Stunde käme ("in seiner (letzten) Stunde zu sein")!"
+66691	"Ich weine um dich (und) mein Herz leidet daran, weil ich schon so lange zu dir möchte ("wegen der Länge der Zeit meines zu dir Wollens")!"
+66692	"Mein Bruder, werde nicht müde zu kommen!"
+66693	"(Und) Horus, er ist (auch) der Herrscher über deinen Thron!"
+66694	"Er hat das Verbrechen dem vergolten, der es begangen hatte, der vernichtet wurde in seiner Richtstätte für immer!"
+66695	"Er hat das gerächt, was zu deinem Leiden geführt hat!"
+66696	"(Und) Götter (wie) Göttinnen, ihre Herzen sind weit (vor Freude)!"
+66697	"Nephthys ist unter ("in") ihrem Schleier, (denn) sie sieht Seth, der auf sein Gesicht gefallen ist!"
+66698	[Ich habe] dir Opfergaben [gegeben].
+66699	(Ich) habe dir einen ꜥš-Krug (oder: ds-Krug) Bier gegeben.

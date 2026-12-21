@@ -1,0 +1,100 @@
+80800	Eine tolle Nacht für unseren Pförtner!
+80801	Riegel, ich will aufmachen!
+80802	Türschloss (?), du bist mein Schicksal!
+80803	Bist du etwa ein mir (aufgehalster) Quälgeist?
+80804	Türschloss (?), setze deine Macht nicht ein!
+80805	Alle erlesenen Stücke unseres Ochsen, die sind für die Kinder des Handwerkers.
+80806	Er möge uns einen Riegel aus Schilfrohr, ein Türschloss aus $Ḏꜣjs$-Gras (?) anfertigen.
+80807	Kommt der Liebste zu irgendeiner Zeit, will er ihr Haus geöffnet vorfinden und das Bett mit feinem Leinen zurechtgemacht.
+80808	Ein schönes Mädchen (soll) bei ihnen (dem Leinen und dem Bett?) sein.
+80809	Das Mädchen soll zu mir sagen: "Das herrliche Haus des Sohnes des Bürgermeisters von Theben (ist es)."
+80810	Was ihn - sagt man -, einen (gewissen) König, betrifft: Ihm war kein Sohn geboren worden (wörtl.: Man hatte ihm keinen Sohn geboren (?)).
+80811	[Also erba]t sich [seine Majestät - LHG -] von den Göttern seiner Zeit einen Sohn.
+80812	Dann befahlen sie, dass ihm (einer) geboren wird (wörtl.: Dann befahlen sie zu veranlassen/dass veranlasst wird, dass für ihn (einer) geboren wird).
+80813	Dann schlief er in dieser Nacht mit seiner Ehefrau.
+80814	Also [---] schwanger.
+80815	Sie vollendete die Monate bis zur Geburt (wörtl.: für die Geburt).
+80816	Dann [sagten] sie:
+80817	Da horchten die Leute, die an der Seite des Prinzen waren, auf.
+80818	Da wiederholten sie sie (sc. die Worte) für Seine Majestät - LHG.
+80819	Da ließ [ihm] Seine Majestät - LHG - [ein] steinernes [Haus] in der Wüste [bauen], ausgestattet mit Personal und mit allen schönen Dingen des Palastes - LHG -, so dass der Prinz nicht hinausgehen musste.
+80820	"Was ist das, was (da) hinter dem erwachsenen Mann hergeht, der [auf dem] Weg daherkommt?"
+80821	"Das ist ein Hund."
+80822	Dann sagte der Prinz zu ihm:
+80823	Da 〈ließ〉 man ihm den Hund ergreifen.
+80824	Als nun die Tage seitdem vorübergegangen waren, da wurde der Prinz vollständig (wörtl.: an seinem ganzen Körper) erwachsen.
+80825	Dann schickte er zu seinem Vater mit den Worten:
+80826	Siehe doch, ich bin dem Schicksal überwiesen!
+80827	Da spannte man ihm [einen Streit]wagen an, ausgerüstet [mit] allem Kriegsgerät.
+80828	Dann sagte man zu ihm: "Bitte zieh umher nach deinem Begehr!", [wobei se]in Hund bei ihm war.
+80829	So gelangte er zum Fürsten von Naharina.
+80830	Als nun seitdem viele Tage vorübergegangen waren, während sie an jedem Tag bei ihrer Beschäftigung waren, kam der Prinz an ihnen vorbei.
+80831	Da nahmen sie den Prinzen mit in ihr Haus.
+80832	Dann wuschen sie ihn.
+80833	Dann versorgten sie den Prinzen (wörtl.: Dann taten sie für den Prinzen jede Sache).
+80834	Dann salbten sie ihn.
+80835	Dann bandagierten sie seine beiden Füße.
+80836	"Woher kommst du, schöner Jüngling?"
+80837	Meine Mutter starb.
+80838	Dann begann sie mich zu hassen.
+80839	Dann kam [ich] flüchtig vor ihr (hierher)."
+80840	Dann umarmten sie ihn.
+80841	Dann küssten sie ihn an [seinem ganzen Körper].
+80842	[Als nun seit]dem [viele Tage vorübergegangen waren,] sagte er zu den (Fürsten-)Kindern:
+80843	"Was ist das, was ihr (da) tut, [(o ihr) Jünglinge]?"
+80844	[Dann sagten sie zu ihm:]
+80845	"[Es sind] bis heute (wörtl.: bis auf diesen) an Tagen (genau) [drei Monate], dass wir hier unsere Zeit [beim Hinaufspringen] zubringen.
+80846	[Und wer das] Fenster der Tochter des Fürsten von Nahari[na] erreicht, dem [wird er] sie zur [Ehefrau] geben."
+80847	[Dann] sagte [er] zu ihnen:
+80848	Dann gingen sie, um zu springen, wie es an jedem Tag ihre Beschäftigung (war).
+80849	Als nun seitdem 〈viele Tage〉 vorübergegangen waren, da kam der Prinz, um mit den Kindern der Fürsten zu springen.
+80850	Dann sprang er.
+80851	Dann küsste sie ihn.
+80852	Da ging man, um ihren Vater zu informieren (wörtl.: um das Herz ihres Vaters zu erfreuen).
+80853	"Ein Mann hat das Fenster deiner Tochter erreicht."
+80854	Da fragte {sich} der Fürst:
+80855	"Der Sohn welcher Fürsten (ist er denn)?"
+80856	Da sagte er:
+80857	Veranlasst, dass er wieder geht!"
+80858	Dann kam man, um [zu ihm] zu sagen:
+80859	"Geh doch bitte wieder dorthin, wo du hergekommen bist."
+80860	"So wahr P[re]-Har[ach]te dauert, wenn (wörtl.: und) man ihn von mir nimmt, werde ich nicht essen, werde ich nicht trinken, sondern ich werde in dem Augenblick (wörtl.: in der Stunde) sterben!"
+80861	Da ging der Bote, alle 〈Wort〉e, die sie gesagt hat, ihrem Vater meldend.
+80862	Dann ließ [ihr] 〈Vater〉 Männer (hin)gehen, um ihn zu töten -
+80863	er war (indessen) an seinem Platz.
+80864	Da sagte die Tochter zu 〈ihnen〉:
+80865	"So wahr Pre dauert, wenn (wörtl.: und) man ihn tötet: sobald die Sonne untergeht, will ich tot sein!
+80866	D[a ging man, um] es ihrem Vater [zu sagen].
+80867	Da [ließ] ih[r Vater den Jüngling] u[nd sei]ne Tochter [vor] sich bringen.
+80868	Da [kam der Jüngling vor] ihn (?).
+80869	Dann drang sei[ne] würdevolle Erscheinung in den Fürsten ein.
+80870	Dann umarmte er ihn.
+80871	Dann küsste er ihn an seinem ganzen Körper.
+80872	"Erzähle mir von deinen Lebensumständen (wörtl.: Sag mir deinen Zustand/deine Gestalt)!
+80873	Siehe, du bist bei mir wie ein Sohn."
+80874	Dann starb meine Mutter.
+80875	Dann nahm sich mein Vater eine andere Ehefrau.
+80876	Da gab er ihm seine Tochter zur Ehefrau.
+80877	Dann gab er ihm ein Haus und Felder, gleichermaßen Kleinvieh und jeglichen schönen Besitz.
+80878	Als nun seitdem 〈viele Tage〉 vorübergegangen waren, sagte der Jüngling zu seiner Ehefrau:
+80879	"Ich bin drei Schicksalen überwiesen: dem Krokodil, der Schlange (oder) dem Hund."
+80880	"Lass [den] Hund, der bei dir ist, töten (wörtl.: Veranlasse, dass veranlasst wird, dass der Hund, der hinter dir ist, getötet wird)!"
+80881	"[...] Törichter (?).
+80882	Ich werde meinen Hund nicht töten lassen, den ich, (schon) als er (noch) klein (wörtl.: ein Kleiner) war, aufgezogen habe."
+80883	Dann begann sie, ihren Ehemann gar sehr zu bewachen, wobei sie ihn nicht allein hinausgehen ließ.
+80884	Was nun [den Ta]g betrifft, an dem [der Prinz aus] dem Land Ägypten [gekommen war] (wörtl.: den Tag des Kommens, das der Prinz machte), um umherzuziehen (?), war nun das Krokodil, sein Schicksal [---] sein/er [---].
+80885	Der "Starke" ließ [das] Krokodil nicht [nach drau]ßen gehen.
+80886	Sobald die Sonne aufging, [da --- sie --- (?)] standen und [kämpften sie mitein]ander (wörtl.: in/als zwei Mann) an wirklich jedem Tag, während der Dauer von genau drei Monaten (wörtl.: in der Zeit von drei Monaten an Tagen).
+80887	Als nun seitdem 〈viele〉 Tage vorübergegangen waren, ließ sich der Jüngling nieder, um einen Festtag in seinem Haus zu feiern.
+80888	Da füllte seine Frau eine [Schale mit Wein, während sie] eine andere Schale mit Bier [füllte] (?).
+80889	Dann kam eine [Schlange aus ihrer] Höhle, um den Jüngling zu beißen.
+80890	Nun saß seine Ehefrau an seiner Seite,
+80891	ohne (dass) sie schlief.
+80892	Da [---] die [Schalen --- stell]en vor die Schlange.
+80893	Dann trank sie.
+80894	Dann wurde sie betrunken.
+80895	Da legte sie sich umgedreht hin.
+80896	Da weckten sie ihren Ehemann.
+80897	[---] ihn.
+80898	"Siehe, dein Gott gab dir eines deiner Schicksale in deine Hand!
+80899	Er wird [dich] beschützen [---]."

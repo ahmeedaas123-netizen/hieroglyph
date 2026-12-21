@@ -1,0 +1,100 @@
+62200	Der König von Ober- und Unterägypten, [Nefer-cheperu-Re-wa-en-Re] ...
+62201	Der Sohn des Re, [Echnaton] ...
+62202	Die große königliche [Gemahlin Nofretete, sie] lebe ...
+62203	Tausend und tausend an Brot, Fladen und Bier.
+62204	Tausend und tausend an Alabaster-Gefäß, Kleidung, Rind und Geflügel.
+62205	[..., Freundin des Horus] die Königsgemahlin, seine Geliebte, Nebet.
+62206	[... Königinnentitel, die Königsgemahlin, seine Geliebte,] Nebet.
+62207	Tausend (an) Brot, tausend (an) Bier, tausend (an) [Alabster], tausend (an) Kleidung, tausend (an) Geflügel, tausend (an) Rind.
+62208	Kopie des Briefes, die [---] schickte [---]
+62209	Auge des Teti, schau nicht auf sie (die Schlange)!
+62210	Du sollst dein Vorhaben nicht an Teti ausführen!
+62211	[Die Edlen so]wie [die Verklärten] sind be[graben in ihren Pyramidengräbern.]
+62212	[Diejenigen, die (sich) (Grab)häuser bauten: Ihre] (Grab)stätte[n gibt es nicht (mehr).]
+62213	[Siehe, was aus ihnen (den Gräbern) gemacht wurde! (?)]
+62214	Ich [hört]e die Worte des Imhotep [und des Hordedef, mit deren Aussagen man sich häu]fig [ausdrückt.]
+62215	Siehe die zugehörigen (Grab)stätte〈n〉: [Deren Mauern sind zerfallen.]
+62216	[Es gibt] ih[re (Grab)stättten nicht (mehr)], als ob sie nie entstanden wären (wörtl.: wie das, was nie entstanden ist).
+62217	[Folge deinem Herzen,] solange du lebst!
+62218	Lege Myrrhe auf deinen Kopf, [indem du dich in feines Leinen kleidest! (?)]
+62219	[Gib Zuwachs] an deine Vollkommenheit!
+62220	Lass [dein Herz] nicht müde werden!
+62221	[Folge deinem Herzen und deinem guten Wesen. (?)]
+62222	[Regle deine Angelegenheiten auf] Erden!
+62223	Kränke nicht dein Herz, bis für dich [jener] Tag [der Klageschreie] kommt!
+62224	[Der] Herzens[müde hört] ihr Klagegeschrei [nicht].
+62225	Behedeti, the great god.
+62226	(Osiris) Khentamentiu, Lord of Abydos, may he give life and stability like Re.
+62227	A royal order for the hereditary noble and local prince, royal seal-bearer and sole friend (of the king), overseer of the two houses of gold, overseer of the two houses of silver, overseer of the treasury, Ichernofret, possessor of dignity:
+62228	You will indeed do it in a truly excellent way of doing things, namely: satisfying(?) (my) father Osiris, because My Majesty sends you trusting that you will do everything to please the heart of My Majesty, (and) because it is as a pupil of My Majesty that you were brought (i.e. entrusted with the task).
+62229	My Majesty did this because I saw that you were one excellent of plans and sharp of tongue, one who came out of the womb as one knowledgeable.
+62230	Go, you, and return after you will have acted according to everything that my Majesty had ordered!"
+62231	I acted according to everything that his Majesty ordered, by executing perfectly all that the Lord commanded for his father Osiris Khentamenti, Lord of Abydos, great power in the Thinite nome.
+62232	(the images of) the gods who are in his following were set up, and their naoi were made anew.
+62233	I led the works in the neshmet barque.
+62234	I repelled the attackers of the Neshemet barque, I crushed the enemies of Osiris.
+62235	I caused the divine boat to sail, Thoth stearing the sailing,
+62236	I avenged Wenennefer on that day of the great fight,
+62237	I gladdened the hearts of the Eastern deserts, I [caused jubi]lation in the western deserts, when they saw the beauty of the Neshmet barque as it landed at Abydos, bringing Osiris Khentiamentiu, Lord of Abydos, to his palace.
+62238	I loosened the knot (?) in [... and he came to rest among] his [follow]ers, his retinue.
+62239	[... ...]
+62240	His beloved son, Iykhernefret.
+62241	His beloved son, Sasatet.
+62242	Ein Opfer, das König gibt, ein Opfer, das Anubis, der Herr der Nekropole, 〈〈gibt〉〉:
+62243	Er möge bestattet werden in der Nekropole der westlichen Wüste indem er sehr schön alt bei seinem Herrn ist, als seine Würde bei dem großen Gott, Herr der Wahrheit, täglich war, (nämlich der) Senior-Verwalter der Provinz, der Große der Zehn von Oberägypten Kai-em-neferet.
+62244	Ein Totenopfer für ihn am Neujahrstag (Fest), Thot-Fest, Jahresanfang (ein Fest), Wag-Fest (Totenfest), Fest des Sokar, Großen Fest (Totenfest), Brand (Fest), Heraustreten des Min (Fest), Monatsfest des Sadj (und) täglich (nämlich für den) 〈〈Senior-Verwalter der Provinz, Großen der Zehn von Oberägypten Kai-em-neferet〉〉.
+62245	Ein Sarg für den Aktenschreiber des Königs in (dessen) Angesicht und Vorsteher der Schreiber der Hörigen Idu.
+62246	Die Zunge der Weißen Krone hat die Große verschluckt, ohne daß die Zunge gesehen wurde.
+62247	Osiris Neith, nimm dir den Ersatz(?) für das Horusauge.
+62248	Darbringen vier[mal]:
+62249	[$sw.t$-Fleischstück, 1.]
+62250	[Ein Opfer, das der König gibt, ein Opfer, das] Anubis, der vor der Gotteshalle ist, [gibt]:
+62251	[Ein Totenopfer für ihn am] Neujahrstag (Fest), Thot-Fest, Jahresanfang (ein Fest), Wag-Fest (Totenfest), Großes Fest (ein Totenfest), Brand (ein Fest), Aufstellen des Feuerbeckens (ein Fest), Heraustreten des Min (Fest), Monatsfest des Sadj, Erster des Monats (Fest zum Monatsanfang), Tepi-Semdet (Halbmonatsfest am 15. Tag des Monats), täglich - 〈〈sein großer Name ist Nefer-heren-Ptah (und) seine Ehefrau, Verwalterin des Königsvermögens Zat-meret〉〉.
+62252	Iabu-Napf, Weihrauch, Stoffstreifen-Paar, Alabaster, Kleidung (je) tausend.
+62253	Der Schreiber des Gotteshauses der Domäne des Amenhotep L.H.G., Pahemneter, sagt zu seinem Assistenten, dem Schreiber und Sem-Priester, seinem Bruder seiner Mutter(?), Pamerenperhedj:
+62254	Du sollst bitte deine Aufmerksamkeit tagsüber auf das Schreiben richten, während du nachts {nimmst} 〈liest〉.
+62255	Denn du kennst die Sachen, die der Herrscher 〈tut〉: ⏎ seine ganze Planung (oder: jede seiner Vorkehrungen) ist {fremd} 〈strickt〉.
+62256	Man macht (wörtl.: gibt) den Erwachsenen 〈zum〉 Soldaten, ⏎ den Jugendlichen zum $mgꜣ$-Kämpfer.
+62257	Den (kleinen) Jungen, man zieht ihn groß, ⏎ (aber) weggenommen aus dem Schoß seiner Mutter.
+62258	Er wird schließlich zum Erwachsenen werden, ⏎ wobei jeder seiner Knochen geschwächt ist.
+62259	Dritter Monat des Sommers, Tag 3.
+62260	... des großen Hauses (Titelbestandteil).
+62261	Die beiden Schilfbündel des Himmels sind Re hingelegt worden, damit Re mit ihnen zum Horizont zu Harachte übersetze.
+62262	Die beiden Schilfbündel des Himmels sind diesem Pepi hingelegt worden, damit er mit ihnen zum Horizont zu Harachte übersetze.
+62263	Die beiden Schilfbündel des Himmels sind Harachte hingelegt worden, damit Harachte mit ihnen zum Horizont zu Re übersetze.
+62264	Die beiden Schilfbündel des Himmels sind diesem Pepi hingelegt worden, damit dieser Pepi mit ihnen zum Horizont zu Re übersetze.
+62265	Der Ammen-Kanal öffnet sich, das Binsengefilde ist überflutet, der 'Messer'-Kanal ist überschwemmt, damit dieser Pepi dort in einer Überfahrt hinübergefahren werden kann zum Horrizont, zu Harachte.
+62266	Ihr sollt denn(?)/ihn,(?) den schönen Namen dieses Pepi dem Nehebkau sagen.
+62267	Jubel für diesen Pepi, Jubel für seinen Ka: Dieser Pepi ist gerechtfertigt, der Ka dieses Pepi ist gerechtfertigt beim Gott.
+62268	Re hat sich diesen Pepi zum Himmel, auf die östliche Seite des Himmels, [genommen?], wie diesen Horus, wie den Unterweltlichen, wie diesen Stern, der den Himmel erleuchtet.
+62269	Pepis Schwester ist Sothis, [sein Abkömmling] ist der Morgendliche Gott.
+62270	Der Himmel kann niemals frei sein von diesem Pepi, die Erde kann niemals frei sein von diesem Pepi auf Befehl [des ...]
+62271	Bringt dies diesem Pepi!
+62272	Er wird euer Dritter sein in Heliopolis.
+62273	... für immer und ewig ... der große Aton, Herr des [Jubiläumsfestes], Herr von allem, was die Sonne umkreist, [Herr des Himmels], Herr der Erde, im Atontempel in Achetaton.
+62274	Das Bringen [des Besten] des Erlesenen [aus seinen Gütern und Dörfern] Unter- und Oberägyptens.
+62275	Anchtief.
+62276	Der Vorsteher der ... Iry: 3 (Einheiten).
+62277	Die Gesamtsumme (beträgt) 125 (Einheiten).
+62278	[...] Kind [...]
+62279	Oh, Thot, der Osiris gegen seine Feinde rechtfertigt, mögest du Osiris NN, gerechtfertigt, gegen seine Feinde rechtfertigen, so wie du Osiris vor dem großen Gerichtshof gegen seine Feinde gerechtfertigt hast, in dem Osiris ist, vor dem großen Gerichtshof in Heliopolis, in jener Nacht des Abendopfers, an jenem Tag des Kampfes, des Durchführens der Bewachung der Rebellen, an jenem Tag, an dem die Feinde des Allherrn vernichtet wurden!
+62280	Der große Gerichtshof in Heliopolis, das ist Atum, das ist Schu, das ist Tefnut.
+62281	Oh, Thot, der Osiris gegen seine Feinde rechtfertigt, rechtfertige Osiris NN, gerechtfertigt, gegen seine Feinde, wie du Osiris vor dem großen Gerichtshof gegen seine Feinde gerechtfertigt hast, der in Abydos ist, in jener Nacht des Festes Haker beim Zählen der Toten und beim Bewerten der "Verklärten", als ja Trauer über die Zahl der Toten entstand!
+62282	Der große Gerichtshof, der in Abydos ist, das sind Osiris, Isis, Nephthys und Upuaut.
+62283	Oh, Thot, der Osiris gegen seine Feinde rechtfertigt, rechtfertige Osiris NN, gerechtfertigt, gegen seine Feinde, wie du Osiris vor dem großen Gerichtshof, der in Busiris ist, gegen seine Feinde gerechtfertigt hast in jener Nacht des Aufstellens des Djed-Pfeilers, der in Busiris steht.
+62284	Der große Gerichtshof, der in Busiris tagt: Osiris, Isis, Nephthys, Horus-Schützer-seines-Vaters Osiris.
+62285	Das Aufstellen des Djed-Pfeilers, das ist der Arm des Horus, Vorsteher von Letopolis.
+62286	Sie (pl., die Arme) umgeben Osiris wie eine Binde aus Leinen.
+62287	Oh Thot, der Osiris gegen seine Feinde rechtfertigt, rechtfertige Osiris NN, gerechtfertigt, gegen seine Feinde, wie du Osiris vor dem großen Gerichtshof, der auf den Wegen der Toten ist, gerechtfertigt hast, in jener Nacht der Durchführung der Abrechnung mit den Nicht-Existierenden!
+62288	Der große Gerichtshof, der auf den Wegen der Toten ist: Thot, Osiris, Anubis, Isdes.
+62289	Die Durchführung der Abrechnung mit den Nicht-Existierenden, das heißt, daß man die "Dinge" vor den "Kindern der Müden" wegschloß.
+62290	Oh Thot, der Osiris gegen seine Feinde rechtfertigt, rechtfertige Osiris NN, gerechtfertigt, gegen seine Feinde, wie du Osiris vor dem großen Gerichtshof gegen seine Feinde rechtfertigst, der in Letopolis ist, in jener Nacht des Abendopfers in Letopolis.
+62291	Der große Gerichtshof, der in Letopolis ist, das ist Horus, der in Letopolis ist, und das ist Thot, der sich im Gerichtshof von Naref befindet.
+62292	Jene Nacht des Abendopfers in Letopolis, das ist der Tagesanbruch ("Erhellen der Beiden Länder") des Begräbnis(tages) des Osiris, des Herrn des Westens.
+62293	Oh Thot, der Osiris gegen seine Feinde rechtfertigt, rechtfertige Osiris NN, gerechtfertigt, gegen seine Feinde, wie du Osiris vor dem großen Gerichtshof, der in der großen Erdaufhackung in Busiris ist, rechtfertigst, in jener Nacht des Erdaufhackens mit Blut, als sich Osiris gegen seine Feinde durchsetzte ("wahrhaft sein ließ" o. ä.)!
+62294	Der große Gerichtshof, der in der großen Erdaufhackung in Busiris ist, das sind Thot, Osiris, Anubis und Upuaut.
+62295	Das ist die Ankunft, die die Genossen des Seth vornahmen, wobei sie sich in Ziegen (eigtl. allg. "Kleinvieh") verwandelten.
+62296	Dann wurden sie in Gegenwart dieser Götter geschlachtet.
+62297	Denn Blut trat aus ihnen hervor.
+62298	Oh Thot, der Osiris gegen seine Feinde rechtfertigt, rechtfertige Osiris NN, gerechtfertigt, gegen seine Feinde, wie du Osiris vor dem großen Gerichtshof, der in Pe und Dep ist, gegen seine Feinde gerechtfertigt hast, in jener Nacht der Aufrichtung von Horus Schlangensteinen und der Festsetzung des Erbes des Horus aus dem Besitz seines Vaters Osiris.
+62299	Der große Gerichtshof, der in Pe und Dep ist, das ist Horus, das ist Isis und Amset und Hapi.

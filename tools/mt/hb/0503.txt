@@ -1,0 +1,100 @@
+50300	Von NN, gerechtfertigt, zu sprechen, wenn er zum dritten Tor des Osiris gelangt:
+50301	"Herrin der Opferplatte, mit großer Opferspende, durch die es sich jeder Gott angenehm macht am Tage der Fahrt nach Abydos" ist dein Name.
+50302	"Erhellender" ist der Name seines (des Tores) Pförtners.
+50303	Von NN zu sprechen, wenn er zum vierten Tor des Osiris gelangt:
+50304	"Mit mächtigen Messern, Gebieterin der Beiden Länder, die die Feinde des Herzensmatten zerstört, die den Wunsch erfüllt, die frei von Sünde ist" ist dein Name.
+50305	"Nega-Stier" ist der Name seines (des Tores) Pförtners.
+50306	Von NN, gerechtfertigt, zu sprechen, wenn er zum fünften Tor des Osiris gelangt:
+50307	"Der den Widersachern absperrt" ist der Name seines (des Tores) Pförtners.
+50308	Von NN, gerechtfertigt, zu sprechen, wenn er zum sechsten Tor des Osiris gelangt:
+50309	"Herrin der Gewalt(?), mit großem Geschrei, deren Höhe man nicht kennt, mehr noch als ihre Breite, deren Wesen man im (An)beginn nicht ausmachen kann, der Schlange〈n〉 Zahl auf ihr man nicht kennt, die man vor dem Herzensmatten errichtet hat".
+50310	"Genosse" ist der Name seines (des Tores) Pförtners.
+50311	Von NN, gerechtfertigt, zu sprechen, wenn er zum siebten Tor des Osiris gelangt:
+50312	Ich kenne den Namen des Gottes, der dich bewacht.
+50313	"Bedeckung, die die Müdigkeit umkleidet, Klagefrau, die den Leib zu bedecken wünscht" ist dein Name.
+50314	"Höhlenbewohner(?)" ist der Name seines (des Tores) Pförtners.
+50315	Von NN, gerechtfertigt, zu sprechen, wenn er zum achten Tor des Osiris gelangt:
+50316	"Mit brennenden Flammen, die den Verbrannten 〈nicht〉 löscht, mit scharfem Feuer und schneller Hand, die tötet, ohne nachzufragen, an der man nicht vorbeigeht aus Furcht vor ihrem Schmerz" ist dein Name.
+50317	"Der seinen Körper (=sich selbst) beschützt" ist der Name seines (des Tores) Pförtners.
+50318	Von NN, gerechtfertigt, zu sprechen, wenn er zum neunten Tor des Osiris gelangt:
+50319	ich kenne den Namen des Gottes, der die bewacht.
+50320	"Fänger(?)" ist der Name seines (des Tores) Pförtner.
+50321	Von NN, gerechtfertigt, zu sprechen, wenn er zum zehnten Tor des Osiris gelangt:
+50322	"Mit lauter Stimme und wachrüttelndem Gebrüll, die der Lautstärke ihrer Stimme entsprechend schreit, Schreckliche, Herrin von Ansehen - nicht (aber) vertreibt sie, was in ihrem Innern ist" ist dein Name.
+50323	Von NN, gerechtfertigt zu sprechen, wenn er zum elften Tor des Osiris gelangt:
+50324	"Mit wiederholt (schneidenden) Messern, die die Frevler verbrennt, Gebieterin jeden Tores, für die Jubel am Tage der Dämmerung veranstaltet worden ist" ist dein Name.
+50325	Von NN, gerechtfertigt, zu sprechen, wenn er zum zwölften Tor des Osiris gelangt:
+50326	Von NN, gerechtfertigt, zu sprechen, wenn er zum dreizehnten Tor des Osiris gelangt:
+50327	"Osiris streckte seine Arme über sie aus, die den Nil an seinem verborgenen Ort erleuchtet" ist dein Name.
+50328	Von NN, gerechtfertigt, zu sprechen, wenn er zum vierzehnten Tor des Osiris gelangt:
+50329	"Herrin des Zorns, die auf dem Blute tanzt, für die man das Haker-Fest ausrichtet am Tage des Hörens der Sünden" ist dein Name.
+50330	Horus hat Pepi Neferkare geholt, weil er ihn liebt, da Pepi Neferkare ihm sein Auge gebracht hat.
+50331	Seth hat Pepi Neferkare geholt, weil er ihn liebt, da Pepi Neferkare ihm seine Hoden gebracht hat.
+50332	Thot hat Pepi Neferkare geholt, weil er ihn liebt, da Pepi Neferkare ihm seinen Arm gebracht hat.
+50333	Die beiden Neunheiten haben vor ihnen gezittert, denn diese sind die Boten, die diesen Pepi Neferkare lieben, die Pepi Neferkare zum Frieden bringen; mögen sie Pepi Neferkare zum Frieden bringen.
+50334	'Schau auf das Holz/den Stock, das gepreßt wird!'
+50335	Der Hatia, unteräg. Siegler, Einzige Freund, das Große Oberhaupt des Achmim-Gaues Tjeti-iqer.
+50336	henbaba, Sohn der Ipi
+50337	Gerstenmehl des "Sieglers des unterägyptischen Königs" Ii-en-chent-i, des Sohnes der "Königsschmückerin" Hetep-Satet, gemacht im Haushalt seines Sohnes Sebekhotep
+50338	Steh auf für mich, Vater, steh auf für mich, Osiris Nemtiemzaf Merenre!
+50339	Ich bin es, dein Sohn.
+50340	Denn ich bin Horus, der seinen Vater schützt:
+50341	Ich habe für dich den geschlagen, der dich geschlagen hat.
+50342	Ich habe dich geschützt, Vater Osiris Nemtiemzaf Merenre, vor dem der dir Böses antat.
+50343	Ich bin zu dir gekommen als Bote des Horus, nachdem er dich, Vater Osiris Nemtiemzaf Merenre, auf den Thron des Atum gesetzt hat, damit du die $ḥnmm.t$-Leute leitest.
+50344	Du sollst also in diese Barke des Re einsteigen, zu der die Götter aufzusteigen wünschen, in die die Götter einzusteigen wünschen, in der Re zum Horizont gerudert wird, in die Nemtiemzaf Merenre einsteigt wie Re.
+50345	Du sollst also auf diesem Thron des Re sitzen und den Göttern Befehle erteilen.
+50346	Denn du bist Re, der aus Nut hervorgekommen ist, die Re jeden Tag gebiert, und dieser Nemtiemzaf Merenre wird jeden Tag geboren werden wie Re.
+50347	"Nimm dir das Erbe deines Vaters Geb vor der Körperschaft der Neunheit in Heliopolis als einer, der ihm gleicht", sagen die beiden großen und gewaltigen Neunheiten, die an der Spitze der Bas von Heliopolis sind.
+50348	Diese beiden großen und gewaltigen Götter, die an der Spitze des Binsengefildes sind, haben dich auf den Thron des Horus gesetzt wie ihren ältesten Sohn.
+50349	Sie haben dir Schu an deine östliche Seite plaziert, Tefnut an deine westliche Seite, Nun an deine südliche Seite, den Gegenhimmel an deine nördliche Seite, damit sie dich zu jenen ihren schönen und reinen Plätzen geleiten, die sie für Re gemacht haben, als sie ihn auf ihre Throne setzten.
+50350	Nemtiemzaf Merenre, sie werden veranlassen, daß du lebst und den Jahreszeiten des Harachte gleichst, als sie seinen Namen festsetzten als 'Der fern ist von den Göttern'.
+50351	Sie werden für dich jenen Spruch rezitieren, den sie für Atum, der jeden Tag leuchtet, rezitiert haben.
+50352	Sie werden diesen Nemtiemzaf Merenre auf ihre Throne setzen als den an der Spitze jeder Neunheit, wie Re, wie seinen Stellvertreter.
+50353	Sie werden diesen Nemtiemzaf Merenre entstehen lassen wie Re in diesem seinem Namen 'Chepri'.
+50354	Du wirst zu ihnen emporsteigen wie Re in diesem seinem Namen 'Re'.
+50355	Du wirst dich von ihrem Gesicht abwenden wie Re in diesem seinem Namen 'Atum'.
+50356	Die beiden Neunheiten werden also jubeln, Vater, bei deinem Nahen, Vater Osiris Nemtiemzaf Merenre, indem sie sagen:
+50357	"Unser Bruder kommt zu uns", sagen sie, die beiden Neunheiten, über Osiris Nemtiemzaf Merenre, Vater Osiris Nemtiemzaf Merenre.
+50358	"Einer von uns kommt zu uns", sagen sie, die beiden Neunheiten, über dich, Vater Osiris Nemtiemzaf Merenre.
+50359	"Der älteste Sohn seines Vaters kommt zu uns", sagen sie, die beiden Neunheiten, über dich, Vater Osiris Nemtiemzaf Merenre.
+50360	"Der älteste Sohn seiner Mutter", sagen sie, die beiden Neunheiten, über dich, Vater Osiris Nemtiemzaf Merenre.
+50361	"Der, dem Böses angetan wurde von seinem Bruder Seth, kommt zu uns", sagen sie, die beiden Neunheiten.
+50362	"Wir werden nicht zulassen, daß Seth jemals frei davon sein wird, dich zu tragen, Vater Osiris Nemtiemzaf Merenre", sagen sie, die beiden Neunheiten, über dich, Vater Osiris Nemtiemzaf Merenre.
+50363	Erhebe dich, Vater Osiris Nemtiemzaf Merenre.
+50364	[unklare Zeichenfolge als Rede zu einen Siegelschneider]
+50365	[Es geschah nun (einst), (dass) Re (am Himmel) aufging,] der von selbst entstandene Gott, als/nachdem (?) er die Königsherrschaft innehatte,
+50366	(als) Menschen und Götter (noch) ein einzig Ding waren.
+50367	Da [ersannen die] Mensch[en einen Anschlag] (Var.: einen Anschlag gegen die Feinde des Re).
+50368	Seine Majestät - LHG - war [nämlich] alt geworden;
+50369	seine Knochen waren aus Silber,
+50370	sein Fleisch war aus Gold,
+50371	sein Haar war aus echtem Lapislazuli.
+50372	Da [erkannte seine Majestät den Anschlag, der] gegen ihn von den Menschen [geplant worden war].
+50373	"Ruft mir doch nach meinem Auge, (weiterhin) nach Schu und Tefnut, Geb und Nut, sowie den Vätern und Müttern, die bei mir gewesen waren - ich war (zu der Zeit) übrigens (noch) im Urgewässer -, sowie auch nach dem Gott Nun.
+50374	Die Menschen sollen (es) nicht sehen,
+50375	ihr(e) Herz(en) sollen (nämlich) nicht fliehen, sobald er (wörtl.: indem du) mit ihm zum Palast kommst!
+50376	Da holte man [sogleich] die Götter.
+50377	Da [stellten] (?) sich diese, die besagten (?) Götter zu ihren (der Majestät) beiden Seiten auf und berührten vor seiner Majestät den Boden (mit ihrer Stirn).
+50378	Dann äußerten sie sich gegenüber seiner Majestät:
+50379	"Sprich zu uns, bis wir sie (vollständig) vernommen haben!"
+50380	Da sagte Re zu Nun:
+50381	"(O) ältester Gott, aus dem ich entstanden bin, (ihr) Götter und Vorfahren (oder: ihr urzeitlichen Götter), seht, die Menschen, die aus meinem Auge entstanden sind, planten einen Anschlag gegen mich!
+50382	Seht, ich überlege (noch);
+50383	ich kann sie nicht töten, bis ich gehört (habe), was ihr diesbezüglich sagen werdet."
+50384	ihre Herzen fürchten sich (nämlich) wegen dessen, was [ich zu] ihnen gesa[gt habe]."
+50385	Da äußerten sie sich gegenüber seiner Majestät:
+50386	Es gibt kein vergleichbar gutes (?) Auge (wörtl.: Es gibt kein ausgezeichnetes, (wie) es seiendes Auge (?)), [um sie für dich zu schlagen.]
+50387	Möge es in Gestalt von Hathor hinabsteigen!"
+50388	Da kam nun diese Göttin, nachdem sie die Menschen in der Fremde (oder: Wüste) getötet hatte.
+50389	Da sagte diese Göttin:
+50390	"So wahr du für mich lebst, ich bemächtigte mich der Menschen, wobei (das) für mein Herz angenehm war."
+50391	"Ich werde [als König] Macht über sie erlangen.
+50392	Da sagte [Re]:
+50393	Da brachte man sofort diese, [die besagten] Bote[n].
+50394	(und) bringt mir in großem Maße roten Ocker!"
+50395	[Da wirkte (sie) wie] Menschen[blu]t.
+50396	Da kamen schließlich die Majestät des Königs 𓍹Re𓍺 und erwähnte Götter, um dieses Bier zu begutachten - für das Töten der Menschen durch die Göttin würde nun (bald) der Morgen anbrechen - zur Zeit ihrer Reise nach Süden (wörtl.: an ihren Tagen des Südwärts-fahrens).
+50397	Worte, gesprochen von der Majestät Re:
+50398	"Wie schön ist es.
+50399	Ich werde die Menschen vor ihr (der Göttin) schützen."

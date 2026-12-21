@@ -1,0 +1,100 @@
+59900	Zu euch komme ich nun, ihr Götter.
+59901	Möget ihr mir immerdar meine Ach-Macht verleihen!
+59902	Spruch, daß der Ba des NN, gerechtfertigt, nicht im Totenreich eingesperrt werde; er sagt:
+59903	Oh, Hoher, wenn er angebetet wird, großer Ba-Mächtiger, großangesehener Ba, der den Göttern Respekt vor ihm einflößt, wenn er auf seinem großen Thron erschienen ist: dann möge er NN, gerechtfertigt, den Weg bereiten, seinem Ba, seinem Ach und seinem Schatten, indem sie wohlversorgt sind!
+59904	Ich bin ein trefflich Verklärter.
+59905	Bereite mir den Weg zu dem Ort, an dem sich Re und Hathor befinden!
+59906	Das Bringen (einer Sache) aus --Rest_zerstört--
+59907	Das Sicheln.
+59908	Ihr Bauch und ihre Oberschenkel werden damit eingerieben.
+59909	Leber einer Schwalbe, getrocknet.
+59910	Werde in gegorenem Pflanzenbrei zerstoßen.
+59911	Ein anderes Heilmittel für die Brust, wenn sie schmerzt:
+59912	Die Brust werde damit über 4 Tage hinweg gesalbt.
+59913	Beschwörung einer (kranken) Brust:
+59914	Die Brust ist (jetzt) diese (Brüste), an denen Isis in Chemmis litt, als sie Schu und Tefnut gebar.
+59915	Werde an die Einwirkungsstelle des Toten oder der Toten gegeben (mit den Worten):
+59916	„Verursache keine Ausscheidung!
+59917	Verursache kein Fressen!
+59918	Verursache kein(en) Blut(austritt)!
+59919	Werde nach links {geöffnet} 〈zusammengedreht〉.
+59920	Werde zu 7 Knoten geformt.
+59921	Heilmittel zum Beseitigen von Sekret im Uterus:
+59922	$gꜣb.t$-Blatt vom „Stechholz“.
+59923	Ein anderes (Heilmittel) für das, was im Uterus frisst (und) was Geschwüre/Geschwülste in ihrer Vagina entstehen lässt:
+59924	Werde in Wasser zerstoßen;
+59925	Ein anderes (Heilmittel), etwas, das gegen die „schlimme Krankheit“ gemacht wird:
+59926	Kuhmilch, gekocht: 1, Blätter der Dornakazie: 1, $qsn.tj$-Mineral: 1.
+59927	werde in ihr „Fleisch“ (d.h. ihre Vagina) gegossen.
+59928	Frische Datteln: 1, weißes Öl: 1, Blätter der Dornakazie: 1, Öl/Fett: 1, Wasser: 〈1〉
+59929	$ḥḏ.w$-Harz: 1, Ocker: 1, $nḥd.t$-Myrrhe: 1, Weihrauch: 1, Blätter der Dornakazie: 1, Rückenmark eines Rindes: 1, $ḥnj-tꜣ$-Pflanzen (oder: $ḥnj$-Pflanzen des Landes): 1, Wasser: 1.
+59930	Erdmandeln: 1/8 (Dja), frische Datteln: 1/8 (Dja), Blätter der Dornakazie: 1/8 (Dja), $qsn.tj$-Mineral: 1/32 (Dja), Wasser: 1/64 (Oipe = 1 Dja), Eselsmilch.
+59931	$mjmj$-Getreide, zermahlen, $gw$-Gras, in Öl/Fett zermahlen.
+59932	Werde in Honig zermahlen.
+59933	Weihrauch, Sellerie.
+59934	Werde fein in Kuhmilch zermahlen.
+59935	Das (dient) der Zusammenziehung (des Uterus).
+59936	Ein anderes (Heilmittel) zum Zusammenziehen des Uterus:
+59937	werde gegeben 〈in ...〉 (?).
+59938	Wasser der $mstꜣ$-Flüssigkeit.
+59939	Saft der Polei-Minze (?).
+59940	$bsbs$-Pflanzen: 1/8 (Dja), Honig: 1/8 (Dja), $mhwj$-Milchprodukt: ein halbes Dja (?), süßes Bier: 1/64 (Oipe = 1 Dja).
+59941	Werde in ihr „Fleisch“ (d.h. ihre Vagina) gegossen über 4 Tage hinweg.
+59942	werde mit Honig und mit Bleiglanz zerstoßen;
+59943	ein Verbandsstoff aus feinstem Leinen werde damit gesalbt.
+59944	Werde in ihr „Fleisch“ (d.h. ihre Vagina) gegeben über 4 Tage hinweg.
+59945	Wenn du eine Frau untersuchst, während sie an einer Seite ihrer Unterleibsregion leidet, so sollst du dazu sagen:
+59946	Nachdem sie sich zeigt, so sollst du ihr Zwiebeln/Knoblauch, zerschlagen, Maische (und) Sägemehl der $ꜥš$-Konifere machen.
+59947	Die Unterleibsregion werde darüber verbunden.
+59948	So sollst du ihr (ein Heilmittel aus) Wacholderbeeren: 1/32 (Dja), Kreuzkümmel: 1/64 (Dja), Weihrauch: 1/64 (Dja), Erdmandeln: 1/16 (Dja) bereiten.
+59949	(Die davor genannten Drogen) werden in diese Milch gegeben.
+59950	Davon werde über 4 Tage hinweg getrunken.
+59951	Werde vollständig mit Öl/Fett ausgekocht.
+59952	Werde von der Frau gegessen,
+59953	Ein anderes Erkennen eines Kindes am Tag, (an dem) es geboren wird:
+59954	Ein anderes Erkennen:
+59955	An offering which the king gives (and) Anubis, who is upon his mountain, the embalmer, [lord] of the sacred land: an invocation offering for the one dignified before [the great god, lord of heaven; may he be buried] beautiful [in] his tomb of the necropolis as one dignified before Montu-Hor(?), lord of Thebes.
+59956	[May he unite with the earth, may he fare] the "precious" heaven.
+59957	May the western desert extend her arms to him on the roads of the dignified.
+59958	[May ... ... ...]. May he be conducted to the horizon by the lords of possessions, who are behind the great god, [lord of the sky].
+59959	I acted as stew]ard for 6 rulers, and there never came a (bad) thing therein.
+59960	I am one who performed justice, one who reached dignity.
+59961	[O you ..., all those who unite] with the god, all people, who shall pass by this tomb, [may you say: ... ... ...] all things for the dignified Tjebu, excellent and justified.
+59962	[... Tjebu, Son of] Iri (?).
+59963	His beloved wife, the unique ornament of the king, Ibi, whose good name is Iufy, the excellent one.
+59964	Der ehrwürdige Wadji.
+59965	Der Schreiber Pentawer informiert seinen Herrn, den Oberarchivar des Schatzhauses Pharaos - LHG - Amenemone:
+59966	Folgendes: Schau, 〈ich〉 erfülle jeden Auftrag, den mein Herr in meine Aufmerksamkeit setzte, in größter Vortrefflichkeit und standhaft wie ein Fels (wörtl.: hart wie Erz).
+59967	Ich werde keinen Anlass geben, dass mein Herr Tadel über mich ausspricht.
+59968	Folgendes: Das Gut meines Herrn ist in Ordnung.
+59969	Sein Kleinvieh, das auf der Weide ist, ist in Ordnung.
+59970	Seine Rinder, die in der Viehhürde sind, sind in Ordnung.
+59971	Sie fressen täglich ihr Futter.
+59972	Die Gespanne meines Herrn sind in Ordnung.
+59973	Ich werde veranlassen, dass täglich ihr Oipe (Futter) in ihrer Gegenwart gemischt wird.
+59974	Und ihre Knechte bringen für sie [das Beste (?)] des Futterkrautes aus den Papyrusmarschen.
+59975	Ich berechne täglich ihr Futter/Ich weise ihnen täglich das Futter zu.
+59976	Ich gebe (ihnen) jeden Monat Salbe für (?) ihre Salbung.
+59977	Und dann, zur Mittagszeit, wenn das Korn heiß ist, setze ich alle [Menschen], die mit dem Getreideschneiden beschäftigt sind, an das Ährenlesen, abgesehen von den [Schreiber]n und Hörigen, die ihr tägliches Maß (er)bringen beim Lesen des alten (wörtl.: gestrigen) Strohs (?).
+59978	Ich verteile Salbe, um sie dreimal während des Monats zu salben.
+59979	Keiner von ihnen wird mich wegen des Brotes oder wegen der Salbe bei meinem Herrn melden.
+59980	Schau, dies ist eine Meldung, um meinen Herrn in Kenntnis zu setzen. (Pausezeichen)
+59981	Seib Sohn, sein Geliebter, Henqu.
+59982	Sein Sohn, sein Geliebter, Cheteti.
+59983	Melke, beeile dich, bevor nämlich dieser Gutsherr kommt!
+59984	Ich bin ein Würdenträger, der auf ihr (d.h. auf der Lehre) hört, der bei seinem Herrn mit Klugheit eintritt.
+59985	Geht nicht an (meiner) Wesensart vorüber!
+59986	(Dann) möget/werdet ihr frei sein (oder: ..., so daß ihr frei seid) von einem Fall der Nachlässigkeit.
+59987	Der gehorchende Sohn ist jemand, der ohne Fehler ist.
+59988	Könnte irgendein Plan von ihm nicht Erfolg haben? ⏎ (Pause: Strophenende)
+59989	Möget ihr diese Sachen (noch) nach (vielen) Jahren loben. (oder: (Noch) nach Jahren werdet ihr dies loben.)
+59990	Du mögest rein sein, um die Sonnenscheibe zu sehen.
+59991	Du mögest gerechtfertigt sein bei Re.
+59992	Du mögest dauerhaft sein bei Osiris.
+59993	Dein Herz möge fröhlich sein in der Nekropole.
+59994	Du mögest dich in Frieden mit dem (Grab)haus vereinigen.
+59995	Die Götter der Unterwelt mögen zu dir sagen:
+59996	"Du kommst in Frieden zu deinem Ka (?)."
+59997	Alle Menschen, die in der Nekropole/im Totenreich sind: Sie wurden dir zur Belohnung gegeben.
+59998	Du mögest aufgerufen werden, um die Bitten eines Großen zu erzählen, damit du tugendhaft handelst, (o) Osiris Tjanefer, Gerechtfertigter!
+59999	[...] [Einziger] Freund, [...] Tjeti.

@@ -1,0 +1,100 @@
+84900	Mechu
+84901	Malz, Schenfet-Früchte, Datteln
+84902	Der Versorgte ...
+84903	Spruch, um die Außenseite zu öffnen - Variante: hinaus herauszugehen.
+84904	Für Die im Nun steht die Höhle offen.
+84905	Lösung eignet Denen im Lichtglanz.
+84906	Für Schu steht die Höhle offen.
+84907	Hiermit gehe ich hinaus nach draußen.
+84908	Hiermit gehe ich hinaus zum Thron.
+84909	Variante: Ich gehe hinaus und steige herab zum Schrein in der Barke des Re.
+84910	Ich werde gehen, um [den roten Topf] zu (zer)stampfen.
+84911	Ein Totenopfer für ihn täglich und ewiglich, für den Aufseher der Totenpriester Nefer-hetepu.
+84912	... ein Totenopfer für [...], (nämlich) die Einzige Schmückerin des Königs, die Priesterin der Hathor Merit-ites ...
+84913	Was die Angelegenheit der Krankheit betrifft, über welche du mir geschrieben hast - was habe ich nur gegen euch getan?
+84914	Was das Medikament anbetrifft, über das ihr gesprochen habt, hattet ihr denn darüber zu mir gesandt und soll ich versäumt haben, es dir zu geben?
+84915	Sowahr Ptah dauert und sowahr Thot dauert - ich habe es (tatsächlich) nie von irgendwelchen Leute gehört.
+84916	Es wurde mir nicht berichtet, was(?) ... gemäß dem, was du gesagt hast zu mir: Hole ...
+84917	... das Medikament wiederum ...bringen zu dir.
+84918	Ach ... was gesagt wird zu dir /was du gesagt hast (?) ... und ich begehre es nicht ...
+84919	Was den Befehl anbetrifft ... in ihr/ihm (?) ... und ....
+84920	Siehe ... Durra-Getreide ... Befehl ? ...
+84921	... begehren ...
+84922	Spruch, um am Tage herauszugehen und Macht über den "Feind" zu haben
+84923	von NN zu sprechen:
+84924	Es sitzt Re an der Spitze seiner Millionen.
+84925	Nie habe ich der Bande des Seth angehört.
+84926	Oh, der über seiner Windung hockt, der vor dem mit starkem Ba ist, lasse mich auf dem Thron des Re sitzen,
+84927	Möge ich meinen Körper bei Geb nehmen!
+84928	Mögest du veranlassen, daß Osiris gegen Seth hervorgeht und triumphiert!
+84929	Wache, Seth (sic) der Wache, Krokodil - zweimal - mit verborgenem Gesicht, das der ḥw,t-bj,tj vorsteht, der die Götter am sechsten Mondmonatstag bekleidet, dessen Netze die Ewigkeit und dessen Fallen die Unendlichkeit sind.
+84930	Ich nun bin in Gestalt eines lebendigen "Verklärten" herausgegangen, den das Volk auf Erden verehrt.
+84931	Oh Leid, das mir dies antat, vertrieben bist du aus Res Bereich!
+84932	Mögest du mich Re sehen lassen!
+84933	Mögest du mich gegen meinen Feind ausziehen lassen!
+84934	Mögest du mich darüber im Gerichtshof des Großen Gottes in Anwesenheit des Großen Gottes triumphieren lassen!
+84935	Wenn du mich aber nicht gegen jenen meinen Feind herausgehen [läßt] und mich gegen ihn im Gerichtshof triumphieren läßt,
+84936	dann wird der Hapi nicht zum Himmel steigen, daß er von Maat lebe;
+84937	dann wird Re nicht zum Wasser niedersteigen, daß er von Fischen lebe;
+84938	(sondern) dann wird nämlich Re zum Himmel steigen, daß er von Maat lebe;
+84939	dann wird also Hapi zum Wasser niedersteigen, daß er von Fischen lebe;
+84940	dann wird sich der große Tag vollenden im Land seines "Males".
+84941	Ich bin gegen jenen meinen Feind gekommen.
+84942	Er ist mir im Gerichtshof völlig unterlegen.
+84943	..Anfang zerstört.. des Königsedlen, Vorstehers der Fremdsprachigen Sebekhotep
+84944	Das Betrachten des Ge[schenks --Zerstörung--] aus seinen Dörfern der Totenstiftung.
+84945	Wird er gegen eines geschlagen, fallen (gleich) tausend.
+84946	Er lässt keine Erben zurück.
+84947	Was den [---] [deines Streitwagens] angeht: [---]
+84948	Der Totenpriester Meru; der Totenpriester und Vorsteher des Leinenzeugs Meru.
+84949	Bestes des Merechet-Salböls.
+84950	Merehet-Salböl.
+84951	Der Höfling (und) Leiter des Schurzes ... [Ra-wer].
+84952	Der --Zerstörung-- Iteti.
+84953	Der Vorsteher der Arbeit des Königs und Herr der Ehrwürdigkeit bei seinem Herrn Iteti.
+84954	Die Herrin der Ehrwürdigkeit vor Gott
+84955	[... Aton], der Leben für immer und ewig gibt; [der Sohn des Re, der von der Maat lebt], Herr der Kronen, Echnaton, dem Leben für immer und ewig gegeben ist; die große [königliche] Gemahlin, die er liebt, Nofretete, sie lebe für immer und ewig.
+84956	... [möge er?] geben(?) ... das, was herauskommt.
+84957	Möge er gewähren, Aton zu sehen [... und?] seine Strahlen ...
+84958	Für den Ka des [Standarten]trägers der [Phyle des Nefer]-cheperu-Re-wa-en-Re, Suti, Gerechtfertigter, Herr der schönen Ehrwürdigkeit.
+84959	Der königliche Aktenschreiber Pehu-en-Ptah.
+84960	Das Geben von Lobpreis an den Guten Gott.
+84961	Das Huldigen das Antlitz des Herrn der beiden Länder.
+84962	Ich habe Lobpreis deinem schönen Antlitz gegeben, (damit) dein Ka täglich zufrieden ist.
+84963	Unas ist von dem empfangen worden, der seinen Sitz bereitet hat.
+84964	Unas ist der, der zu der Nase des (Gottes) 'Große Macht' gehört.
+84965	Unas ist aus der Flammeninsel gekommen, nachdem Unas in ihr die Maat an die Stelle des Unrechts gesetzt hat.
+84966	Unas ist der Hüter der Leinenstoffe, die/den(?) die Uräusschlangen in jener Nacht der großen Flut, die aus der Großen hervorkommt, bewachen.
+84967	Als Nefertem erscheint Unas, als Lotosblume an Res Nase, wenn er täglich aus dem Horizont hervorkommt, bei dessen Anblick die Götter sich reinigen.
+84968	Möge Ptah, [der südlich von seiner Mauer ist], [...] erquicken [...]!
+84969	Möge dein Ansehen gut sein [...] Sobek, Horus, Hathor, Herrin [...] [...] [alle Götter], die im Himmel sind und die auf der Erde sind.
+84970	Sie mögen den Herrn, l.h.g., verbringen lassen eine Million von Jahren [in Leben, Heil und Gesundheit, ...] dieser, wie es der Diener dort wünscht.
+84971	Es sagt der Diener dort: Eine Mitteilung [ist es für den Herrn, l.h.g.], daß alle Angelegenheiten des Herrn, l.h.g., wohlbehalten und völlig unversehrt sind.
+84972	Es gibt nichts, um dessentwillen sich der Herr, l.h.g., Sorgen machen müßte.
+84973	Eine Mitteilung ist es für den Herrn, l.h.g., [daß der Diener] dort dieses Schreiben gesandt hat, um jede gute Anweisung des Herrn, [l.h.g.], kennenzulernen.
+84974	Eine Mitteilung ist es für den Herrn, l.h.g., darüber zu veranlassen, daß man [dem Diener dort] schreibt über jede gute Wesensart des Herrn, l.h.g., und über das Wohlbehaltensein [...].
+84975	Eine Mitteilung ist es [für den Herrn, l.h.g., darüber zu veranlassen], daß mir eine Antwort zu diesem Brief gebracht wird durch [irgend jemanden], der kommen wird.
+84976	Gut ist es, wenn den Herr, l.h.g. - er möge gesund sein und möge leben, es zur Kenntnis nimmt.
+84977	[Setze deine Güte in den Leib eines Menschen, ⏎ damit] sein Herr dich [grüßt.] (?)
+84978	Ju[bele der Uräusschlange zu!] ⏎ [(Aber) spucke auf Apophis!]
+84979	Bewahre [deine] Zu[nge vor verletzenden Worten, ⏎ damit du als Liebling der Leute auftrittst.]
+84980	Du wirst {seinen} 〈deinen〉 Platz [im Tempel finden: ⏎ deine Speisen bestehen aus den Opferbroten deines Herrn.]
+84981	[Du wirst die Rolle eines Ver]sorgten/Ehrwürdigen [spielen; dein Sarg wird dich] verber[gen; ⏎ du wirst vor der (strafenden) Macht(serscheinung) Gottes bewahrt sein.]
+84982	[Rufe nicht "Ver]brechen!" bezüglich [eines Menschen!] ⏎ [Halte die Umstände der Flucht (oder: den Zustand/Plan des Flüchtlings) geheim/verborgen!]
+84983	[Ob du (nun)] das Gute [oder das Schlechte hörst: mach es draußen (d.h. nicht offiziell?; oder: geh damit um wie ein Fremder(?))!] ⏎ Es [ist nicht (mal) gehört worden.]
+84984	Neuntes [Kapitel]:
+84985	[Er gibt eine Antwort, die Prügel verdient, ⏎ weil] ihr (d.h. der Antwort) [Ergebnis (?) einen Schaden bedeutet.]
+84986	[Er macht eine Fahrt inmitten der (oder: wie die) Menschheit; ⏎ (aber) er ist beladen 〈mit〉 Worten] des Unrechts;
+84987	Er ist wie ein Fährmann von Worten;
+84988	Er [pflegt] drinnen zu essen und zu trinken, ⏎ während [seine Antwort (d.h. seine Reaktion auf die Essenseinladung?) draußen ist.]
+84989	Er (d.h. der Hitzige) ist wie das Jungtier eines "Wolfs[schakals" im Lager.]
+84990	[Er wen]det ein Auge gegen das zweite.
+84991	Er läßt Geschwister [sich streiten/zanken.]
+84992	[Er geht vor] jedem [Wind] wie eine Krankheit.
+84993	Er schädigt/zerstört seine Farbe (oder: sein Wesen) im Sonnenlicht.
+84994	[Er umfaßt/legt zusammen seinen Schwanz] wie das Jungtier eines Krokodils.
+84995	[Seine Lippen sind ge]süßt;
+84996	das Feuer lo[dert in seinem Bauch.]
+84997	[Fliege nicht hin, um dich] jenen einzuverleiben (?), ⏎ damit der Schrecken (Gottes) dich nicht mitnimmt.
+84998	[Grüß doch nicht] den [Hitzigen], indem du dich dazu zwingst (wörtl.: in deiner Erzwungenheit), ⏎ und [schädige nicht dein eigenes Herz.]
+84999	Sag ihm [nicht] heuchlerisch: "Du seist gepriesen!", ⏎ während Absicht/Berechnung (oder: Furcht) [in deinem Leib weilt.]

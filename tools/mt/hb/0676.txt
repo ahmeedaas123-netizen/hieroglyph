@@ -1,0 +1,100 @@
+67600	Wißt ihr, daß ich den Namen seines Pfahls kenne?
+67601	Das ist der Fingernagel des Ptah.
+67602	Wißt ihr, daß ich den Namen seines Messers kenne?
+67603	Das ist das Erz(?), das im Himmel ist.
+67604	Das sind die Federn des Falken.
+67605	Wißt ihr, daß ich den Namen seiner Fischer kenne?
+67606	Das ist der Pavian.
+67607	Wißt ihr, daß ich den Namen jenes Bezirkes kenne, auf dem sein oberes Ende zusammengezogen ist?
+67608	Das ist das Mondhaus.
+67609	Wißt ihr, daß ich den Namen dessen kenne, der (mit) ihm fischt?
+67610	Das ist der erhabene Fürst, der auf der Ostseite des Himmels wohnt.
+67611	Der Große hat mich nicht gefressen.
+67612	Ich habe nicht die besetzt, die auf den "Schenkeln" des Wassers sind.
+67613	Ich habe vor ihm gegessen und getrunken ("geschluckt"):
+67614	Ich bin Osiris, der Maat geschaffen hat, damit Re täglich von ihr lebe.
+67615	Ich bitte als Stier und klage als Neunheit in jenem meinem Namen "Perlhuhn".
+67616	Ich bin selbst entstanden, gleichzeitig mit dem Nun in meinem Namen "Chepri", als der ich täglich entstanden bin.
+67617	Bei diesen seinen Ausfahrten des Ostens ist mir Leben verliehen.
+67618	Ich bin zum Himmel gelangt.
+67619	Ich lasse mich (an) meinem Platz im Osten nieder.
+67620	Junge und Alte, die in den Äckern (arbeiten), sind es, die sie graben, denn ich bin in Frieden geboren.
+67621	Ich habe Schu gegessen.
+67622	Ich habe Schu getrunken ("verschluckt").
+67623	Ich habe mich als Schu entleert.
+67624	Die Könige von Ober- und Unterägypten sind ich.
+67625	Chons ist ich.
+67626	Die ihre Köpfe fangen sind ich.
+67627	Ihr bringt die Erregung der Menge zur Ruhe.
+67628	Erdmandeln des Sebekhotep, des Sohnes der Ipi
+67629	Regierungsjahr 34, Monat 2 der Sprosszeit, Tag 11, des Königs von Ober- und Unterägypten, Herrn der beiden Länder, Darius.
+67630	Dem lebendigen Apis hat er Gunst erwiesen (wörtl.: gemacht), damit er ihm Leben und Wohlergehen an diesem Tag gewährt
+67631	Möge der Gott in Frieden zum Schönen Westen gehen.
+67632	Möge der Weg zu den Kräutern (?) bis nach --...-- geöffnet sein, der Weg, den unsere Vorfahren gemacht haben.
+67633	Mögen sie (?) --...-- mit allen Opferspeisen für den Gott versehen sein --...-- Suchen im Sand für diesen Gott in diesem Regierungsjahr im Monat 3 --...--
+67634	--...-- Das Kommen (?) des Tages an dem, dieser große lebendige Gott herausgeht --...-
+67635	Nicht gibt es das Tun --...-- da --...-- euer Herz da --...--
+67636	Beim Tun eurer Gunst --...-- ihr --...-- groß --...--
+67637	Das Herbeibringen des hornlosen Rindes.
+67638	1 Wasser-Libation, Weihrauch-Feuer, 1 mal Festduft-Öl, 1 mal Hekenu-Öl, 1 mal Sefetj-Öl, 1 mal Nechenem-Öl, [1] mal Tewaut-Öl, 1 mal Bestes des Koniferen-Öls, 1 Beutel grüner Schminke, 1 〈〈Beutel〉〉 schwarze Augenschminke (Bleiglanz), 2 Stoffstreifen-Paare, Weihrauch-Feuer, Wasserspende (mit Duft)Kügelchen, 3 Opferplatten, 2 Königsopfer;
+67639	Hof-Königsopfer, hinsetzen!, 2 mal Brot und Bier (zum) Frühstück, 1 Wet-Brot, 1 Retech-Brot, 1 Nemeset-Krug Djeseret-Bier, [1] mal Bier, 2 mal Napf-[Brot] (zum) tragen, 2 mal Hauptmahlzeit, Sut-Fleisch, 2 Portionen Wasser, 2 Portionen Natron, 2 mal Brot und Bier (zum) Frühstück, 2 mal Retech-Brot, 2 mal Hetja-Brot;
+67640	Neheru-Brot, 3 Depet-Brote, 4 Pezen-Brote, 3 Schenes-Kuchen, 4 Imi-ta-Brote, 4 Portionen Chenefu-Kuchen, [4] Hebenenut-Brote, 3 Qemehu-qema-Brote, 3 Idat-Brote hinter dir, 4 Paut-Brote, 3 Ascher-Brote, 3 Portionen Zwiebeln, 1 Schenkel, Iwa-Fleisch, 1 mal Zechen-Fleisch;
+67641	4 mal Rippchen, 3 mal Grillklein, 1 Leber, 1 Milz, 1 mal Hau-Fleisch, 1 mal Brustfleisch, 1 Graugans, 1 Bläßgans,  1 Spießente, 1 Graugans, 1 Taube, 1 Zif-Brot, 1 Schaut-Kuchen, 2 Portionen Mesut-Speise, 2 Portionen Djeseret-Bier, 2 Portionen Jatet-Getränk;
+67642	2 Portionen Chenemes-Bier, 2 Portionen Bier, 2 Portionen  Sechepet-Bier, 2 Portionen Pecha-Bier, 2 Doppelkrüge Sescher-Getränk, Feigen, Portion Wein, 2 Stück Abesch-Krug, 2 Portionen Wein, 2 Portionen Wein, 2 Portionen Hebenenut-Brot, 2 Portionen Chenfu-Kuchen;
+67643	2 Portionen Isched-Früchte, 2 Portionen weiße Sechet-Körner, 2 Portionen frische (grüne) Sechet-Körner, 2 Portionen Emmer-Röstgut, 2 Portionen Gerste-Röstgut, Babat-Körner, Christusdorn, 2 Portionen Christusdornfrucht-Brot, 2 Portionen jeder süßen Sache, 2 Portionen jeder Frischware, jede Opfergabe, 2 mal Bestes des Opferständers und auserwählte Dinge.
+67644	Pat-Früchte (aus) dem Privathaushalt
+67645	.. der Barke und Einziger Freund Asch...j.
+67646	Salböl, Salböl, wo bist du gewesen?
+67647	Du bist an Horus' 〈Stirn〉 gewesen.
+67648	An die Stirn dieses Unas setze ich dich (jetzt), damit du es ihm unter dir angenehm machst, damit du ihn unter dir verklärst, damit du ihn über seinen Körper Macht haben läßt, damit du seinen Schrecken in die Augen aller Achu gibst, die auf ihn schauen werden und eines jeden, der seinen Namen hören wird.
+67649	Bestes Koniferen-Öl.
+67650	Der Hatia, Vorlesepriester, Oberhaupt, Sem-Priester, Leiter jedes Schurzes, einziger Freund (des Königs), Vorlesepriester und Versorgter bei Matit, der Herrin von Iakmet Cheteti.
+67651	Der einzige Freund (des Königs) Henqu.
+67652	Du wirst 〈dich〉 vor {seinen} Arbeitsverpflichtungen retten
+67653	(und) dich vor jeglicher (körperlicher) Arbeit bewahren.
+67654	Du wirst dich trennen vom Hantieren des Ruders.
+67655	1 Libation, 1 Weihrauchfeuer, 1 (mal) Festduftöl,  1 (mal) Hekenu-Öl, 1 (mal) Sefetj-Öl, 1 (mal) Nechenem-Öl, 1 (mal) Tewaut-Salböl, 1 (mal) Koniferen-Öl der ersten Klasse, 1 (mal) libysches Öl der ersten Klasse, 1 Beutel grüne Augenschminke, 1 (mal) schwarze Augenschminke, 2 Paar Zeugstreifen, 1 Weihrauchfeuer, 2 (mal) Wasserspende (mit) beiden (Duft)kugeln, 1 Opferplatte, 2 (mal) Königsopfer, 2 (mal) Königsopfer (im) Hof;
+67656	1 (mal) hinsetzen, 2 (mal) Brot und Bier (zur) Frühstück, 1 Wet-Brot, 1 Reteh-Brot, 1 Nemeset-Krug Bier, 1 (mal) Chenemes-Bier, 2 (mal) Napfbrot (zum) Tragen, 2 (mal) Brot und Bier (zur) Hauptmahlzeit, 1 (mal) Sut-Fleisch, 2 Napf Wasser, 2 Napf Natron, 2 (mal) Brot und Bier zum Frühstück, 1 Wet-Brot, 1 Reteh-Brot, 2 (mal) Hetja-Brot, 2 (mal) Neheru-Brot, 4 (mal) Depet-Brot;
+67657	4 (mal) Pezen-Brot, 4 (mal) Schenes-Gebäck, 4 (mal) Imi-ta-Brot, 4 Portionen Chenefu-Kuchen, 4 Portionen Hebenenut-Brot, 4 (mal) Kemechu-kema-Brot, 4 (mal) Jdat-Brot hinter dir, 4 (mal) Pat-Brot, 4 (mal) Ascher-Brot, 4 Portionen Zwiebeln, 1 Vorderschenkel, 1 (mal) Iwa-Fleischstück, 1 (mal) Zechen-Fleisch, 1 (mal) Sut-Fleisch, 4 (mal) Rippen-Fleisch, 1 (mal) Grillklein, 1 (mal) Leber.
+67658	Ein Opfer, das der König gibt, [ein Opfer, das] Anubis [gibt]:
+67659	...ein Totenopfer wird ihm gemacht ... ewiglich für den Würdigen.
+67660	Ich werde (es) machen gemäß dem, was du loben wirst.
+67661	Das Hinabbringen seitens der Hörigen der Totenstiftung.
+67662	Bring doch, leite ihn!
+67663	Ritual(handlungen) des 'Großen Sitzes' (Tempelsanktuar), die vollzogen werden, während der Feste der Erde (und) des Wachens des Herrn (des Königs) in seinem Palast des Lebens (und) Heils.
+67664	Spruch des Wassers.
+67665	"Du hast das Gesicht des Horus gewaschen (und) du hast das Gesicht des Seth abgewischt ("abgerieben")!"
+67666	"Mögest du selbst (auch) das Gesicht Pharaos l.h.g. waschen wie das Gesicht des Königs, (wenn) er sich die Werret-Krone aufsetzt!"
+67667	"Seine Reinheit ist die Reinheit seines Gottes, (so) kann er auf kein übles Unheil treffen!"
+67668	Spruch des [Bekleidens?].
+67669	"Mögest du (auch) Pharao l.h.g. reinigen (und) mögest du ihn schmücken, (so) wie du jeden Gott reinigst (und so) wie du jede Göttin schmückst!"
+67670	"Mögest du jedes Übel beseitigen, das an ihm ist, (wenn) du sein Schwert abgelegt ("gelöst") hast, wie (bei) Ptah!"
+67671	Sich Begeben seiner Majestät zu der Kapelle (mit) dem (Aufbewahrungs)ort des Udja-Amulettes.
+67672	Platznehmen seiner Majestät auf einem Tragsessel aus Moringabaumholz.
+67673	Vollziehen aller Ritual(handlungen), die an diesem Orte vollzogen werden.
+67674	"Er gab 〈ihm〉 (auch) sein Haus, [seinen] Sitz (und) seinen [Thron] (mit) Leben, Heil (und) Herzensfreude!"
+67675	"Sie werden Leben, Heil (und) Herzensfreude dem Pharao l.h.g., seinem Ebenbild ("Zweiten"), geben!"
+67676	"Er wurde Geb von Isis geboren, die ihm [ihn] in Freude gebar!"
+67677	"Sei gegrüßt Isis, (wieder) angefügt ist dir dein Kopf, empfange dir (also) dies' Antlitz (hier) des Lebens!"
+67678	"Pharao l.h.g. lebe mit dir, (denn) er ist dieser Horus (hier), der in [?] befindlich ist!"
+67679	Heranbringen lassen des Diadems (mit den Worten): "[Pharao] l.h.g., ich habe dir deine beiden Augen eingelegt, (denn) dein Gesicht kann nicht ohne sie sein!"
+67680	"Kommt (und) kämpft!"
+67681	"Kommt (und) seid siegreich!"
+67682	"Kommt (und) seid mächtig!"
+67683	"Kommt (und) kleidet euch!"
+67684	"Möget ihr ausgestattet sein [mit] eurem/r . . . , euren Herrlichkeiten . . . (und) euren . . .!"
+67685	"Möget [ihr euch] freuen . . . (zu) Wasser (und zu) Land!"
+67686	"Möget [ihr] anfügen . . . (und möget?) ihr . . . die Feinde des Atum!"
+67687	"(Es) kommt . . . !"
+67688	"Schu, der Sohn [des Re] . . . !"
+67689	" . . . ihn [zu zerstören?] ewiglich!"
+67690	Spruch: "(Hier) kommt das Salböl, das die Haut erhaben macht!"
+67691	"(Hier) kommt die Abwehrkraft, die dem 'Sohn der Isis' (Horus) innewohnt, die dem Pharao l.h.g. an seinen Leib gegeben wird, (wenn) 〈er〉 als Re erscheint!"
+67692	Spruch: "Eine Gestalt kommt aus Asien!"
+67693	"(Es) kommt Sachmet aus Asien (und) sie hat die Haarflechten der Mentu-Asiaten in Asien erbeutet!"
+67694	"Du mögest deinen Schutz Horus gewähren, deinem geliebten Sohn, Pharao l.h.g. ist er, dein Sohn (und) dein Liebling!"
+67695	Spruch: "(Wenn) es Tag wird, geht Re über seinem Land auf (und) er gewinnt Macht über seine Feinde!"
+67696	"Groß ist deine Zauberkraft gegen alles Unheilvolle, (sobald) es gegen Pharao l.h.g. kommt!"
+67697	(Ein) Bas-Salbgefäß, das für den König gemacht worden ist (und) das (dessen Inhalt) in das Afne-Kopftuch gegeben wird.
+67698	Spruch: "Atum erhebt sich vor dem Horizont (und) Re leuchtet im Osten des Himmels!"
+67699	"Die Abendbarke fährt dahin mit (gutem) Wind" - zwei Mal (rezitieren) -, "die Morgenbarke ist im Thriumph (und) die Götter in Freude, sich mit Re zu vereinen jeden Tag (und) sich mit Pharao l.h.g. zu vereinen jeden Tag!"

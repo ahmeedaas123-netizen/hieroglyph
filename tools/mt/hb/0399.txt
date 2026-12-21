@@ -1,0 +1,100 @@
+39900	[...]-Pflanze 1;
+39901	[...] 1; [...]-Pflanze 1;
+39902	[(Produkt) ... 1];
+39903	Öl [1].
+39904	Ein Opfer, das der König gibt, 〈〈ein Opfer, das〉〉 Anubis,  der auf seinem Berge ist, der Imiut ... an all seinen Plätzen, 〈〈gibt〉〉:
+39905	Er möge schön bestattet werden ...
+39906	Die westliche Begräbnisstätte gebe ihre beiden Arme um ihn ... als Hatia, Vorsteher von Oberägypten, großes Oberhaupt des Thinitischen Gaues, Gutsverwalter, einziger Freund (des Königs) ... und Versorgter bei Anubis Djau, sein Kosename ist [Schemai].
+39907	Osiris Neith, pack ihn dir.
+39908	Geh unter Osiris Neith.
+39909	[...] sein Gott, der ihn gibt [...]
+39910	[...] das er für ihn als Denkmal gemacht hat [...]
+39911	'Siehe, ich bin dabei, (es) zu tun, Vorsteher.'
+39912	Spruch, um den "Westen" am Tage zu öffnen
+39913	Horusauge, nimm mich heraus, Horusauge, das wirksam und schmückend an Res Scheitel ist, des Vaters der Götter!
+39914	Dieser ist Osiris vom Totenreich.
+39915	Osiris kennt seinen Spruch, ohne dort zu sein.
+39916	(Und auch) ich werde nicht dort sein.
+39917	Ich werde mich nicht gegen dich erheben, Horus.
+39918	"Er wird dich zu den Göttern zählen".
+39919	Möge er den süßen Hauch des Nordwindes, eine lange Lebenszeit im schönen Westen und eine Libation aus Wein und Milch auf der Opfertafel seines Grabes gewähren.
+39920	Wasser-Libation 1, Weihrauchfeuer 1, Festduftöl 1, Chekenu-Öl 1, Sefetj-Öl 1, Nechenem-Öl 1, Tewaut-Öl 1, Bestes des Koniferenöls 1, Bestes des libyschen Öls 1, grüne Schminke 1 Beutel, schwarze Augenschminke 1 Beutel, Stoffstreifen-Paar 1, Weihrauchfeuer 1, Wasserspende (mit) Kügelchen 1, Opferplatte 1, Königsopfer 2, Hofopfer 2, hinsetzen 1, Brot 1 und Bier 1 (zum) Frühstück, Wet-Brot 1, Retech-Brot 1, --Zerstörung--;
+39921	Schenes-Gebäck (zum) tragen 2, Brot 1 und Bier 1 (zur)  Hauptmahlzeit, Sut-Fleisch 1, Wasser: Napf 2, Natron: Napf 2, Brot 1 und Bier 1 (zum) Frühstück, Wet-Brot 1, Retech-Brot 1, Hetja-Brot 2, Neheru-Brot 2, --Zerstörung-- 4, Pezen-Brot 4, Schenes-Brot 4, Imi-ta-Brot  4, Chenfu-Kuchen: Napf 4, Hebenenet-Brot: Napf 4, Qemeh-qema-Brot 4, Idat-Brot 4, Pat-Brot 4, Ascher-Brot 4, Zwiebeln: Napf 4, Schenkel 1, Iwa-Fleisch 1;
+39922	Zechen-Fleisch 1, Sut-Fleisch 1, Rippenstück 4, Grillklein 4, Leber 1, Milz 1, Ha-Fleisch 1, Brust-Fleisch 1, Graugans 1, Bläßgans 1, Spießente 1, Es-Gans 1, Taube 1, Zif-Brot 1, Schaut-Kuchen 1, Nepat-Kuchen: Napf 2, Mesut-Speise: Napf 2, Djeseret-Bier: Napf 2, Jatet-Djeseret-Bier: Napf 2, Chenemes-Bier: Napf 2, Bier: Napf 2, Sechepet-Bier: Napf 2, Pecha-Frucht: Napf 2;
+39923	Djuju-Krug der Sescher-Opfergabe --Zerstörung--, Feige: Napf 2, Wein: Napf 2, Abesch-Wein: Napf 2, Wein: Napf 2, Wein: Napf 2, Hebenenet-Brot: Napf 2, Chwenfu-Kuchen: Napf 2, Isched-Fruch: Napf 2, gemahlenes Sechet-Korn: Napf 2, frisches Sechet-Korn: Napf 2, Emmer-Röstgut: Napf 2, Korn-Röstgut: Napf 2, Babat-Frucht: Napf 2, Christusdornfrucht: Napf 2, Christusdornfrucht-Brot: Napf 2, Erdmandel: Napf 2, jede süße Sache: Napf 1, jedes Frische (Pflanzen und Früchte): Napf 1, Opfergabe 1, Brothälften und Opferspeisen 3, Bestes des Altares.
+39924	Das Opfern der Sachen des Umlaufopfers.
+39925	Das Verklären seitens des Balsamierers.
+39926	[---] die Gerechtfertigte, sie spricht:
+39927	Der Ka ist auf [dir], indem du siehst [---] gutes.
+39928	[---] mögest du bei (?) [---] der große Bezirk, in dem du entstanden bist.
+39929	[---] indem 〈du〉 (dich) von/zu ihr/ihm (?) entfernst, während ihre Menschen 〈dich〉 lieben (?).
+39930	Ich erflehe für dich deine Gesundheit, [dann muss dein Körper beständig sein.]
+39931	Dein Rücken ist an Seine [Majestät] gelehnt (?), deinen Schutz, seit du aus dem Leib gekommen bist, bis hin zum Alter.
+39932	Er ist doch einer, der dir Ehrwürdigkeit und ein ihm/ihr (sc.: dem Leben oder dem Zustand der Ehwürdigkeit) folgendes Begräbnis zuweist (?).
+39933	Mögest du seinem Ka zu jeder Zeit dienen, indem du aufwachst, um seine Vollkommenheit zu preisen.
+39934	Er möge für dich umfassend handeln dort, wo du sein wirst.
+39935	[Nun ist er ein Gott, der ewig]lich [lebt], der groß gemacht wurde im Westen.
+39936	Sie (die Lieder) sollen eine Erinnerung [für die Nachwelt] werden[, für jeden, der kommt, um (am Grab) vorbeizugehen.]
+39937	[Ich hörte die]se Gesänge, die in den Gräbern sind seit Anbeginn, und [was s]ie über die Hochschätzung [des Erdenlebens und die Herabsetzung des Jenseits berichten.]
+39938	[Wes]halb tut man Gleiches gegen das [rechtmäßige] und richtige Land der Ewigkeit, das keinen [Schrecken] besitzt?
+39939	[Sein Abscheu ist ja die Störung.]
+39940	[Es] kommt [nicht] vor, dass sich (ein)er gegen seinen Nächsten [vorbe]reitet.
+39941	Dieses Land, das keinen 〈F〉eind hat: [Alle] {seine} 〈unsere〉 [An]gehörigen [ruhen in ihm] seit der Zeit der ersten Urzeit.
+39942	Die, die in Millionen von Millionen (Jahren) entstehen werden, die werden [⸮vollständig?] zu ihm kommen (?).
+39943	Es [gibt] kein [Verweilen in Äg]ypten.
+39944	Es gibt keinen, der nicht in es (d. h. ins Jenseits) gelangt.
+39945	Was die Zeit betrifft, die auf Erden verbracht wird: Sie hat (nur) den Charakter [eines Traumes.]
+39946	〈Man〉 sagt: "Er möge [wohl]behalten (?) sein, er möge wohlbehalten sein!" dem, der den Westen erreicht.
+39947	Wer im Leben nordwärts und südwärts fährt, 〈wird danach am Ufer landen〉 (?).
+39948	[--- wie schön] ist deine Reise, wenn du dich mit den Herren der Ewigkeit vereinigst.
+39949	[Alle Gött(er), denen du dienst, und] denen [du] Auge in (wörtl.: deinem) Auge (?) [gegenübertrittst]: Sie sind bereit, deinen Leichnam zu empfangen und deine Mumie zu beschützen, indem [sie] die Opfer auf dem Opfertisch deiner (?) [Mumie] fest sein lassen.
+39950	[Jeder] Gott, der seine Speisen besitzt: Sie sagen zu dir: "[--- willkommen in] Frieden, o Autoritätsperson, die nützlich ist für {ihren} 〈unseren〉 Ka!"
+39951	Man sagt über dich:
+39952	Er ist im Besitz einer 〈Urkunde〉, die in seiner Hand ist (?).
+39953	Er ergreift die Buchrolle und bändigt seine Feind[e (?)], während er [mit] Verklärungssprüchen versorgt ist.
+39954	Die Mannschaft des Ptah jubelt (?) (wörtl.: ist in {seinem} 〈ihrem〉 Jubel (?)).
+39955	Das Schetit-Heiligtum des Sokar ist im Fest.
+39956	Der Unversehrt-Erwachende ist in Freude.
+39957	[Nicht wirst] du [ge]sucht (wörtl.: [Nicht gibt es ein] dich-[su]chen) ewiglich.
+39958	Ein Jungtier des Nega-Langhornrindes.
+39959	Ein [Jungtier] des Iwa-Langhornrindes.
+39960	[Gebracht wurde aus/ins Grab der] Königsmutter Chentit-kaues ... (Zerstörung).
+39961	Gebracht wurde aus/in Verwaltung des] Lieblingsortes des Re (Sonnenheiligtum des Neferirkare) 4 (Einheiten) Pezen-Brot.
+39962	[Gebracht wurde aus/ins Grab der] Königsmutter Chentit-kaues [x Einheiten] Hetja-Brot und 6 (Einheiten) Bier.
+39963	[Gebracht wurde aus/in Grab/Verwaltung von NN] 4 (Einheiten] Hetja-Brot, 4 (Einheiten) Pez-Brot und 4 (Einheiten) Bier.
+39964	[Gebracht wurde aus/ins Grab/Verwaltung von] NN 3 Des-Krüge.
+39965	Der Aufseher der Totenpriester und Vorsteher des Leinenzeugs Anchtief.
+39966	Der Versorgte beim großen Gott Anchtief
+39967	Der Senior-Aufseher der Schreiber Wep-em-neferet.
+39968	Der Vorsteher Mereri.
+39969	[Osiris Pepi, nimm] ⸢dir die, die⸣ [gegen dich] ⸢rebellieren⸣.
+39970	[Rippenstück, 4.]
+39971	Der Versorgte durch [...] und Versorgter durch [...].
+39972	Anderer Spruch, um im Totenreich das Krokodil abzuwehren, das kommt, um den Zauber eines Mannes von ihm zu vertilgen
+39973	Komme {ich} nicht über mich!
+39974	Ich soll (doch) nicht jenen deinen Namen dem Großen Gott sagen, der dich hat kommen lassen!
+39975	Der Himmel ist zu seiner Stunde rundgegangen.
+39976	Mein Zauber ist sich tragend(?) ("unter(sic) ihm") rundgegangen.
+39977	Der Kanal(sic) hat den Zauber, der in (mir?) ist, umkreist.
+39978	Mein Zahn ist aus Feuerstein.
+39979	Mein "Beißer" ist aus dem "Schlangenberg"(-Gau), heißt das.
+39980	Oh, "der (auf) der Wirbelsäule sitzt" (das Krokodil), dein Auge gehört zu diesem meinem "Zauber"!
+39981	Du sollst ihn nicht wegschnappen, du Krokodil, das von meinem Zauber lebt!
+39982	Spruch, um einzutreten und herauszugehen:
+39983	Siehe nur, das (der?) Verborgene gehört zur Unterwelt!
+39984	Das wꜣs-Szepter (urspr. wohl wsr.t) ist auf jener Vorderseite des Geb, auf jener Waage des Re, mit der er täglich die Maat abwägt.
+39985	Mögest du Alter zu mir gelangen lassen!
+39986	... 3. Monat der Schemu-Zeit...
+39987	Jeder der [ein Verb/vorbeikommen?] an der Werft, wenn Handwerker (davon) weggenommen wurden, der lasse zu mir schicken wegen seiner Handwerkerschaft, die genommen wurde und ich werde die Zurückgabe an ihn veranlassen.
+39988	Was anbetrifft diese Gutsvorsteher, die die Flotte (Transportschiffe) der Verwaltung des Palastes nehmen werden, (hier ist) seine Namensliste: der Gutsvorsteher Mont-useru's Sohn Month-useru, der Gutsvorsteher Rudj's Sohn Sobek-anchu, Henenu's Sohn Intef, Djeba's Sohn Dedu's Sohn Dedu, Iy's Sohn Ini-heret-hetepu, Nacht's Sohn Ankeku und Intefs's Sohn Sen-anchu.
+39989	Seht ... diese eure Lastschifflotte, die bewacht ist (?)...
+39990	... sehen (?) ...
+39991	... weißes Holz ... diese Lastschiffflotte zum Fest.
+39992	Was Handwerker anbetrifft, jeden Mann (davon) ... mit(?) weißem Holz der Akazie als Ansicht von ihm(?), [ich?] veranlasse (?) ...
+39993	Veranlaßt doch ... eure Schreiber, um sich zu nehmen das Weiße(? Holz?) ..., das kommt mit der Flotte.
+39994	Nachdem ich Gerechtigkeit, die der Gott liebt, ausgeübt habe bin ich aus meinem Haus [gegangen] und aus meinem Dorf herabgestiegen.
+39995	Niemals machte ich, Seschemu, was ein Mensch hasst.
+39996	Mögen sie [ein Totenopfer] geben [(bestehend aus) Brot, Bier,] Rindern und Geflügel für den Ka des Hatia und Vorstehers der Wirtschaftsanlage Juf, indem er Sa-anuket und seinem Bruder Month-nacht folgt, wobei er sagt:
+39997	Das Herbeibringen eines sehr großen Fleischstücks.
+39998	Der Vorlesepriester und Aufseher der Totenpriester Nebi.
+39999	Sein Sohn, der Vornehme des Königs Bebi.

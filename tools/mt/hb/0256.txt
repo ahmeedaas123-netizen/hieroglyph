@@ -1,0 +1,100 @@
+25600	Eine Mitteilung darüber ist es.
+25601	Mein Abscheu ist Kot.
+25602	Werde getrunken.
+25603	Die (Domäne) ?_? des Kai-em-neferet.
+25604	Werde getrunken, vier Tage lang.
+25605	Der Große der Zehn von Oberägypten, einer der zum vordersten Sitz gehört, der Senior-Vorsteher der Schreiber und Leiter der Schreiber Itisen.
+25606	[Darbringen viermal:]
+25607	Gut sei deine Gesundheit.
+25608	swt-Fleischstück, 1;
+25609	Horus hat (es) dir gegeben.
+25610	Ein Opfer, das der König gibt, ein Opfer, das Osiris gibt:
+25611	--Zerstörung--
+25612	Ein Jungtier des Steinbocks.
+25613	Erhebe dich!
+25614	Werde vom Mann getrunken.
+25615	Ein Schlächter.
+25616	Der Speisen/Opferbedarf.
+25617	Werde zu einer Masse zermahlen.
+25618	ich kenne deinen Namen,
+25619	Ich gebe ihm (Objekt ist graphisch dargestellt).
+25620	Christusdorn-Früchte
+25621	Festduftöl.
+25622	O Pepi Neferkare!
+25623	Das ist Osiris.
+25624	Ein Priester.
+25625	Sefetj-Öl.
+25626	Ein Opfer, das Osiris, der an der Spitze von Busiris ist, gibt:
+25627	Werde fein zermahlen.
+25628	Natron, 1 Kügelchen.
+25629	Ich kenne dich,
+25630	Zu wem werde ich heute sprechen?
+25631	Nun sagte dieser Landmann:
+25632	Ende (des Textes).
+25633	Dann sagte ich zu ihm:
+25634	Tanzen.
+25635	["Ein Hetep-di-nisut-Opfer; (denn) ich bin rein!"]
+25636	Werde der Mann damit beräuchert.
+25637	O du Pepi!
+25638	Ich bin es.
+25639	Werde zu einer Masse gemacht;
+25640	〈Ende.〉
+25641	...
+25642	xnf-Kuchen, 4;
+25643	Hbnnwt-Brot, 4;
+25644	Werde zu einer einheitlichen Masse gemacht.
+25645	Komm, es wird dir geopfert.
+25646	Sns-Gebäck, 4;
+25647	jm-tA-Brot, 4;
+25648	[Ein Opfer, das der König gibt, ein Opfer, das Anubis gibt:]
+25649	Ein Unteraufseher der Totenpriester.
+25650	Da sagte seine Majestät:
+25651	Dann sagte er zu mir:
+25652	Siehe, ich bin gekommen.
+25653	(Die Wunde) werde darüber verbunden.
+25654	Werde in die Augen gegeben.
+25655	Ebenso (zu verfahren).
+25656	O Osiris Pepi!
+25657	Tausend an Brot, tausend an Bier.
+25658	Nimm dir den Ausfluß, der aus dir hervorgekommen ist; dein Herz wird dadurch nicht müde sein.
+25659	Ein Jungtier der Gazelle.
+25660	'Ich tue gemäß dem, was du lobst.'
+25661	[Auftragen] viermal.
+25662	pzn-Brot, 4;
+25663	Zwiebeln, 4;
+25664	Auftragen [viermal].
+25665	Du sollst dies bitte zur Kenntnis nehmen! (Pausezeichen)
+25666	(Der Kopf) werde damit eingerieben.
+25667	Sie werden keinen Geschmack finden an dir.
+25668	Die große königliche Gemahlin Nofretete, sie lebe für immer und ewig.
+25669	Ein anderes Salbmittel:
+25670	Eine andere (Beschwörung):
+25671	Ein anderes Heilmittel:
+25672	Ein Schreiber.
+25673	Ich bin gekommen, indem ich dir das Horusauge bringe (/nachdem ... geholt habe), damit dein Herz dadurch kühl sei.
+25674	Folgendes: Dir ist dieses Mitteilungsschreiben gebracht worden:
+25675	Weihrauch (aufs) Feuer, 1;
+25676	sfT-Öl, 1;
+25677	rtH-Brot, 1;
+25678	dpt-Gebäck/Brot, 4;
+25679	Ich kenne dich und kenne deinen Namen und kenne den Namen dessen, der in dir ist.
+25680	Ich kenne dich und kenne deinen Namen und kenne den Namen des Gottes, deines Wächters.
+25681	O Osiris Teti!
+25682	ASr-Brot, 4;
+25683	Ein Gutsvorsteher.
+25684	Nechenem-Öl.
+25685	ein anderer (d.h. ich) informiert meinen Herrn:
+25686	Ich bin Horus.
+25687	Ein Balsamierer.
+25688	Ein Opfer, das Osiris gibt:
+25689	Ich bin einer von euch.
+25690	jwa-Fleisch, 1;
+25691	Nun sagte dieser Nemti-nacht:
+25692	Zu sprechen:
+25693	Sie werden keine Macht ausüben über deinen Körper.
+25694	15
+25695	Ein Leiter der Arbeitermannschaft.
+25696	"Ein Hetep-di-nisut-Opfer; (denn) ich bin rein!"
+25697	Werde daran (d.h. an die Wunde) gegeben.
+25698	So handelst du dagegen:
+25699	Wein.

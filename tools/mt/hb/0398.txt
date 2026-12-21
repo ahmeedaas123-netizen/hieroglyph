@@ -1,0 +1,100 @@
+39800	Osiris, der auf seinem Berg ist, seine Kraft ist abgewehrt {Kopf}.
+39801	Mögest du Re von Osiris NN, gerechtfertigt, abwehren!
+39802	Rede durch Isis:
+39803	Als Wind komme ich her.
+39804	Ich bin gekommen, um dein Schutz zu sein.
+39805	Ich trage Wind an deine Nase, den Nordwind, der aus Atum hervorgegangen ist, Osiris 〈NN〉, gerechtfertigt.
+39806	Rede durch Anubis:
+39807	Ich habe meine Arme auf dich gelegt, Osiris NN, gerechtfertigt, auf das "Schöne"*, um Leben zu schaffen.
+39808	Rede durch Nephthys:
+39809	Erwache, Osiris NN, gerechtfertigt!
+39810	Rede durch den, der den Sand betritt und den Verborgenen ausstattet, der den bekriegt, der ihn bekriegt, der Fackel(tr)äg(er) (? - "zur Fackel (Ge)hör(iger)) beim Freifegen des Horizontes:
+39811	Komm zu mir, Weg!
+39812	4. Monat
+39813	Betrag: 41(+x Einheiten) Brot, 26 (Einheiten) Schenes-Gebäck.
+39814	26 (Einheiten) Schenes-Gebäck.
+39815	Der Verwalter des Königsvermögens und Priester des Mykerinos Fefi.
+39816	Das ... des Seneb.
+39817	[...] (es) werde gegeben (?) [...]
+39818	Leg dir das Horusauge an, nimm es dir, auf dich, damit es sich dir anschmiege, damit es sich deinem Körper anschmiege.
+39819	Geh heraus in ihm, damit die Götter dich mit ihm bekleidet sehen, nachdem du die große $wrr.t$-Krone in Besitz genommen hast bei der Großen Neunheit von Heliopolis.
+39820	Lebe doch, da das Horusauge dir gebracht worden ist;
+39821	Der Vornehme des Königs und Vorsteher der fremdsprachigen Truppe Kai-em-senu,
+39822	Diese vier Verwalter des Königsvermögens stehen für diesen Pepi Neferkare auf - Amset, Hapi, Duamutef, Qebehsenuef, die Nachkommenschaft des Horus von Letopolis -, damit sie für diesen Pepi Neferkare eine Strickleiter binden, damit sie für Pepi Neferkare eine Leiter festmachen und damit sie Pepi Neferkare zu Chepri emporsteigen lassen, wenn er im Osten des Himmels Gestalt annimmt.
+39823	Siehe, der Ka dieses Pepi Neferkare wird zu dem Gott erhoben werden, der ihn zu Ruti führt und der ihn zu Atum emorsteigen läßt. / Erhebt diesen Pepi Neferkare zum Gott, bringt ihn zu Ruti, laßt ihn zu Atum emporsteigen.
+39824	Atum hat getan, was er gesagt hatte, daß er für diesen Pepi Neferkare tue, (nämlich) daß er für ihn eine Strickleiter binde und daß er eine Leiter für diesen Pepi Neferkare festmache.
+39825	Dieser Pepi Neferkare wird sich fernhalten von dem Abscheu der Menschen; die Arme dieses Pepi Neferkare werden nicht an den Abscheu der Götter (reichen).
+39826	Er schläft nicht in der Nacht und er verbringt den Tag nicht bewußtlos zu einer der beiden Zeiten des Chepri.
+39827	Die in der Duat haben 'ihren Leib gezählt'/sind zu sich gekommen(?) und haben ihre Ohren geöffnet bei dem Geräusch des Pepi Neferkare, als er unter sie hinabstieg.
+39828	Der 'Dessen Kraft groß ist' hat ihnen gesagt, daß dieser Pepi Neferkare einer von ihnen sei.
+39829	Die Würde des Pepi Neferkare ist groß im Gut des Ruti.
+39830	In der Gunst von Amonrasonter und (des) Kas des Königs von Ober- und Unterägypten 𓍹Weser-cheperu-re Setep-en-re𓍺 (= Sethos II.) L.H.G, deinem guten Herrn L.H.G.!
+39831	"Lasse Pharao L.H.G., unseren 〈guten〉 Herrn L.H.G., gesund bleiben!
+39832	MAN sagte zu uns:
+39833	Erreicht ihn schnellst möglich mit ihnen!
+39834	(Und) Ihr sollt hören auf alles, was er sagt, ⏎ 〈bis〉 er sie an ihren Ort für die Ewigkeit aufgestellt haben wird."
+39835	so sprach MAN.
+39836	Siehe, wir passieren die Festung von 𓍹Ramses-Meriamun𓍺, L.H.G., die sich in Sile befindet, im Jahr 33, zweiter Monat der Sommerzeit, Tag 23.
+39837	Erreicht ihn! ⏎ Veranlasse, daß der Mundschenk/Aufwärter des Pharao L.H.G. uns (einen Brief) schickt bezüglich allem, was wir tun sollen/werden.
+39838	Seine leibliche Königstochter, seine Ehrwürdige, die Hathor täglich lobt, die Versorgte bei Anubis, der auf seinem Berg ist, Zesch-zeschet, ihr schöner Name ist Idut.
+39839	[...] jwA-Rind [...].
+39840	(Verantwortlich für) Salböl (sind folgende) Priester (für [Tag ...]:) (Es folgen Namenseinträge lt. Quelltext).
+39841	(Verantwortlich für) Salböl (sind folgende) Pächter (für [Tag ...]:) (Es folgen Namenseinträge lt. Quelltext).
+39842	(Verantwortlich für das) Siegel des Kastens (sind folgende) Priester (für [Tag ...]:) (Es folgen Namenseinträge lt. Quelltext). (Ab Tag 6:) Das Siegel liegt im Tempel der Königsmutter Chentit-kaues.
+39843	(Verantwortlich für das) Siegel des Kastens (sind folgende) Pächter (für [Tag ...]:) --Keine Einträge--
+39844	(Verantwortlich für den) Altar (sind folgende) Priester (für [Tag ...]:) (Es folgen Namenseinträge lt. Quelltext).
+39845	(Verantwortlich für den) Altar (sind folgende) Pächter (für [Tag ...]:) (Es folgen Namenseinträge lt. Quelltext).
+39846	Die das Libationsgefäß als Opferschale im Versiegelten Empfangenden - (1.:) Priester: (für [Tag ...]:) (Es folgen Namenseinträge lt. Quelltext).
+39847	Die das Libationsgefäß als Nemeset-Krug Empfangenden - (1.:) Priester: (für [Tag ...]:) (Es folgen keine Namenseinträge!).
+39848	Die das Libationsgefäß als Nemeset-Krug Empfangenden - (2.:) Pächter: (für [Tag ...]:) (Es folgen Namenseinträge lt. Quelltext).
+39849	Die ebenfalls das Libationsgefäß im Kasten Empfangenden - (2.:) Pächter (für [Tag ...]:)  (Es folgen Namenseinträge lt. Quelltext).
+39850	Die, welche hinter dem Oberen (Totentempel mit Pyramide) umhergehen (= Wächter) -  (1.:) Priester: (für [Tag ...]:) (Es folgen Namenseinträge lt. Quelltext).
+39851	Die, welche an den Torhallen sind:
+39852	Der Hatia, Einzige Freund Ka-hep, sein Kosename (ist) Tjeti.
+39853	Diener des Königs und Vorsteher der Schreiber der Rekruten Idi
+39854	Siehe doch, die Sterne sind in Heliopolis, das Sonnenvolk in Cheraha.
+39855	Er hat sich mit ihnen von den Lotospflanzen der Götterwerft getrennt.
+39856	Möge er (NN) die Barke aus ihr (der Werft) holen, mit dem Lotus an ihrem Steven!
+39857	Möge er in ihr gen Himmel ausfahren!
+39858	Möge er in ihr zum Nut-Himmel fahren!
+39859	Möge er in ihr mit Re fahren!
+39860	Geb und Nut, sie sind froh, da die erneuerten und verjüngten Namen des Wennefer wieder ausgespochen ("wiederholt") werden.
+39861	Re ist in seinem Aufgang.
+39862	Wenti spricht zu ihm:
+39863	Dir ist die Größe der Großen im Himmel zueigen, so wie du unter den Göttern groß bist.
+39864	Mögest du den Osiris NN, gerechtfertigt, vor dem retten, der ihm etwas angetan hat!
+39865	Mögest du ihn bestrafen, jenen Widersacher gegen(?) ihn (NN), so daß er (NN) ihn (Widersacher) besiegt.
+39866	Mögest du ihn stärker sein lassen als alle "Verklärten" und Toten!
+39867	Er ist ein Starker/der Starke, Herr der Starken.
+39868	Er ist der Herr der Maat, der/den Ouadjyt geschaffen hat.
+39869	Er schützt Re im Himmel.
+39870	Mögest du den Osiris NN, gerechtfertigt, friedlich in deiner Barke, Re, vorüberziehen lassen!
+39871	Gib ihm den Weg frei!
+39872	Er soll in deiner Barke (mit)fahren!
+39873	Es ist sein Schutz dein Schutz.
+39874	Wie Horus ist er in/aus(?)* die Unzugänglichkeit des Horizonts des Himmels gekommen.
+39875	Er hat Re 〈an〉 der Torhalle des Horizonts angekündigt.
+39876	Die Götter jubeln seinetwegen, wenn er sich nähert.
+39877	Die Bösen können ihn nicht (gefährlich) erreichen.
+39878	Die Menschen ihrer Kammer (sic) können ihm nichts anhaben.
+39879	Er ist der mit verborgenem Gesicht im Innern des "Großen Tempels", der sich über dem Heiligtum des Gottes befindet.
+39880	Er hat eine Botschaft ihrem Herrn übermittelt.
+39881	1 (Objekt) es ist gehämmert (getrieben) aus Silber.
+39882	Das Gebären des Muttertieres.
+39883	Der Senior-Vorsteher der Schreiber Qar.
+39884	Der Aktenschreiber des Königs in (dessen) Angesicht und Senior-Vorsteher der Schreiber Meryre-neferu.
+39885	Wein, 2 [Portionen], Wein [2 Portionen], Wein 2 Portionen, Wein 2 Portionen, Hebenenet-Brot 2 Portionen,  Chenefu-Kuchen 2 Portionen, Isched-Frucht 2 Portionen, helle Sechet-Körner 2 Portionen, frische Sechet-Körner 2 Portionen, Emmer-Röstling 2 Portionen, Gersten-Röstling 2 Portionen, Babat-Frucht 2 Portionen, Christusdorn-Frucht 2 Portionen, Christusdorn-Fruchtbrot 2 Portionen, Erdmandel 2 Portionen, 1 Portion jeder süßen Sache, 1 Portion jeder Frischware, 1 Portion Henket-Opfergabe, Brothälften, Auserlesenes und 2 (mal) Bestes der Opferplatte.
+39886	Spruch um im Totenreich keinen Kot zu essen oder Urin zu trinken.
+39887	Der Gang eines "Verklärten" ist mir verliehen.
+39888	(Mein) Abscheu ist Kot.
+39889	(Ich) werde kein Urin trinken.
+39890	(Ich) werde nicht kopfüber laufen.
+39891	Ich bin der Herr der Brote in Heliopolis.
+39892	(Meine) Brote gehören zum Himmel bei Re.
+39893	(Meine) Brote gehören zur Erde bei Geb.
+39894	Die Nachtbarke ist es, die (sie) mir aus dem Haus des Großen Gottes in Heliopolis bringt.
+39895	(Ich), d.h. (meine) Gedärme, bin froh, da ich mich zum Rudern geselle.
+39896	Ich werde zum Osten des Himmels übersetzen.
+39897	Ich werde essen, (wovon) sie essen.
+39898	Ich werde leben, (wovon) sie leben.
+39899	Ich habe Brote in der Kammer des Herrn der Opferspende gegessen.

@@ -1,0 +1,100 @@
+81100	„Das ist das Sekret.“
+81101	Zwei Gefäße in ihm (führen) zu seinem Auge.
+81102	Zwei Gefäße in ihm (führen) zu seiner Augenbraue.
+81103	Zwei Gefäße in ihm (führen) zu seiner Nase.
+81104	Zwei Gefäße (führen) zu seinem rechten Ohr; in sie dringt der Hauch des Lebens ein.
+81105	Zwei Gefäße in ihm (führen) zu seinem linken Ohr; in sie dringt der Hauch des Todes ein.
+81106	Durch sie entsteht das Leiden (in) seinem Hintern.
+81107	Es sind die Gefäße zu den Beinen, die abzusterben beginnen (d.h. an denen das Sterben beginnt).
+81108	--Zerstörung-- Chenemti (?).
+81109	... Inpu-hetepu ...
+81110	... Leiter der Arbeiten für den König Khaef-chufu
+81111	Sein ältester Sohn Khaef-chufu
+81112	Der Priester (am Sonnenheiligtum) Set-ib-re Khaef-chufu.
+81113	Der Vorsteher der westlichen Wüsten Khaef-chufu.
+81114	Der Geheimrat Khaef-chufu.
+81115	Der Truppen[(vorsteher?)...] Khaef-chufu.
+81116	Der durch seinen Herrn Versorgte Khaef-chufu.
+81117	Der Bader des Königs Khaef-chufu.
+81118	Spruch, um neben Thot zu sein.
+81119	Ich habe das Messer gehärtet [...] das im Unwetter in Thots Hand ist.
+81120	Die Arbeit, die gemacht wurde für ihn in Hatnub, indem er (war) in ... Chnum.
+81121	........(Personennamen)..., sie sagen:
+81122	Ich wurde geschickt nach Hatnub um die Arbeit für den Hatia und Vorsteher von OÄ Iha zu tun, der lebt, heil und gesund ist zusammen mit 1600 Mann.
+81123	Getreide(lieferungen)(?), sie kamen herab zu mir jeden Tag
+81124	Es war mein Herr, der lebt, heil und gesund ist, der veranlaßte, das (es) dem Diener (=mir) hinterher kam
+81125	... die Macht des Iha, meines Herrn, der lebt, heil und gesund ist bis zur Ewigkeit.
+81126	Baui(?).
+81127	Nitet-Gefäß der Ipi, Tochter des Sebekhotep
+81128	Osiris Neith, nimm dir das grüne Horusauge und verhindere, daß er es als Stirnband trägt.
+81129	Der Aufseher der Totenpriester Min-[...].
+81130	[Möget] ⸢ihr⸣ [veranlassen, daß ich] Getreide esse und [zu ...] werde [wie Osiris auf der] ⸢Großen Flut⸣.
+81131	Die für die Darreichungen der(?) älteren Götter Zuständigen führen mich beim Überfluß ein, führen mich bei der Nahrung ein.
+81132	[Ich] werde leben, wie der an der Spitze der Opfergaben der Binsengefilde lebt.
+81133	[Er] wird sich [mit] seinem Hinterteil entleeren wie Selqet.
+81134	[...] zu den Jahresanfangsfesten.
+81135	[Mir] wird Lobpreis gegeben werden, [ich bin groß] wegen meiner Ba-Macht.
+81136	Mir gehört das Senut-Festopfer in 'Kampfplatz'.
+81137	schenfet-Früchte
+81138	Mögest du Re jedesmal anbeten, wenn [er] aufgeht.
+81139	Wenn du ihn siehst, möge er hören, was du sagst.
+81140	Möge er dir Atem geben und deine Gleider zusammenfügen.
+81141	Möge er herauskommen und eintreten wie einer seiner Gelobten.
+81142	Möge dein Leichnam überdauern, möge dein Name fortbestehen, möge ... kommen, für deinen Ka.
+81143	Mögen dir Opferspeisen und Nahrung gegeben werden.
+81144	Mögest du Opferbrote aus der Gunst des Königs empfangen, (nämlich) Brot, Bier und Speisen an jedem deiner Plätze.
+81145	Möge dein Name an deinem Grab fortdauern.
+81146	Mögen alle Generationen dich anrufen, wenn er (dein Name) in Erscheinung tritt.
+81147	Man möge dir ein Totenopfer darbringen, (bestehend aus) Brot, Bier und Opferspeisen für deinen Ka.
+81148	Mögest du dich (mit) deinem Wohnsitz der Ewigkeit vereinigen.
+81149	Ein Stier zieht dich (i.e. deine Leiche), ein Vorlesepriester ist vor dir, indem er die Barke mit Milch reinigt, ihre Zahl entspricht dem, was der König Wa-en-Re einem Gelobten, den er erschaffen hat, zuweist.
+81150	Möge er dich zum Ort der Gelobten emporheben (als) einen, der seine Lebenszeit in Vollkommenheit vollendet hat.
+81151	Dein Grab ist täglich im Fest, gerade so, als wärst du im Leben.
+81152	Es ist dein Gott, der es für dich befohlen hat, der lebenden Aton, der Herr der Ewigkeit,
+81153	und sie (die Anweisungen für das Begräbnis) bestehen für den Gerechten für immer und ewig fort, der frei davon ist, Unrecht zu tun.
+81154	Für den Ka des Gelobten des vollkommenen Gottes, Wedelträgers zur rechten Seite des Königs, wirklicher Schreiber des Königs, den er liebt, des Gottesvaters Eje, des Gerechtfertigten.
+81155	Hereditary noble and local prince, seal-bearer of the king, the sole friend (of the king),
+81156	who equips the estates of the one who had advanced him,
+81157	one trusted of the king in making strong his monuments and in making a gate for Egypt.
+81158	Dein dir gehöriger Lobpreis(?) ist fortgenommen worden, weißer Lochbewohner, von dem, der aus dem(?)/als(?) Wurm hervorkam(?) / der dem Wurm entkam (?).
+81159	Spruch, um zwischen den großen Göttern zu sitzen, durch NN, gerechtfertigt bei dem Großen Gott, dem Herrn des Westens.
+81160	Ich habe mich zwischen die großen Götter gesetzt.
+81161	Die Verwalterin des Königsvermögens Nit-anch-Hathor.
+81162	Spruch, um den Ka eines Mannes für ihn im Totenreich zufriedenzustellen
+81163	Siehe, ich bin erschienen, ba-mächtig und göttlich!
+81164	Natron, damit habe ich mich gereinigt.
+81165	Du hast jene böse Rede, die ich gesagt habe, und jene böse Sünde, die ich getan habe, übergangen.
+81166	Was ist, wird mir nicht angerechnet ("gegeben").
+81167	Denn ich bin jenes grüne Papyrus-Amulett am Hals des Re, das den Horizontbewohnern gegeben wird.
+81168	Sie gedeihen, wie mein Ka gedeiht.
+81169	Mein Ka ist ernährt, wie sie ernährt sind.
+81170	Die Waage steht hoch.
+81171	Maat ist an meiner Nase an diesem Tag.
+81172	Mein Ka, du sollst dich nicht auf mich stützen(?)*!
+81173	(Dann) hätte ich doch kein Auge, das sieht, und kein Ohr, das hört!
+81174	Ich bin doch kein Stier aus dem Schlachtvieh!
+81175	Aus mir gibt es keine Totenopfer für die Entfernten.
+81176	Die Versorgte bei dem großen Gott Bendjyt.
+81177	Der Aufseher der Chentuschi (Pächter) Iti.
+81178	Meru-ka
+81179	Ein Vorsteher der Chentuschi am Palast.
+81180	Der Chentischi (Pächter ?) Ni-Ptah.
+81181	Die Untertanen der Totenstiftung kommen mit jedem Jahresopfer und allen guten Sachen.
+81182	Die Verwalterin des Königsvermögens und Priesterin der Neith Tjetetu.
+81183	Sefetj-Öl, Nechenem-Öl, Tewaut-Öl, Bestes des Koniferenöls, Bestes des libyschen Öls.
+81184	Er möge bestattet werden [...], [...] (seines) Herrn, der Stolist des Min, Priestervorsteher, Vorsteher von [...], [...].
+81185	Tausend an Brot, tausend an Bier, tausend an [weißer Säbelantilope], tausend an Geflügel.
+81186	Ein Opfer, das König gibt, ein Opfer, das Anubis, der vor der Gotteshalle ist, 〈〈gibt〉〉:
+81187	Er möge bestattet werden in der Nekropole der westlichen Wüste indem er sehr schön alt bei seinem Herrn ist, als seine Würde bei dem großen Gott, Herr der Wahrheit, täglich war, (nämlich der) Senior-Verwalter der Provinz, Großer der Zehn von Oberägypten Kai-em-neferet.
+81188	Ein Totenopfer für ihn am Neujahrstag (Fest), Thot-Fest, Jahresanfang (ein Fest), Wag-Fest (Totenfest), Fest des Sokar, Großen Fest (Totenfest), Brand (Fest), Heraustreten des Min (Fest), Monatsfest des Sadj (und) täglich (nämlich für den) 〈〈Senior-Verwalter der Provinz, der Große der Zehn von Oberägypten Kai-em-neferet.〉〉
+81189	Iqeret-Früchte
+81190	Der Verwalter des Königsvermögens, der Bildhauer In-kaef, der Würdige.
+81191	1 (mal) Weihrauch, 1 (mal) Festduftöl, 1 (mal) Hekenu-Öl, 1 (mal)Sefetj-Öl.
+81192	Tausend an Alabastergefäß, tausend an Brot, tausend an Pezen-Brot, tausend an Geflügel, tausend an Bier, tausend an Rind.
+81193	Ein Opfer, das der König gibt, 〈〈ein Opfer, das〉〉 Osiris, derHerr von Busiris, 〈〈gibt〉〉, [ein Opfer, das] Anubis, der Imiut, ..., Herr der Nekropole, [gibt]:
+81194	Ein Totenopfer gehörig zum Hatia (Rangtitel) Ibi ... geben ...
+81195	Die Majestät meines Herrn, der  König von OÄg. u. UÄg. (Thronname der Königstitulatur) Merenre, er lebe ewiglich, ernannte mich zum Hatia (Rangtitel), einziger Freund (des Königs) und großes Oberhaupt von Atfet.
+81196	Bezüglich aller Menschen, die eintreten werden in dieses Grab und sie sind nicht rein ...
+81197	Ich weiß jeden geheimen Zauberspruch der Residenz ... in der Nekropole/Totenreich.
+81198	Ich bin ein Geliebter seines Vaters und ein [Gelobter] seiner Mutter, ein Versorgter beim König, ein Versorgter bei seinem Stadtgott, der beliebte Ibi.
+81199	Das Ausschütten der Gerste auf die Erde.

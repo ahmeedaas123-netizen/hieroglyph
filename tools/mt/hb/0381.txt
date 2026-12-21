@@ -1,0 +1,100 @@
+38100	Der ... Neferseschemre ... [Versorgter] durch Anubis, Scheschi.
+38101	Der ... Neferseschemre, der ... [Versorgter durch] Osiris, Scheschi.
+38102	Der ... Neferseschemre, ... [Versorgter dur]ch Ptah, Scheschi.
+38103	[Der] --Zerstörung--, Palastleiter, --Zerstörung-- , Hüter des Geheimnisses [...] --Zerstörung--.
+38104	'Lasst den Vorderschenkel herauskommen!'
+38105	(Er) möge bestattet werden in der Nekropole, indem er schön alt ist.
+38106	Unas ist (unterwegs) zu diesem seinem Sitz, der(?) an der Spitze der Sitze um den Großen Gott ist,  ..., mit einem spitzen Horn versehen, stark, wie einer, der ein scharfes Messer hat, das die Kehle abschneidet.
+38107	Unas wird im Horizont nicht abgewehrt werden.
+38108	Der Gutsvorsteher Schepes-pu-Ptah.
+38109	Seret-Gans (Bringer).
+38110	Wein (Bringer).
+38111	Süße Sachen (Bringer).
+38112	Bata ist im Wasser unter [den Fischen].
+38113	Spruch, um die Imehet zu öffnen
+38114	Oh Ba mit großem Ansehen, siehe, ich bin gekommen.
+38115	Möge ich dich sehen!
+38116	Ich werde die Finsternis vertreiben.
+38117	Ich bin sein Geliebter.
+38118	Ich bin gekommen, um meinen Vater Osiris zu sehen, den der Sinn des Seth verwundet hat, der meinem Vater Osiris etwas angetan hat.
+38119	Alle Wege im Himmel und in der Erde stehen mir offen.
+38120	Ich bin der Sohn, der Geliebte seines Vaters.
+38121	Siehe, ich bin ausgezeichnet, "verklärt" und ausgestattet.
+38122	Oh, jeder Gott, jeder Ach, macht mir den Weg frei!
+38123	Ut-Brot; 3; Reteh-Brot; 3;
+38124	zwei Hetja-Brote; 2;
+38125	zwei Neheru-Brote; 2;
+38126	Depti-Brote; 4;
+38127	Pesen-Brot; 4;
+38128	Schenes-Gebäck; 4;
+38129	Imi-ta-Brot; 4;
+38130	Chenfu-Kuchen; 4;
+38131	Hebenenet-Brot; 4;
+38132	Qemehu-Qema-Brot; 4;
+38133	Idat-Brot gib hinter dich, Totenpriester!;
+38134	Pat-Gebäck; 4;
+38135	Ascher-Brot; 4;
+38136	Zwiebeln; 4;
+38137	eine Portion Vorderschenkel; 1;
+38138	eine Portion Keule; 1;
+38139	Sechen-Fleisch; 1;
+38140	Sut-Rindfleisch; 1;
+38141	eine Portion Fleischstücke an Rippen; 1;
+38142	Bratenstück; 1;
+38143	eine Portion Leber; 1;
+38144	Milz; 1;
+38145	eine Portion Ha-Fleischstück; 4;
+38146	Fleisch vom Vorderteil; 4;
+38147	Graugans; 1; Tjerep-Gans/Ente; 1;
+38148	Ser-Gans; 1; Taube; 1;
+38149	eine Portion Sif-Brot und Schat-Kuchen; 3;
+38150	eine Portion Nepat-Kuchen und Mesut-Speise; 6;
+38151	Djeseret-Getränk; 1; Getränk der Iatet-Art; 1;
+38152	Bier der Chenemes-Bierart; 1;
+38153	Bier und Sechpet-Getränk; 2;
+38154	ein Napf Pecha-Getränk; 1; zwei Opfergaben (im) Tonkrug; 2;
+38155	eine Portion Feigen; 3;
+38156	eine Portion Wein: ein Weinkrug Butischer Wein; 2;
+38157	eine Portion Wein: Wein von Ham und Pelusischer Wein; 2;
+38158	eine Portion Hebenenut-Brot; 4; eine Portion Chenfu-Kuchen; 4;
+38159	Isched-Frucht, weiße und grüne Gerste; 3;
+38160	Röstgut von Gerste und Weizen; 3 (und) 3;
+38161	Babat-Körnerfrucht, Christusdorn und Christusdorn-Brot; 6;
+38162	Erdmandel; 3; jede süße Sache; 3;
+38163	alle Jahresfeste; 1; jedes Henket-Opfer; 3;
+38164	jedes Gesu-Gebäck, das Pecher-Opfer und die Pedju-Opferspeise; 5;
+38165	Erlesenstes und das Beste vom Speisetisch; 6;
+38166	Wie schön ist doch der Anblick, wie erhaben/erhebend(?)/ trefflich(?) ist 〈doch〉 der Anblick des Aufsteigens dieses Gottes zum Himmel wie das Aufsteigen des Vaters Atum zum Himmel, mit seinem Ba auf ihm, seinem Zauber an seinen Seiten, seinem Schrecken zu seinen Füßen, nachdem [er (Atum) für] diesen Pepi [die Städte] geholt hat, für diesen Pepi die Gaue [vereinigt hat] und [für ihn] ⸢die $msm$-Ländereien⸣ zusammengefügt hat.
+38167	[Geb, der Iripat der Götter, ist] der, der deswegen gesprochen hatte.
+38168	[Die Hügel des Horus], die Hügel des Seth [und das Binsengefilde], sie preisen diesen Pepi wie $Dwꜣ.w$, wie $Jꜣḥs$, der an der Spitze von Oberägypten ist, wie $Ddwn$, der an der Spitze von Nubien ist, wie Sopdu, der unter seinen $ksb.t$-Bäumen ist, und sie stellen ⸢eine Leiter⸣ für diesen Pepi hin, stellen eine Leiter für [diesen] Pepi auf, [richten eine Leiter für] diesen Pepi auf, (sagend):
+38169	"Komm, Leiter, komm, [schmale Leiter (?), komm], (wie auch immer) dein Name, den die Götter gesagt haben, (laute)!"
+38170	[Ein Herausgehender kommt, ein Herausgehender kommt; ein Emporklimmender kommt], ein Emporklimmender [kommt; ein Sich-Erhebender] kommt, [ein Sich-Erhebender kommt].
+38171	Pepi [wird] auf den Schenkeln der Isis [emporsteigen] und Pepi wird auf den Schenkeln der Nephthys emporklimmen.
+38172	Der Vater des Pepi, Atum, wird sich den Arm des Pepi fassen und er wird Pepi an die Spitze [jener] ⸢klugen⸣ und weisen Götter setzen, die nicht [untergehen].
+38173	[Seht, was ihr gesagt habt, Götter, (nämlich) dass] dieser Pepi [nicht] an [eurer] Spitze sein würde - [seht, Pepi Neferkare ist] ⸢an⸣ [eurer] ⸢Spitze⸣ [etabliert als Dauernder der Wildstiere].
+38174	ohne jung zu werden,
+38175	[ohne die Sonnenstrahlen zu sehen,]
+38176	[ohne den] Nordwind [einzuatmen.]
+38177	[Finsternis ist täglich auf deinem Gesicht,]
+38178	[ohne (dass) sie frühmorgens (dahin)geht."]
+38179	[Da sagte der Ach-Geist zu ihm:]
+38180	["Nachdem ich als Leiter des Schatzhauses von König 𓍹Mentuhotep𓍺 - LHG - und als Armeeleutnant auf Erden gelebt hatte, nachdem ich (auch schon zuvor (oder: also))] der Anfang der [Menschen und das Ende] der Götter [gewesen war], starb ich im 14. Regierungsjahr, [in den Monat〈en〉 der Schemu-Jahreszeit 〈unter〉 dem König von Ober- und Unterägypten 𓍹Mentu]hotep𓍺 - LHG.
+38181	(und) [er ließ für mich all das tun, was (üblicherweise) für jemanden] meines[gleichen getan wird.]
+38182	sie wurde offen gelegt (?; wörtl.: er [d.h. der Erdboden] 〈wurde〉 hinaus〈ge〉worfen),
+38183	[der Wi]nd wehte (?),
+38184	Er ergriff eine Zunge.
+38185	[Was ab]er [das Versprechen angeht, das du mir gemacht hast] - "Ich werde für dich die Grabstätte erneut [herrichten] lassen." -, es wird mir (jetzt schon) zum vierten Mal (gegeben);
+38186	(und) hat man bei ihnen (d.h. den letzten Malen) gehandelt?
+38187	Also was soll ich damit anfangen, was du 〈mir〉 ebenso versprochen hast?
+38188	Kamen all diese Reden (etwa) zur Ausführung?"
+38189	Da sagte der Hohepriester des Amunrasonther, Chonsemhab, zu ihm:
+38190	"Ach nenne mir doch einen vernünftigen Auftrag, dazu geeignet, ihn für dich auszuführen (wörtl.: einen schönen Auftrag des: wert ist das 'Ihn-für-mich-ausführen'), damit ich ihn für dich ausführen lasse; oder (sage mir zum Beispiel), ich solle veranlassen, dass dir (an) 〈Sklave(n)〉 5 Männer und (an) Sklavin(nen) 5 Frauen - macht zusammen 10 - zur Verfügung gestellt werden, um dir Libationen auszugießen, und dass man täglich (einen) Sack Emmer (zur Verfügung) stelle, um es (das Libieren) zu deinem (Wohl) zu gewährleisten, (und/so dass) es durch (?) den Vorsteher der Opfergaben (selbst geschehen) solle, (dass er) dir Wasser spendet!"
+38191	"Wozu sollen sie (nütze) sein, diese (Versprechungen), die du (dann) ausgeführt haben wirst?
+38192	Trockenes Holz schlägt (für gewöhnlich) nicht aus (?).
+38193	(Es) geht nicht(s) auf (wörtl.: Nicht gibt es Aufgehen).
+38194	Er stürzte durch [---].
+38195	Erdmandeln des "einzigen Königsfreundes" Hetep
+38196	Diese vier reinen Schilfbündel, die ihr Osiris bei seinem Emporsteigen zum Himmel hingelegt habt, damit er zum Wassergebiet (des Himmels) überfahre, sein Sohn Horus neben ihm (lit.: an seinen beiden Fingern), damit er ihn aufziehe und damit er veranlasse, daß er als Großer Gott im Wassergebiet erscheine - legt sie für Pepi Neferkare hin."
+38197	Du bist, Pepi Neferkare, der älteste Gott, Hathors Sohn.
+38198	Osiris hat befohlen, daß Pepi Neferkare als ein zweiter Horus erscheine.
+38199	Diese vier Ach, die in Heliopolis sind, haben davon in das Schriftstück der beiden großen Götter im Wassergebiet (des Himmels) geschrieben.

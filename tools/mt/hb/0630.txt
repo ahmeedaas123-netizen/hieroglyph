@@ -1,0 +1,100 @@
+63000	Ich habe die Keule zu mir genommen.
+63001	Ich habe die Sumpfreviere des Binsengefildes durchquert.
+63002	Grenzenlose Ewigkeit ist (mir) verliehen.
+63003	Ich bin der Erbe der Ewigkeit, dem Unendlichkeit verliehen ist.
+63004	Ich habe Wasser in Überfluß ("mein Überfluß ist von Wasser").
+63005	Ich verfüge über die Flut.
+63006	[Eine Mitteilung] für den Herrn, l.h.g. ist es wie folgt: Die ganze Umgebung des Herrn, l.h.g. [ist wohlbehalten und unversehrt] an allen ihren Plätzen durch die Gunst des Chentechtai, [des Herrn von Athribis], den König von Ober- und Unterägypten Chai-cheper-Re, der seelig ist, die Götter von [Oberägypten] und Unterägypten wie es der Diener wünscht.
+63007	... zu mir dieser ...
+63008	... Tücher/Kleider von mir (?) ... bringen ...
+63009	... dieses Sagen gegen den Diener: Was betrifft diesen Topf ... er ... ihn ... um ihn zu entfernen, so sagte er.
+63010	... gesagt wurde zu dir: ... und schließlich will der Mann den Topf entfernen  ... von ... sein/er ... ersetzen seitens der Hälfte (der Arbeitertruppe) ...
+63011	Ich werde veranlassen, daß der Topf gegeben werde ...  zu ..
+63012	Wenn er ihn geben will ... kommt der, der ihn bringt.
+63013	Man hat ausgeschickt zu dem Diener bezüglich ..., (aber?) er hat ihn nicht gegeben.
+63014	Diese ... , dann bringt der Diener ihn aus denen vom Schatzhaus.
+63015	[Es ist(?)] dein Ka, er läßt mich ihn finden und dann wird er/es mit mir ankommen.
+63016	Es ist nicht schlimm für den Mund zu sagen: Du hast ... dieses Nicht-Aussenden, um mich zu begrüßen.
+63017	...ich habe (es) ersetzt ... täglicher Bedarf ... bis heute, so daß der Ka zuläßt ... das Kommen.
+63018	Ich werde nicht eintreten (in?) [unser(?)] Haus, außer es ist wohlbehalten.
+63019	Sicher wird nicht irgendein Mann ... sein ..., so wird der Diener sich niederlassen im (Totentempel namens) 'Sesostris, der Gerechtfertigte, ist mächtig'.
+63020	... verbringe ich den Tag beim ...
+63021	... bringen lassen ...
+63022	Siehe der Diener, er hat veranlaßt, daß du zusammen sein sollst mit deinen Haushaltsangehörigen.
+63023	So [sagst(?)] du, ... mich  bringen ...
+63024	(Absender): von Imen-...
+63025	Spruch, um im Totenreich nicht zu verwesen.
+63026	Müde ist der "Müde" als Osiris.
+63027	Müde ist ein Körperteil als Osiris.
+63028	Es ist nicht ermüdet;
+63029	es ist nicht verwest;
+63030	es hat sich nicht fortgemacht;
+63031	es hat sich nicht davongemacht. [---]
+63032	als ob ich Osiris wäre.
+63033	Der Königsdiener, Stab des Volkes, Pfeiler von Kenmut, Vorsteher der Aufträge der Gottesopfer in den {{beiden Häusern Hesi}}.
+63034	[Osiris Pepi, nimm dir das Horusauge] ⸢und verhindere⸣, daß er 〈es〉 verletze.
+63035	Die Opfergabe ⸢hochheben⸣, viermal.
+63036	Spruch, um im Totenreich nicht kopfüber zu gehen
+63037	Mein Abscheu, mein Abscheu! Ich werde meinen Abscheu nicht essen.
+63038	Ich werde ihnen nicht mit meinen Händen nahekommen.
+63039	Ich werde nicht mit meinen Sohlen darauf treten.
+63040	Geh runter damit, eile!
+63041	(Über)Gib dieses, eile!
+63042	Sieh, das Blut, es ist aufgefangen!
+63043	Ich gebe (es) dir, geh!
+63044	Siehe, der Vorlesepriester ist (schon) dabei zu opfern!
+63045	Mache mir den Weg (frei), eile!
+63046	Der Vorsteher der Chentuschi am Palast (und) Hüter des Geheimnisses seines Herrn Hetep-eni-Ptah.
+63047	Ein Vorsteher.
+63048	Tausend an Alabaster, tausend an Kleidung, tausend an Geflügel, tausend an Rind, tausend an Antilope, tausend an Brot, tausend an Bier, tausend an Pezen-Brot.
+63049	Sein Sohn, der Aufseher der Chentuschi des Palastes Iy.
+63050	Der Aufseher der Chentuschi des Palastes Iy.
+63051	(Datum:) Tag 10[+n]
+63052	[wo]bei? er 〈als〉 Löwe gegen Syrien (und) (als) Stier gegen Ku〈sch〉 (= Gebiet des heutigen Nordsudans) agiert, der veranlasst, dass dieser ... existiert ..., ..., [der] die Ausdauernden (wörtl.: mit dauerndem Herzen) ... (und) der es liebt, [die] Standhaften (wörtl.: mit festem Herzen) zu beleben ..., ... für/von? den, der sich (selbst) (oder: ihn) erschuf.
+63053	Du wirst ein König sein, der zahlreiche dja[mu-Mannschaften] hat, ... wie ... [an] diesem schönen [Ta]⸢g⸣.
+63054	Amun-Re, Herr der Throne beider Länder tat ... (und) ⸢er⸣ (gab o.ä.) ihm jedes Land als Gesamtheit,
+63055	wobei dessen Grenzen festgesetzt wurden (dort), (wo) Re erscheint, (auf)geschrieben mit Ocker (auf dem isched-Baum? o.ä.) ... im Hut-Benben (= Tempelname) in Heliopolis an einem schönen Tag,
+63056	als der Himmel in Freude war und die Götter in Jubel:
+63057	Er verdoppelte für euch die Gottesopfer.
+63058	Er gab Überfluß über das Frühere hinaus.
+63059	Gebt ihm (deshalb) alles Leben von euch, alle Gesundheit von euch wie Re (es tut) ewiglich!"
+63060	Die beiden Türflügel des Himmels öffnen sich für dich, die beiden Türflügel des Wassergebietes (des Himmels) gehen für dich auf, diese beiden, die die Rechit abwehren.
+63061	Du bist groß im 'Großen Land' (Thinitischer Gau).
+63062	[...] ihm selbst.
+63063	Es ist diesem Pepi eine Treppe zum Himmel ⸢geschlagen worden⸣, damit er darauf zum [Himmel] emporsteige.
+63064	[Auf dem Rauch der] großen [Spende steigt er empor].
+63065	Als Vogel fliegt dieser Pepi auf, als Käfer schwebt dieser Pepi nieder.
+63066	⸢Als Vogel fliegt dieser⸣ Pepi ⸢auf⸣, [...]
+63067	[...]; dieser Pepi wird in deiner Barke fahren, Re.
+63068	Er wird zum Himmel emporsteigen, er wird sich von der Erde entfernen; mögest du fern sein von Frau und Königsschurz.
+63069	Die Verwalterin des Königsvermögens und Priesterin der Hathor Hut-jah.
+63070	... beide Kanäle ...
+63071	Deine beiden Winde (kommen/sind) an deine Steuerbordseite.
+63072	Bekämpfe deinen Wind!
+63073	Achte [aufs Lenktau!]
+63074	...ist der Wind hinter dir, Ausrufer?
+63075	Nimm ihn (und) [er(?)] veranlasst, daß ...
+63076	1 (mal) Wasser zum Ausgießen, 1 (mal) Weihrauch (aufs) Feuer, 1 (mal) Festduftöl, 1 (mal) Hekenu-Öl, 1 (mal) Sefetj-Öl, 1 (mal) Nechenem-Öl, 1 (mal) Tewaut-Salböl, 1 (mal) Koniferen-Öl erster Klasse, 1 (mal) libysches Öl erster Klasse, 2 Beutel grüne Augenschminke 1 (mal), 2 Beutel schwarze Augenschminke 1 (mal), 2 Paar Zeugstreifen, 1 (mal) Weihrauch (aufs) Feuer, 2 (mal) Wasserspende (mit) beiden (Duft)kugeln, eine Opferplatte, 1 (mal) Königsopfer, 1 (mal) Königsopfer im Hof, 'Hinsetzen!' 1 (mal), 1 (mal) Schenes-Frühstücksgebäck, 1 Djuju-(Frühstücks)krug , 2 (mal) Wet-Brot, 1 (mal) Retech-Brot, 1 Nemeset-Krug Djeseret-Bier, 1 Nemeset-Krug Bier, 3 (mal) Trage-Schenes-Gebäck, 1 (mal) ... Trage-[...], 2 Portionen Wasser, 2 Portionen Natron, 2 (mal) Schenes-Frühstücksgebäck, 2 (mal) Djuju-(
+63077	... ... ...] Osiris Chontamenti, [Herr von Busiris, großer Gott, Herr von Abydos, ich preise dich.]
+63078	[Sei gegrüßt, Osiris Chonta]menti!
+63079	Ich bin zu dir gekommen, [(denn) ich bin dein Sohn Horus.]
+63080	[Ich beschütze/bewahre dich an diesem schönen Tag dieses] schönen [Invokationsopfers] für Osiris-Chontamenti.
+63081	[Oh Lebende, die auf der] Erde sind, jeder Priester, jeder Schreiber, jeder Vorlesepriester, jeder Wab-Priester, [die ihr an/in ... vorbeigehen/eintreten werdet am Thotfest, am Wagfest, am] Hakerfest und an jedem Fest der Nekropole,
+63082	so wahr [ihr das Leben liebt und den Tod] hasst: Osiris, euer Stadtgott, wird euch (in dem Maße) preisen, wie ihr sagt:
+63083	[Ein königliches Totenopfer für Osiris]-Chontamenti und für Upuaut, den Herrn des heiligen Landes,
+63084	Diesem Pepi wird sein Brot gebracht werden, das nicht verschimmeln kann, und sein Bier, das nicht schlecht werden kann.
+63085	Pepi wird dieses sein alleiniges Brot allein essen.
+63086	Der Friseur des Königs Ra-wer.
+63087	Gerste des hati-a-Fürsten Sebekhotep des Sohnes der Ipi
+63088	Es lebe mein Vater "Re-Harachte, der [im Horizont] jubelt in seinem Namen Sonnenlicht, [das in der Sonne ist]" (=Aton) ...
+63089	Der König von Ober- und Unterägypten, der von der Maat lebt, Herr der Beiden Länder, [Nefer]-cheperu-Re-[Wa-en-Re], ...
+63090	Der Sohn des Re, der von der Maat lebt, Herr der Kronen, Echnaton ...
+63091	[Der König von Ober-] und Unterägypten, der von der Maat lebt, Herr der Beiden Länder, Nefer-cheperu-Re-Wa-en-Re, dem Leben gegeben ist.
+63092	Der Wab-Priester des Königs und Hüter des Geheimnisses Imi-set-kai.
+63093	alle Hnkt-Opfer, 1;
+63094	das Erste/Beste vom Opferständer, 1, für den Hatia, unteräg. Siegler, Einzigen Freund, Stolisten des Min, Priestervorsteher, Vater des Min Cheni-anchu.
+63095	... für den Iripat Ptah-hetepu.
+63096	Sie möge bestattet werden in der Nekropole als Herrin der Ehrwürdigkeit beim großen Gott, die Priesterin der Hathor, Herrin des Sykomoren(heiligtums).
+63097	Regierungsjahr 2 seines Erscheinens, als seine Majestät auf dem Thron des Geb war:
+63098	Das ist seine (des Tempels) Bestimmung, damit er (der Tempel) frei davon (d.i. die Sünde) ist.
+63099	Sei nicht unersättlich/gierig, damit du Überfluß finden wirst!

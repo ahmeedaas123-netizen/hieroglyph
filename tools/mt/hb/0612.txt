@@ -1,0 +1,100 @@
+61200	Ewig verfüge ich über es.
+61201	ich bin dein Herr.
+61202	Ich bin der Überweiser der Menschen, dem du im Totenreich zu gehorchen hast!
+61203	Kleidung, Geflügel, Gazellen - tausend (Einheiten), Alabastergefäß und Rind - tausend (Einheiten).
+61204	Ein Totenopfer für ihn in seinem Nekropolen-Grab.
+61205	Sie mögen dir Gunst, Liebe und Aufmerksamkeit an jedem Platz von dir geben.
+61206	Osiris Neith, mögest du leben, mögest du leben.
+61207	Das tägliche Bringen des Weines zum Grab durch die Totenpriester der Totenstiftung.
+61208	Gutes Bier durchseihen.
+61209	Ich bin zu dir gekommen, mein Vater, ich bin zu dir gekommen, Osiris, und bringe dir deinen Ka, der fern war.
+61210	Dein Mund ist von Horus mit diesem [seinem] kleinen Finger geöffnet worden, mit dem er den Mund seines Vaters geöffnet hat, mit dem er den Mund des Osiris geöffnet hat.
+61211	Ich bin dein Sohn, ich bin Horus.
+61212	Der Verwalter des Königsvermögens (und) Aufseher der Schatzhausverwalter Kai-em-anch.
+61213	Der Aufseher der Priester, Aufseher der Schatzhausverwalter und Hüter des Geheimnisses des Gesiegelten des Königs Kai-em-anch.
+61214	Folgendes - wenn mein Brief [dich] erreicht ...
+61215	[... ... ...] Tierfelle, indem [... ... ...]
+61216	In Leben, Wohlsein und Gesundheit!
+61217	"Erhalte den Pharao L.H.G., unseren guten Herrn L.H.G., gesund!
+61218	Laß ihn unzählige Sedfeste feiern, wobei wir täglich in seiner Gunst sind!"
+61219	Des weiteren. Folgendes: ⏎ Ich bin abgereist/ausgeschickt aus den Hallen des Königspalastes L.H.G. im 3. Monat der Sommerzeit, Tag 9, zur Zeit des Abends, hinter diesen zwei Dienern/Arbeitern her.
+61220	"Man (wörtl.: sie) spricht im Süden darüber, daß 〈sie〉 (d.h. die Diener) im 3. Monat der Sommerzeit, Tag 10 vorbeigekommen sind."
+61221	Aber als ich die Festung erreichte, da sagten sie zu mir:
+61222	"Der Pferdepfleger ist aus der Wüste zurückgekehrt mit den Worten:
+61223	Sobald mein Brief euch erreicht, dann schickt mir (einen Bericht) über alles, was mit ihnen passiert ist.
+61224	Wer ist es, der ihre Spur/Fährte gefunden hat?
+61225	Was für Leute sind hinter sie her?
+61226	Schickt mir (eine Nachricht) über alles, was mit ihnen passiert ist.
+61227	Wieviele Leute habt/werdet ihr sie verfolgen lassen (wörtl.: Ihr habt veranlaßt / werdet veranlassen, daß wieviele Leute hinter ihnen her rennen/gehen)?
+61228	Gut sei eure Gesundheit! (d.h. Auf wiedersehen / Lebt wohl!)
+61229	Der Verwalter des Königsvermögens und Unteraufseher der Chentuschi am Palast Raramu (?).
+61230	Der Tausendfüßler des Großen ist hinabgestiegen, nachdem er Den zum Gut Gehörigen eingekreist hat.
+61231	Der zum Gut Gehörige ist von 'Tausendfüßler' eingekreist worden.
+61232	Unas gibt euch nicht seinen Zauber.
+61233	Unas wird zum Himmel mitgenommen werden.
+61234	Die Königsgemahlin, [seine] Geliebte, die groß an Gunst ist, Bu-nefer.
+61235	(Personenbeischriften:) --Zerstörung-- Schreiber --Zerstörung--
+61236	Der Einzige Freund, Priestervorsteher, Stolist des Min, [...(weiterer Titel möglich)], Schepes-pu-Min, sein Kosename ist [Cheni].
+61237	[Horus hat dich geliebt und er hat] ⸢dich⸣ mit seinem Auge [ausgestattet].
+61238	Du bist [sein] Ka.
+61239	Geb hat dir Horus [geholt], damit er dich erkenne.
+61240	Horus hat dich 〈gefunden〉 und es geht ihm gut durch dich (?).
+61241	Horus hat sich ⸢dir⸣ angeschlossen, [er kann sich nicht von dir trennen].
+61242	[Horus hat dich vollständig gefüllt mit seinem Auge in] diesem seinem (des Auges) Namen 'Spende'.
+61243	Horus hat für dich die Götter gefasst, sie können sich nicht von dir entfernen von dem Ort, an dem du im Wasser bist.
+61244	Nephthys hat dir alle deine Glieder zusammengefügt in diesem ihrem Namen ['Seschat, Herrin der Bauleute' ...].
+61245	[Sie hat dich zusammengefügt in ihrem Namen] ⸢'Sarg'/'Grabkammer'⸣(?).
+61246	[Horus hat] deine [Glieder für dich eingesammelt]; er läßt [nicht] zu, daß du leidest.
+61247	Erhebe dein Herz zu ihm, [dein Herz] ⸢sei groß⸣, [öffne deinen Mund]!
+61248	⸢Du bist⸣ [der Gott], ⸢der Macht hat⸣, [...].
+61249	[Horus hat dir seine Kinder gegeben], ⸢damit sie⸣ [dich] ⸢tragen⸣.
+61250	〈Er〉 hat dir alle Götter gegeben, damit sie dir dienen und du Macht über sie hast.
+61251	Horus hat dich in seinem Namen ['Sokar-Barke'] hochgehoben.
+61252	[Er wird] dich in deinem Namen 'Sokar' [tragen/hochheben].
+61253	Mögest du leben und dich hin- und herbewegen [jeden Tag, ...] ⸢ba-mächtig⸣, mächtig in ⸢Ewigkeit⸣.
+61254	Spruch, um nach Rosetau zu gelangen, durch NN, gerechtfertigt:
+61255	Von den "Herren der Würde" ist mir Ach-Kraft in der Reinheit des Osiris verliehen.
+61256	Regierungsjahr 9, Monat 3 der Schemu-Zeit, Tag 20 unter der Majestät des Horus: Ka-nacht-cha-em-Waset-seanch-tawi, den Beiden Herrinnen: Wehem-mesut-sechem-chepesch-der-pedjut-9, dem Goldhorus: Wehem-chau-user-pedjut-em-tau-nebu, Sohn des Re Sety-mer-en-Ptah, dem Leben gegeben ist ewig und ewiglich.
+61257	An diesem Tag: Seine Majestät begutachtete die Wüste bis zur Grenze den Bergen.
+61258	Er sagte: Wie schlimm ist ein Weg, der ohne sein Wasser ist.
+61259	Wer stillt ihren Durst.
+61260	Das Land ist fern, die Wüste ist weit.
+61261	Wehe dem Mann, der in der Wildnis durstig ist.
+61262	Wie nur kann ich ihre Bedürfnisse befriedigen und kann für sie etwas tun, das sie belebt - so daß sie Gott preisen werden in meinem Namen - und daß noch nach Jahren, die kommen werden, auch die zukünftigen Rekruten kommen werden, mich zu rühmen wegen meiner Stärke und weil ich es war, der reinen Herzens war und der sich den Grenzwachen zuwendete.
+61263	Und Gott leitete ihn, um der Bitte dessen stattzugeben, den er liebt.
+61264	Und dann wurde dieser Platz ausgebaut im großen Namen Men-Maat-Re, der dann überflutet wurde mit reichlich Wasser so wie die Höhle der zwei Quellöcher in Elephantine.
+61265	Und seine Majestät sprach: Siehe - Gott hat meine Bitten erfüllt und er hat für mich das Wasser in den Bergen hervorquellen lassen.
+61266	Das Land kann erfrischen und weit sein, wenn der König von Tapferkeit (Tatkraft) ist.
+61267	Jeden Fall, den man nicht kannte - Gott ließ ihn unter mir geschehen.
+61268	Eine andere gute Sache, die ebenfalls in mein Herz auf Befehl Gottes gelangte, war das Gründen einer Siedlung, und ein Ruheplatz (=Gebetsplatz) war in seinem Inneren.
+61269	Herrlich ist eine Siedlung, die einen Tempel hat.
+61270	Ich werde einen Ruheplatz an dieser Stelle bauen auf den großen Namens meiner Väter, der Götter.
+61271	Dann veranlassen sie, daß das, was ich getan habe, andauere und daß mein Name dauerhaft ist und die Wüstengebiete durchzieht.
+61272	Und man grub in diesen Berg den Tempel dieser Götter als eine Aushöhlung - Amun ist in ihm und Re ist in seinem Inneren und Ptah und Osiris sind in seinem Tempelhaus und Horus, Isis und Men-Maat-Re - das ist die Götterneunheit, die zu diesem Tempel gehört.
+61273	Er sagte: Seid gegrüßt ihr großen Götter, die den Himmel und die Erde nach ihrem Wunsch eingerichtet haben.
+61274	Möget ihr mich lobpreisen bis in alle Ewigkeit.
+61275	Möget ihr meinen Namen dauern lassen ewiglich - damit ich herrlich und gut sei für euch und damit ich wach bin hinsichtlich der Angelegenheiten, die ihr liebt.
+61276	Oh, ihr sollt zu denen, die kommen werden als Könige, als Herren oder als Untertanen sagen, daß sie für mich stärken sollen das, was ich getan habe unter der Aufsicht meines Tempels in Abydos.
+61277	Gut ist der, der nach dem Spruch Gottes handelt, denn dann können sie nicht scheitern - seine Pläne.
+61278	Sprecht ihr selbst und man wird handeln nach eurem Ausspruch, denn ihr seid die Herren.
+61279	Ich habe meine Lebenszeit verbracht, indem ich tüchtig war für euch, um zu erreichen, daß ich (mich) vervollkommne durch euch (=durch eure Gebete).
+61280	Gebt, daß meine Denkmale für mich dauern und mein Name auf ihnen bleibt.
+61281	[König]: Vollkommenenr Gott, Herr der beiden Länder: Men-Maat-Ra, Sohn des Re, Herr der Kronen: Sety-mer-en-Ptah, dem Leben Dauer und Wohlergehen gegeben.
+61282	[Geiergöttin]: Nechbet, die Weiße von Hierakonpolis.
+61283	Einziger Freund (des Königs)...
+61284	Gerste des Hati-a-Fürsten Ii-en-chent
+61285	Das Bringen eines Langhornrindes für ein Totenopfer.
+61286	Ein Vorsteher eines Trupps (von Tieren).
+61287	[...] ((gut!)) [...] Kind [...]
+61288	Ich will / werde [...], wenn es (das Pferd) stark ist in der Nacht.
+61289	Sie gab Luft (d.h. schnaubte an) den Soldaten, der sie ausspannte ... (?) [...] am Rande des Meeres.
+61290	Sie ließ die Frachtschiffe lossegeln.
+61291	Sie gab ihr ... (?) [...] sagen (?).
+61292	Gut ist die Sicht darauf / auf sie (?) wegen seiner Vereinigung mit den 20 (Objekten) (?).
+61293	Mein ... (?) [...]
+61294	Er möge bestattet werden in der westlichen Begräbnisstätte indem er sehr schön alt vor dem großen Gott (König) ist.
+61295	Ein Totenopfer für ihn am Neujahrstag (Fest), Thot-Fest, Jahresanfang (ein Fest), Wag-Fest (Totenfest), Fest des Sokar, Großes Fest (ein Totenfest), Brand (ein Fest), Heraustreten des Min (Fest) und jedem Fest, täglich, (für) den Aufseher der Chentuschi (Pächter) Kai-huief.
+61296	Der Versorgte bei Osiris, dem Herrn der Nekropole, existiert nach dem Totenopfer für ihn auf dem Qereret-Opferplatz, nach dem Überqueren des Sees, nach seinem Verklärt werden seitens des Vorlesepriesters und des Balsamierers wegen seiner großen Würde: Mereri.
+61297	Der Versorgte beim großen Gott Chnumentj.
+61298	Du mögest auf das Lenktau achten!
+61299	[Beischrift im horizontalen Weg des Feldlagers, untere Bildhälfte, linke Hälfte, Mitte] ⏎ [§1] (Das ist) die erste Heeresabteilung 'Amun wird dem König von OÄ und UÄ Usermaatre-setepenre, dem Leben gegeben ist, Siege geben', in der sich Pharao LHG aufhielt, beim Aufschlagen des Feldlagers.

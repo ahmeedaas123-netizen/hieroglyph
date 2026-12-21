@@ -1,0 +1,100 @@
+85000	[Sprich nicht] heuchlerisch (oder: streite dich nicht ungerechterweise) mit einem Menschen.
+85001	Trenne nicht [dein Herz von] deiner [Zunge], ⏎ damit alle deine Pläne Erfolg haben werden, ⏎ damit [du] gewichtig wirst [vor den] Anderen, ⏎ wobei du wohlbehalten in (oder: vor?) der Hand des [Gottes] bist.
+85002	Das größte Tabu ist der 〈innere〉 Aufruhr (wörtl.: das Leiden des Leibes).
+85003	[Begehre] nicht [eine Sache von einem armen Abhängigen, ...]
+85004	sxpt-Getränk: ein Napf  2;
+85005	O du Osiris Neith!
+85006	Er ist unter dir geschwommen, indem er den trägt, der größer ist als er, welcher du bist.
+85007	Geb hat dir Horus geholt, nachdem er dir ihre Herzen zugewiesen hat.
+85008	Er hat dir die Götter auf einmal geholt und keiner von ihnen wird sich von ihm entfernen.
+85009	〈Isis〉 hat dich vereinigt.
+85010	Ergreif das Jungtier der weißen Säbelantilope.
+85011	vier Hebenenet-Brote;
+85012	vier Qemehu-Brote;
+85013	vier Idat-Brote; hinter dich!;
+85014	vier Pat-Gebäck(stücke);
+85015	vier Ascher-Brote;
+85016	Zwiebeln: eine Portion(Napf);
+85017	Vorderschenkel: eine Portion(Napf);
+85018	Keule: eine Portion(Napf);
+85019	vier Rippenfleisch(stücke);
+85020	Ser-Gans: eine Portion(Napf);
+85021	Mesat-Gans: eine Portion(Napf);
+85022	Tjerep-Gans/Ente: eine Portion(Napf);
+85023	Graugans: eine Portion(Napf);
+85024	Taube: eine Portion(Napf);
+85025	zwei Schat-Kuchen;
+85026	Nepat-Kuchen: zwei Portionen;
+85027	Mesut-Speise: zwei Portionen;
+85028	Djeseret-Getränk: zwei Portionen;
+85029	Getränk der Iatet-Art: zwei Portionen;
+85030	Sechpet-Getränk: zwei Portionen;
+85031	Pecha-Getränk: zwei Portionen;
+85032	Bier: zwei Opfergaben;
+85033	ein Weinkrug mit Wein;
+85034	Butischer Wein und Wein von Ham;
+85035	Hebenenut-Brot: zwei Portionen;
+85036	Christusdorn: zwei Portionen;
+85037	vier Christusdorn-Brote;
+85038	vier(mal) Feigen;
+85039	Weintrauben: zwei Portionen;
+85040	Isched-Frucht: zwei Portionen;
+85041	Chenfu-Kuchen: zwei Portionen;
+85042	Röstgut von Weizen aus Unterägypten;
+85043	Erdmandel: zwei Portionen;
+85044	Babat-Körnerfrucht: zwei Portionen;
+85045	Gesu-Gebäck; jede gute Sache;
+85046	Bestes des ausgelösten Fleischstücks.
+85047	Er möge in der Nekropole bestattet werden.
+85048	[Sein] Totenopfer [am] Fest des Sokar, Brand (ein Fest), Neujahrstag (Fest), Jahresanfang (ein Fest), Wag-Fest (Totenfest), Thot-Fest und am schönen Fest vom großen Gott
+85049	Einziger Freund (des Königs) Pepy-anchu, der Mittlere.
+85050	1000 an Rind, 1000 an Geflügel (= 5 Mal).
+85051	and the soldiers of the army united to fight with the Asiatics,
+85052	I had his weapons taken by two soldiers without me stopping fighting,
+85053	- As Senwosret lives, I have spoken the truth -
+85054	I was born [in year] 27 under the Majesty of the King of Upper and Lower Egypt 𓍹$Nbw-kꜣ.w-Rꜥ$𓍺, justified.
+85055	The Majesty of the King of Upper and Lower Egypt 𓍹$Ḫꜥ-kꜣ.w-Rꜥ$𓍺, justified, ascended (lit. ascending by the Majesty of the King of Upper and Lower Egypt $Ḫꜥ-kꜣ.w-Rꜥ$, justified) as king of Upper and Lower Egypt on the throne of Horus of the living.
+85056	His Majesty caused (lit. The causing by His Majesty) that I do the work of fighting behind and at the side of His Majesty together with 7 men of the Residence,
+85057	then I sailed north in the following, with 6 (men) of the Residence,
+85058	Das Betrachten der Feldbestellung (durch) den Verwalter des Königsvermögens Jasen.
+85059	Eine große Kuh.
+85060	Das Entbinden.
+85061	Eine Sendung ist das, um meinen Herrn zu wissen zu lassen.
+85062	Die Diener des Pharao, l.h.g., welche in ihm sind, man hat ihnen meine Lieferungen gegeben, das was ihnen gegeben werden (soll) ...
+85063	... sprechen zu Amun, Ptah ....
+85064	... daß man gesund erhalte den Pharao, l.h.g. ...
+85065	Möge es Dir gegeben werden hier ewiglich, während .... in (seiner?) Gunst  ist.
+85066	Eine weitere Mitteilung an meinen Herrn, daß der Tempel von meinem Herrn sie zinspflichtig macht (mit) einem großen Betrag(?)/(in) großer Zahl(?).
+85067	Das Geben einer Information meinem Herrn, welcher in ...
+85068	Mahlzeit, ein $šns$-Brot.
+85069	Der beim Großen Gott Versorgte Hetep-kai.
+85070	Die beiden Schilfbündel des ⸢Himmels⸣ sind für Re hingelegt, damit er mit ihnen zum Horizont übersetze [...].
+85071	[... zum] ⸢Horizont zu Re⸣.
+85072	⸢Die beiden Schilfbündel⸣ [des Himmels] sind für Harachte hingelegt, [damit er mit ihnen zum Horizont] zu Re [übersetze].
+85073	Die beiden Schilfbündel des Himmels sind für Pepi hingelegt, damit er mit ihnen zum Horizont zu Harachte übersetze.
+85074	Mögen sie diesen Pepi dem Vornehmen zuweisen [...]
+85075	[...] Jubel für diesen Pepi.
+85076	Der Priester des Anubis, der von der Gotteshalle der Wadjet, Itjer.
+85077	Das Bringen des Auserlesenes (als) Totenopfer, täglich.
+85078	Die ...  [Versorgte bei dem] großen Gott und 〈〈(Versorgte)〉〉 bei ihrem Ehemann.
+85079	Ein Opfer, das der König gebe [...], ein Opfer, das [...(Anubis)] gebe(?), 'Der auf seinem Berge', für den Versorgten [...].
+85080	Horus reibt dein Fleisch ab, Nemti-em-za-ef Merenre, Thot reibt deine Füße ab.
+85081	Schu hebt Merenre empor.
+85082	Nut, reiche Nemti-em-za-ef deinen Arm!
+85083	Worte zu sprechen durch Re-Harachte.
+85084	Ein Opfer, das der König gibt, 〈〈ein Opfer, das〉〉 Anubis, der auf seinem Berge ist, der Imiut, der vor der Gotteshalle ist, und Herr der Nekropole, 〈〈gibt〉〉:
+85085	Er möge bestattet werden in seinem Grab in der Nekropole.
+85086	Er, der Würdige Iri, möge sich mit dem Land vereinigen und er möge das eherne Himmelsgewässer überqueren.
+85087	Der Opferalter ist wie ein schönes Fest an diesem Tag.
+85088	Die Fürstin, die Große im Palast, Gelobte des [Königs von Ober- und Unterägypten, Nefer-cheperu-Re-Wa-en-Re, Sohn des Re, Echnaton, der groß in] seiner Zeit ist, die große königliche Gemahlin, Nofretete, sie lebe für immer [und ewig].
+85089	Darreichen einer Wasserspende für Aton, "Re-Harachte, der im Horizont jubelt in seinem Namen Sonnenlicht, das in der Sonne ist" (=Aton), wenn er im östlichen Horizont des Himmels aufgeht, durch den König, der von der Maat lebt, Nefer-cheperu-Re-Wa-en-Re, der Sohn des Re, Echnaton, der groß in seiner Zeit ist als ein Starker, und wenn er ihm opfert, wenn er im westlichen Horizont des Himmels untergeht .
+85090	Ein Diener ist es, der zu seinem Herrn spricht, [dem er wünscht, dass er lebe, heil und gesund sei] für die Dauer (wörtl.: in der Länge) der Ewigkeit bis zur Unendlichkeit, wie [(es) ein ergebener Diener (wörtl.: der Diener da) wünscht]:
+85091	Du mögest [gerecht]fertigt sein vor den Bas von Heliopolis und vor allen Göttern.
+85092	[Sie mögen dich leben lassen (wörtl.: Sie mögen für dich veranlassen, dass du lebst) und sie mögen dir] täglich alle guten [Dinge tun], wie (es) ein ergebener Diener (wörtl.: der Diener da) wünscht.
+85093	[Dein] Bedarf ist [(es), millionenfach zu leben (?)].
+85094	Month, der Herr von Theben, [möge für dich handeln], wie (es) ein ergebener Diener (wörtl.: der Diener da) wünscht.
+85095	Ptah-südlich-seiner-Mauer möge [dein] Herz sehr mit Leben erfreuen, (mit) einem vollkommenen Lebensalter und (mit) dem Gelangen zum (Status der) Ehrwürdigkeit (oder: mit einem vollkommenen Lebensalter, das zur Ehrwürdigkeit führt).
+85096	Möge [deine vollkommene] Ehrwürdigkeit bei dem Ka [des] Month, des Herrn von The[ben], existieren, so wie (es) ein ergebener [Diener] (wörtl.: [der Diener] da) [wünscht].
+85097	Betreffend diese Schreiben, deretwegen [ein Bote deiner Autoritätsperson zu mir ge]schickt wurde (?): Ich werde tun, was du lobst, damit (?) du zufriedener als die Herrin [von Bubastis] bist.
+85098	(Es geht um) diese [Mitteilung (wörtl.: das, was {mein} 〈das〉 Herz erfreut)] (?): "(Es) soll veranlasst werden, dass Au (zurück)kommt, 〈damit ich〉 ihn in [seinem drit]ten [Jahr] 〈(wieder)sehe,〉 indem er mit Myrrhe von Punt und dem Wohlgeruch des Gotteslandes [gesalbt] ist und indem er mit dem Schurz gekleidet ist, den ich gemacht habe (wörtl.: den Schurz von: ich habe ihn gemacht).
+85099	Der junge Mann, er möge die Vorhalle (?) sehen."

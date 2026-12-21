@@ -1,0 +1,100 @@
+69100	Er möge wandeln auf den Wegen, auf denen die Ehrwürdigen wandeln, der ... --Zerstörung--
+69101	Gebracht wurde aus/ins [Ziel] [Objekt] 4 (Einheiten).
+69102	[Gebracht wurde aus/ins Grab der Königsmutter [Chentit]-kaues Hetja-Brot [x Einheiten] und Bier [x Einheiten].
+69103	... Pezen-Brot ...
+69104	Der Trankopferspender der Schlachtbank des Königs Iruka-Ptah.
+69105	... der Würdige Ptah-hetepu ...
+69106	--Zerstörung-- Krug der Sescher-Opfergabe, 4 (mal) Feige, 2 Portionen Wein, 2 Weinkrüge, 2 Portionen Wein, 2 Portionen Wein, 2 Portionen Wein, 2 (mal) Henefu-Kuchen, 2 (mal) Hebenenet-Kuchen, 2 [(aml) Isched-Frucht(?)], 2 (mal) jedes Frischgemüse, 2 (mal) Heneket-Opfer, 2 (mal) Gesu-Gebäck, 2 [(mal) ausgelöstes Fleisch ?], 2 (mal) Bestes des Altars.
+69107	mem-Früchte; Feigen
+69108	Der Senior-Verwalter der Provinz, Großer der Zehn von Oberägypten, Vorsitzender, Priester der Maat, Leiter der breiten Halle und Hüter des Geheimnisses über jeden Befehl des Königs Sechem-anch-Ptah.
+69109	Du (= der Schrein) glänzt wie eine Speckschwarte (Fettsache).
+69110	Ein Opfer, das der König gibt, ein Opfer, das Anubis, [der vor der Gotteshalle ist], 〈〈gibt〉:
+69111	Ein Opfer, das der König gibt: Ein Totenopfer für ihn am Neujahrstag (Fest), Thot-Fest, Jahresanfang (ein Fest), Wag-Fest (Totenfest), Fest des Sokar, Großes Fest (ein Totenfest), Der Brand (ein Fest), Heraustreten des Min (Fest), Monatsfest des Sadj, Erster des Monats (Fest zum Monatsanfang), Semdet (Halbmonatsfest am 15. Tag des Monats) und an jedem täglichen Fest für Ni-anch-Chnum.
+69112	Der Aufseher der Nagelpfleger des Palastes und Vertrauter des Königs, ein von seinem Herrn Geliebter, Ni-anch-Chnum.
+69113	Der Vorsteher der Nagelpfleger des Palastes und Vertrauter des Königs Ni-anch-Chnum.
+69114	Steh auf, ⸢damit⸣ [du] ⸢rein seist⸣ [und damit] dein [Ka rein sei].
+69115	Horus wird dich [mit] kühlem Wasser reinigen.
+69116	〈deine Reinigung〉 ist die Reinigung der Tefnut.
+69117	[Werde rein!]
+69118	[Deine] ⸢Mutter⸣ [Nut], ⸢die Große Vereinigerin⸣, [wird dich reinigen], sie wird dich schützend umfangen.
+69119	"[Du hast deinen Kopf empfangen und] deine Knochen [sind] dir [vereinigt worden]", sagt Geb.
+69120	"Das Übel, das an Pepi ist, ist beendet worden; das Übel, das an ihm ist, wird aufhören", sagt Atum.
+69121	Der Aufseher der Prospekteure Nep...
+69122	Vorsteher der Fänger von Fischen und Vögeln.
+69123	Handelt vortrefflich, Leute, fügt (das Fangnetz) zusammen!
+69124	Komm, geh durch, sei wachsam!
+69125	Der Vorsteher der Nagelpfleger des Palastes, Vertrauter des Königs, Hüter des Geheimnisses Ni-anch-Chnum und die Verwalterin des Königsvermögens Chentit-kaues.
+69126	Der Vorsteher der Nagelpfleger des Palastes, Versorgter bei dem großen Gott, Chnum-hetepu.
+69127	Das Blasen auf der Flöte.
+69128	He Sänger, auf Ton deines Mundes setze ich ein.
+69129	Anch-redwi-nisut.
+69130	Das Schlagen.
+69131	Das Singen - mache es mit diesem für die (beiden) 'Göttlichen Brüder'! Fang doch für sie an!
+69132	Einer, der kniet.
+69133	Eine Sängerin; eine Sängerin; eine Sängerin; eine Sängerin; eine Sängerin; eine Sängerin.
+69134	Tanz (bzw. tanzen oderTänzerin); Tanz (bzw. tanzen oderTänzerin); Tanz (bzw. tanzen oderTänzerin); Tanz (bzw. tanzen oderTänzerin); Tanz (bzw. tanzen oderTänzerin); Tanz (bzw. tanzen oderTänzerin); Tanz (bzw. tanzen oderTänzerin).
+69135	Osiris Pepi Neferkare, Horus hat dich vollständig mit seinem Auge als Opfergabe gefüllt.
+69136	$sḫp.t$-Bier, 2.
+69137	... 36 ...
+69138	[Objekt] 2 〈Spatien〉 4 〈Spatien〉.
+69139	(Zwischeneintrag:) Halle
+69140	Erzeugnis: 〈Spatien〉.
+69141	Phyle 1: 〈Spatien〉.
+69142	Halle: 〈Spatien〉 4, 4, 〈Spatium〉, 4 --Zerstörung--
+69143	Der Diener der Stiftung ... ist es, der spricht:
+69144	Eine Mitteilung ist es für den [Herrn, l.h.]g. wie folgt: Die ganze Umgebung des Herrn, l.[h.g.] ist wohlbehalten und unversehrt an allen ihren Plätzen durch [die Gunst] des Month, des Herrn von Theben und (durch) [Amun, den Herr] des Throns der beiden Länder.
+69145	... sein wie ...
+69146	Siehe, der Diener da hat veranlaßt, ....
+69147	... zum Diener da.
+69148	Eine Mitteilung ist es zu dem Herrn, l.h.g..
+69149	Gut ist, wenn der Herr, l.h.g., es hört.
+69150	(Adresse): ... (dem)[Herrn,] l.h.g. dem Tempel[vorsteher] Ren-senebu, l.[h.g.]
+69151	Wam-Früchte des Sebekhotep
+69152	Christusdorn-Früchte der Meri-es der Tochter der Im
+69153	Der Aufseher der Priester von (der Pyramidenanlage) 'Die Vollkommenheit des Pepj dauert' Chenti-ka.
+69154	Malz des hati-a-Fürsten Sebekhotep
+69155	... indem sie ebendso sind wie die, die gemacht wurden für Pa-Re, ganz genau so.
+69156	Ich werde veranlassen, daß man mich rühmt wegen ihnen und ich werde nicht zulassen, daß man mich tadelt.
+69157	Wie nützlich ist das, was mein Herr, l.h.g. gemacht hat, (nämlich) daß man Leute zu mir gesandt hat, um sie zu lehren und um sie (darin) zu unterweisen, wie der große (Arbeits)-Auftrag ausgeführt werden soll.
+69158	Wie klug ist es, daß mein Herr beschlossen hat, das machen zu lassen, was man noch nicht gemacht hatte für Pa-Re in dieser Art, denn die welche hier sind, sind (doch wie) große Kinder.
+69159	(Nur) die Menschen, welche in der Art dieser Menschen sind, die mein Herr, l.h.g. gesandt hat, sind auch solche, welche fähig sind und welche meine Unterweisung aufnehmen können, da sie Ausländer in der Art sind, die man in der Zeit des User-Maat-Re-setep-en-Re (Ramses II.), l.h.g, deines vollkommenen (Groß)vaters, gebracht hatte, und sie sagten zu uns: 'Wir waren der Reichtum(?) in den Haushalten der Großen', und sie nehmen die Instruktionen an, weil sie fähig sind, alles das zu tun, was man ihnen befiehlt.
+69160	Eine Sendung ist es, um zu veranlassen, daß man (=der König) 〈es〉 weiß.
+69161	Regierungsjahr 2, 3. Monat, Tag 20.
+69162	Ein einzelner Esel war 2 Männern zugeteilt.
+69163	[...] Sa-[sopdu] [...] Horemsaef, l.h.g.
+69164	Eine Mitteilung [...] [...] an allen ihren [Plätzen].
+69165	(und) '... das Kollegium, welches dort ist, ohne es ebenso zu tun, wenn du deswegen sendest,' - (so) sagte er
+69166	Aussenden ... wegen(?) dem Acht-geben-lassen(?) ... der hohe Beamte ...
+69167	(Adresse:) Dem Herrn, l.h.g., dem Hausvorsteher [...], l.h.g., von Sa-sopdu. Regierungsjahr 25, dritter(?) Monat des Sommers, [Tag] 16(?).
+69168	Regierungsjahr 25, dritter(?) Monat des Sommers, [Tag] 16(?).
+69169	Osiris Unas, öffne deine Augen, damit du mit ihnen sehen kannst.
+69170	... der Schreiber Ramose.
+69171	Bitte gib 10 Deben an Piay und gib 50 ... .
+69172	Man ... zu mir, da ich hier bin, mit dir gemeinsam stehend (in?) ...
+69173	Gib 50 Handvoll Heu zu dem Handwerker, so sagte ich zu dir, und du sagtest: 'gib (es) ihm' zu dem Wächter, der das Heu bewachte.
+69174	[---] er/ihn in [---] er/ihn/sein wie einer, der (?) [---]
+69175	[--- empfin]g 90 Schläge, wobei er wie [---]
+69176	[---] mit dem Erz.
+69177	Nicht trauerte (?) [---]
+69178	Dann vergrößerte/rühmte er (?) [---]
+69179	[--- tran]k Wasser aus/mit/in (?) [s]einem [---]
+69180	Er [---]
+69181	[---] freute er sich übermäßig.
+69182	Er war wie einer, der [---]
+69183	[---] stellte eine Falle.
+69184	[---], nachdem ich für ihn eine Ehefrau bestimmt (?) hatte.
+69185	[---] Tage, wobei er (sich verhält), als wäre er seine Hausherrin [---]
+69186	[---] seine Adergeflechte (?), wobei er ein/in/mit [---] war [---]
+69187	[---] zugrunde gegangen/gehen durch seine Finger.
+69188	Er ist einer, der [---] erzeugte/erschuf (?).
+69189	[---] [---]-Öl und mit Salbe.
+69190	Er sah den Schrecken [---]
+69191	[---] geschwächt sein wie (durch) Zaubersprüche (?).
+69192	Er hat [---] noch nicht [---]
+69193	Er stellte s[ie/es (?) ---]
+69194	[---] für seine große/bedeutende Herrin.
+69195	Seine Gemahlin fuhr nordwärts und süd[wärts ---]
+69196	[---] diesbezüglich.
+69197	Man sprach (oder: wird sprechen) über die Zerstörung des Landes [---]
+69198	Komm!"
+69199	Dann wird/soll man zu der [---] (kommen).

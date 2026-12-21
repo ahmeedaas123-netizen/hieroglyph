@@ -1,0 +1,100 @@
+38600	Ich gebe Natron.
+38601	Ich gebe ein Opfer.
+38602	Wet-ka.
+38603	Du wirst nicht weggehen, bleib für Teti stehen.
+38604	Das ist Geb.
+38605	[Wasser der Wasserspende], 1;
+38606	[Festduft]öl, 1;
+38607	bestes Zedernöl, [1], (und bestes) libysches Salböl, 1;
+38608	Beutel [grüne Augenschminke, 1], (und Beutel) schwarze Augenschminke, [1];
+38609	[Paar Zeugstreifen, 1];
+38610	[Weihrauch] (aufs) Feuer, [1];
+38611	[Sei gegrüßt, Atum, sei gegrüßt], ⸢Chepri⸣, der von selbst entstand - du bist hoch in diesem deinem Namen 'Hügel', du entstehst in [diesem deinem Namen] Chepri.
+38612	Sei gegrüßt, Horusauge, [das er] mit [seinen beiden Händen] ⸢zusammen⸣ [ausgerüstet hat].
+38613	[Er läßt nicht zu, daß] du auf die Westlichen [hörst].
+38614	Er läßt [nicht] zu, [daß du auf die Östlichen hörs]t.
+38615	[Er läßt nicht zu, daß du auf die] ⸢Nördlichen⸣ [hörst].
+38616	Er wird [nicht] zulassen, [daß du auf die Südlichen hörst].
+38617	Er wird [nicht] zulassen, daß du auf die in der Mitte der Erde/Welt Befindlichen hörst.
+38618	Er ist es, [der dich ausgestattet hat].
+38619	[Merire ist es], der dich gebaut hat.
+38620	Du sollst für ihn alles gut tun, [was er dir sagt, wohin auch immer] er geht.
+38621	Du sollst [ihm] jeden Baum reichen/herbeitragen, der in dir ist und der in dir entstehen wird.
+38622	Du sollst ihm alles Brot und Bier reichen/herbeitragen, die in dir sind und die in dir entstehen werden.
+38623	[Du sollst (es)] ⸢ihm⸣ zu jedem Ort bringen, an dem sein Herz (zu sein) wünscht.
+38624	Die Türen, [die auf dir sind], stehen still [wie 'Pfeiler seiner Mutter'].
+38625	Sie werden sich [nicht] für die Westlichen öffnen.
+38626	[Sie] ⸢können⸣ sich nicht [für] die Östlichen öffnen.
+38627	[Sie werden sich nicht für] ⸢die in der Mitte⸣ [der Erde/Welt] ⸢Befindlichen⸣ [öffnen].
+38628	[... in] deinem [Namen] 'Stadt'.
+38629	[...] in deinem Namen ['Stadt'].
+38630	[Merire] ist wahrlich [Horus, der sein Auge ausgestattet hat mit seinen beiden Händen zusammen].
+38631	⸢Merire⸣ [wird dich als Stadt bauen].
+38632	[Du sollst] für Merire [alles Gute tun];
+38633	[Du sollst nicht auf die Westlichen] hören.
+38634	[Du sollst nicht auf] die Südlichen [hören].
+38635	Dieser [Merire ist es], der dich gebaut hat.
+38636	[Du sollst für ihn alles tun], was er ⸢dir⸣ sagt, [wohin auch immer Merire geht].
+38637	Du sollst diesem Merire die vereinten Wasser reichen/herbeitragen, [die in dir sind ... die in dir] entstehen werden.
+38638	[... der in dir] entstehen wird.
+38639	[...] alles [...], was [in dir] entstehen wird.
+38640	[...] Merire [...] sie öffnen sich [...]
+38641	[NN] (von der) Phyle 1 - Siegelabdruck des Vorstehers der Chentuschi am Palast ...
+38642	Scheschi möge den Westen finden, indem er zu dem Großen Gott erhoben ist, (nämlich) der Vorsteher jeder Arbeit des Königs, Kammerdiener des Königs, Leiter des Volkes (und) Pfeiler der Leopardenhaut Neferseschemre.
+38643	Ein Opfer, das der König gebe und Osiris, der Herr von Busiris, und Chontamenti, der Herr von Abydos, (nämlich) ein Totenopfer für sie am Wag-Fest und am Thoth-Fest.
+38644	Die Versorgte bei dem großen Gott, dem Herrn des Himmels, Henti.
+38645	Ein Totenopfer für ihn am Monatsanfangsfest, am Monatsmittefest, täglich (dem) Königsdiener und Geheimrat des Königs an seinem jeweiligen Platz {{Hesi}}.
+38646	Osiris Pepi, nimm dir das [Horus]auge, [wenn es hinunterschlüpft(?)].
+38647	⸢$ḥbnn.t$-Brot⸣, [2 Portionen].
+38648	An offering which the king gives and Osiris, lord of Busiris, foremost of the westerners, great god, lord of Abydos:
+38649	an invocation offering of bread, beer, bulls and fowl of the king's acquaintance, one truly beloved of his lord, who fills the heart of the king with his splendour, his beloved of the day until nightfall,
+38650	I am one generous, who gives things from the possession of the estate which the Majesty of my lord had given to me.
+38651	Der Opferbedarf für deinen Ka.
+38652	he caused his assignments to come.
+38653	At the Valley of Hesi have I made the boundary."
+38654	[...] setz dich auf [deinen metallenen] ⸢Thron⸣.
+38655	Wende dich um zu deinem Haus, wende dich um.
+38656	Dein Erbe, der auf deinem Thron ist, baut Gerste an, so daß Tausende existieren, und er baut Emmer an [...] und er [macht] dein Jahresopfer damit.
+38657	O, hüte dich vor [...]!
+38658	Isis, die Große
+38659	Horus, der Sohn des <Osiris>, des Triumphierenden
+38660	Dein Ka sei mit Wein versehen.
+38661	Der Versorgte durch Osiris [Neferseschemre].
+38662	Der Vorsteher jeder Arbeit des Königs und Diener des Königs Scheschi.
+38663	{{Der Vorsteher der Priester an der}} Teti-Pyramide, [{{sein Sohn NN}}].
+38664	Ich ebenso (Ausruf der 2. Person).
+38665	Siehe: Er (= Djadu-Halle) ist groß.
+38666	[Ein Opfer, das König gibt, ein Opfer, das Anubis,] der Herr der Nekropole, [gibt:] Ein Totenopfer für sie am Neujahrstag (Fest), Thot-Fest, Wag-Fest (Totenfest), Jahresanfang (ein Fest), Fest des Sokar, Brand (ein Fest) ...
+38667	(Er möge) begraben werden --Zerstörung--
+38668	Ein Totenopfer für ihn am Neujahrstag (Fest), --Zerstörung--, am Wag-Totenfest, Fest des Sokar, Großes Fest (ein Totenfest) --Zerstörung--.
+38669	Wer, der bei mir ist, ist der, der sagt, er schafft (es) in der Zeit?
+38670	Fordere mich auf (zu singen)!
+38671	--Zerstörung-- (Holz) bearbeiten --Zerstörung--
+38672	Der Verwalter des Königsvermögens, Vorsteher der Totenpriester, ein von seinem Herrn Geliebter, Versorgter beim großen Gott und Hüter des Geheimnisses seines Herrn Nefer-hetepu.
+38673	Ein von seinem Herrn Geliebter Nefer-hetepu.
+38674	Der Versorgte bei seinem Herrn Nefer-hetepu.
+38675	Des Würdigen Nefer-hetepu Opferausstattung, täglich.
+38676	Ein Opfer, das der König gibt, ein Opfer, das Anubis gibt für ihn täglich und ewiglich.
+38677	Der Opfer[⸮bedarf?]: Ein Totenopfer für ihn, Frühstück ("Waschung des Mundes") und Weihrauch.
+38678	[Königskartusche]: Vollkommener Gott, der groß an Kraft ist, der Herr der Beiden Länder und der Herr des Rituals: Men-Maat-Re, der mit seinem Arm handelt, der Sohn des Re, der Hunderttausende niedertritt: Sety-mer-en-Ptah, dem Leben gegeben sei wie Re, dessen [... Keule?...] geschlagen hat ... die Fremdländer ...
+38679	[König]: Horus, der mit kräftigem Arm, der Herr des Rituals, der die Fremdländer schlägt und seine Widersacher niederwirft.
+38680	[Geiergöttin]: Wadjet, sie gibt Kraft wie Re und sie gibt Leben und Wohlergehen wie Re.
+38681	[hinter dem König]: Aller Schutz, Leben und Dauer und alle Gesundheit seien hinter ihm alle wie Re.
+38682	Horus: Ka-nacht-chai-em-Waset-seanch-tawi
+38683	--Zerstörung-- Westen/Totenreich --Zerstörung--
+38684	[Der Mund des Teti ist (voll) mit Weihrauch], Teti's Lippen sind (voll) mit Myrrhenharz.
+38685	Teti wird aus dem Gefilde deines Kas, (o Gott), [in das Opfergefilde] hinabsteigen.
+38686	[Teti's Leben(sunterhalt?) ist mehr als das(/der?) (des) Jahr(es)], Teti's ⸢Darreichung⸣ ist mehr als die Nilüberschwemmung.
+38687	O Ka des Teti, hol herbei, damit Teti zusammen mit dir essen kann.
+38688	Spruch, um den Chontamenti zur Unterwelt herausgehen zu lassen, indem er hinter dem Kopf der Mumie ist.
+38689	Allereinzigster, einziger Gott ohnegleichen, Herr der beiden Udjat-Augen, durch den man sieht, und der beiden Ohren mit gutem Gehör ("tapfer an Hören"), mögest du an Leben und Wohlergehen riechen mit deiner Nase als (der des) Nefertem!
+38690	Kenner der Zunge*, an seinem Herzen verwundet, der die Meldung dem wiederbringt, der ihn entsandt hatte, mögest du die Glieder des Osiris NN leiten, um sie zu bewachen!
+38691	Sie sollen sich ewig nicht von ihm entfernen!
+38692	Dieser Spruch ist rings um den Sarg des Chontamenti zu schreiben.
+38693	Osiris Neith, nimm dir das Horusauge, das er dem Seth (wieder) abgenommen hat.
+38694	$[Rechte Seite des Bildfeldes, oberes Register: stehende Frau in Anbetungsgestus, nach links gewandt]$: ⏎ Königsgemahlinnen.
+38695	Worte sprechen: "Frieden (sei) mit dir, o Horus, [Herr des Palastes], ..., ohne zu verringern den König von Hermopolis Magna."
+38696	He Mann, pass auf bei seinem (= Getreideähren) Ablegen!
+38697	Alle(s) Wachteln ... !
+38698	[...tj...].
+38699	Ein Opfer, das der König gibt: Er möge bestattet werden in der Nekropole der westlichen Bestattungsstätte indem er sehr schön alt ist, der Versorgte beim großen Gott und einzige Freund (des Königs) Tjy.

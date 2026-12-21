@@ -1,0 +1,100 @@
+79900	Bewege deine Arme nach deinem Wunsch.
+79901	Schu steigt auf und beseitigt die Mauern und entfernt die Mauern [an der Grenze, o Pepi] mit vorderen Plätzen.
+79902	[Kann ich euch (Mauern) etwa nicht beseitigen, kann ich euch nicht entfernen] von der Grenze dieses Pepi mit vorderen Plätzen?
+79903	Hei - 4 Mal.
+79904	Veranlasse, daß dies dir gehört.
+79905	Das Horusauge ist bei dir.
+79906	Ach mögest du es haben, indem es dauert, indem es [...], damit du zum Horizont gehst an der Spitze der Nicht-Untergehenden und die zum 'Ausgespannten' (See) Gehörigen leitest.
+79907	Osiris wacht auf, der müde Gott erwacht, der Gott steht auf, der Gott hat Macht über [seinen] Leib.
+79908	Dieser Pepi wacht auf, der müde Gott erwacht, der Gott steht auf, der Gott hat Macht über seinen Leib.
+79909	Pepi ist als Gott ausgestattet.
+79910	[Der vom Schrein(?)/der Hirte(?) steht auf], die ⸢beiden⸣ Neunheiten setzen sich.
+79911	[Steh auf!]
+79912	[Komm in Frieden zu Re, Bote des Großen Gottes!]
+79913	[Du sollst also zum] ⸢Himmel⸣ [gehen] und aus dem Tor des Horizonts herausgehen.
+79914	Geb wird dich auf deinem Thron etablieren, indem du ewig lebst, indem du ba-mächtig bist als ein Gott und angesehen als ein Gott, indem du Macht hast über deinen Körper wie ein Gott, wie der [Ba] an der Spitze der Lebenden, wie die Macht an der Spitze der Achs.
+79915	Dieser Pepi soll leben, ausgestattet als ein Gott, seine Knochen verknüpft als Osiris, der ⸢hinter⸣ [seinem Ach] hergegangen ist.
+79916	[Du bist] aus Heliopolis [gekommen], Pepi, geschützt, nachdem dir dein Herz [in deinen Leib gegeben wurde, dein Gesicht das eines Schakals, dein Körper der des Atum, dein Ba in dir, deine Macht] ⸢um dich herum⸣, Isis vor dir und Nephthys hinter dir.
+79917	Schu und Tefnut sind es, die dich leiten, wenn du aus [Heliopolis] kommst.
+79918	[O] Pepi!
+79919	Horus [kommt zu dir, versehen mit seinen Bas - Hapi, Duamutef, Amset, Qebehsenuef].
+79920	[Sie werden dir diesen deinen Namen 'Nicht-Untergehender' holen] und du wirst nicht untergehen, du wirst nicht vergehen.
+79921	Deine Schwester Qebehut hat dich an der Großen Treppe an der Mündung des Sees gereinigt und du bist ihnen als Schakal erschienen, wie Horus, der an der Spitze der Lebenden ist, wie Geb, der an der Spitze der Neunheit ist, wie Osiris, der an der Spitze der Ach-Geister ist, [damit du den Ach-Geistern Befehle erteilst und die Nicht-Untergehenden leitest].
+79922	[(Aber) der Gott ist gelöst worden, der Gott hat Macht über seinen Körper], (also) ist dieser Pepi gelöst worden, hat dieser Pepi Macht über seinen Körper.
+79923	Steh auf für Horus, damit er dich zu einem Ach mache und dich führe.
+79924	Du sollst also zum [Himmel] emporsteigen; deine [Mutter] Nut [wird dich empfangen] und sie wird deinen Arm fassen; du sollst nicht beengt sein, du sollst nicht ächzen.
+79925	Du bist erschienen als Gott, dein Gesicht das eines Schakals, wie Osiris, jener Ba, der in Nedit ist, [jene Macht die in der Großen Stadt ist].
+79926	Pepi wird nicht von der Erde umschlossen werden, Ichet-utet wird nicht von der Erde umschlossen werden.
+79927	Du [erteilst] den Göttern [Befehle] wie die Macht, die an der Spitze der Mächte ist.
+79928	Ich habe um dich [geklagt am Grab], ich habe den, der gegen dich handelte, in ein Zurückweichen(?)/mit ...(?) geschlagen.
+79929	Du sollst also leben [und dich aufgrund deiner Stärke/aus deiner (eigenen) Kraft] ⸢erheben⸣.
+79930	Horus kommt zu dir, du Pepi, damit er für dich das tue, [was er für] seinen Vater Osiris [getan hat].
+79931	Du wirst leben wie die im Himmel leben, du wirst existieren mehr [als die auf Erden existieren].
+79932	Erhebe dich [aus] deiner (eigenen) Kraft!
+79933	Steigst [du zum Himmel] empor, [wird dich] Nut wie Orion [gebären].
+79934	[Du] wirst über deinen Körper verfügen [und dich vor deinem Feind retten].
+79935	[Ich habe dich beweint.]
+79936	[Ich habe um dich geklagt.]
+79937	Ich werde [dich nicht] vergessen.
+79938	Du wirst zu deinen [Monatsanfangfesten] geboren werden und [als] Gott leben.
+79939	[O] du ⸢Pepi⸣!
+79940	[Lege deinen Leib an] und ⸢komm⸣ zu Horus in Ewigkeit!
+79941	Das Anfügen (= Auftragen der Farbe) auf die Statue.
+79942	... an jedem Platz von ihnen durch die Gunst [des Königs von Ober]-und Unterägypten, [Chai]cheper[re], der gerechtfertigt ist.
+79943	... der Brief des Herrn, l.h.g. an den Diener da.
+79944	... dieses [Schriftstück], das gebracht wurde zum Diener da.
+79945	... Eine Mit[teilung] ... sein/er ... zum/für den Großen der Zehn von Oberägypten In...
+79946	... in diesem Fall ...
+79947	... bringen(?) von Produkten ...
+79948	Spruch, um sich in den Phönix zu verwandeln.
+79949	Als Urzeitlicher möge ich fliegen!
+79950	Als Chepri möge ich entstehen!
+79951	Als Pflanzen möge ich fest sein!
+79952	Als Geheimnis - Variante: Schildkröte - möge ich versteckt sein/war ich versteckt!
+79953	Die Früchte gehören dem Gott, der den Bedarf ihrer Leiber kennt.
+79954	Ich bin das Gestern, den die Vier, diese 7 Uräen (sic) als Gestalt im Westen anerkannt haben.
+79955	Der Große, der mitten in seinem Leib als dieser Gott leuchtet, Seth und Thot, die zu ihnen gehören im Prozeß, Oh Vorsteher von Letopolis zusammen mit den Bas von Heliopolis, die Flut, die zwischen ihnen ist.
+79956	An diesem Tag bin ich gekommen, unter den Göttern erschienen und gelöst.
+79957	O lebende Sonne aller Menschen, durch dessen Schönheit man gesund ist, durch deinen Anblick ... wenn er aufgeht!
+79958	Er sagt nicht: Hätte ich doch!, sondern er bleibt auf dem rechten Weg, bis er die Versordung erreicht.
+79959	Möge [ich] dich anbeten, wenn du erscheinst.
+79960	Ich bin ein hoher Beamter von denen, die der Herrscher erschafft.
+79961	Möge er mir ein schönes Begräbnis und eine Bestattung im Bezirk der Gelobten unter dem Ka eines jeden Tages als das, was Wa-en-Re, das Licht aller Menschen, macht, gewähren.
+79962	O lebender Aton, gewähre ihm Hunderttausende von Jubiläumsfesten ... täglich auf Erden, indem er wunderschön und Träger der Ewigkeit ist, genau wie du!
+79963	... Ehrfurcht vor ihm ist (ebenso) in ihren Herzen wie vor dem Sohn, der wirkungsmächtig für den ist, der [ihn] geschaffen hat.
+79964	... Nahrung(?) gemäß dem, was du befohlen hast ... die ... dessen, was dein Ka gibt.
+79965	Du [gibst] dem Armen ... alle(?) ..., der baut/erschafft(?) meine ...
+79966	... er gebe/veranlasse ... zu(?) mir ... das, was er macht ...
+79967	[Möge er] mir ein Begräbnis gewähren.
+79968	Möge [er] mir ... innerhalb von Achetaton gewähren.
+79969	Ein Opfer, das der König gebe und Anubis, 'Der auf seinem Berge', 'Der in wt Befindliche', der Herr der Nekropole, (nämlich) ein schönes Begräbnis im schönen Westen in ihrem Grab der Nekropole, (für) die Schmückerin des Königs, die Wächterin des Min Nefertjentet.
+79970	Das Betrachten jedes Huftieres der Wüste [...(die gebracht werden o.ä.)] aus den Gütern und Dörfern der [Toten]stiftung.
+79971	Anedjti (9. u.äg. Gau von Busiris): ... des Userkaf.
+79972	[I am] one beloved of the people, one who is at the fore of his equals.
+79973	I acted as the seventh in the actions for Amun, lord [of ... ... ...]. (??)
+79974	Der Aufseher der Totenpriester und Scheunenschreiber Nefer.
+79975	Der Totenpriester und Gefolgsmann Fetek-ta.
+79976	Der Schreiber Chnum-hetepu; der Totenpriester und Leiter der Arbeitermannschaft Memi.
+79977	Der Totenpriester Demedj; der Totenpriester Seti-mu (?); der Totenpriester und Nagelpfleger Redji-i; der Totenpriester und Barbier Tjiu; der Totenpriester und Leiter der Arbeitermannschaft Ni-su-qed; der Totenpriester und Leiter der Arbeitermannschaft Memi; der Gefolgsmann Fetek-ta; der Totenpriester und Gefolgsmann Chnum-hetepu; der Scheunenschreiber Nefer.
+79978	Der Aufseher der Nagelpfleger des Palastes, Verwalter des Königsvermögens und Wab-Priester des Königs Chnum-hetepu.
+79979	Ein Balsamierer; ein Klageweib; ein Balsamierer.
+79980	Ein Opfer, das der König gibt, ein Opfer, das Anubis, Erster der Gotteshalle, 〈〈gibt〉〉:
+79981	Er möge bestattet sein in der Nekropole, indem er sehr schön alt ist, der Herr der Ehrwürdigkeit, Vorsteher der Nagelpfleger des Palastes, Vertrauter des Königs, Geheimrat und Versorgter beim großen Gott Chnum-hetepu.
+79982	Der Vorsteher der Nagelpfleger des Palastes, der Vertraute des Königs und Versorgter beim großen Gott Chnum-hetepu.
+79983	Das Stehen vor dem Grab des Vorstehers der Nagelpfleger des Palastes Chnum-hetepu.
+79984	Das Niederlegen des Totenopfers seitens eines Balsamierers.
+79985	Das Darbringen (des Weins) seitens eines Balsamierers.
+79986	Pepi Neferkare reinigt sich und nimmt für sich seinen reinen Platz ein, der im Himmel ist.
+79987	Pepi Neferkare wird dauern und seine schönen Plätze werden dauern, wenn Pepi Neferkare für sich seinen reinen Platz, der am Bug der Barke des Re ist, einnimmt.
+79988	Die Schiffsleute aber, die Re um den Horizont herumführen, sie sind es, die Pepi Neferkare um den Horizont herumführen werden.
+79989	Pepi Neferkare wird richten, er wird die Zwei (Kontrahenten, Horus und Seth) richten, er wird dem, der größer/älter ist als er, Befehle erteilen.
+79990	Re wird Pepi Neferkare reinigen und er wird ihn schützen vor dem, was ihm übel angetan werden könnte.
+79991	Dein Befinden sei so wie das Leben Millionen Mal!
+79992	Möge Ha, der Herr des Westens, für dich handeln, wie er wünscht, 〈möge〉 Anubis, der Herr des Begräbnisses 〈für dich handeln, wie er wünscht.〉
+79993	(Sie) haben dein Haus zerhackt, nachdem sie jede Sache weggenommen hat, die in ihm war, um den Izezi stark zu machen.
+79994	Willst du kühl bleiben deswegen?
+79995	Ich wünschte, du holst zu dir, den der hier ist an deine Seite, - lieber, als daß ich deinen Sohn sehen (muß) bei dem Sohn des Izezi.
+79996	Erhebe dich und eile du gegen ihn.
+79997	Möge dein Sohn dein Haus festigen, wie du gefestigt hast das Haus deines Vaters.
+79998	Steuerbord, zur Seite des Wassers bis zur Fahrrinne des Schiffs!
+79999	Der Vorsteher jeder Arbeit des Königs im ganzen Land und Meister der königlichen Schreiber (Architekt?) Zezi.

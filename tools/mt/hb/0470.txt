@@ -1,0 +1,100 @@
+47000	Ich bin "Überfluß".
+47001	(Meine) Gestalt ist Atum - Variante: Chepri.
+47002	Das "Erdenhaar" (=Pflanzen) des Atum ist für mich.
+47003	Ich habe Letopolis betreten.
+47004	Möge ich als der Glänzende herausgehen!
+47005	Ich bin Osiris NN, gerechtfertigt, der die Figuren der Menschen ewig sehen kann.
+47006	Wer diesen Spruch kennt, dessen Rechtfertigung ist das auf der Erde und im Totenreich.
+47007	Er tut alle Taten der Lebenden.
+47008	Es ist der Schutz des Großen Gottes.
+47009	Er fand es, nachdem er sich zur Durchführung der Revision der Heiligtümer aufgemacht hatte.
+47010	Ein 〈St〉arker begleitete ihn, als er es von ihm (dem Gott) durch Preisung erbat.
+47011	Er brachte es als eine Sensation zum König, daß er sehe, was darauf stand.
+47012	Es war ein unerschautet und unerhörtes Geheimnis.
+47013	Der diesen Spruch rezitiert sei rein und gesäubert, ohne sich Frauen genähert und Kleinvieh oder Fische gegessen zu haben.
+47014	Dabei sei ein Skarabäus aus Nephrit, geformt und mit Gold überzogen, an das Herz des Mannes gelegt, an dem die Mundöffnung vollzogen wurde und eine Salbung mit bestem Öl.
+47015	Über ihn als Zauberspruch zu sprechen:
+47016	Mein Herz meiner Mutter - zweimal - mein Brustorgan in meiner Gestalt, erhebe dich nicht als Zeuge gegen mich, stelle dich mir nicht im Gerichtshof entgegen, widersetze dich mir nicht vor dem Wägemeister!
+47017	Du bist die Ka-Kraft in meinem Leib, ein Chnum, der meinen Körper wohlerhält.
+47018	Zum schönen Ort sollst du herausgehen!
+47019	Mögest du uns dorthin zuweisen!
+47020	Mache den Namen des(?) Hofstaates nicht stinkend ...Lücke... Menschen als Stehende - Variante: in seiner Zeit am schönen Ort.
+47021	Hören ist die Freude des Richtenden.
+47022	Sage keine Lüge gegen mich neben dem Großen Gott!
+47023	Siehe, du bist gezählt, so daß du existierst!
+47024	Das Bringen des (ausgelösten) Fleisches.
+47025	Osiris Neith, nimm dir diejenigen, die du an Land bringst (?).
+47026	Es lebe mein (sc. des Königs) Vater "Re-heqa-achti, der im Horizont [jubelt in] seinem Namen [Re, der Vater], der als Aton gekommen ist]" (=Aton), der Leben für immer und ewig gibt.
+47027	Die Herrin der Beiden Länder, [Nof]re[tete, sie lebe für immer und] ewig.
+47028	Es lebe mein (sc. des Königs) Vater "[Re]-heqa-[achti], der im Horizont [jubelt in seinem Namen Re, der Vater, der als Aton gekommen ist]" (=Aton), der Leben für immer und ewig gibt.
+47029	Es lebe mein (sc. des Königs) Vater "Re-heqa-achti, der [im Horizont] jubelt [in seinem Namen Re, der Vater, der als Aton gekommen ist]" (=Aton), der Leben für immer und ewig gibt.
+47030	Die Herrin der Beiden Länder, Nofretete, [sie] lebe für immer und ewig.
+47031	3000 (Einheiten) Weihrauch, 5000 (Einheiten) Festduftöl, 2000 (Einheiten) Hekenu-Öl, 1000 (Einheiten) Nechenem-Öl,  3000 (Einheiten) Tewaut-Salböl, 5000 (Einheiten) Bestes Öl des Zedernöls, 90000 (Einheiten) Bestes Öl des Tjechenu-Öls, 1000 (Einheiten) des Sefetj-Öls.
+47032	Re, dein Morgen, Himmelsbewohner, dein Morgen ist für diese{n} Neith, den Herrn aller Dinge.
+47033	Dir selbst gehören alle Dinge, Neiths Ka gehören alle Dinge, dir selbst gehören alle Dinge.
+47034	Der einzige Freund (des Königs), der beliebte Palastleiter Wep-em-nefret.
+47035	[...] (finden) Gott, wenn er (weg)geht.
+47036	[...] 'Messer'-Kanal [...] sein(en) Vater Osiris, die emporgestiegen ist, eilend (?), (bringen).
+47037	O $Hḏhḏ$, Fährmann des 'Messer'-Kanals!
+47038	Bring diese [Fähre] dem Pepi, damit er in ihr zum Opfergefilde übersetze und [sich] auf die westliche Seite des Opfergefildes [begebe] hinter den beiden großen Göttern und höre, was sie sagen.
+47039	Verzögert sich, daß du sie bringst/Bringst du sie nicht sofort [diesem Pepi, wird Schu dich ergreifen und] Tefnut dich [packen], wird Tefnut dich packen und Schu dich ergreifen, und Re wird [nicht] im Horizont scheinen, so daß [jeder Gott ihn] sehen könnte.
+47040	Der Versorgte beim großen Gott, Aufseher der Chentuschi des Palastes Nefer-went.
+47041	Komm doch, der Vogel landet.
+47042	Welcher bei mir ist, schließ dich ihr (= der Spannleine) an!
+47043	Das Netz ist ...
+47044	Vorsteher der... Iri.
+47045	Ach-nebi.
+47046	[ein weiblicher Personenname]hi.
+47047	[...] Osiris Neith!
+47048	Ich werde dir das Horusauge an deinem Kopf befestigen.
+47049	...], um [die Proskynese/Huldigung als sein Eigentum] in Empfang zu nehmen.
+47050	[Wenn ein Mensch] es für einen Gott tut, um seinen (des Gottes) Namen zu verherrlichen, [dann wird] der (betreffende) Gott [seinen (d.h. des Menschen)] Namen aussprechen. (?)
+47051	Tausend (an) Brot, tausend (an) Bier, tausend (an) Alabaster, tausend (an) Kleidung, tausend (an) [Geflügel], tausend (an) Rind für die Versorgte bei dem Großen Gott Isi.
+47052	Der Wab-Priester des Königs und Verwalter des Königsvermögens Kai-sedjau.
+47053	Festduftöl, 1[+1];
+47054	twAwt-Öl, 1[+1];
+47055	bestes Zedernöl, 2, (und) libysches Salböl, 2;
+47056	zwei Beutel: grüne Augenschminke, [...], (und) schwarze Augenschminke, 1[+1];
+47057	(Opferliste:) Paar Zeugstreifen, 2;
+47058	setz dich doch!; Sns-Gebäck, 1[+1],
+47059	(und) ein Dwjw-Krug (als) Frühstück; wt-Brot, [...];
+47060	rtH-Brot und zwei HTA-Brote, 2;
+47061	vier Sns-Gebäck(stücke) und jm-tA-Brot, 1;
+47062	xnf-Kuchen und vier jdAt-Brote, [...];
+47063	gib hinter dich, Totenpriester!, [...];
+47064	vier(mal) Zwiebeln, [...];
+47065	Vorderschenkel und jwa-Fleisch, [...];
+47066	swt-Fleischstück und spHt-Fleischstücke (an Rippen), [...];
+47067	ASrt-Grillklein und Leber, [...];
+47068	Milz und Ha-Fleischstücke, [...];
+47069	Fleisch vom Vorderteil, 2;
+47070	sr-Gans und Trp-Gans oder -Ente, 2;
+47071	zt-Gans oder -Ente und r,-Gans, 2;
+47072	Taube und zjf-Brot, 2;
+47073	zwei Sat-Kuchen und npAt-Kuchen, 2;
+47074	zwei Portionen von jeder Sache und jede süße (Sache), 2;
+47075	alle Jahresfeste, Brothälften und pDw-Opferspeisen, 2;
+47076	das Erste/Beste vom Opferständer, 2
+47077	[...] ꜥfꜣ-Pflanze [...]
+47078	Thot, geh, ergreife den Feind diese{s}〈r〉 Neith [für Osiris].
+47079	Spruch, um aus Rosetau herauszugehen
+47080	Ich bin der Große, der sein Licht erschaffen hat.
+47081	Gereinigt ist der Ausfluß, der aus dir geflossen ist.
+47082	Sein Name ist als Rosetau erschaffen (?).
+47083	Mögest du das Volk sehen!
+47084	Einzigartiger, nämlich der, den Re umkreist, siehe, ich habe zu dir gesprochen, Osiris.
+47085	Ich bin einer mit Gotteswürde.
+47086	Ich rede, und es geschieht ("Ich sage Geschehen").
+47087	Ich kann nicht von dir abgewehrt werden, Osiris.
+47088	[Erhebe dich, Geb, wecke dir] diesen deinen [Ach auf], damit dein $mnzꜣ$-Krug dauere, damit dein $mnzꜣ$-Krug dauere.
+47089	Denn ⸢du bist⸣ [der Ach], ⸢den⸣ [Nephthys mit ihrer linken Brust] ⸢gestillt hat⸣.
+47090	[Osiris hat dir die Achs gegeben], Pepi Neferkare, und du hast das Horusauge genommen.
+47091	Er wird [sich] deinen Arm nehmen/dich beim Arm nehmen, Pepi Neferkare, [nachdem] ⸢Sokar⸣, [der an der Spitze von $Pḏw$ ist, dich gereinigt hat, zu deinem Thron, der im Wassergebiet (des Himmels) ist].
+47092	[Richte dich auf, du Ach], Pepi Neferkare, setz dich und ⸢speise⸣!
+47093	Möge dein Ka sich setzen und [Brot] essen [zusammen mit dir, unaufhörlich, bis in alle Ewigkeit].
+47094	Dies/So ist dein Gehen [wie (das des) Stellvertreters des Osiris]:
+47095	[Mögest du], großer [Stier], zu den [grünen] Gefilden [übersetzen], [zu den] reinen [Stätten des Re].
+47096	[Richte] ⸢dich⸣ [auf, du] Ach, [Pepi Neferkare]!
+47097	[Dein Wasser gehört dir], deine ⸢Wasserfülle⸣ gehört dir, dein ⸢Ausfluß⸣, der aus dem Fauligen des Osiris gekommen ist, gehört dir.
+47098	Es öffnen sich dir [die Türflügel des Himmels, es gehen die Türflügel des Wassergebietes (des Himmels) für dich auf].
+47099	"Wende dich um", ⸢sagt⸣ [Isis], "[zieh] in [Frieden]", [sagt Nephthys, nachdem jede deinen Vater] ⸢Osiris⸣ [gesehen hat] an jenem Tag des Fangens mit dem Wurfholz(?).

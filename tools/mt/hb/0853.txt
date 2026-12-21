@@ -1,0 +1,100 @@
+85300	Er wird nicht vor mir gerettet.
+85301	Als Ptah habe ich mich hingesetzt.
+85302	Als Thot habe ich Macht ausgeübt.
+85303	Als Atum bin ich vermögend gewesen.
+85304	Möge ich mit meinen Füßen laufen.
+85305	Möge ich mit meinem Mund reden, um meine Feinde zu suchen.
+85306	Mach, komm doch!
+85307	Zieh du doch - ich handle, so dass du loben wirst!
+85308	Das Zerlegen des Fleisches.
+85309	Der Totenpriester Shepsipuptah.
+85310	Ein Schreiber des Gutsvorstehers, der tut was sein Herr lobt.
+85311	Ein Liebling seines Herrn.
+85312	Ein Schreiber des Gutsvorstehers, ein Liebling seines Herrn.
+85313	[Lebe, lebe!]
+85314	[Sei lebendig, sei lebendig in] diesem deinem [Namen, der bei den Göttern ist], indem du erschienen bist als Wepiu, [wie die Ba-Macht(?)], die an der Spitze der Lebenden ist, [wie] die $sḫm$-Macht, [die an der Spitze der Achs ist].
+85315	[Dieser] Pepi [ist Thot].
+85316	Dieser Pepi [...]: höre, Osiris.
+85317	Osiris Unas, nimm dir das Horusauge, das sie verschlungen haben.
+85318	Christusdornfrucht, 2 (Portionen).
+85319	Ein anderer Spruch, um die Bas von Pe zu kennen
+85320	Ihr wißt es nicht.
+85321	Re ist es, der es ihm übergab, als Ausgleich für die Verletzung an seinem Auge als das, was Re zu Horus sagte:
+85322	"Laß mich dies sehen, was mit deinem Auge geschehen ist",
+85323	... als er es anschaute.
+85324	Und Re sagte zu Horus:
+85325	"Schau mal auf den schwarzen Eber dort!"
+85326	Er (Horus) schaute ihn dann an.
+85327	"Siehe, mein Auge (fühlt sich an) wie jene Wunde, die Seth meinem Auge beigebracht hat".
+85328	Dann fiel er in Ohnmacht ("verschluckte er sein Herz").
+85329	"Legt ihn auf sein Bett, damit er gesund wird!
+85330	Das ist Seth, der sich für ihn* in einen schwarzen Eber verwandelt hat".
+85331	Dann brannte er jene Wunde aus, die in Horus Auge war.
+85332	"Das Schwein sei für Horus tabu!
+85333	Er soll gesund werden!".
+85334	So geschah es, daß das Schwein für Horus tabu wurde durch die Götter, die hinter ihm standen, nachdem (nämlich) Horus, als er klein war, seine Schlachtung aus seinen Eseln, aus seinen Ziegen und aus seinen Schweinen bestanden hatte.
+85335	Und von Amset, Hapi, Duamutef und Qebehsenuef ist Horus der Vater.
+85336	Versetze aus dieser meiner Generation ein Brüderpaar nach Pe, ein Brüderpaar nach Hierakonpolis, indem sie bei mir sind, (mir) zugeteilt in Ewigkeit!
+85337	Die Erde soll grünen!
+85338	Der Aufruhe soll verebben!"
+85339	(So) entstand sein Name "Horus-auf-seinem-Papyrus".
+85340	Das ist Amset.
+85341	Das ist Hapi.
+85342	Impy, sein Sohn Izi.
+85343	'Ich mache (es).'
+85344	... sein ... für den Ka des Vorstehers des Aton-Tempels ...
+85345	... Vorsteher des Atontempels Meryt-Neith ...
+85346	... Vorsteher des Atontempels ...
+85347	Osiris Neith, nimm dir das Horusauge, [das zauberreiche ...], damit du damit siehst.
+85348	Den Osiris lobpreisen (und) seinen Ba zu seinen Opfergaben (und) seinen Speiseopfern gelangen lassen; Rezitation:
+85349	" . . . der . . . Farbe (Haut, Färbung?)!"
+85350	" . . . der Mächtige in  . . .!"
+85351	"Osiris-Chontamenti, komm zu deinen Opfergaben!"
+85352	"Osiris-Chontamenti, komm zu deinem Leib!"
+85353	"Osiris-Chontamenti, komm in den Tempel!"
+85354	"Osiris Nes-ba-neb-Djed selig, du sollst keinen Mangel leiden!"
+85355	"Osiris Nes-ba-neb-Djed selig, dein Fleisch ist von Gold, es kann nicht vergehen!"
+85356	"Osiris Nes-ba-neb-Djed selig, dein Skelett ist von Silber, es kann nicht zu Grunde gehen in alle Ewigkeit!"
+85357	"Osiris Nes-ba-neb-Djed selig, komm zu deiner Erscheinungsform!"
+85358	"Osiris Nes-ba-neb-Djed selig, komm zu deinem Götterbild!"
+85359	"Abydos öffnet ihre beiden Arme, um dich zu empfangen!"
+85360	"[Osiris] Nes-ba-neb-Djed selig, komm zu [deiner/m] . . .!"
+85361	"Osiris Nes-ba-neb-Djed selig, lass dich nieder in deiner/m . . .!"
+85362	"Das verehrungswürdige Abydos frohlockt, dich zu [sehen?]!"
+85363	"Ihr (Abydos) Herr ist geschmückt ('bekleidet'), [ihr] Herr ist in festlicher Stimmung unter deinem Namen!"
+85364	"Herakleopolis ist im Jauchzen!"
+85365	"'Der nicht ertrunken ist' (Osiris), komm zu deiner ⸢Wohnstätte⸣!"
+85366	"'In der Unterwelt Befindlicher' (Osiris), komm zu deinen Opfern!"
+85367	"Komm zu deinem Triumph ("Fest"), den dir dein Sohn Horus bereitet hat!"
+85368	"Osiris Nes-ba-neb-Djed selig ist der Triumphierende!"
+85369	"Ich führe seinen Ba zum Tempelbezirk des Re!"
+85370	"Ihre Flamme (ist es), die für ihn strahlt in eurem (der Götter) Namen!"
+85371	"Kommet in sein Gefolge, erleuchtet für ihn die Wege bis er an seinem Platz in der Schetait ruht!"
+85372	"Chenti-en-irti, bringe du mir [meinen] Vater!"
+85373	"'I' (Thot), mache ihn mächtig durch deine wirkungsmächtigen Verklärungen (Zaubersprüche)!"
+85374	"Jun (Osiris), he, komm zu (deinem) Triumph (Fest)!"
+85375	"Die 'Tochter des Re' ist gekommen mit ihrer Zauberkraft!"
+85376	"Horus, he, du [. . .] deinen Vater!"
+85377	"'I' (Thot) (war es), die ihn rief (und) er kam!"
+85378	"Seine Opfergaben (sind?) deine [. . .] (und) er beräuchert dich!"
+85379	"Freude (und) Jubel(hymne) sind in den Tränen ("dem Weinen") des Horus!"
+85380	"Jubeln herrscht (ist entstanden) (nun) in ganz Abydos!"
+85381	"[. . .] ist zufrieden(?) [. . .]!"
+85382	"Jedermann ist erfreut über Osiris, den 'Herrn der Götter'!"
+85383	"Seine Knochen sind . . . (?) (und) Re ist froh!"
+85384	"Naref bleibt bestehen für immer und ewig!"
+85385	"O Herr, komm zu deiner Stadt, die dir dein Sohn Horus auf Erden gegründet hat!"
+85386	"Die Propheten (Priester) beten zu deinem Bilde!"
+85387	"Der Vorlesepriester rezitiert die (Opfer)ritualanweisungen (und) stattet dich mit dem aus, dessen du bedarfst ('versieht deinen Bedarf', d.h. die Bestandteile des Horusauges) als (vollständiges) Horusauge!"
+85388	"Osiris-Chontamenti, komm zu deinen Opferbroten (und zu) deinem Haus!"
+85389	"Osiris-Chontamenti, komm (doch)" - vier Mal (wiederholen) - "Osiris Nes-ba-neb-Djed selig, komm (doch)" - vier Mal (wiederholen)!"
+85390	Ptah-schepsesu und seine Frau Iti.
+85391	... zu dem Ort an dem dein Sohn dort(=ich) ist und die Rede (?) hört ...
+85392	Der Diener dort(=ich) wird alles tun, was ... der Sekretär deinem Sohn(=mir) befohlen hat.
+85393	Was angeht die Frau, wegen der der Sekretär zu deinem Sohn(=mir) wegen meiner Klage geschickt hat:
+85394	Der Königsnoble und Vorsteher der Dolmetscher Jri.
+85395	[...], damit 〈er〉 (?) an dir ⸢vorbeigehen kann⸣.
+85396	[...] [Herrn] von Busiris, [...] für den Versorgten bei dem großen Gott, dem Herrn des Himmels, [...] Min [...].
+85397	Er wird sich also erheben; seine Dritte ist Sothis mit reinen Plätzen.
+85398	Die beiden Schilfbündel des Himmels sind {für mich} für diesen Meri-Re, den Horus der Götter, hingelegt worden, damit er zu Re zur Achet übersetze.
+85399	Er wird für sich seinen Thron empfangen, der im Binsengefilde ist.

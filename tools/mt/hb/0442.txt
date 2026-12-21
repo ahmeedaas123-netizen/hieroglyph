@@ -1,0 +1,100 @@
+44200	"ich werde dich nicht bei mir eintreten lassen", sagt die "Entgegenstellende"(?), der Türsturz dieses Tores, "solange du nicht meinen Namen nennst".
+44201	"Du wirst nicht über mich hinweg eintreten", sagt der Fußboden dieses Tores, "solange du nicht meinen Namen nennst".
+44202	Dein Name ist "Langhornrind/Ochse des Geb".
+44203	"Ich werde dir nicht aufmachen", sagt der Riegel dieses Tores, "solange du nicht meinen Namen nennst".
+44204	Dein Name ist "Zehe von Stütze-seiner-Mutter".
+44205	"Ich werde dir nicht aufmachen und nicht zulassen, daß du bei mir eintrittst", sagt der Pförtner dieses Tores, "solange du mir nicht meinen Namen genannt hast".
+44206	"Ich(sic) werde dich nicht bei uns eintreten lassen", sagen die Querhölzer dieses Tores, "solange du nicht unseren Namen nennst".
+44207	Euer Name ist "Brut der Renenutet".
+44208	"Du kennst uns.
+44209	Deshalb sollst du vorübergehen!"
+44210	"Wir werden dich nicht auf uns treten lassen", sagen die Bodenplatten der Halle der Doppelten Maat.
+44211	Ich bin doch rein!
+44212	"Weil du den Namen dein〈er〉 Füß〈e〉 nicht kennst, mit denen du auf mich trittst!
+44213	Nenne sie* mir also!"
+44214	"Einführender(?) des Ha(?)"* ist der Name meines rechten Fußes.
+44215	Der Name meines linken Fußes ist "Der für Hathor den Himmel öffnet".
+44216	"So tritt (auf uns)!
+44217	Denn du kennst uns."
+44218	"Ich werde dich nicht anmelden", sagt der Pförtner dieser Halle, "solange du nicht meinen Namen nennst".
+44219	"Welchem diensttuenden Gott soll ich dich denn anmelden?"
+44220	Sage es dem Dolmetscher der Beiden Länder!
+44221	"Und wer ist das?"
+44222	Der Dolmetscher der Beiden Länder ist Thot.
+44223	"Siehe, (da bin) ich!" sagt Thot.
+44224	"Wie bist du beschaffen (was ist deine Angelegenheit)?"
+44225	Ich bin rein von Sünden, bin vor dem Zank des Diensthabenden geschützt.
+44226	"Du gehörst nicht zu denen.
+44227	Und 〈w〉em soll ich dich melden?"
+44228	Du sollst mich dem melden mit einem Dach aus Feuer, dessen (des Dachs (sic)) Mauer ein (sic: Sg.) lebendiger Uräus ist, während der Fußboden seines (des Gottes) Hauses aus Flußwasser besteht.
+44229	"Wer ist das denn?"
+44230	Siehe, du bist angemeldet!
+44231	Dein Brot ist das Udjat-Auge
+44232	Dein Bier ist das Udjat-Auge
+44233	Man wird dir auf Erden Totenopfer als Udjat-Auge geben".
+44234	Osiris NN, gerechtfertigt, wehrt ihn ab (sic).
+44235	Ein anderer Spruch, um die Beiden Meret abzuwehren
+44236	Euer Scheitel ist in meinem Zauber (?).
+44237	Ich bin einer, der in der Abendbarke aufgeht.
+44238	Ich bin Horus, Osiris Sohn.
+44239	Nun komme ich, um meinen Vater Osiris zu sehen.
+44240	Wasser der Wasserspende, [1];
+44241	Weihrauch, 1;
+44242	Brandopfer, 1;
+44243	Beutel grüne Augenschminke, 2, (und Beutel) schwarze Augenschminke, 2;
+44244	Die Chentit-kaues.
+44245	Das Bringen des Totenopfers seitens seiner Dörfer Unterägyptens am täglichen Fest für den Verwalter des Königsvermögens Nefer-nisut.
+44246	Das Herauskommen aus den Marschen hin zu ... [--Zerstörung--].
+44247	Das Grab für Ba und Schatten öffnen, um am Tage herauszugehen, um über die Füße zu verfügen durch NN, gerechtfertigt:
+44248	Schließe, indem du geschlossen bist, für meinen Ba, der darin ist, Horusauge!
+44249	Ich bin gerettet worden.
+44250	Mein "Schönes" ist an Res Scheitel befestigt.
+44251	Mögest du weit ausschreiten ("den Schritt strecken")!
+44252	Strecke das Knie!
+44253	Bereite mir die Wege!
+44254	Groß ist mein Fleisch, das Widerspenstige.
+44255	Ich bin Horus, der Schützer seines Vaters.
+44256	Ich bin es, der durch seine Stimme seinen Vater geholt hat und seine Mutter geholt hat.
+44257	Ich öffne den Weg für den, dder über seine Füße verfügt,
+44258	damit er den Großen Gott im Innern der Barke des Re sehe, der die Bas zählt.
+44259	Mein Ba ist dort ganz vorne unter dem (Sg.!) Zähler der Jahre.
+44260	Lasse mir meinen Ba gerettet sein, Horusauge,
+44261	damit er meinen Schmuck an Res Scheitel befestige!
+44262	Dämmerung euren Gesichtern, Gliederhüter des Osiris!
+44263	Mein Ba ist nicht eingesperrt.
+44264	Mein Schatten ist unbewacht.
+44265	Der Weg steht meinem Ba und meinem Schatten offen und meiner Ach-Gestalt,
+44266	damit er den Gott im Innern des Schreins sehe am Tag der Ba-Zählung,
+44267	damit er die Rede Osiris weitersage und denen mit geheimen Orten, den Gliederhütern des Osiris, die die Bas der Achs/"Verklärten" bewachen und die Schatten des Toten wegschließen, die mir Böses angetan haben und mir Böses antun werden.
+44268	Geh! Lauf!
+44269	Der Weg gehört mir und deinem Ka mit dir als Ba.
+44270	Ausgestattete "Verklärte", sie führen dich,
+44271	so daß du dich an die Spitze der Großen setzen kannst, deren Plätze an der Spitze sind.
+44272	Du wirst nicht von den Gliederhütern des Osiris eingesperrt, die die Toten bewachen und wegschließen.
+44273	Du wirst nicht von der Erde eingesperrt werden.
+44274	Du sollst nicht der sein, den die Hörnerträger verwundet haben.
+44275	Du bist einer, der seiner Füße mächtig ist, entfernt von deinem Leichnam auf Erden.
+44276	Doch das Innere der Gliederbewacher des Osiris.
+44277	Der Aktenschreiber des Königs in (dessen) Angesicht Inti.
+44278	Der Priester des Cheops, Verwalter des Königsvermögens, ein von seinem Herrn Geliebter, der Schreiber des Archivs --Zerstörung-- [Nefer-bau-Ptah].
+44279	[Geb wird seinem Erben], ⸢der erbt⸣, [kein Unrecht tun].
+44280	... das ich beachtet habe ...
+44281	1/8 und 1/160 ... und 1/16 ... und 1/3 -- 1/8 und 1/160 ... und 1/4 und 1/64 und 1/3 und 1/16 und 1/32.
+44282	... Re.
+44283	"Ich ..." ...
+44284	... Ramses-meri[amun], dem Leben gegeben ist ewiglich [und ewiglich] wie seinem Vater Re täglich.
+44285	... Gold wurde [nicht] aus den Fremdländern geholt ...
+44286	... einen Brunnen auf seinem (= Fremdland) Weg ...
+44287	... [Kein Fremdland existiert, das] du [nicht] betreten [hast].
+44288	[Jede Angelegenheit] erreicht ...
+44289	Kein Denkmal kam (zur Ausführung) ...
+44290	[Wenn] ⸢du⸣ [zu] dem ⸢Wasser⸣ sagst:
+44291	'Komm ...!'
+44292	[Sia (= Personifikation der Erkenntnis)] ist in deinem Herzen.
+44293	Der Sitz deiner [Zunge] ist die kar-Kapelle ...
+44294	... (o) [Her]rscher, LHG, unser Herr.
+44295	⸢Was⸣ [das Fremdland] I[ket] ⸢angeht⸣ ...
+44296	... Durst.
+44297	... wollte ...
+44298	(Denn) kein Wasser kam hervor ...
+44299	... Erzählung ..., denn deine ⸢Väter⸣ ... lieben dich ...

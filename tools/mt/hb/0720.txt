@@ -1,0 +1,100 @@
+72000	Werde [da]mit verbunden.
+72001	[…] oh Samanu.
+72002	[… …], wie der, der [auffliegt … an] ihrem hohen Ort […] [A]⸢mun⸣-Re (?), wenn er sich erhebt.
+72003	[… … oh] Samanu, der eingetaucht ist.
+72004	Siehe, [viele] ⸢Worte sind gegen dich⸣, oh Achu.
+72005	Du wirst sie vollends austrinken aus seinem [Becher].
+72006	[Seth] wird dich [empor]heben [mit (?)] seinem/r […].
+72007	〈Du〉 wirst dich nicht (mehr) erheben!
+72008	Dein Abbild wird nicht in [seinen (?)] Gliedern sein.
+72009	[Zu rezitieren] über $mjmj$-Körnerfrucht.
+72010	Werde zerrieben in Wasser.
+72011	[…] oh Samanu [… … …].
+72012	Er möge durch den großen Gott begraben werden in der Nekropole der westlichen Wüste nachdem er sehr schön alt geworden ist - (er, nämlich:) der Aufseher der Verwalter des Schatzhauses, Kai-em-anch.
+72013	Ein Totenopfer für ihn (an dem) Neujahrstag (Fest), Djehuti-Fest, Erster-des-Jahres-Fest, Wag-Fest (und) an jedem täglichen Fest, dem Verwalter des Königsvermögens, Kai-em-anch.
+72014	[Diese deine Wasserspenden], Osiris, diese deine Wasserspenden, o Neith, sind von deinem Sohn gekommen, [sind von] Horus [gekommen].
+72015	Ich habe es dir [unter] {dich} deine Sohlen gebracht.
+72016	Weihrauch, 2 Kügelchen.
+72017	Osiris-Chontamenti
+72018	Re-Harachte
+72019	Nun
+72020	die Barke des Re
+72021	Atum
+72022	Schu
+72023	Tefnut
+72024	Geb
+72025	Isis
+72026	Nephthys
+72027	"Nahrungshaus, die Allherrin"
+72028	"Dauerhafte(?) mit vorderem Platz"
+72029	Die sich dem Leben vereint, die Gescheckte
+72030	"Deren Name durch ihre Kunst machtvoll ist"
+72031	Stier, Gatte der Kühe
+72032	"Schöne Macht", schönes Steuerruder des Nordhimmels
+72033	"Himmelsumläufer, der die Beiden Länder führt", schönes Steuerruder des Westhimmels
+72034	"Vorderer, mitten im Haus der Roten/Rothaarigen", schönes Steuerruder des Südhimmels
+72035	Amesti
+72036	das Südliche Reichsheiligtum
+72037	das Nördliche Reichsheiligtum
+72038	die Nachtbarke
+72039	die Tagesbarke
+72040	Thot
+72041	die südlichen Götter
+72042	die nördlichen Götter
+72043	die östlichen Götter
+72044	die westlichen Götter
+72045	die kauernden Götter
+72046	die Opfer-Götter
+72047	die Horizont-Götter
+72048	die Feld-Götter
+72049	die Flammengötter
+72050	die Südseiten-Götter
+72051	die Nordseiten-Götter
+72052	die Westseiten-Götter
+72053	die Ostseiten-Götter
+72054	das Per-wer
+72055	das Per-neser
+72056	die Tore der Unterwelt
+72057	die verborgenen Zugänge
+72058	die verborgenen Türen
+72059	die Pförtner der Unterweltstore
+72060	die Verborgenen, die bewachen
+72061	die Hüter der Wüste, die Geschrei ausstoßen
+72062	die Hüter des Ödlandes, die ein freundliches ("gutes") Gesicht zeigen
+72063	die Löscher, die das Feuer im Westen löschen
+72064	Wennefer
+72065	Osiris-Lebensherr
+72066	Osiris-Allherr
+72067	Osiris der Bewachte
+72068	Osiris, Herr von Hermopolis(?)
+72069	Osiris in der Mehenet
+72070	Osiris, Bildner von Millionen
+72071	Osiris, Ba der Edlen (jr.j-pꜥ.t)
+72072	Osiris-Ptah-Lebensherr
+72073	Osiris, Vorsteher von Rosetau
+72074	Osiris in ? (Sokar?)
+72075	Osiris in Nedjefet
+72076	Osiris im Süden
+72077	Osiris in Netjeru
+72078	Osiris in Illahun
+72079	Osiris im Affen-Ort(?)
+72080	Osiris in der Erstreckung(?) des Sees, der seinem Ort vorsteht
+72081	Osiris an seinem Platz, der in Unterägypten liegt
+72082	Osiris an seinen Plätzen in Rosetau
+72083	Osiris als großer Säger(?)
+72084	Osiris, Herrscher der Unendlichkeit
+72085	Osiris der Erzeuger
+72086	Osiris, Herr von Dendara(?)
+72087	Osiris im Kampfgewühl(?)
+72088	Osiris-Fürst
+72089	Osiris mit Mumienbinde
+72090	Osiris in Rosetau
+72091	Osiris mitten im Sand
+72092	Osiris vorne in der Kühe-Halle
+72093	Osiris in Tjenenet
+72094	Osiris in der Ufer-Stadt
+72095	Osiris in den Marschen
+72096	Osiris in dem (Sarg?), den Horus getragen hat ("Getragener des Horus")
+72097	Osiris im Maati-Doppelhaus
+72098	Merire hat die Große (Uräusschlange) gesehen.
+72099	Merire hat die Große (Uräusschlange) empfangen.

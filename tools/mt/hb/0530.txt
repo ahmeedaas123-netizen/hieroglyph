@@ -1,0 +1,100 @@
+53000	Mein Körper ist die Herren von Cheraha.
+53001	Meine Brust ist der Großangesehene.
+53002	Mein Bauch und mein Rücken sind Sachmet.
+53003	Mein Hinterer ist das Horusauge.
+53004	Meine Schenkel und meine Waden sind Nut.
+53005	Meine Füße sind Ptah.
+53006	Meine Zehen sind Falkengötter.
+53007	[Kein Glied ist an mir(?)], indem es ohne einen Gott ist.
+53008	Thot ist (schützend?) vor meinem gesamten Körper.
+53009	Ich bin an jedem Tag Re.
+53010	Ich werde nicht an meinen Armen gepackt werden;
+53011	ich werde nicht an meinen Händen ergriffen werden.
+53012	Weder Menschen, noch Götter, noch "Verklärte", noch Tote, keine Menschen, keine Edlen, keine Volksmenge, keine Menschheit wird irgendeine Gewalttat an mir verüben.
+53013	Ich bin einer, der heil herausgeht, ohne daß sein Name [bekannt] ist.
+53014	Schauer von Jahrmillionen ist mein [Name], der fortgeht, fortgeht auf den Wegen der Vorgesetzten über die Abrechnung.
+53015	[---] ich bin anerkannt ("gezählt") wie Chepri.
+53016	Ich bin der Herr der Ureret-Krone.
+53017	Mein Platz ist mein [...].
+53018	Ich setze mich in das abgedämmte (Gebäude? Schiff?) bei ihm.
+53019	Ich bin Horus, der Millionen durchläuft ("betritt").
+53020	Mein Thron ist mir überwiesen,
+53021	Ich werde ihn beherrschen!
+53022	Siehe, der Mund, der sprach, wird schweigen.
+53023	(Denn) ich bin in richtigem Zustand.
+53024	Siehe, meine Gestalt ist umgedreht.
+53025	Ich bin Wennefer, Zeit um Zeit.
+53026	Sein Bedarf ist bei ihm einer um den anderen.
+53027	Er geht umher.
+53028	Nichts wird mir schlecht und übel zustoßen.
+53029	Aufruhr, den gibt es nicht gegen mich.
+53030	Ich bin [--] das Tor im Himmel, der den Thron beherrscht, der die Geburt an diesem Tag "geteilt/geöffnet" hat.
+53031	Es gibt kein Kind, das an diesem Tag die Straße des Gestern betritt.
+53032	Mensch für Mensch: Ich bin der, der euch beschützt für Millionen.
+53033	Ob ihr Himmelsbewohner, Erdbewohner, Südbewohner, Nordbewohner, Ostbewohner oder Westbewohner seid,
+53034	Die Furcht vor mir ist in euren Leibern.
+53035	Ich bin der mit vergoldetem Auge.
+53036	Ich werde nicht wiederum sterben.
+53037	Meine Kraft ist in euren Leibern.
+53038	Meine Gestalt ist vor mir.
+53039	Ich bin der, der nicht gekannt wird.
+53040	die "Rotgesichtigen" sind gegen mich.
+53041	Ich bin einer, der sich freut.
+53042	Diese Zeit hat keinen gefunden, den sie gegen mich geschaffen hätte.
+53043	Mein Name enthält sich allen Unheils.
+53044	Bedeutend sind die Sprüche, wenn meine Rede zu euch redet.
+53045	Ich bin der Leuchtende, der Mauer um Mauer, eine um die andere erleuchtet.
+53046	Keinem Tag fehlt sein Bedarf ("Es gibt nicht den Tag, der frei ist von seinem Bedarf").
+53047	Vorüber, vorüber geht, was vorüber, vorüber geht.
+53048	Siehe, ich habe dir gesagt:
+53049	Ich bin der Schößling, der aus dem Nun hervorgegangen ist.
+53050	Oh, der du mich erschaffen hast, ich bin der, der nicht betreten wird(?), der große Zusammengefügte im Innern des Gestern.
+53051	Die Urkunde des Zusammengefügten ist im Inneren meiner Hand.
+53052	Keinen gibt es, der mich kennt, noch kennen wird.
+53053	Keinen gibt es, der mich packt, noch packen wird.
+53054	Oh, du aus dem Ei, ich bin Horus, der Millionen vorsteht.
+53055	Meine Glut ist auf ihre Gesichter gerichtet, wenn sie gegen mich gesinnt sind.
+53056	Ich beherrsche meinen Thron.
+53057	Diese Zeit geht vorüber.
+53058	Der Weg ist mir geöffnet(?).
+53059	Ich bin von [allem] Übel erlöst.
+53060	Ich bin der Qfdnw-Affe aus Gold von 3 Ellen und 2 Fingerbreit ohne Arme und Beine, der in Memphis ist.
+53061	Der Aufwärter Tai.
+53062	Und man schenke Aufmerksamkeit deinem Haus gemäß dem Allerbesten, was der Herr, l.h.g., tut, indem er gesund ist und lebt, weil es (nur) der Herr, l.h.g. ist, der Alles erledigen kann, wenn es zu dem Diener herangebracht wird.
+53063	Eine Mitteilung wie folgt: Der Diener ließ gehen diese 〈?〉 des Schatzhauses (?) mit/seitens(?) Cheperet (?) ... wenn er stromauf kam.
+53064	Siehe, Seneb-eni geleitet ihn beim stromauf gehen, nachdem er registriert hatte diese Pflanzenfasern (Rohstoffe?).
+53065	Eine Mitteilung ist es an den Herrn, .l.h.g.
+53066	(Adresse): Dem Herrn, l.h.g. Gutsvorsteher Iy, l.h.g.
+53067	Worte sprechen: "(Ich) gebe dir (hiermit) alles Leben, <<alles>> Wohlergehen, alle Gesundheit, alle Freude, ???????????? auf dem Horusthron ewiglich."
+53068	Gib mir den schönen Atem, so dass ich dich täglich sehen kann.
+53069	Der Versorgte beim Gottr, Vorlesepriester Chui.
+53070	Der Senior-Schreiber Chui.
+53071	[… in] dem Hohen Gericht, das in Heliopolis ist, in dieser Nacht des [Fällens (?)] der Feinde.
+53072	Was das [Hohe] Gericht betrifft, [das in Heliopolis ist], (das sind) [Atum], ⸢Schu⸣ (und) Tefnut.
+53073	[Gebt] Lob[preis dem] Thot!
+53074	[Ich will] ⸢ihm⸣ Jubel [bereiten] jeden Tag.
+53075	Luft wurde dem Müd[herz]igen gegeben.
+53076	[Befriedet wurde das Herz des] ⸢Wen⸣[en]nefer LHG.
+53077	Osiris [wurde Rechtfertigung verschafft über den Feind, im Hohen Gericht] in Letopolis, in der Nacht des Kämpfens […].
+53078	[Was das Hohe Ger]richt [betrifft, das in] Letopolis [ist], [das sind Horus, Me]chenti-irti, [Thot … in] T[a]〈j〉ertef.
+53079	[Gebt Lo]bpreis dem Thot!
+53080	[Ich will ihm J]ubel ⸢bereiten⸣ jeden Tag.
+53081	Luft wurde [dem Müd]⸢herzigen⸣ gegeben.
+53082	[Befriedet wurde das Herz des Wenen]nefer ⸢LHG⸣.
+53083	Osiris ⸢wurde Rechtfertigung 〈verschafft〉⸣ über den Feind, im Gericht im Pe (und) [Dep], in [dieser] Nacht [des] ⸢Auf⸣stellens [...] von / für […], seine Wohltat (?) in diesem (?) Land des (?) Osiris [mit (?) dem Eigentum (?)] 〈seines〉 Vaters Osiris.
+53084	Was das Hohe Gericht betrifft, das in Pe (und) Dep ist, [das ist Horus, das ist Isis], das sind A⸢m⸣[set] (und) Hapi.
+53085	Gebt Lob[preis dem Thot]!
+53086	Ich will ihm Ju⸢bel⸣ bereiten ⸢jeden Tag⸣.
+53087	⸢Luft⸣ wurde dem [Müdherzigen] gegeben.
+53088	Befriedet wurde das [Herz des Wenennefer LHG].
+53089	[Gebt Lobpreis] ⸢dem⸣ Thot!
+53090	[Ich will ihm] Jubel [bereiten] jeden Tag.
+53091	[Luft wurde dem] Müdherzigen [gegeben].
+53092	[Be]friedet wurde das Herz ⸢des⸣ Wenennefer LHG.
+53093	[Osiris wurde Rechtfertigung verschafft über den F]eind, im Hohen Ge[rich]t, das in […] ist, in dieser Nacht [des Auf]⸢hackens⸣ der Erde [im Blut].
+53094	Osiris [wurde Rechtfertigung verschafft] über den Feind.
+53095	Kommen war, was Seth tat, zusammen mit seiner Bande, ⸢nachdem⸣ [sie ihre Gestalten in Kleinvieh] ⸢verwandelt hatten⸣.
+53096	Dann wurden [sie] geschlachtet vor [dem …] dieses erhabenen Gottes, in dieser Nacht des Aufhackens [der Erde … …].
+53097	⸢Gebt⸣ [Lobpreis dem Thot]!
+53098	[Ich will] ih[m] Jubel [bereiten] jeden Tag.
+53099	Luft wurde [dem] Müdherzigen gegeben.

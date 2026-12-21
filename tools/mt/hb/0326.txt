@@ -1,0 +1,100 @@
+32600	Horus Teti, er lebe ewiglich:
+32601	Tuender im Lieblingsort des Re (Sonnenheiligtum des Neferirkare):
+32602	Tag:
+32603	20 Pezen-Brote
+32604	Neuner Brauverhältnis: 60 (Einheiten).
+32605	16 (Einheiten) schöne Sachen.
+32606	15 (Einheiten) Bier.
+32607	3. Monat der Peret-Jahreszeit, letzter Tag.
+32608	Komplett Bezahltes; Priester; Vorsteher der Magazinverwaltung Iri
+32609	Erstes Regierungsjahr ..., Tag 10:
+32610	Listen(objekt): Pezen-Brot - neuner Brauverhältnis - schöne Sache
+32611	[(Abrechnung der)] Opferspeisen (das Reine) ...
+32612	Monatsletzter:
+32613	(Ort:) Gut des Kakai (Wirtschaftsanlage des Totentempels von Neferirkare)
+32614	(A:) 850 (Einheiten)
+32615	(B:) 450 (Einheiten) und 100 (Einheiten).
+32616	(C:) 200 (Einheiten) - 90 (Einheiten)
+32617	Soll-Bestand: (A=) 300 (Einheiten), (B=) 2100 (Einheiten), (C=) 300 (Einheiten), (C=) 300 (Einheiten).
+32618	Ist-Bestand der Lieferungen: (A=) 288 (Einheiten), (B=) 1190 (Einheiten, (C=) 300 (Einheiten), (D=) 300 (Einheiten).
+32619	Defizitzuwachs: (A=) [12] (Einheiten), (B=) 910 (Einheiten), (C=) komplett bezahlt, (D=) 100 (Einheiten).
+32620	Monatsbedarf(sabrechnung):
+32621	Soll-Bestandsgesamtsumme (=A) -  Ist-Spendenbestand (=B) - Restbetrag (=C)
+32622	360 (Einheiten Pezen-Brot)
+32623	2100 (Einheiten schöner Sachen zu A) - 1140 (Einheiten  zu B) - 960 (Einheiten zu C)
+32624	Anfang der Sprüche der großen Herzensfreude:
+32625	ohne ihresgleichen.
+32626	Schöner (ist sie) als jedermann.
+32627	Freundlich sind (ihre) umherblickenden Augen.
+32628	Lieblich sind ihr(e) redende(n) Lippe(n),
+32629	ohne dass sie zu Geschwätzigkeit (neigt).
+32630	Schlank ist (ihr) Hals,
+32631	hell ist (ihre) Brust.
+32632	Ihr Haar ist göttergleich (wörtl.: echtes Lapislazuli).
+32633	Ihr(e) Arm(e) (können) es mit Gold aufnehmen.
+32634	Ihre Finger sind wie Lotos.
+32635	Aufregend/Reizend (?) ist (ihr) Hintern.
+32636	Ihre Beine bringen ihre Vollkommenheit (erst richtig) rüber (d.h. ihre Beine sind das Tüpfelchen auf dem i?). (?)
+32637	Vollkommen ist {das Ohr} 〈ihr Gang〉, wenn sie über den Boden läuft.
+32638	Mit {ihrer Umarmung} 〈ihrem Lauf〉 erobert sie mein Herz.
+32639	Sie macht, dass sich (ihr) bei ihrem Anblick (stets) die Köpfe (wörtl.: Hälse) aller Männer zuwenden.
+32640	Jeder, der sie umarmt, ist erfreut -
+32641	er ist der Auserwählte unter den Liebenden.
+32642	Zweite Strophe:
+32643	Er lässt mich ein Leiden umfangen.
+32644	Er ist der Nachbar meines Vaterhauses (wörtl.: des Hauses meiner Mutter),
+32645	(aber) ich vermag nicht zu ihm zu gehen.
+32646	Mutter ist gut (dar)in, mich mit folgendem (Rat) zu versehen:
+32647	"Hör auf, nach ihm Ausschau zu halten!"
+32648	Siehe, mein Herz ist verärgert, wenn es an ihn (oder: daran) denkt!
+32649	Die Liebe zu ihm hat mich ergriffen.
+32650	Siehe, er ist durcheinander (wörtl.: ohne Verstand), wobei aber - wobei ich wie er bin.
+32651	Er kennt meine Wünsche nicht, ihn (zu) umarmen, und so schickte er (nicht) zu meiner Mutter (oder: Er kennt meine Wünsche nicht, ihn (zu) umarmen, und dass er nach meiner Mutter schickte.)
+32652	Komm zu mir, damit ich deine Vollkommenheit erblicke, (und) damit sich Vater und Mutter freuen!
+32653	Alle meine Verwandten sollen dir einhellig zujubeln!
+32654	Sie sollen dir zujubeln, Liebster!
+32655	Dritte Strophe:
+32656	Ihre Schönheit zu bewundern, in ihrem Haus zu sitzen (wörtl.: während ich ... sitze), (das) beabsichtigt mein Herz
+32657	Unterwegs begegne ich Mehy auf dem Streitwagen (wörtl.: Pferdegespann), zusammen mit seinen Lieblingen.
+32658	Ich kann mich nicht vor ihm (zusammen)reißen.
+32659	Ungehemmt gehe ich an ihm vorbei.
+32660	Schau, Fluss wie Weg - 〈ich〉 kenne meinen Platz nicht (mehr) (wörtl.: ich kenne nicht den Platz meiner Füße).
+32661	Warum erlaubst du dir bei Mehy (solche) Freiheiten?
+32662	"Siehe, ich gehöre zu ihm", sage ich (besser) zu ihm.
+32663	Vierte Strophe:
+32664	Es fliegt (nur so dahin), mein Herz - (ganz) hastig -, sooft ich an die Liebe zu dir denke.
+32665	Es lässt mich nicht wie (normale) Menschen laufen.
+32666	Es ist 〈aus〉 seinem Platz gesprungen.
+32667	〈Ich〉 kann keine Schminke an mein(e) Auge(n) geben.
+32668	〈Ich〉 kann mich auch gar nicht salben.
+32669	"Bleib nicht stehen,
+32670	Bleib gelassen,
+32671	der Liebste wird zu dir kommen - viele Augen (aber) ebenso!
+32672	Die Leute sollen nicht über mich sagen:
+32673	"Eine von Liebe betroffene Frau (ist sie)."
+32674	Fünfte Strophe:
+32675	Ich flehte die Goldene an,
+32676	ich rühmte ihre Majestät(ische Erscheinung).
+32677	Ich ließ die Herrin des Himmels hochleben.
+32678	Ich gab der Hathor Lobpreis, der Fürstin Ehre.
+32679	Ich wandte mich an sie, damit sie meine Bitten erhört.
+32680	Sie möge mir (meine) Prinzessin übergeben.
+32681	Sie kam selbst, um mich zu sehen.
+32682	Wie großartig ist das, was mir geschah!
+32683	Ich war entzückt, ich war erfreut, ich fühlte mich ausgezeichnet, sooft gesagt wird: "Heh, schau, sie (ist es)!"
+32684	Drei Tage inklusive gestern waren (es), seit ich namentlich um sie gebeten habe (wörtl.: seit ich um ihren Namen gebeten habe).
+32685	Sie verließ mich vor fünf Tagen.
+32686	Sechste Strophe:
+32687	Ich ging in der Nähe seines Hauses vorbei
+32688	(und) ich fand seine Tür offen.
+32689	Die Liebe zu ihm ergriff das Herz von jeder, die auf dem Weg lief.
+32690	ohne seinesgleichen.
+32691	Er schaute mich an, als ich vorbeiging.
+32692	Ich war (aber) allein in meinem Glück.
+32693	Wenn doch Mutter nur mein Herz kennte, würde sie zur (rechten) Zeit zu ihm gegangen sein.
+32694	O Goldene, gib dies in ihr Herz!
+32695	Dann will ich zu dem Liebsten eilen.
+32696	〈Ich〉 will ihn in Gegenwart seiner Gefährten liebkosen.
+32697	Ich schäme mich nicht (oder: ich klage (?) nicht wegen) der Leute.
+32698	Ich würde mich an ihrem Wissen, dass du mich kennst, erfreuen.
+32699	Ich würde Feste (zu Ehren) meiner Göttin feiern.

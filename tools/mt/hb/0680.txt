@@ -1,0 +1,100 @@
+68000	Schau(t), euer Schutz ist vorhanden (?).
+68001	Vor ihm verbringt ihr den Tag im Futter.
+68002	Als er in seinem Horizont unterging, hat er alles Böse abgewehrt.
+68003	Wahrlich, mir ... Länder und eure Häuser (???)
+68004	Wie schön ist, wenn du aufgehst!
+68005	Jene beiden Augen blickten, sich schämend (oder: weinend) [---]
+68006	[---] Nacht wie Tag in den Ländern und im Totenreich.
+68007	[---] lebte/wird leben [---]
+68008	[---] uns der/den Schöpfer der Schönheit.
+68009	Gehst du nicht auf, damit das Leben entsteht?
+68010	[---] Kleinvieh und (Großvieh-)Herden und Vögel ruf[en zu ihm].
+68011	[---] jeder [---], der in Ägypten war.
+68012	[Wie] schön [ist, wenn du aufgehst, ---]!
+68013	Die Herzen sind froh.
+68014	Ist (das) wie die Furcht eines Unwissenden?
+68015	Alle Leute und Geschöpfe werden dahinschwinden, während er [täglich neu (?)] geboren wird (?).
+68016	[---] Horus, der den Horizont durchquert, groß an Kraft, Einschüchterer (?) der [Widersacher] (?) [---]
+68017	[---] dein (?) [---] ist schön (für???) alle Leute, Amun-Re, 〈mein〉 Herr!
+68018	Mach[st (?) du ---]?
+68019	Du bist inmitten der Flut.
+68020	Die Krokodile sind zurückgewichen.
+68021	[---] die auf Erden [Lebend]en.
+68022	Du bist das Sonnenlicht und der Mond in den (?; oder: als die) beiden Augen des Nun.
+68023	[---] des Elenden (?), der zu dir ruft."
+68024	Sein Rest: (?)
+68025	Ich bin ein Elender, der kein [---] hat [---]
+68026	[---] [---]-Personen der beiden Ufer (Ägyptens), vermischt mit Krokodile[n] [---]
+68027	[...], der unteräg. Siegler, Einzige Freund, Vorlesepriester, Priestervorsteher, [...], Vater des Min(?), Gefolgsmann des Min, [...] Tjeti, [...], der Priestervorsteher, [...], der Geliebte seines Herrn(?) Tjeti.
+68028	Tausend an --Zerstörung--, tausend an --Zerstörung--, tausend an --Zerstörung--, tausend an --Zerstörung--, tausend an --Zerstörung--, tausend an --Zerstörung-- Ni-maat-Re.
+68029	Versorgter bei Anubis, der auf seinem Berge ist.
+68030	Ni-maat-Re
+68031	Das Herausnehmen der Reuse.
+68032	Rudere vorwärts zum Stier!
+68033	Der Gutsverwalter und einziger Freund (des großen Hauses)  Nianch-Pepi.
+68034	Der Aufseher der Priester Kai-em-anch.
+68035	[...], [du hast keine Mutter], die [dich] gebar, [unter den Menschen].
+68036	[Deine Mutter ist die große Wildkuh in Alkab, mit weißem Kopftuch], langem ⸢Haar⸣ [und prall hängenden Brüsten].
+68037	Richte dich doch auf [...]!
+68038	[Kleide dich in dieses dein Fransentuch], das vor dem Tempel ist, deine Keule [in deinem Arm, ..., deine Keule] in deiner Hand.
+68039	⸢Mögest du⸣ an der Spitze [der beiden Schreine] ⸢stehen⸣ [...].
+68040	⸢Du gehörst zu⸣ den Dauernden (Sternen ?), die am Tag ⸢im Gefolge⸣ [des Morgendlichen Gottes] ⸢leuchten⸣.
+68041	[..., der Gott wird nicht zurückweichen] ⸢von dem, was⸣ [er] ⸢gesagt hat⸣.
+68042	Er wird dir dein [Tausend] an Brot, dein Tausend an Bier, [dein Tausend an Rind, dein Tausend] an Geflügel, dein Tausend an allen Dingen, von denen ein Gott lebt, bereiten.
+68043	[Osiris Pepi, nimm (oder: sieh?) das weiße] Horus[auge, das er (als Kopfschmuck) angelegt hat].
+68044	Weiße $sẖ.t$-Körnerfrucht, [2] Portionen.
+68045	Tausend an Brot, tausend an Fladen, tausend an Bier, tausend an Rind, tausend an Geflügel, tausend an Alabaster, tausend an Kleidung.
+68046	... in Hut-ka-Ptah (Memphis).
+68047	... bei mir ankommen' - so sprachst du.
+68048	... schöne Gedanken.
+68049	Man hörte auf das, was du sagtest.
+68050	Du ließest herauslegen ...
+68051	... sagte zu mir: Du sollst in unser Haus gehen und du sollst den Stall betreten, dort wo sich die zwei Kisten befinden, neben der Schweinehürde ... gegenüber  dieser zwei Mühlsteine.
+68052	Und dort findest du diese zwei Löcher und die Geräte aus Kupfer sind darin.
+68053	Ich tat ebenso und ich selbst (?) war zusammen mit ...
+68054	Er war verschlossen mit Gips und man hatte mit zwei Siegelabdrucken versiegelt.
+68055	Wenn nicht ein Einziger davon weiß, so sollst du auch nicht deinen Vater davon wissen lassen
+68056	Ich sagte zu ihm: 'Im Gegenteil ... Siegel' - das sagte ich zu ihm.
+68057	Und eine weitere Mitteilung: Als ich die Kupfer(sachen)  des Pharao, l.h.g. genommen hatte, sagte man, ich solle sie zum Vorsteher des Schatzhauses des Pharao, l.h.g. geben und ich ... die Diener.
+68058	Er ergriff mich.
+68059	Laß sie übergeben, (damit) sie zum Pharao, l.h.g. gebracht werden - den Fund, den du gefunden hast.
+68060	〈Ich〉 sagte zu ihm: Keineswegs, ... [das sind?] die Geräte für die Arbeit, (also) diejenigen, welche unter der Aufsicht meines Großvaters waren.
+68061	Man kam, um sie zu suchen, aber man fand sie nicht.
+68062	Man nahm unsere 22 Arbeiter als Ersatz für sie.
+68063	Da berichtete mein Vater darüber dem Pharao, l.h.g.
+68064	Er wies sie (die Arbeiter) zu dem (Ort), an dem sie (jetzt noch) sind.
+68065	Aber ich werde sie zu dem Vorsteher des Schatzhauses  nehmen und (dann) veranlassen, daß man unsere Diener entlässt (aus?)  ...
+68066	... ihre ... - so sagte ich zu ihm.
+68067	Er [ließ es?] geschehen.
+68068	Ein Opfer, das der König gibt - ein Totenopfer für ihn am Neujahrstag (Fest), Thot-Fest, Jahresanfang (ein Fest), Wag-Fest (Totenfest), Fest des Sokar, Großes Fest (ein Totenfest), Der Brand (ein Fest), Heraustreten des Min (Fest), Monatsfest des Sadj, Abedu (Fest am 2. Tag nach Neumond), Semdet (Halbmonatsfest am 15. Tag des Monats) und täglich.
+68069	Seht, ich bin zum Sumpf hinabgestiegen;
+68070	Ich sah eine (heiratsfähige/geschlechtsreife) Frau darin (d.h. im Sumpf);
+68071	sie hatte nicht die Gestalt (?) der Menschen.
+68072	Ich möchte euch vorschlagen (wörtl.: sagen):
+68073	"Meine Kas/Lebensgeister sind in Jubel, (ihr) Hirten, (ihr) Männer!
+68074	{Sei wohlbehalten} 〈Begib〉 du (d.h. der große Überschwemmungsgott) dich (wohlbehalten) in das Innere deines Hauses!
+68075	(Denn) die Kühe (?) bleiben an ihrem Platz.
+68076	Kaum war nun das Land am frühen Morgen hell geworden, da wurde gemacht, wie er gesagt hatte, (indem/während (?)) diese (vorher erwähnte) Göttin ihm nun begegnete.
+68077	Der Bildhauer In-kaef.
+68078	Handwerker.
+68079	Sein (d.h. des Auges) Wasser werde (damit) behandelt.
+68080	Anfang der Nachbehandlung:
+68081	Ocker: 1, Bleiglanz: 1, Öl/Fett: 1.
+68082	(Die kranke Stelle) werde darüber verbunden 4 Tage lang.
+68083	Du sollst (d.h. den Verband (?)) überhaupt nicht stören!
+68084	Am zweiten Tag: Honig: 1, Bleiglanz: 1, 1 Tag lang.
+68085	(Die verletzte Stelle) werde darüber verbunden 2 Tage lang.
+68086	Blätter der Dornakazie: 1, Malachit: 1, Papyrus: 1, Johannisbrot: 1, Wasser: 1.
+68087	Werde in sein (d.h. des Auges) Inneres gegeben.
+68088	(Die kranke Stelle) werde 4 Tage lang darüber verbunden.
+68089	Eine alternative (?) Anweisung:
+68090	Werde an seinen (d.h. des Auges) „Rücken“ gegeben.
+68091	Ein anderes (Heilmittel) für das Abwehren von Krankheitsauslösern (?) in den Augen:
+68092	Bleiglanz: 1, $ṯr.w$-Ocker: 1.
+68093	Werde vermischt mit Öl/Fett: 1;
+68094	werde veranlasst, dass er trocknet;
+68095	(etwas) davon werde zerstoßen, nachdem er getrocknet ist.
+68096	Ein anderes (Heilmittel) zum Beseitigen von Weißen (Stellen) in den Augen:
+68097	Ein anderes Heilmittel zum Beseitigen von Blut in den Augen:
+68098	$ṯr.w$-Ocker: 1, Malachit: 4, Bleiglanz: 1, „Fauliges-Holz“-Droge: 1, Johannisbrot: 1, Wasser: 1.
+68099	Werde in Pflanzenbrei gegeben.

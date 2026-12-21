@@ -1,0 +1,100 @@
+59200	Onuris
+59201	Anubis, Vorsteher der Gotteshalle
+59202	Isis, die Göttliche, in allen ihren Name(n)
+59203	Schentayt
+59204	Neith und Selqet
+59205	die Himmelskuh
+59206	die 4 Meskhenet, die in Abydos sind:
+59207	die Große Meskhenet
+59208	die verständige Mekhenet
+59209	die Nützliche Mekhenet
+59210	die Gute Meskhenet
+59211	Amset
+59212	die Uräusschlange mitten im Tempel
+59213	die Götter, die die Unterwelt leiten
+59214	die Götter der beiden Quellöcher
+59215	die Götter und Göttin〈nen〉 in Abydos
+59216	Ober- und unterägyptisches Reichsheiligtum
+59217	die "Pensionäre" des Osiris
+59218	Osiris-Vorsteher-des-Westens
+59219	Osiris an allen seinen Plätzen
+59220	Osiris an seinem Platz in Oberägypten
+59221	Osiris in seinem Grab in Unterägypten
+59222	Osiris an jedem Ort wo sein Ka möchte
+59223	Osiris in allen seinen Hallen
+59224	Osiris in allen seinen Gestalten
+59225	Osiris in allen seinen Namen
+59226	Osiris in allen seinen Gründungen
+59227	Osiris mit allen seinen Kronen
+59228	Osiris mit all seinem Schmuck
+59229	Osiris in allen seinen Gräbern
+59230	Harendotes in jedem seinem Namen
+59231	Anubis, Vorsteher der Gotteshalle, in jedem seinem Namen
+59232	Anubis-Imiut
+59233	alle Götter und Göttinnen in [...]
+59234	Der Totenpriester Jpi.
+59235	Der Arzt am Palast, Anch.
+59236	He Fänger da, das ist Nahrung für Zezi.
+59237	Der Fürst und Hatia, der unteräg. Siegler, [...].
+59238	Der Schreiber [des Königs, Kammerdiener] des Königs, erster Diener des Aton im Atontempel in Achetaton, der Kammerherr und Oberarzt Pentu, der Gerechtfertigte, sagt:
+59239	[Der, der bei mir ist:] Rudere (und) sei vorsichtig weil ich untersuche.
+59240	Erbitte nicht (etwas) zugunsten jemandes, der im Unrecht ist! (?)
+59241	Stehe nicht [...] ebenso (?), ⏎ wie das, was aus dem Mund des [...] hervorkommt!
+59242	...] wer bis zum Tageslicht schläft [...
+59243	... ...] bezüglich deines Mundes, wenn du kämpfst. (?) ⏎ oder: Der mit vielem Gerede wird dich bekämpfen.
+59244	Daß du eine Äußerung (?) setzt, ist [... ...
+59245	--Zerstörung-- [Bezüglich des] Vorlesepriester, der kommen wird zu diesem Grab der Ewigkeit um zu opfern gemäß [jener Schrift wegen der Kunstfertigkeit des] Vorlesepriesters: Mache für mich das Ausstatten gemäß der Vorgabe seiner Schrift.
+59246	Es möge mir jede herrliche (und) erhabene Sache gemacht werden.
+59247	Als ich noch auf meinen Beinen lebte, [--Zerstörung-- (habe ich XY gemacht)] für das Totenopfer, wie ich es machte für [jeden] sehr [tref]flichen Edlen, --Zerstörung-- [meinem Vater] und meiner Mutter als Versorgte bei der Majestät meines Herrn.
+59248	4. Monat der Aussaat-Jahreszeit, 24. Tag.
+59249	Wenn mein Schreiben euch erreicht, so reist sehr schnell ab, um die Bleiglanz-Augenschminke für den Pharao, l.h.g. herzustellen, damit man sie (auch) eiligst bringen kann.
+59250	Seht - ich habe das Schreiben zum Vorsteher des Tempels des Amun und Priester des Tempel des Chnum, dem Hori diesbezüglich geschickt.
+59251	Der Gottesvater Wenen-neferu des Tempels des Amun wird es ausführen, um auch die anderen Sachen zu übergeben.
+59252	Seht - nehmt euch in Acht und seid wachsam.
+59253	Brecht auf!
+59254	Das Vollziehen der Räucherung und das Verlesen der Verklärungstexte und ...
+59255	Ein Opfer, das der König gebe und Osiris, der Herr von Busiris und Chontamenti, der Herr von Abydos, (nämlich) ein Totenopfer für ihn am Wag-Fest und am Thot-Fest.
+59256	Der unteräg. Siegler und Einzige Freund, der Versorgte Tjet.
+59257	Hemat-Früchte (Bockshornklee-Samen?) des Privathaushalts des Chen-wj-zau-i
+59258	Eine Mitteilung für den Herrn, l.h.g. ist es wie folgt: Die gesamte Umgebung des Herrn, l.h.g. ist wohlbehalten und unversehrt in allen ihren Plätzen ..?.. ... durch die Gunst [des] ... Herrn [von...] mit seiner Götterneunheit.
+59259	Eine Mitteilung ist es für den Herrn, l.h.g., daß ich angekommen bin an der Landestelle von Saft-el-Henne im Monat 4 der Schemu-Zeit, Tag 5 zur Zeit des Morgens.
+59260	Ich entdeckte, daß der Herr, l.h.g., (bereits) stromauf gefahren war.
+59261	Es sagte der Leiter Impy zu mir: Ich habe ihm drei Konskribierte gegeben.
+59262	Dies ist der Brief, um dich das wissen zu lassen.
+59263	Da veranlaßt worden ist durch den Baket, daß dieses Boot bereits herabgekommen ist, indem es voll beladen war, kann ich nicht veranlassen, daß er dir (noch) andere Sachen bringt.
+59264	Was gegeben wurde zu ..?.. zusätzlich zu diesem: 6 1/3 Heqat unterägyptische Gerste.
+59265	Und man lasse den Gefolgsmann Seneb zu mir kommen, so daß er mir bringen soll die komplette Anzahl von diesen Konskribierten, dann kann ich [bringen] lassen den [Rest?] ... hier in(?) ... es.
+59266	Du bist es, der aussenden soll wegen der Angelegenheit in deiner Verantwortung, wenn du gesund und wohlauf bist
+59267	Aber mangels eines Boten hier bei mir, kann ich ihn nicht kommen lassen, um mir die Nachricht mit deiner Meinung bringen zu lassen.
+59268	Und über das Veranlassen, (auch) zu mir zu senden bezüglich deines Wohlergehens.
+59269	Und über das Aussenden-lassen  ... schnell.
+59270	Du sollst es zu deiner Zufriedenheit machen ...
+59271	(Absender): von Iri-su
+59272	(Datum): Regierungsjahr 2, Monat 4 der Schemu-Zeit, Tag 13
+59273	Das Herbeibringen eines Langhorn-Rindes seitens der Totenpriester seiner Totenstiftung.
+59274	Ein Opfer, das der König gebe, Anubis [...].
+59275	... die gebracht werden aus den Marschen, aus seinen Feldern (und) [seinen] Dörfern ...
+59276	Der Verwalter des Königsvermögens und Trankopferspender der Schlachtbank des Frühstücks des Königs Chenu.
+59277	Erster Monat der Achet-Jahreszeit, letzter Tag:
+59278	Ferner: Wenn mein Brief [dich erreicht] ...
+59279	...Okkultist...
+59280	...Gefährtin des Geliebten der Beiden Herrinnen...
+59281	Das Herbeibringen des Besten von Kleidung für den Iri-pat Meri, sein Sohn, einziger Freund (des Königs) und Aufseher der Priester von (der Pyramidenanlage) 'Die Vollkommenheit des Pepj dauert' Mery-Teti.
+59282	Sei gegrüßt, Teti, an diesem deinem Tag, Re gegenüber stehend, wenn er im Osten hervorkommt, und geschmückt mit diesem deinem Würdezeichen unter den Ach-Geistern.
+59283	Isis hat deinen Arm ergriffen, damit sie dich in den $mnj.w$-Schrein eintreten lasse, der die Erde schmückt (?), während deine Wachenden klagen.
+59284	Anubis-Chontamenti-Opfer: deine Tausende an Brot, deine Tausende an Bier, deine Tausende an Salböl, deine Tausende an Alabastergefäßen, deine Tausende an Gewändern, deine Tausende an Rind.
+59285	Die Türen öffnen sich über Denen mit geheimen Stätten.
+59286	Steh auf, entferne deine Erde, schüttle deinen Staub ab, erhebe dich und ziehe dahin unter den Ach-Geistern, mit deinen Flügeln wie die eines Falken und deinem Glanz(?) wie der eines Sterns.
+59287	Das $jb$-Herz des Teti wird nicht weggenommen werden, sein $ḥꜣ.tj$-Herz wird nicht fortgenommen werden.
+59288	Teti ist ein Großer mit heiler $wrr.t$-Krone.
+59289	Teti wird sich mit seinen ehernen Gliedern ausstatten.
+59290	Teti wird den Himmel durchfahren zum Binsengefilde.
+59291	Spruch vom Schutz der Barke des Re
+59292	Der das Wasser verletzt, der aus dem ḥbb.t-Wasser hervorgegangen ist, der auf dem Kranz(? sic!) seiner Barke sitzt, begib dich doch zu deinem gestrigen Zustand!
+59293	Ich habe mich zu deiner Mannschaft gesellt.
+59294	Oh Re, in jenem deinem Namen "Re", wenn du am 7 Ellen großen Udjat-Auge - mit 3 Ellen großer Iris - vorbeigehst, so sollst du mich woherhalten!
+59295	Oh Re, in jenem deinem Namen "Re", wenn du an den auf den Kopf gestellten "Dortigen" (Toten) vorübergehst, so sollst du mich auf meine Füße aufstellen!
+59296	Oh Re, in jenem deinem Namen "Re", wenn dir das Geheimnis der Imhet eröffnet wird, indem sich das Herz der Neunheit freut, so sollst du mir mein Herz geben!
+59297	Bist du heil, bin ich heil, sind dein Körper und mein Körper heil.
+59298	⸢Osiris⸣ [Pepi, nimm dir das Horusauge, zu dem er gegangen ist.]
+59299	[Ich habe es dir geholt, damit ich es dir in deinen Mund lege.]

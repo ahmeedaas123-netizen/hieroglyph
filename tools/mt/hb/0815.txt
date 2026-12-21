@@ -1,0 +1,100 @@
+81500	Man kann ein Pferd zähmen/dressieren.
+81501	Man kann einen Milan / eine Weihe in ein Nest setzen.
+81502	Man kann einen Falken mit den eingeknickten Flügeln packen.
+81503	Sei 〈du〉 fleißig/tüchtig mit dem Rat einholen!
+81504	Du sollst nicht {in einer Beschädigung sein} 〈müde werden〉.
+81505	{Schrift} 〈Schreibe!〉 Du sollst (dessen) nicht überdrüssig werden.
+81506	Einziger Freund (des Königs) und Vorlesepriester, der Würdige Tsch[⸮_?]...
+81507	Der Leiter der Mannschaft der Rekruten Hemi.
+81508	Horus verbringt die Nacht nicht hinter dem Kanal, Thot ist nicht schifflos gelassen.
+81509	Dieser Pepi wird auch nicht schifflos gelassen werden.
+81510	(Denn) dieser Pepi ist im Besitz des Horusauges.
+81511	Ein Opfer, das der König gebe und Osiris, der Herr von Busiris und Herr von Abydos, (nämlich) ein Totenopfer für die Versorgte bei dem großen Gott, dem Herrn des Himmels, die Verwalterin des Königsvermögens und Wächterin des Min Merut.
+81512	[1 (mal) Wasser zum Ausgießen, 1 (mal) Weihrauch (aufs) Feuer, 1 (mal) Festduftöl, 1 (mal) Hekenu-Öl, 1 (mal) Sefetj-Öl, 1 (mal) Nechenem-Öl, 1 (mal) Tewaut-Salböl, 1 (mal) Koniferen-Öl erster Klasse, 1 (mal) Tjechnu-Öl erster Klasse, 2 Beutel grüne Augenschminke 1 (mal), 2 Beutel schwarze Augenschminke 1 (mal), 2 Paar Zeugstreifen, 2 (mal) Wasserspende (mit) beiden (Duft)kugeln, 1 (mal) Weihrauch (aufs) Feuer, eine Opferplatte, 2 (mal) Königsopfer, 2 (mal) Königsopfer im Hof, 'Hinsetzen!' 1 (mal), 1 (mal) šns-Frühstücksgebäck (und) Djuju-(Frühstücks)krug, 1 (mal) Wet-Brot, 1] (mal) Retech-Brot, [1 Nemeset-Krug Djeseret-Bier, 1 Nemeset-Krug Bier];
+81513	[Schenes-Gebäck zum Tragen - 1 Portion; Schenes-Gebäck (und) Getränkekrug zur Hauptmahlzeit - 2 (Mal); 1 Sut-Fleischstück; 2 Portionen Wasser; 2 Portionen Natron]; Schenes-Gebäck (und) Getränkekrug [zum Frühstück]; 1 Wet-Brot; 1 Retech-Brot; 1 Che[tja-Brot; 2 Necheru-Brote]; 4 Depet-Brote; [4] Pez[en-Brote; 4] (Mal) Schen[es-Gebäck; 4] Imi-[ta-Brote; 4 Chenfu-Kuchen]; 4 Chebenenut-Brote; [4 Ke]mechu-[kema-Brote; 4] Idat-Brote (für) hinter dich (legen); [4 (mal) Pat-Gebäck; 4 Ascher-Brote]; 4 Zwiebeln; 1 Schenkel; 1 Iwa-Fleischstück;
+81514	[1 (mal) Zechen-Fleisch; 1 (mal) Sut-Fleisch; 4 (mal) ⏎ Rippenfleisch; 4 (mal) Bratenstück; 1 (mal) Leber; 1 (mal) Milz; 1 (mal) Cha-Fleisch; 1 (mal) Bestes vom Juf-Fleisch; 1 (mal) Ra-Gans; 1 (mal) Tscherep-Geflügel; 1 (mal) Zet-Geflügel; 1 (mal) Ser-Gans; 1 (mal) Taube]; 1 (mal) [Zif-Brot]; 2 (mal) [Schat-Kuchen; 2 Portionen Nepat-Kuchen; 2 Portionen Weizenspeise; 2 Portionen Djseret-Getränk; 2 Portionen Djseret-jatet-Getränk; 2 Portionen Chenemes-Bier; 2 Portionen Bier; 2 Portionen Sechepet-Getränk; 2 Portionen Pecha-Saft; 2 (mal) Sescher-Getränk im] Djuju-Krug; [2 Feig]en;
+81515	[2 (Portionen) Wein; 2 Abesch-Krüge Wein; 2 (Portionen) Wein; 2 (Portionen) Wein; 2 (Portionen) Wein; 2 (Portionen) Chebenenut-Brot, 2 (Portionen) Chenfu-Kuchen; 2 (Portionen) Jesched-Früchte; 2 (Portionen) helle (=gemahlen) Gerste; 2 (Portionen) frische Gerste; Röstgut: 2 (Portionen) Weizen; Röstgut: 2 (Portionen) Gerste]; 2 [(Portionen) Babat-Körner]; 2 (Portionen) Christusdorn-Früchte; 2 (Portionen) Christusdorn-Brot; 2 Portionen Erdma[ndeln; 1 (mal) jede süße Sache; 1 (mal) jedes Jahresfestopfer; 1 (mal) jedes Cheneket-Opfer; 1 (mal) Gesu-Gebäck; 1 (mal) Bestes des Opferständers; 1 (mal) ausgelöstes Fleisch].
+81516	〈Ich bin gereinigt〉 in den 〈beiden〉* großen und bedeutenden Vogelteichen, die in Herakleopolis liegen, am Tag der Spende der Untertanen für diesen Großen Gott, der darin ist.
+81517	"Führer von Millionen" ist der Name des Einen.
+81518	Und dieser Große Gott, der darin ist, das ist Re.
+81519	Ich gehe auf dem Weg, den ich kenne hin zum Kanal der Beiden Maat*.
+81520	{Was anbetrifft} Das ist Rasetjau.
+81521	Das südliche Tor liegt in Naref.
+81522	Das nördliche Tor liegt an den Stätten des Osiris.
+81523	Und der Kanal der Beiden Maat, das ist Abydos.
+81524	Osiris NN gelangt zum Kanal der Horizontbewohner.
+81525	Er tritt (aus) den unnahbaren Toren heraus.
+81526	{Was anbetrifft} Das ist das Binsengefilde, das für die Neunheit, die den Schrein umringt, Nahrung hervorbringt.
+81527	Und das nördliche Tor, das ist das Tor der Unterwelt.
+81528	Variante: Das sind die Türflügel des Eingangs, wo ich(sic) (und) mein Vater Amun entlanggehen, wenn er sich zum Osthorizont des Himmel begibt.
+81529	Vorfahren, reicht dem Osiris NN, gerechtfertigt, eure Hände!
+81530	Er ist einer, der aus euch entstanden ist.
+81531	Das ist das Blut, das aus dem Phallus des Re tropfte, nachdem er sich anschickte, sich selbst zu schneiden.
+81532	Da entstanden die Götter, die in Re sind.
+81533	Das ist Hu zusammen mit Sia, die als täglich vollzogene Handlung hinter ihrem Vater Atum sind.
+81534	Osiris NN hat das Udjat-Auge gefüllt, nachdem es an diesem Tag des Kampfes der Beiden zerstoßen worden war.
+81535	Das ist der Tag des Kampfes zwischen Horus und Seth, als dem Gesicht des Horus eine Wunde beigebracht wurde und als Horus die Hoden des Seth packte.
+81536	Und der es mit seinem eigenen Finger tat (sic)*.
+81537	Osiris NN, gerechtfertigt, hat sein Haar aus dem Udjat-Auge aufgehoben in dessen Zeit der Wut.
+81538	Dieses rechte Auge des Re, als es gegen ihn wütete, nachdem er es entsandt hatte.
+81539	Und zwar war es Thot, der seine Haare aufhob.
+81540	Er brachte es (das geheilte Auge) lebendig, heil und gesund, ohne das es gegen seinen Herrn müde war.
+81541	Variante: Seinem Auge ging es schlecht, da es um sein Pendant weinte.
+81542	Da bespuckte Thot es.
+81543	Osiris NN, gerechtfertigt, hat das Auge dieses Re erblickt, der im Gestern am Hinterteil der Methyer geboren wurde.
+81544	Ist der Osiris NN, gerechtfertigt, heil, ist er (Re) heil, indem er heil ist.
+81545	Dies ist das Wasser des Himmels.
+81546	Variante: Das ist ein Bild für das Auge des Re in der Morgenfrühe des Gebärens, täglich.
+81547	Und Methyer: Das ist das Udjat-Auge des Re.
+81548	Denn der Osiris NN ist einer dieser Götter, die Horus folgen.
+81549	Seine Rede ist zugunsten eines Geliebten seines Herrn.
+81550	Amset, Hapi, Duamutef, Qebehsenuef.
+81551	Hut-i.
+81552	Seine leibliche Tochter Wadjet-Hetepu
+81553	Ein -?-.
+81554	Ein Opfer, das der König gebe, ein Opfer, das Anubis (gebe), Der vor der Götterhalle, der Imiut, Der auf seinem Berge, der Herr der Wüste [...].
+81555	... Gold
+81556	Und du solllst senden ... sie wirklich eiligst von dir fortgehen.
+81557	Laß ihn nicht aussenden ... man bringt zu mir, was dir gesendet wurde [an?] seinen ... und Broten
+81558	und du sollst zu mir senden, was man mir bringt ... (und) Speere
+81559	... kommt zu dir ein anderer Bote ... wirklich eilig.
+81560	Wenn ...
+81561	Laß sie zu mir bringen, indem sie in Ordnung sind.
+81562	Und du sollst die Pfeile geben, indem sie mit ihren ... sind und die Schiffe, indem sie gefüllt sind mit allen schönen Dingen ... (und?) Broten ebenso.
+81563	Das existieren ... ?... Namen deines Schiffes.
+81564	Er ...?... ihre ... zu/von den Meschwesch-Leuten hier ... in Leben-Heil-und-Gesundheit  ... der Dumpalme.
+81565	Und du sollst senden ... zu ihr, indem du sagst: Nicht soll ...
+81566	(Es) möge leben der Osiris, der König und der Herr der beiden Länder, 𓍹Nebcheperure𓍺, der Sohn des Re, den er liebt, der Herr der Erscheinungen, 𓍹Tut〈anch〉amun, Herrscher des oberägyptischen Heliopolis𓍺!
+81567	(Es) möge leben der Osiris, der König und der Herr der beiden Länder, 𓍹Nebcheperure𓍺, der Sohn des Re, den er liebt, der Herr der Erscheinungen, 𓍹Tutanchamun, Herrscher des oberägyptischen Heliopolis𓍺!
+81568	(Mein) Sohn, Osiris, König und Herr der beiden Länder, 𓍹Nebcheperure𓍺, mögest du zaubermächtig sein,
+81569	mögest du (körperlich) stark sein
+81570	(und) mögest du gerechtfertigt (oder: triumphierend) sein!
+81571	Deinem Leib möge nicht irgendetwas Schlimmes geschehen!
+81572	Du mögest ewig leben!
+81573	Worte zu sprechen von Osiris, dem Herrn von Abydos:
+81574	Dein Leichnam möge im Totenreich verbleiben!
+81575	Dein Name möge auf Erden dauerhaft sein!
+81576	Flachs schlagen(=ernten).
+81577	Flachs packen(=bündeln).
+81578	Spruch, um zu verhindern, daß der Kopf des NN ihm im Totenreich abgeschnitten wird; er sagt:
+81579	Der Kopf des Osiris wird ihm nicht weggenommen werden.
+81580	(Auch) mein Kopf wird mir nicht weggenommen werden.
+81581	Ich bin aufgerichtet, erneuert und verjüngt.
+81582	Sieh es!
+81583	Oh Künstler, du bist wie ein trefflicher Mann.
+81584	Buchrolle, die am letzten Tag des zweiten Peret-Zeit-Monats ausgeführt wird, angelegentlich des Füllens des Horusauges am letzten Tag des zweiten Peret-Zeit-Monats.
+81585	Es erscheint der Mächtige, indem er 〈im〉 Horizont aufgeht.
+81586	Es erscheint Atum über dem Duft seines "Taus", der "Verklärte", indem er im Himmel aufgeht.
+81587	Der Benben-Tempel ist in Freude.
+81588	Die zwischen ihnen (wem?) sind, sind allesamt vereint.
+81589	Jubelgeschrei herrscht im Innern des Schreins.
+81590	Preisung durchzieht die Unterwelt.
+81591	Auf das Wort des Atum-Harachte geschieht die Huldigung.
+81592	Der Befehl seiner Majestät (geht) an die Neunheit, das Gefolge seiner Majestät.
+81593	Seht, mein Leib, ihm ist der Schrecken aller meiner Glieder gegeben, die sie (Neunheit) erfrischt haben.
+81594	Er geht heraus, sein Spruch.
+81595	Seine Majestät, sein Achet-Auge, es ruht an seinem Platz auf seiner Majestät, in jener Stunde der Nacht, die die 4. Stunde vollzählig macht, da das Land vollkommen ist am letzten Tag des zweiten Peret-Zeit-Monats.
+81596	Seine Majestät geht auf wie beim Ersten Mal.
+81597	Das Udja〈t-Auge〉 ist an seinem Kopf.
+81598	Re, Atum, das Udjat-Auge, Schu, Geb, Osiris, Seth, Horus, Month, "Überfluß", Re in Ewigkeit, der ewig wandelnde Thot, Nut, Isis, Nephthys, Hathor, "Kraft", Maat, Anubis, das Land, geboren von der Ewigkeit, der Ba des Mendes-Gaues, Re.
+81599	Das Udjat-Auge wurde in Gegenwart des Herrn dieses Landes berechnet.

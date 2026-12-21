@@ -1,0 +1,100 @@
+84000	Du hast nun den Honig hinzuzugeben (lit. herabsteigen zu lassen), bevor es (vom Feuer) genommen (d.h. zerkocht?) wird.
+84001	Eindickung bis zu 6/64 (Oipe = 6 Dja); werde nachts dem Tau ausgesetzt.
+84002	Du gibst (lit. lässt hinabgehen) sein Wasser und seinen $zw.t$-Emmer in einen Kochkessel hinein.
+84003	Eindickung bis zu 6/64 (Oipe = 6 Dja); werde nachts dem Tau ausgesetzt; werde durch Tücher geseiht.
+84004	Werde vom Mann getrunken, vier Tage lang.
+84005	Ein anderes, grünes Fett / Öl:
+84006	Erdmandeln: 1/64 (Oipe = 1 Dja), frische Datteln: 1/64 (Oipe = 1 Dja), $jḥ.w$-Frucht: 1/8 (Dja), $mjmj$-Körnerfrucht: 1/64 (Oipe = 1 Dja), Wasser: 1/16 (Oipe = 4 Dja).
+84007	Heilmittel, das bereitet wird zum Beseitigen der Krankheitsauslöser (?) (und) [des Ausscheidens] mit Blut:
+84008	Spruch für das Trinken eines  Heilmittels:
+84009	Du mögest wohl / gut erwachen, Bleibender in Ewigkeit!
+84010	Beseitigt ist / sei jede Krankheit, die an / vor dir ist!
+84011	Oh du Heilmittel!
+84012	Beseitigt sei / werde der Giftstoff eines Toten (und/oder) einer Toten, der im Körpers des NN, geboren von der NN, ist.
+84013	Zu rezitieren durch Nephthys.
+84014	Ich bin Horus, der die Nacht verbringt [in] […], der den Tag verbring in Abydos.
+84015	Mein Stab / Stock ist der Gewahrer des Schutzes.
+84016	Die Sieben Hathoren sind es, die den Schutz über den Körper ausüben, so dass der Körper wohlbehalten ist […] wie das Aufgehen des Re für das Land (Ägypten).
+84017	Schutz ist in meiner Hand.
+84018	Was man macht über einem Bauch, wenn er schmerzt:
+84019	Ich bin Horus, der Sohn <des Osiris> (?), im Inneren seines Hauses / Tempels, der gekommen ist zu sehen, was geschehen ist in / an (?) ___ (?).
+84020	(Die) Worte zu rezitieren über 〈dem Bauch〉, nachdem du Maische in Wasser zerrieben hast.
+84021	Er wird augenblicklich gesund.
+84022	Du gehst schön auf, "Re-Harachte, [der im Horizont jubelt in seinem Namen Sonnenlicht, das in der Sonnenscheibe ist]" (=Aton), der Leben für immer und ewig gibt.
+84023	[Sie] schlafen, [wenn] du untergehst.
+84024	Mögest du veranlassen, dass dein Sohn, [der von der Maat lebt, Nefer-cheperu-Re]-wa-en-[Re], während er zusammen mit dir ewiglich lebt, [tut, was] dein Herz [erfeut], und sieht, was du täglich vollbringst.
+84025	Gib ihm Leben, [Wohlergehen, Gesundheit, Fröhlich]keit und [Jauch]zen.
+84026	Alles, was du umkreist, ist unter [seiner Aufsicht], indem es deinem Ka dargebracht wird.
+84027	Dein Sohn, den du selbst gezeugt hast, der wissend ist wie [Aton?] ...
+84028	Süden wie Norden, West und Ost und die [Inseln] inmitten des Meeres sind im Jubel für seinen Ka.
+84029	Gewähre, dass er ewiglich bei dir ist, so wie er wünscht, dich zu sehen.
+84030	Gib ihm sehr viele Jubiläumsfeste in Jahren des Glückes.
+84031	[Schlangengöttin]: Geliebt von [der Wadjet - möge sie geben(?)] .... jedes Wohlergehen und Leben.
+84032	Men-Maat-Re ... Setj-mer-en-Imen, dem Leben gegeben sei wie Re.
+84033	[Falke]: Der von Edfu, der große Gott, der Buntgefiederte, er gebe alles Leben, Dauer und Wohlergehen, alle Gesundheit, alle Kraft und jeden Sieg.
+84034	[hinter dem König]: Horus, der mit kräftigem Arm, Herr des Rituals, der die Großen jedes Fremdlandes schlägt.
+84035	Aller Schutz, Leben, Dauer und Wohlergehen seien hinter ihm alle wie Re.
+84036	Der Bote des Seth liebt Teti, weil er seine Hoden gebracht hat.
+84037	Die beiden Neunheiten haben vor ihnen gezittert, denn diese sind {meine} 〈die〉 Boten, die Teti lieben, die {mich} 〈Teti〉 zum Frieden bringen; mögen sie Teti zum Frieden bringen.
+84038	Horus Behdeti, der große Gott seiner Stadt, {der das Leben wiederholt}.
+84039	Hathor, Herrin von Dendera.
+84040	Der Obergutsverwalter Emheb, der das Leben wiederholt, den die Fürstin Bia geboren hat.
+84041	Ein Opfer, das der König und Osiris, Herr von Busiris, der große Gott, Herr von Abydos, geben.
+84042	Ich bin einer, der seinem Herrn bei seinem Gang folgt, der nicht schwach ist bei einer Rede, die er (sc. sein Herr) sagte.
+84043	Da gaben mir alle Beauftragten das, was in (ihren) beiden Händen gebunden (d.h. eingesammelt) war.
+84044	Da griff ich ihn an mit den Fingern, mit dem Ergebnis, daß 7000 ausgestreckt (d.h. verstorben) waren.
+84045	In jeder seiner Rede eiferte ich meinem Herrn nach.
+84046	Er ist ein Gott, während ich ein Herrscher bin.
+84047	Er pflegte zu töten, während ich belebte.
+84048	Da begann mein Herr den Kampf.
+84049	Er flog über die Gewässer von Unterägypten, während ich an seiner Spitze war.
+84050	Da [...]
+84051	Ältester Vorlesepriester und Hüter des Geheimnisses des Morgenhauses Ni-anch-Pepi.
+84052	... Mer-anchef.
+84053	Seine Frau, [seine] Geliebte [Nefer-hetepes].
+84054	Sein ältester Sohn, der Verwalter des Königsvermögens Ni-su-seanch.
+84055	Eine andere Angelegenheit ...
+84056	... wie folgt: Ich ordne es für dich an zusammen mit diesem ganz und gar.
+84057	Die Dinge sind es, die der Schatzmeister zu sehen (wünscht).
+84058	Oh veranlasse doch, daß man drei Zupackende dafür bereitstellt, so wie es ein Mann für seinen Bruder macht.
+84059	Laß transportieren von dieser ... dein(e) ... .
+84060	Laß die Weißbrote bereiten.
+84061	Der Verwalter der Kammer ist es, der ihnen befiehlt.
+84062	Veranlasse, daß ich Deine Wünsche erkennen möge.
+84063	... (unklarer Satzanfang-Frage?)...
+84064	Mögen die $ḥnn.w$ jubeln, möge das Herz derer, die die Brust ...(?), sich erheben (?), nachdem sie das glänzende Horusauge, das in Heliopolis ist, verschluckt haben.
+84065	Unas' kleiner Finger ist es, der dies nimmt, was in Osiris' Nabel ist.
+84066	Unas wird nicht dürsten.
+84067	Unas wird nicht hungern.
+84068	Unas' Herz wird nicht ...(?).
+84069	Die Arme des Ha sind es, die seinen Hunger entfernen.
+84070	Er versengt seinen Handlungsmoment mit (oder: als/in der Gestalt) einer Feuersbrunst.
+84071	Beruhigt er sich, so atmet er Luft ein.
+84072	Er gibt Nahrung dem, der in seinem Gefolge ist, (und zwar) damit er (d.h. der Gefolgsmann) in der Lage sein wird, seinen (d.h. des Königs) Weg zu befolgen.
+84073	Der von ihm Begünstigte wird ein Besitzer von (Opfer)speisen sein.
+84074	[...] die beiden Länder (?), er richtet zugrunde (??) seine Feinde.
+84075	Neith ist zwischen ihnen.
+84076	"Bist du ein Gott mit reinen Plätzen, der aus der Reinigungsstätte gekommen ist?"
+84077	"(Dann) steh auf, Neith!", sagt Horus.
+84078	"(Dann) setz dich, Neith!", sagt Seth.
+84079	"Dein Arm ist ergriffen worden", sagt Re.
+84080	Mit dem großen Finger schreibt Neith;
+84081	nicht mit dem kleinen Finger schreibt {er} 〈sie〉.
+84082	Das Singen (und Harfe) Schlagen.
+84083	Das [Singen] (und) Blasen (einer Flöte).
+84084	Schlagen (der Harfe).
+84085	(Vor-)Geben des [Taktes?].
+84086	Ein anderer Spruch, um jede Schlange abzuwehren
+84087	Du hast eine Maus gefressen, einen Abscheu des Re.
+84088	Du hast einen Knochen einer verwesenden Katze verschlungen.
+84089	Seine Tochter Nefer-hetepes.
+84090	--Zerstörung-- (unklare Wortkombination)
+84091	[Das Bringen von Ausgelöstem (=Fleischstücke) für] den Ka jeden Tag.
+84092	Das Betrachten der Gaben der Totenstiftung.
+84093	Zezi ... den Unas (Domänenname)
+84094	Das Herbeibringen der (beiden) Statuen des beliebten einzigen Freundes, Hüter des Diadems und der von seinem Herrn Geliebte Tjy.
+84095	Das Ausschütten des Wassers.
+84096	(Ein) Totenopfer (an) pzn-Brot, tausend an Bier, tausend an Brot.
+84097	Und er soll ihn gesund machen und er soll ihm Leben-Heil-und-Gesundheit geben, eine lange Lebenszeit und ein erhabenes Alter.
+84098	Und er soll den Bruder retten, diesen Diener von ihm.
+84099	Und er soll ihn (auch) gesund machen und er soll ihn zu mir zurückgeben gemäß der Bitte und so wie alle guten Angelegenheiten, die er mir gegenüber machte.

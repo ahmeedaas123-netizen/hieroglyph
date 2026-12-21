@@ -1,0 +1,100 @@
+47300	Ich bin Harendotes, da er die Ureret-Krone von(?) seiner Majestät(?) - Variante: vor ihm - holt.
+47301	Meinem Ba ist der Weg geöffnet.
+47302	Möge ich den Großen Gott im Innern der Barke des Re sehen, am Tag der Bewertung ("Zählung") der Ba!
+47303	Mein Ba ist vorne darin, unter den Zurechner(n) der Jahre.
+47304	Rette mir meinen Ba, Re-Auge!
+47305	Befestige seinen Schmuck!
+47306	Dämmerung kommt über sie.
+47307	In Osiris Gliedern Befindliche, ihr sollt meinen Ba nicht einsperren!
+47308	Ihr sollt meinen Schatten nicht unter Bewachung stellen!
+47309	Öffnet meinem Ba, meinem Schatten und meinem Ach den Weg!
+47310	Möge (ich) den Großen Gott im Innern des Schreins sehen, an jenem Tage der Bewertung ("zählen") der Bas!
+47311	Ich habe meine Rede (dem) Osiris wiederholt, dem mit geheimem Platz.
+47312	Gliederhüter, möget ihr Bas und Achs bewachen!
+47313	Möget ihr vor den Toten schließen, die mir Böses antun wollen!
+47314	Sie sollen mir nichts Böses tun!
+47315	Gehe, da er fern ist, zu deinem Ka mit deinem Ba, ausgestatteter Ach, den sie führen!
+47316	Ich habe mich an die Spitze der Großen gesetzt, deren Plätze vorne sind.
+47317	Du wirst nicht von den Gliederwächtern des Osiris eingesperrt werden, die die Bas unter Bewachung stellen und die Schatten der Toten inhaftieren ("verschließen").
+47318	"Wirst du beseitigen?" sagt der Himmel.
+47319	Wer diesen Spruch kennt, der geht am Tag heraus.
+47320	Sein Ba wird nicht im Totenreich eingesperrt werden.
+47321	Der Schreiber Hen.
+47322	Spruch zur Abwehr der Krokodile, die kommen, um von einem "Verklärten" seinen Zauber ("den Zauber eines Verklärten von ihm") zu rauben im Totenreich.
+47323	Es fällt der Große auf seine Seite - Variante: Leib.
+47324	Die Neunheit setzt ihn zusammen.
+47325	Es kommt der Ba.
+47326	Er spricht mit seinem Vater.
+47327	Er rettet diesen Großen vor diesen 8 Krokodilen.
+47328	Ich kenne sie mit Namen und dem 〈wovon〉 sie leben.
+47329	Ich bin es, der seinen Vater vor ihnen rettet.
+47330	Ich habe den Hals des Osiris verschlungen.
+47331	Ich bin Seth.
+47332	Zurück, Krokodil des Westens!
+47333	Ich ergebe mich dir 〈nicht〉.
+47334	Zurück, Krokodil des Ostens, das von Denen in ihrer ꜥfꜣ-Pflanze(?) lebt!
+47335	Ich bin dahergegangen.
+47336	Zurück, Krokodil, das im Osten ist!
+47337	Ich ergebe 〈mich〉 dir nicht.
+47338	Zurück, Krokodil des Südens, das von Kot und quälendem Rauch lebt!
+47339	Es gibt kein Blut, das in deiner Klaue wäre.
+47340	Zurück, Krokodil, das im Süden ist!
+47341	Ich fege dich weg.
+47342	Ich ergebe mich dir nicht.
+47343	Dein (sic!) Gift ist in meinem Kopf.
+47344	Zurück, Krokodil, das im Norden ist!
+47345	Selqet ist in meinem Leib.
+47346	Ich habe sie nicht geboren.
+47347	Ich bin der mit grünen/frischen Augen.
+47348	Was ist, ist in meiner Faust.
+47349	Was nicht ist, ist in meinem Bauch.
+47350	Ich bin umkleidet und versehen mit deinem "Zauber", Re, diesem, der über mir und unter mir ist, den ich geachtet(?) habe.
+47351	Die Weite meiner Kehle ist für mich erhöht in der Residenz meines Vaters, des Großen.
+47352	Er hat mir jenen "Schönen Westen" gegeben, der die Lebenden vernichtet.
+47353	Mein Gesicht ist geöffnet.
+47354	Mein Herz ist an seiner Stelle.
+47355	(Denn) ich bin Re, der sich selbst schützt.
+47356	Kein böser Anschlag kann mich stürzen.
+47357	Dein ehernes $ꜥbꜣ$-Szepter ist in deiner Hand und du sollst die Nächtlichen(?) zählen, die Neun Bogen leiten und den Arm der Nicht-Untergehenden ergreifen.
+47358	Großer Lobpreis hin zu dir!
+47359	Großer Duft hin zu dir!
+47360	(Er) ist süß für die Nase, der Duft der Ichet-utet.
+47361	Deine Knochen sind dir zusammengefügt worden, deine Glieder sind dir vereinigt worden, deine Zähne sind dir {zugewiesen} 〈weiß gemacht〉 worden.
+47362	Nimm dir dein Herz deines Leibes in Empfang.
+47363	Schüttele dir diese Erde ab, die an deinem Fleisch ist.
+47364	Komm auch, damit ich dir dieses dein Gehen berichte, damit du dadurch Ach wirst, damit du dadurch groß wirst, damit du dadurch geehrt wirst, damit du dadurch ba-haft wirst, damit du dadurch mächtig wirst.
+47365	Du hast deine Verklärtheit in dir, du hast deinen Ba um dich herum, du hast dein Herz für deinen Leib.
+47366	Deine Fesseln sind dir durchtrennt worden wie Horus, der in seinem Haus ist, deine Fußfesseln sind dir gelöst worden wie Seth, der in Tachebet ist.
+47367	Wer dich ausschließen/beeinträchtigen wird, der wird nicht leben; wer dich "Der hinter mir zurückweicht (?)" rufen wird - das ist nicht dein Name.
+47368	Möge das Horusauge dauern, (wenn) deine Hand auf deinem Brot (liegt) (?)/ (leg) deine Hand auf dein Brot (?).
+47369	Versorg dich mit diesem deinem Brot, wie sich Horus mit seinem Auge versorgt/versorgt hat.
+47370	Erhebe dich also zum Himmel zusammen mit den Sternen, die am Himmel sind.
+47371	Du sollst an der Spitze der Nicht-Untergehenden stehen und auf deinem ehernen Thron sitzen, von dem sich die Toten entfernen, indem deine Fingernägel diejenigen sind, die das Haus deines $nw.t-nw$ aufhacken (?).
+47372	Die Türflügel des Himmels öffnen sich für dich, die Türflügel des Wassergebiets (des Himmels) gehen auf für dich, damit du aus ihnen als Wepiu heraustrittst, die $mjz.wt$-Krone auf deinen Schultern (die des) Thot, mit dem Messer, das aus Seth hervorkam.
+47373	Thot wird für dich das Unheil beseitigen mit dem, was er für dich tut.
+47374	[Mögest du] auf der Großen Treppe [erscheinen] und deine horischen Hügel umrunden und deine sethischen Hügel umrunden wie Min, der an der Spitze der Körperschaft der Neunheit ist, nachdem dir das Tor des Chentimenutef geöffnet worden ist.
+47375	Siehe dies, was ich für dich getan habe: (Es) ist wirkungsvoll für dich, du kannst nicht verfallen, ich schütze dich.
+47376	Dein Brot, sein Duft(?) ist bei (dir,) dieser Neith jeden Tag.
+47377	[Du] sollst zum/über den Sagenden sagen ... (?), Osiris.
+47378	Gib dem Pepi Neferkare reichlich, damit Pepi Neferkare soviel du gibst essen kann.
+47379	Wie geht es Euch, wie geht es Euch?
+47380	'Seid Ihr lebendig, heil und gesund?' - wie der Schreiber Hor-hetepu sagt.
+47381	Das Herbeibringen jedes guten gebrachten Jahresfestopfers für das Totenopfer dort für den Einzigen Freund und [Oberarzt] von Unter- und Oberägypten, den Priester des Heka, den Versorgten durch den großen Gott und durch Osiris Seanchuiptah.
+47382	〈〈Das Herbeibringen〉〉 der erlesensten (Sachen).
+47383	[Pepi] Neferkare [trägt] die Weiße Krone, das Horusauge [...]
+47384	[Das Gesicht des Pepi Neferkare] ist (das) ein(es) Schakals, [...], die Flügelspitzen [des Pepi Neferkare sind (die des) Thot].
+47385	[...], Thot der Starke der Götter.
+47386	[Atum] ruft [...]
+47387	[O] Osiris Neith!
+47388	Dieses süße Horusauge, laß [es] zu dir zurückkehren.
+47389	Alle [süßen] Sachen, 2 Portionen.
+47390	Der vollkommene Gott, Herr der Beiden Länder, Herr des Rituals, Herr der Kronen, König von Ober- und Unterägypten Nefer-cheperu-re-wa-en-Re, der Sohn des Re Amenophis-netjer-heqa-Waset (AmenophisIV.), der groß in seiner Zeit ist.
+47391	Dieser Pepi hat [...], dieser Pepi [...] am Ende der Erde beim Vater [dieses Pepi ...]
+47392	[...] führe ein zu diesem Pepi [...] dieser Pepi ⸢auf⸣ denen in [...]
+47393	[...] zusammen mit der Erde ... was die beiden Flüsse taten(?) [...] dieser Pepi [...]
+47394	Ruti hat gelegt [...]
+47395	[...] ihre beiden Arme zu diesem Pepi, damit [dieser] Pepi zuweise(?) [...] zusammen mit der Schwester [...]
+47396	Dieser Pepi wird holen [...]
+47397	[...] die Abendbarke hinter(?) der Morgenbarke.
+47398	Thot [...]
+47399	[...] Horus der Duat.

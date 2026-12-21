@@ -1,0 +1,100 @@
+44800	Über deine Vollkommenheit (oder: deine Macht) zu berichten, ist ihr Tagewerk.
+44801	Ihre Herzen sind zufriedengestellt von deiner Vollkommenheit.
+44802	Du bist ein König, der kraftvoll (?) 〈mit〉 seinen Armen agiert, der den (rechten) Platz seiner Hand kennt, der stärker und kräftiger als (seine?) Diener und Dienerinnen ist!
+44803	Der Horus(könig), der Starke Stier, möge leben!
+44804	Erdmandeln der Meri-es der Tochter der Im
+44805	Sein Kosename (ist) Tjeti.
+44806	Der Aufseher der Wab-Priester, Hüter des Geheimnisses (und) Verwalter des Königsvermögens Jasen.
+44807	Seine Ehefrau Meret-ities.
+44808	Er möge bestattet werden (in) der Nekropole in sehr schönem Alter, der Herr der Ehrwürdigkeit beim großen Gott.
+44809	Ein Totenopfer für ihn, den Vorsteher der Magazinverwaltung Neferti und seine Ehefrau, seine Geliebte Iyit.
+44810	Expeditionsvorsteher ...
+44811	Es gibt nämlich keinen ausgewachsenen Knochen in dir.
+44812	Richte dein Augenmerk darauf, Schreiber zu sein - ein schönes Amt, das dir gebührt -, damit du zu einem rufen (kannst) und dir tausend antworten, damit du ungehindert auf dem Weg gehst (und) damit du nicht zu einem Leihochsen (?) wirst.
+44813	Du wirst an der Spitze der anderen sein.
+44814	Ich bringe den Tag damit zu, dich zu überzeugen.
+44815	(Aber) du hörst nicht.
+44816	Ich gebe dir Unterricht.
+44817	(Aber) es ist nicht in deinem Herzen.
+44818	Nimm das Ihrige (d.h. den Inhalt der Belehrungen?) in deinen Leib auf!
+44819	Die Anhöhe (steht) täglich vor deinen Augen (wörtl.: vor deinem Gesicht), wie (bei) einem Küken hinter seiner Mutter.
+44820	Auf das Vergnügen richtest du dich aus.
+44821	Du hast dir ein Zelt aufgeschlagen in der (Arbeits)stätte der Bierbrauer, wie einer, der Bier zu trinken verlangt.
+44822	Zu etwas Verabscheuungswürdigem machst du die Schriften für dich.
+44823	Tue dies nicht!
+44824	Wo〈zu〉 soll es (gut) sein?
+44825	Es gibt kein Sich-Verneigen darin.
+44826	Ein Langhornrind, ein Jungtier des Langhornrindes und ein Jungtier des Langhornrindes.
+44827	Er möge bestattet sein in der westlichen Begräbnisstätte, indem er sehr schön alt ist beim Großen Gott.
+44828	Es ist sein ältester Sohn, sein Geliebter, Seni, der Dieses für ihn gemacht hat.
+44829	Osiris Neith, nimm dir das Horusauge, das an seinem Antlitz ist.
+44830	〈〈Grillklein:〉〉 $ḥꜥ$-Fleischstück, 1.
+44831	[Der König von Ober- und Unterägypten] Neb-cheperu-Re, [Sohn des Re] Tutanchamun, Herrscher des südlichen Heliopolis, dem leben für immer gegeben ist, geliebt von Ptah, der südlich seiner Mauer ist, des Herrn der Maat.
+44832	Er möge bestattet werden in der Nekropole, indem er sehr schön alt ist, und für ihn ein Totenopfer (am) Neujahrstag (Fest), Thot-Fest, Jahresanfang (ein Fest) und jedem Fest --Zerstörung-- Kai-her-setef.
+44833	Es lebe mein Vater "Re-heqa-achti, der im Horizont jubelt in seinem Namen [als Re, der Vater, der als Aton gekommen ist]" (=Aton) ...
+44834	Der große lebende Aton, der Herr des Jubiläumsfestes, Herr von allem, was die Sonne umkreist, Herr des Himmels, Herr der Erde, im Atontempel in dem ...
+44835	... Echnaton, der groß in seiner Zeit ist.
+44836	... Anchesenpaaton, die die große königliche Gemahlin Nofretete geboren hat.
+44837	$tḥwꜣ$-Pflanzen.
+44838	Werde mit Bier vermengt.
+44839	Ein anderes (Heilmittel) für den Rumpf, wenn er schmerzt:
+44840	Kreuzkümmel: 1/64 (Dja), Gänsefett: 1/8 (Dja), Milch: 1/16 (Oipe = 4 Dja).
+44841	Feigen: 1/8 (Dja), Wüstendatteln (?): 1/8 (Dja), süßes Bier: 1/16 (Oipe = 4 Dja).
+44842	Mittel zum Öffnen des Bauches:
+44843	Ein anderes (Heilmittel) (zum) Veranlassen, dass man ausscheidet:
+44844	Mittel zum Ausscheiden:
+44845	"Erdhaar"-Früchte: 1/8 (Dja), Honig: 1/8 (Dja).
+44846	$ꜥꜥꜣm$-Pflanzen: 1/8 (Dja), Johannisbrot: 1/8 (Dja), "Erdhaar"-Früchte: 1/8 (Dja), Honig: 1/32 (Dja).
+44847	Honig: 1/8 (Dja), "Erdhaar"-Früchte: 1/64 (Oipe = 1 Dja), Dattelsaft: 1/64 (Oipe = 1 Dja), $gngn.t$-Pflanzen: 1/8 (Dja), Öl/Fett: 1/64 (Oipe = 1 Dja).
+44848	Werde getrunken an einem Tag.
+44849	Werde mit Wasser vermengt;
+44850	Werde gekocht (und) zu einer Masse (gemacht);
+44851	Werde handwarm (wörtl.: in der Wärme des Fingers) von einem Mann gegessen (und) werde mit süßem Bier hinuntergeschluckt.
+44852	"Erdhaar"-Früchte: 1/8 (Dja), Honig: ein viertel (Dja).
+44853	Werde von einem Mann gegessen (und) werde mit süßem Bier hinuntergeschluckt.
+44854	Malachit: 1.
+44855	werde zu 3 Pillen geformt.
+44856	Werde von einem Mann verschluckt (und) mit süßem Bier hinuntergeschluckt.
+44857	$wꜣm$-Früchte: 1, $jnb$-Pflanzen: 1, $sr$-Teile (?) der Schirmakazie: 1, Honig: 1, $šnf.t$-Früchte: 1.
+44858	$tjꜥm$-Pflanzen: 1, Johannisbrot: 1, Kreuzkümmel: 1, Feigen: 1, Wüstendatteln (?): 1, Öl/Fett: 1.
+44859	Ein anderes (Heilmittel) für das Entleeren des Bauches:
+44860	Ein anderes (Heilmittel) für den Bauch:
+44861	Werde nachts dem Tau ausgesetzt
+44862	Konyza (?): 1.
+44863	Ein anderes (Heilmittel) zum Behandeln der Lunge:
+44864	Johannisbrot (?): 1/64 (Oipe = 1 Dja), süßes Bier: 2/3 (Dja).
+44865	Werde von einem Mann getrunken über 4 Tage hinweg.
+44866	Ein anderes (Heilmittel) zum Entleeren des Bauches und zum Abgehenlassen jeder üblen Sache, die im Körper eines Mannes ist:
+44867	"Erdhaar"-Früchte: 1/8 (Dja), Honig: 1/8 (Dja), Datteln: 1/64 (Oipe = 1 Dja), Erdmandeln: 1/64 (Oipe = 1 Dja).
+44868	Ein anderes Mittel:
+44869	Pflanzenbrei: ein halbes (Dja), $sꜥꜣm$-Pflanzen: 1/32 (Dja), $ꜥꜥꜣm$-Pflanzen: 1/32 (Dja), $tjꜥm$-Pflanzen: 1/32 (Dja), "Haarfrüchte": 1/16 (Dja), $gw$-Gras: 1/32 (Dja), Wacholderbeeren: 1/16 (Dja), Weihrauch: 1/64 (Dja), unterägyptisches Salz: 1/32 (Dja).
+44870	Werde getrunken über einen Tag hinweg.
+44871	Ein anderes Heilmittel für den Bauch:
+44872	werde gekocht; werde ausgepresst.
+44873	Das ist (ein Rezept, um zu) veranlassen, dass ein Mann jede Ansammlung (?) ausscheidet, die in seinem Bauch ist.
+44874	Ein anderes (Heilmittel) 〈zum〉 Entleeren des Bauches und (zum) Beseitigen des Leidens im Bauch eines Mannes:
+44875	Samen des Wunderbaumes.
+44876	Werde gekaut, werde mit Bier hinuntergeschluckt, damit all das, was in seinem Bauch ist, herauskommt.
+44877	Gänsefett: 1/64 (Oipe = 1 Dja), "Großer-Schutz"-Droge: 1/32 (Dja).
+44878	Werde mit Wein hinuntergeschluckt.
+44879	"Haarfrüchte": 1/8 (Dja), Honig: 1/8 (Dja).
+44880	Ein anderes (Heilmittel) zum Beseitigen von schmerzendem Kot im Bauch eines Mannes:
+44881	Werde vom Mann verschluckt.
+44882	Mehl des $sw.t$-Emmers: 1, $tjꜥm$-Pflanzen: 1, Wacholderbeeren: 1, "Erdhaar"-Früchte: 1, $gngn.t$-Pflanzen: 1, $sẖ.t$-Gerste: 1.
+44883	Kerne (?) der $ḥmꜣ.jt$-Früchte (?).
+44884	werde in 4 $fqꜣ$-Kuchen gegeben, (diese) werden in Honig getaucht.
+44885	Werde verschluckt von einem Mann.
+44886	Malachit: 1/64 (Dja), Honig.
+44887	Heilmittel zum Abführen (wörtl.: Öffnen/Reinigen des Bauches):
+44888	"Erdhaar"-Früchte: 1, "Haarfrüchte": 1, Gänsefett: 1, Honig: 1, süßes Bier: 〈1〉.
+44889	Süßes Bier: 1/16+1/64 (Oipe = 5 Dja), $šnf.t$-Früchte: 1/16 (Dja), unterägyptisches Salz: 1/16 (Dja), Wüstendatteln (?): 1/8 (Dja).
+44890	Ein Hin-Maß Gerste (= 1,6 Dja).
+44891	Ein anderes (Heilmittel) zum Regeln des Rumpfes:
+44892	Werde vor dem Schlafen(gehen) gegessen.
+44893	Ein anderes (Heilmittel) zum Beseitigen von $šf.wt$-Schwellungen/Tumoren am Rumpf:
+44894	Feigen: 1/8 (Dja), Wüstendatteln (?): 1/8 (Dja), Weinbeeren/Rosinen: 1/8 (Dja), Milch: 1/8 (Dja), geritzte Sykomorenfrüchte: 1/8 (Dja), Samen der $ḫꜣs.yt$-Pflanze: 1/8 (Dja), Ocker: 1/32 (Dja), Weihrauch: 1/64 (Dja), Wasser.
+44895	$ꜥfꜣ$-Lattich (?): 1, Dattelsaft: 1.
+44896	(Die Seite) werde darüber verbunden.
+44897	Ein anderes (Heilmittel) zum Beseitigen irgendwelcher Schmerzen im Bauch:
+44898	Werde von dem Mann gegessen, der Schmerzen in seinem Bauch hat, und (werde) veranlasst, dass er (danach etwas) trinkt.
+44899	Werde getrunken von demjenigen, der Schmerzen in seinem Bauch hat.

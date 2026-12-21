@@ -1,0 +1,100 @@
+46100	Nut, die Große, hat ihre Arme für Unas entblößt.
+46101	Unas' Thron ist bei dir, Re.
+46102	Er wird ihn keinem anderen geben.
+46103	Es gibt kein Wort gegen Unas auf der Erde bei den Menschen;
+46104	Unas hat das Wort gegen ihn entfernt, Unas hat (es) beseitigt, um zum Himmel aufzusteigen.
+46105	Upuaut hat Unas zum Himmel unter seine Brüder, die Götter, auffliegen lassen.
+46106	Wie eine Nilgans hat Unas die Arme gebraucht;
+46107	wie eine Weihe hat Unas den Flügel geschlagen.
+46108	Jemand ist aufgeflogen, Menschen, Unas ist doch aufgeflogen von euch weg.
+46109	[...] [Aft]er, wenn er krank ist:
+46110	Milchfett (?) [.],  ⏎  ⏎ Kraut (?) [.];  ⏎  ⏎ werde [zer]stoßen im Mörser; werde [durch]geseiht [durch] [T]ücher; werde vermischt mit ⸢Honig⸣; werde gemacht [zu] einer Kugel für den [Af]ter, so dass er [sof]ort gesund wird.
+46111	[Nördliches (?)] Salz: [.],  ⏎ Myrrhenharz: [.],  ⏎ [östliches (?)] Salz: [.],  ⏎ Milch vom Menschen: [.],  ⏎ Honig: [.],  ⏎ Weihrauch: [.],  ⏎ Fett von Vögeln (?):  [.]; ⏎ werde gemacht zu [einer] Masse; [...] an 2[+x] Tagen.
+46112	Was gemacht wird [da]für [...] nach ihm (=vorangehendes Rezept):
+46113	Pulver von [...]: [.],  ⏎  ⏎ Fett von Vögeln(?): [.],  ⏎  ⏎ Pulver 〈aus〉 Glasfluss: [.],  ⏎  ⏎ Honig:  [.],  ⏎  ⏎ [...]: 1/12 (Dja),  ⏎  ⏎ [...]: 1/16 (Dja),  ⏎  ⏎ [...]: 1/64 (Dja), ⏎  ⏎ [...]: 2 (Dja),  ⏎  ⏎ [...]: 1 (Dja),  ⏎  ⏎ [...]: 1/16 (Dja),  ⏎  ⏎ [...]: 1 (Dja);  ⏎  ⏎ [werde ...] After, [...] ...(?).
+46114	[...] After:
+46115	[...]: 1,  ⏎  ⏎ [...];  ⏎  ⏎ [werde ...].
+46116	Ein anderes (Mittel):  ⏎ Was gemacht wird nach dem Bleiben (der Krankheit):
+46117	$bsbs$-Pflanze: 1, ⏎  ⏎ Fett von Vögeln (?): 1,  ⏎  ⏎ Honig: 1;  ⏎  ⏎ werde 〈gegeben〉 in einen Beutel aus Tuch (d.h. aus Stoff); dann fertigst du 4 Pillen an; man gebe täglich eine von ihnen in den After.
+46118	Wenn du Blut findest hinterher,  ⏎ (und) wenn es herausläuft 〈als / wie (?)〉 Wasser,  ⏎ dann machst du dafür:  ⏎ Beeren des Wacholder;  ⏎ werde zerstoßen; werde dem Tau ausgesetzt; werde belegt jedes Körperteil damit, so dass er gesund wird.
+46119	Wenn du Blut findest hinterher, indem es an fünf Tagen (hintereinander) ausläuft,  ⏎  ⏎ so machst du dafür als Heilmittel:  ⏎  ⏎ Bleiglanz, ⏎  ⏎ Fett des Steinbocks,  ⏎  ⏎ Samenkörner des Emmers (?);  ⏎  ⏎ werde fein zerrieben zu einer Masse; werde 〈gefertigt〉 zu vier Pillen; werde nachts dem Tau ausgesetzt; werde gegeben in den After, so dass er gesund wird.
+46120	Ein Heilmittel für jedwede Sache am After:
+46121	Mehl der Johannisbrotfrucht: 1,  ⏎ nördliches Salz: 1, ⏎ Natron: 1, ⏎ östliches Salz: 1,  ⏎ Honig: 1.
+46122	Ein anderes (Mittel) für dasselbe:
+46123	Mehl von Langbohnen,  ⏎  ⏎ nördliches Salz,  ⏎  ⏎ Fett von Vögeln (?),  ⏎  ⏎ Gerstenschleim,  ⏎  ⏎ Honig;  ⏎  ⏎ werde gemacht zu einer Masse; werde gegeben an den After; vier Tage lang.
+46124	Was gemacht wird als Verband danach (d.h. nach dem Einlauf):
+46125	Myrrhenharz: 1,  ⏎  ⏎ Fett von Vögeln (?): 1,  ⏎  ⏎ Kümmel: 1,  ⏎  ⏎ Weihrauchharz: 1,  ⏎  ⏎ Honig: 1;  ⏎  ⏎ werde zu einer Masse gemacht; werde damit verbunden, so dass er gesund wird.
+46126	Dann machst du als Heilmittel, so dass er gesund wird:  ⏎ Fett von Vögeln (?): 1/64 (Oipe),  ⏎ Honig: 1/64 (Oipe),  ⏎ Milch vom Menschen: 3/64 (Oipe);  ⏎ werde eingegossen in den After; vier Tage lang.
+46127	Ein anderes Heilmittel, welches gemacht wird nach ihm:
+46128	Heilmittel zum Beseitigen der $ꜥḫ.w$-Hitze in der Brust, zum 〈Behandeln〉 seiner (des Patienten) Seite, zum Kühlen des Afters:
+46129	Erdmandeln: 1/64 (Oipe),  ⏎  ⏎ frische Datteln: 1/64 (Oipe),  ⏎  ⏎ Gummiharz: 1/32 (Dja),  ⏎  ⏎ Beeren des Wacholder: 1/32 (Dja),  ⏎  ⏎ $jns.t$-Pflanze: 1/16 (Dja),  ⏎  ⏎ gelber Ocker: 1/32 (Dja),  ⏎  ⏎ Honig: 1/32 (Dja),  ⏎  ⏎ Wasser: 5/64 (Oipe);  ⏎  ⏎ werde durchgepresst; ((werde getrunken)); vier Tage lang.
+46130	Alter Honig: 1/64 (Oipe), ⏎  ⏎ frisches Behenöl: 1/128 (Oipe),  ⏎  ⏎ nördliches Salz: 1/8 (Dja);  ⏎  ⏎ [...]
+46131	Ein anderes Heilmittel zur Behandlung der Brust, zur Kühlung des Herzens, zur Kühlung des Afters, zum Beseitigen all seiner (= des Afters) $tꜣ.w$-Hitze:
+46132	Frische Datteln: 1/64 (Oipe),  ⏎  ⏎ geritzte Sykomorenfrüchte: 1/128 (Oipe),  ⏎  ⏎ Weintrauben: 1/128 (Oipe),  ⏎  ⏎ Samenkörner des Emmers (?): 1/4 (Dja),  ⏎  ⏎ Erdmandeln: 1/64 (Oipe),  ⏎  ⏎ Honig: 1/4 (Dja);  ⏎  ⏎ werde nachts dem Tau ausgesetzt; werde durchgepresst; werde getrunken; vier Tage lang.
+46133	Honig: 1/4 (Dja),  ⏎  ⏎ Wasser;  ⏎  ⏎ werde nachts dem Tau ausgesetzt; werde durchgepresst; ((werde getrunken)); vier Tage lang.
+46134	Milch von Kleinvieh,  ⏎ Honig;  ⏎ werde eingegossen in den After; vier Tage lang.
+46135	Ein anderes Heilmittel zur Kühlung des Herzens, zur Kühlung des Afters, zur Belebung der Gefäße, das gemacht wird in der Zeit des Sommers:
+46136	Honig: 1/128 (Oipe),  ⏎ frisches Behenöl: 1/4 (Dja),  ⏎ süßes Bier: 1/32 (Oipe);  ⏎ werde eingegossen in den After; vier Tage lang.
+46137	Frische Datteln: 1/64 (Oipe),  ⏎ Honig: 1/4 (Dja),  ⏎ süßes Bier: 1/32 (Oipe);  ⏎ werde eingegossen in den After; vier Tage lang.
+46138	Nördliches Salz: 1/4 (Dja),  ⏎ Milchfett (?): 1/128 (Oipe),  ⏎ Wasser der Johannisbrotfrucht: 1/32 (Oipe),  ⏎ süßes Bier: 3/64 (Oipe);  ⏎ werde eingegossen in den After; vier Tage lang.
+46139	Weintrauben: 1/64 (Oipe),  ⏎  ⏎ Erdmandeln: 1/64 (Oipe),  ⏎  ⏎ $jns.t$-Pflanze: 1/16 (Dja),  ⏎  ⏎ Honig: 1/8 (Dja),  ⏎  ⏎ Wasser: ((5/64 (Oipe)));  ⏎  ⏎ werde durchgepresst; werde getrunken; vier Tage lang.
+46140	Ein anderes Heilmittel zur Beseitigung der $kꜣp.w$-Hitze im After:
+46141	$šmšm$ (Hanf?): 1/4 (Dja),  ⏎ Johannisbrotfrucht: 1/16 (Dja),  ⏎ Wasser der $mstꜣ$-Flüssigkeit: 5/64 (Oipe);  ⏎ werde eingegossen in den After; vier Tage lang.
+46142	Ein anderes Heilmittel, was gemacht wird zum Beseitigen der $tꜣ.w$-Hitze auf dem Herzen (und) zum Kühlen des Afters:
+46143	Weintrauben: 1/64 (Oipe), ⏎ Frucht der $ḫꜣsj.t$-Pflanze: 1/64 (Oipe), ⏎ Johannisbrotfrucht: 1/32 (Dja),  ⏎ Honig: 1/32 (Dja), Wasser: 1/16 (Dja);  ⏎ werde durchgepresst; 〈werde getrunken〉; vier Tage lang.
+46144	Ein anderes (Heilmittel), was man macht nach ihm als Einlauf:
+46145	Eingeweide / Gehirn(?) des Rindes: 1/64 (Oipe),  ⏎ gekochte Milch: 1/64 (Oipe),  ⏎ frisches Behenöl: 1/32 (Oipe),  ⏎ Honig: 1/64 (Oipe);  ⏎ werde eingegossen in den After; vier Tage lang.
+46146	Ein anderes Heilmittel zum Beseitigen der $tꜣ.w$-Hitze:
+46147	Feigen: 1/8 (Dja),  ⏎ $jšd$-Frucht: 1/8 (Dja),  ⏎ $qsntj$: 1/32 (Dja),  ⏎ Grütze vom $zw.t$-Emmer (?): 1/8 (Dja),  ⏎ Wasser: 1/64 (Oipe);  ⏎ werde durchgepresst; werde getrunken; vier Tage lang.
+46148	Ein anderes Heilmittel, was gemacht wird als Einlauf:
+46149	Mehl von Langbohnen: 1/3〈2〉 (Dja),  ⏎ Salz: 1/32 (Dja),  ⏎ Fett / Öl: 1/128 (Oipe),  ⏎ Honig: 1/4 (Dja),  ⏎ süßes Bier: 5/64 (Oipe);  ⏎ werde eingegossen in den After; vier Tage lang.
+46150	Ein anderes (Heilmittel), was gemacht wird an diesem (d.h. demselben) Tag:
+46151	$jšd$-Frucht: 1/8 (Dja),  ⏎ $qsntj$: 1/32 (Dja),  ⏎ Grütze vom $zw.t$-Emmer: 1/8 (Dja),  ⏎ Honig: 1/32 (Dja),  ⏎ Wasser: 1/32 Oipe;  ⏎ werde durchgepresst; werde getrunken; vier Tage lang.
+46152	Ein anderes Heilmittel, was gemacht wird als Einlauf [nach ihm]:
+46153	[...],  ⏎  ⏎ $pr.t-šnj$-Frucht: 1/16 (Dja), ⏎  ⏎ $šꜣšꜣ$-Frucht/Pflanze: 1/16 (Dja),  ⏎  ⏎ $jbsꜣ$-Frucht/Pflanze: 〈1/32〉 (Dja),  ⏎  ⏎ Johannisbrotfrucht: 〈1/32〉 (Dja),  ⏎  ⏎ geritzte Sykomorenfrüchte: [.],  ⏎  ⏎ [...];  ⏎  ⏎ [werde eingegossen] in den After; vier Tage lang.
+46154	Erdmandeln: [.],  ⏎ [...],  ⏎ [...]: 1/4 (Dja),  ⏎ Honig: 1/4 (Dja),  ⏎ Wasser: ((5/64 (Oipe)));  ⏎ werde durchgepresst; werde getrunken; vier Tage lang.
+46155	Feigen: 1/8 (Dja),  ⏎ $jšd$-Frucht: 1/8 (Dja),  ⏎ $jns.t$-Pflanze: 1/8 (Dja),  ⏎ Weintrauben: [.];  ⏎ [werde eingegossen in den After; vier Tage lang].
+46156	[Ein anderes (Heilmittel] [...]
+46157	[...]: 1/8 (Dja),  ⏎  ⏎ Grütze von $zw.t$-Emmer (?): 1/8 (Dja),  ⏎  ⏎ Erdmandeln: 1/8 (Dja),  ⏎  ⏎ Honig: 1/8 (Dja),  ⏎  ⏎ gelber Ocker: 1/32 (Dja),  ⏎  ⏎ Wasser: 5/64 (Oipe);  ⏎  ⏎ werde durchgepresst; werde getrunken; [vier] ⸢Tage lang⸣.
+46158	[Ein anderes (Heilmittel)] [...]:
+46159	[...],  ⏎ Grütze vom $zw.t$-Emmer (?): 1/8 (Dja),  ⏎ $pr.t-šnj$-Frucht: 〈1/8 (Dja)〉,  ⏎ Honig: 1/8 (Dja),  ⏎ Wasser: ((5/64 (Oipe)));  ⏎ werde durchgepresst; werde getrunken; vier Tage lang.
+46160	Ein anderes (Heilmittel) [...]:
+46161	[...], ⏎ [...]: 1/8 (Dja),  ⏎ Weintrauben: 1/128 (Oipe),  ⏎ Honig: 1/8 (Dja),  ⏎ Wasser: 5/64 (Oipe);  ⏎ werde durchgepresst; werde getrunken; vier Tage lang.
+46162	Feigen: [.],  ⏎  ⏎ [...],  ⏎  ⏎ [...]: 1/64 (Oipe),  ⏎  ⏎ Johannisbrotfrucht: 1/32 (Dja),  ⏎  ⏎ Weintrauben: 1/8 (Dja),  ⏎  ⏎ $smt$: 1/64 (Dja),  ⏎  ⏎ Weihrauchharz: 1/64 (Dja),  ⏎  ⏎ Wasser: 5/64 (Oipe);  ⏎  ⏎ werde durchgepresst; [werde getrunken; vier Tage lang].
+46163	[Ein anderes (Heilmittel)] [...] der Seite / Rippengegend:
+46164	Geritzte Sykomorenfrüchte: 1/8 (Dja),  ⏎ Weintrauben: 1/8 (Dja),  ⏎ $smt$: 1/64 (Dja),  ⏎ Weihrauchharz: 1/64 (Dja),  ⏎ Küm[mel]: [.],  ⏎ [...],  ⏎ ((Blätter der Sykomore: 1/8 (Dja) )),  ⏎ Johannisbrotfrucht: 1/32 (Dja),  ⏎ süßes Bier: 5/64 (Oipe);  ⏎ werde nachts dem Tau ausgesetzt; werde durchgepresst; werde getrunken; vier Tage lang.
+46165	Galle von [...]: [.],  ⏎  ⏎ [...],  ⏎  ⏎ nördliches [Salz]: 1;  ⏎  ⏎ werde fein zerrieben; werde gemacht 〈zu〉 einem Kügelchen; werde geschluckt vom Mann (d.h. Patienten).
+46166	Pflanzenschleim: 1/64 (Oipe),  ⏎ $bꜣ[__]$: [.],  ⏎ [...],  ⏎ süßes [Bier]: 5/64 (Oipe);  ⏎ werde eingegossen in den After; vier Tage lang.
+46167	Was gemacht wird nach dem Einlauf:
+46168	Geritzte Sykomorenfrüchte: 1/8 (Dja),  ⏎ $šsp.t$-Teile (Kerne?) [von Weintrauben (?)]: [.],  ⏎ [...],  ⏎ $jšd$-Frucht: 1/8 (Dja),  ⏎ Wasser: 1/16 (Oipe);  ⏎ werde durchgepresst; werde getrunken; vier Tage lang.
+46169	Blätter der Dornakazie: [.],  ⏎  ⏎ [...]; ⏎  ⏎ [...].
+46170	Mehl der Dattel: 1/32 (Oipe = 2 Dja), Wasser: ein halbes (Dja) (oder: 1/2 (Oipe = 32 Dja)).
+46171	(Heilmittel zum) Beseitigen des $nsy.t$-Phänomens in den Augen:
+46172	$šnf.t$-Früchte: 1/16 (Oipe = 4 Dja), weiße $sẖ.t$-Gerste: 1/8 (Dja), Wacholderbeeren: 1/16 (Dja), „Schwänze“ der $ḫꜣs.yt$-Pflanze: 1/16 (Dja).
+46173	Kerne der $ḥmꜣ.yt$-Frucht.
+46174	Feigen: ein viertel (Dja), Wüstendatteln (?): ein viertel (Dja), weißes Öl: 1/8 (Dja), Honig: 1/32 (Dja), Weinbeeren/Rosinen: 1/16 (Dja), Wacholderbeeren: 1/16 (Dja), süßes Bier: 1/64 (Oipe = 1 Dja).
+46175	werde in Wein gegeben.
+46176	Werde von einem Mann getrunken.
+46177	So entfernt sie (d.h. die Krankheit) sich sofort.
+46178	Ein Opfer, das der König gibt, täglich ein Totenopfer für sie als Versorgte bei dem großen Gott, der Priesterin der Hathor,  Versorgte bei ihrem Ehemann, Priesterin der Neith, die geliebte Herrin und Verwalterin des Königsvermögens, Chenut.
+46179	[Ich] bin Thot, der das Herz des Re zufriedenstellt.
+46180	Ich habe dir ⸢deinen⸣ Nacken in dein Gefolge gegeben.
+46181	Ich habe dich gerettet, ich habe dich herausgeholt aus allen schlimmen (und) bösen Angelegenheiten, aus allen bösen Zaubern, die sie gegen dich ausgesprochen haben.
+46182	Sie werden nicht gegen dich geschehen (d.h. wirken?), (obwohl?) sie Entstandene (= entstanden) sind, um sie (= die bösen Zaubersprüche) gegen dich auszusprechen.
+46183	Denn ich habe dich gereinigt, (denn) ich bin Thot, der die Sterne (?) … (?).
+46184	Ich habe dir deine Brust 〈in dein Gefolge〉 gegeben.
+46185	Nicht wird Macht über deine Brust ausgeübt werden durch Menschen, Götter, „Edle“ (edle Tote?).
+46186	Oh ⸢NN⸣, den die NN geboren hat!
+46187	Sie werden nicht gegen dich ⸢geschehen⸣ (d.h. wirken?).
+46188	Sie werden keine Macht ausüben ⸢über⸣ deine Glieder.
+46189	Sie werden nicht in deinen Körper eindringen.
+46190	Denn ich habe dich gereinigt, (denn) ich bin Thot, mit aufrechtem Herzen.
+46191	Denn was ⸢dein⸣ Herz betrifft, das ist ⸢das Herz⸣ des Chepri.
+46192	Nicht wird Macht über dein Herz ausgeübt werden durch Menschen, [Götter, „Ed]le“ (edle Tote?).
+46193	[Ich habe dich] gerettet, ich 〈habe〉 dich beschützt, vor allen schlimmen (und) bösen Angelegenheiten, vor allen bösen Zaubern, die sie gegen dich ausgesprochen haben.
+46194	Denn ich habe dich gereinigt, (denn) ich bin Thot, der die Gerechtigkeit zu Re aufsteigen lässt.
+46195	Nicht wird Macht über deine Leber ausgeübt werden durch Menschen, Götter, „Edle“ (edle Tote?).
+46196	〈Denn〉 ich habe dich gereinigt, (denn) ich bin Thot, der die Gerechtigkeit urteilt.
+46197	Ich 〈habe〉 dich gerettet, 〈ich habe〉 dich beschützt, vor allen schlimmen (und) bösen Angelegenheiten, vor allen bösen Zaubern, die sie gegen dich ausgesprochen haben.
+46198	Nicht wird Macht über deine Lunge ausgeübt werden durch Menschen, Götter, „Edle“ (edle Tote?).
+46199	Denn ich habe dich gereinigt, (denn) ich bin Thot, der den Hapi von dem Ort geholt hat, wo er ist.

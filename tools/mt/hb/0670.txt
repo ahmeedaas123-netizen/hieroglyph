@@ -1,0 +1,100 @@
+67000	Wenn mein Schreiben zu dir kommt, sollst du veranlassen, dass der große Deich eingedämmt wird [----] den Ort, nachdem du alles, was du (jetzt) tust, in ausgezeichneter und tüchtiger Arbeit ausgeführt hast [---]
+67001	Siehe (?) dein [---] des Auftrags, das du ausführst, und [du] sollst die Menge an Personal sehen, die hier bei dir ist.
+67002	Liste (wört.: um dich wissen zu lassen) jeder Person mit ihrer Bezeichnung:
+67003	Spruch, um nicht im Wasser verbrüht zu werden
+67004	Ich bin jenes ausgerüstete Ruder, mit dem Re rudert, das die "Alten" rudert.
+67005	Ich steige als der Glänzende empor.
+67006	Sag mir das, was du gebracht hast!
+67007	... ein Totenopfer ...
+67008	... der Versorgte bei Osiris [NN] ...
+67009	[Der Prinz und Fürst.]
+67010	[Der königlich unterägyptische Siegler] (und) einzige Freund (des Herrschers).
+67011	[Der wirkliche Königsbekannte] und sein Favorit (sein Geliebter).
+67012	"Ich war ein Gefolgsmann, der [seinem Herrn] folgte, [ein Diener des königlichen Harims] (bei) der Prinzessin, der Gnadenreichen, der Königsgemahlin des Sesostris - selig - in Chneme[t-sut], [ein ⸮Königssohn? des Amenemhet - selig - in Qa-nefr-nefru], der Ehrwürdigen.
+67013	[Der König von Ober- und Unterägypten Sehotep-ib-re - selig -], er war zum Himmel aufgestiegen (und) hatte sich mit der Sonne vereinigt.
+67014	Die Gottesglieder [waren verschmolzen mit dem, der ihn geschaffen hat].
+67015	[Die Herzen waren in Gram(beugung)].
+67016	Das große Doppeltor [war verschlossen].
+67017	Nun hatte seine Majestät - Leben, Heil und Gesundheit - aber ein [großes] Heer ausgesandt [gegen das Land der Tjemehu-Libyer].
+67018	. . ., [der vollkommene Gott Sesostris] - ⸢selig⸣.
+67019	[Er kam] (nun) wieder (war auf dem Rückweg) [(und) brachte] ⸢Gefangene⸣ [von den Tjehenw-Libyern] ⸢(und) jegliches Vieh⸣ [ohne (sein) Ende].
+67020	Die Vertrauten (Höflinge) [der] Privatgemächer (des Königs) - Leben, Heil und Gesundheit -, sie hatten zur [westlichen] Seite geschickt, [um] den Königssohn ⸢wissen⸣ [zu lassen] von der Situation, [die entstanden war] in der Audienzhalle [- Leben, Heil und Gesundheit].
+67021	(Als) [sie ihn zur] Abendzeit ⸢erreicht hatten⸣, [fanden] ihn die Boten auf dem Wege (Marsch).
+67022	Der Falke, er flog auf mit seinem Gefolge, [ohne] es sein Heer [wissen zu lassen].
+67023	(Als) [man] ⸢rief⸣ [nach einem] von ihnen, da stand ich (gerade dabei).
+67024	(Obwohl) ich nicht in unmittelbarer Nähe ("in der Nähe von ferne") war, hörte ich seine Stimme, (während) er sprach.
+67025	Ich war entsetzt (mein Herz/Verstand verwirrte sich) (und) [meine Arme gehorchten mir nicht mehr (waren ausgebreitet)].
+67026	[Um] mir ein Versteck [zu] suchen, verzog ich mich in Sprüngen.
+67027	Um den Weg abzuwarten, den sie gehen werden ("ihres Marsches"), [schlug ich mich (begab ich mich) ⸢in (zwischen)⸣ die Büsche.
+67028	(Nun folgt) [Mein] Marsch nach Süden (Machen des Ganges nach Süden (stromaufwärts)).
+67029	[Ich plante] (aber) [nicht] (dachte nicht daran), zu dieser Residenz zu ⸢gelangen⸣, (da) ich vermutet hatte, daß ein [Aufstand] entstehen würde.
+67030	. . . , diesem herrlichen [Gotte].
+67031	(Nachdem) ich den Maatj-Kanal [in der Nähe der Sykomore] überquert hatte, [landete ich an] ⸢der Snofru-Insel⸣.
+67032	Am (äußersten) Rande der Feldflur ⸢verbrachte⸣ [ich] dort den Tag.
+67033	(Als) ich aufgebrochen war, [es war] (noch) ⸢Tag⸣, [traf] ich (plötzlich) ⸢einen Mann⸣, [der an der Wegmündung stand].
+67034	(Obwohl) ich mich ⸢vor⸣ [ihm] fürchtete, [begegnete er mir respektvoll (grüßte er mich ehrerbietig)].
+67035	(Als) die Zeit [des] Abendessens gekommen war, erreichte ich den Hafen [von Gau].
+67036	⸢Aus⸣ Furcht, [(daß) mich die Wache . . . sähe, duckte ich mich (nahm eine gebückte Haltung an)] in einem Gebüsch ab.
+67037	(Nun folgt) [Mein] Nacht[marsch] (Machen des Ganges zur Nachtzeit).
+67038	. . . [(als) ein Anfall von] Durst [mich ereilte].
+67039	["Ein Standhafter] ist er im Augenblick [der Bedrängnis], einer, der sich (immer wieder) umwendet ist er, . . .!"
+67040	". . ., [er läßt nicht] ⸢sitzen⸣ was auf ('hinter') seinem Herzen ist!"
+67041	"Ein Kühnherziger ist er, (wenn) [er] gegen [die Ostvölker] vorgeht, . . .!"
+67042	"Ergreift er seinen Schild, schlägt er (auch schon) nieder, [er] setzt nicht zweimal an, . . .!"
+67043	"Die Bogenvölker [fliehen] vor [ihm], [wie] [(vor) der Macht] ⸢der Großen⸣ (Uräusschlange)!"
+67044	"Kämpft er, . . .!"
+67045	. . ., (denn) durch Liebe hat er erobert!"
+67046	[1] Hierakosphinx-Standarte ([dem Vertreter einer Priesterphyle NN]).
+67047	[1] Hierakosphinx-Standarte ([dem Vertreter einer Priesterphyle] Nefer-udjet-Kakai).
+67048	Oh Hapi, Großer des Himmels in deinem Namen "Himmels(auf)hacker", mögest du Osiris NN, gerechtfertigt, ⸢über⸣ [Wasser] verfügen lassen wie Sachmet, die Osiris NN, gerechtfertigt, geraubt hat, in jener Nacht des großen Wütens!
+67049	Siehe, Osiris NN, gerechtfertigt, hat [den Alten?] geleitet, der dem Überschwemmungsplatz vorsteht, wie sie jenen Gott leiten, dessen Namen sie nicht kennen.
+67050	Sie mögen Osiris NN, gerechtfertigt, führen [...]!
+67051	[Seine?] Nasenlöcher sind in Busiris offen.
+67052	Variante: Der Mund des Osiris NN, gerechtfertigt, gehört ihm.
+67053	Seine Nasenlöcher sind in Busiris offen.
+67054	Er läßt sich in Heliopolis nieder.
+67055	Das ist sein Haus, das ihm Seschat gebaut hat und Chnum ihm auf seiner Mauer (Wall?) errichtet hat.
+67056	Wenn dieser Himmel mit Nordwind kommt, so sitzt er im Süden.
+67057	Wenn dieser Himmel mit Südwind kommt, so sitzt er im Norden.
+67058	Wenn dieser Himmel mit Westwind kommt, so sitzt er im Osten.
+67059	Wenn dieser Himmel mit Ostwind kommt, so sitzt er im Westen.
+67060	Man zieht die Augenbrauen über seiner Nase.
+67061	Osiris NN, gerechtfertigt, er dringt zu dem Ort vor, wo er sich hinzusetzen wünscht.
+67062	Der Aufseher der Nagelpfleger des Palastes und Versorgter beim großen Gott, Chnum-hetepu.
+67063	Der Aufseher der Nagelpfleger des Palastes und Versorgter beim großen Gott, Ni-anch-Chnum.
+67064	Regierungsjahr 5, Monat 3 der Peretzeit, 〈Tag〉 20.
+67065	Königsbefehl an den Vorsteher der Pyramidenstadt, Wesir und Vorsteher der sechs großen Häuser Anchu.
+67066	Siehe, es ist gehört.
+67067	Veranlasse, daß man ihn unter Bewachung (?) bringt ... ?... zur Residenz damit du gegen ihn handelst.
+67068	Siehe der König, l.h.g., ....
+67069	Teti, ich habe dir deine Schwester Isis gegeben, damit sie dich fasse und dir dein Herz für deinen Leib gebe.
+67070	Der Rinderhirte 〈Horus〉, er ist getreten.
+67071	[Auf dein Gesicht], du, der in seinem $nꜣw.t$-Busch ist!
+67072	[Mögest du ausgestreckt auf dem Rücken liegen], du, [der in] seiner Höhle ist!
+67073	Wovon dieser lebt, davon lebt (auch) Unas.
+67074	Wovon dieser ißt, davon ißt (auch) er.
+67075	Wovon dieser trinkt, davon trinkt (auch) er.
+67076	Schenkelstück und $sꜣšr.t$-Gebäck, das ist seine Spende.
+67077	[Ein Jungtier der] Gazelle.
+67078	Das Worfeln des Emmers.
+67079	Mach um dich herum (= Dreh dich) mit ihnen.
+67080	Spruch, um im Totenreich den [Mund eines] Mannes zu öffnen.
+67081	Von Ptah ist mein Mund geöffnet.
+67082	Und von Amun, dem Stadtgott ist gelöst, was mir entsprach, seit ich aus dem Leib meiner Mutter gekommen bin.
+67083	Es kommt ja Thot, mit seinem Zauber versehen.
+67084	Gelöst ist Atums Fessel.
+67085	Seth ist es, der mich angegriffen hat ("gegen mich gekommen ist").
+67086	Er wehrt Atum ab, so daß er verletzt ("gestoßen") ist, (er) der mich angegriffen hatte ("gegen mich gekommen").
+67087	Von Ptah ist mein Mund mit jenem seinem Stichel geöffnet, mit dem der Mund der Götter geöffnet ist.
+67088	Ich setze mich auf die große Steuerbordseite (= Westen) des Himmels.
+67089	Mein Mund gehört Osiris-Vorsteher-des-Westens.
+67090	Ich bin der große Orion, der inmitten der Bas von Heliopolis ist.
+67091	Jeder Zauberspruch und jedes Wort: Wer es sagen sollte oder mir (an)tun wird, die Neunheit wird sich (ihrer) bemächtigen und Zauber wird gegen sie insgesamt gebracht sein.
+67092	Seine Ehefrau, seine Geliebte, die Verwalterin des Königsvermögens, Priesterin der Hathor, der Herrin von Qus, Hut-jah, ihr Kosename ist Huti
+67093	Ein Opfer, das der König gebe und Osiris, Herr von [...], [...].
+67094	Worte zu sprechen durch Isis, die Große, (6) die Gottesmuttcr, möge sie Nahrung geben.
+67095	Sein ältester Sohn Ptah-Schepses
+67096	Der See der Totenkapelle.
+67097	[...] (holen) [...]
+67098	[...] zum Frieden.
+67099	Mögen sie Pepi zum Frieden holen.

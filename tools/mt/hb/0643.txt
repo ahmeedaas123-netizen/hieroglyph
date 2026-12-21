@@ -1,0 +1,100 @@
+64300	"Oh sechste Passage des Westens (und) der Gott in ihr!"
+64301	"Ihr sollt ihn im Leben zur siebenten Passage 〈des Westens〉 gelangen lassen!"
+64302	Sechste Strophe; da spricht Nephthys (und) sie sagt: "Mein Herr, der 〈mit〉 der Überschwemmungsflut landet, um Dich weinen Götter (und) Männer!"
+64303	"Um Dich wehklagen Göttinnen und Frauen!"
+64304	"Die verehrungswürdige Mumie ist es, die im Kommen ist, mein Großer, er landet im Gau von Jgeret!"
+64305	"Sei gegrüßt", sagt Horus, "sechste Passage des Westens, mach mir den Weg (frei)!"
+64306	"(Denn) ich bin gereinigt worden mit ebendiesem Wasser, mit dem Thoth ("I") sich reinigt bei seinem Agieren (als) Vezir für Horus!"
+64307	"Oh siebente Passage des Westens (und) der Gott in ihr!"
+64308	"Wenn Osiris-Chontamenti zu Euch gelangt, sollt ihr ihn (glanzvoll) in den beiden Ländern erscheinen lassen, (während) die Richtstätte in seiner Gegenwart "gespeist" ist mit Rebellen!"
+64309	"Ihr sollt ihn im Leben zur achten Passage 〈des Westens〉 gelangen lassen!"
+64310	"Ist denn dein Begehren (nur) der Westen?"
+64311	"Mein Leib ist unter Schmerz (wie) von Feuer!"
+64312	"Sei gegrüßt", sagt Horus, "siebente Passage des Westens, mach mir den Weg (frei)!"
+64313	"Oh achte Passage des Westens (und) der Gott in ihr!"
+64314	"Wenn Osiris-Chontamenti zu Euch gelangt, bringt ihm Lobpreis aus, eurem Herrn!"
+64315	"(Ihr) Menschen" - zwei Mal -, "ihr möget seinen Willen erfüllen!"
+64316	"Ihr sollt ihn im Leben zur neunten Passage des Westens gelangen lassen!"
+64317	Achte Strophe; da spricht Nephthys (und) sie sagt: "〈Es〉 (ist doch) wie die Stimme der Klage (des Weinens) um den, der im Kommen ist!?"
+64318	"Um ihn weint (doch) mein Herz!"
+64319	"Wo bist Du in Leben, heil (und) Gesundheit?"
+64320	"Die verehrungswürdige Mumie ist es, die im Kommen ist, mein Großer, er landet nun im Gau von Igeret!"
+64321	"Sei gegrüßt", sagt Horus, "achte Passage des Westens, mach mir den Weg (frei)!"
+64322	"Oh neunte Passage des Westens (und) der Gott in ihr!"
+64323	"Ihr sollt ihn erheben zum Himmel wie Re, (wenn) er zum östlichen Horizont des Himmels hinauffährt!"
+64324	"Ihr sollt ihn im Leben zur zehnten Passage des Westens gelangen lassen!"
+64325	"Sei gegrüßt", sagt Horus, "neunte Passage des Westens, mach mir den Weg (frei)!"
+64326	"Ich bin gesalbt mit Sifi-Salböl (und) mein Ames-Stab ist in meiner Hand!"
+64327	"Oh zehnte Passage des Westens (und) der Gott in ihr!"
+64328	"Wenn Osiris-Chontamenti zu Euch gelangt, sollt ihr ihn im Leben zum Himmel erheben, (denn) er ist der Herr" - zwei Mal - "Osiris, er ist der Herr!"
+64329	"Ihr sollt ihn im Leben zur elften Passage des Westens gelangen lassen!"
+64330	"Ich bin in Furcht um seine Liebe!"
+64331	"(Wenn) meine Hand ausgestreckt ist nach ihm, mißachtet er meine Hand, der Große 〈um den〉 ich im ganzen Lande geweint habe!"
+64332	"Sei gegrüßt", sagt Horus, "zehnte Passage des Westens, mach mir den Weg (frei)!"
+64333	"Oh elfte Passage des Westens (und) der Gott in ihr!"
+64334	"Ihr sollt ihn im Leben zur zwölften Passage des Westens gelangen lassen gegen Morgen!"
+64335	Elfte Strophe; da spricht Isis (und) sie sagt: "(Wie) ich mich dem Ende nähere, nähern sich (auch) die Stunden (der Nacht?) dem Ende!" - (und in umgekehrter Reihenfolge zu lesen -
+64336	"Er soll nicht existieren, der Gott, der die Liebe geschaffen (aber) den Bruder und die Schwester (wieder) geschieden hat!"
+64337	"Die Götter sind (vollführen) bei (der Hymne) Sa-ta.
+64338	Anbetung der Passage und des Gottes in ihr.
+64339	"Sei gegrüßt", sagt Horus, "elfte Passage, mach mir den Weg (frei)!"
+64340	"(Denn) ich bin rein!"
+64341	"Ich kenne deinen Namen!"
+64342	"Oh zwölfte Passage des Westens (und) der Gott in ihr!"
+64343	"Wenn Osiris-Chontamenti zu Euch gelangt, sollt ihr 〈ihm〉 alle Autorität aller Uräen verleihen, (daß) er für uns über Ägypten erscheine (und daß) er es umkreise mit seinem Auge!"
+64344	Zwölfte Strophe; da spricht Isis (und) sie sagt: "Einziger" - zwei Mal - "für immer und ewig" - zwei Mal - "mein Bruder, um deinetwillen tragen mich meine Füße eilends, um 〈zu dir〉 zu gehen!"
+64345	"Alles Land, alle Gaue, alle Städte, alle Tempel, all' die beiden Länder" - andere Lesart: alle Winde - "kommet zu mir in Trauer (im Weinen), eure Hände auf eurem Kopfe (Trauergestus), (denn) ich bin Isis, die Schwester von Onnophris dem Thriumphierenden!"
+64346	"Sei gegrüßt", sagt Horus, "zwölfte Passage, mach mir den Weg (frei)!"
+64347	"Sei gegrüßt", sagt Horus, "dreizehnte Passage, 〈mach mir den Weg (frei)〉!"
+64348	Rezitation durch Nephthys: "Horus" - zwei Mal - "öffne mir, (daß) ich Osiris sehen kann!"
+64349	"Gib mir eine Stunde, (daß) ich Osiris sehen kann, um dessentwillen, was ich für Dich getan habe!"
+64350	"Sei gegrüßt", sagt Horus, "vierzehnte Passage, mach mir den Weg (frei)!"
+64351	Der Kummer der Isis drückt sich nun so aus (spricht nun): "Mein Gatte, bei wem (in wessen Nähe) soll ich wohnen (sitzen)?"
+64352	"Mein Herrscher, wer agiert für mich?"
+64353	Das Empfinden ('Machen') von Trauer (Schmerz) durch Nephthys drückt sich nun so aus (spricht nun): "Ich erfüllte 〈meine Wünsche (mein Begehren)〉 zusammen mit Dir in der Einsamkeit, (und jetzt) gibt es keine Initiative von Dir zu meiner Rettung ("deine Angelegenheit mich zu retten")!"
+64354	"Denn ich war im Land der Ewigkeit zusammen mit Dir, (weil) ich in Furcht war davor, (daß) Seth mich tötet!"
+64355	"Ach" - zwei Mal - "deine beiden Schwestern sind ("haben sich gemischt") unter deinen Kindern auf den Uferrändern!"
+64356	"Sei gegrüßt", sagt Horus, "fünfzehnte Passage, mach mir den Weg (frei)!"
+64357	Gelangen dieser Götter zur nächsten (weiteren, anderen Passage).
+64358	"Sei gegrüßt", sagt Horus, "sechzehnte Passage, mach mir den Weg (frei)!"
+64359	"Nephthys", sagt Isis, "Osiris schweigt!"
+64360	"Warum verbringen wir seinetwegen (hier) die Nacht?"
+64361	"Eile, (daß) wir den . . . sehen können!"
+64362	"Eile zu ihm!", ruft Isis mit ihrem Schrei!
+64363	"Gibt es (nicht) Blicken (nur) durch ihn, Westen?"
+64364	"Gibt es (nicht) (Atem)Luft (nur) durch ihn, Westen?"
+64365	"Gibt es (nicht) Versorgung (nur) durch ihn, Westen?"
+64366	"Busiris (und) Abydos gedenken 〈deiner〉!"
+64367	"Sei gegrüßt", sagt Horus, "siebzehnte Passage, mach mir den Weg (frei)!"
+64368	(Nun) ist Isis allein mit dem Schrein (und) sie öffnet ihn, (damit) sie den Großen Gott sehen kann (und damit) sie sich (in Verehrung) auf ihrem Bauch ausstreckt vor ihm, (wobei) sie sagt:
+64369	"Öffne (dich) mir, Schrein von Gold, (denn) ich sehne mich nach ihm (begehre ihn)!"
+64370	"(Und) ich lasse mein Rufen zu ihm ertönen, (daß) er mir antwortet, (denn) von seiner Stimme lebe ich (doch)!"
+64371	"Öffne (dich) mir, Schrein von Gold, gäbe es doch (nur) Öffnen ohne Schließen (und) gäbe es doch (nur) Antworten ohne Schweigen!"
+64372	"Sei gegrüßt", sagt Horus, "achtzehnte Passage, mach mir den Weg (frei)!"
+64373	Rezitation durch Horus: "Sei gegrüßt", sagt Horus, "neunzehnte Passage, mach mir den Weg (frei)!"
+64374	"Osiris-Chontamenti, ich bin gekommen, um Dich zu sehen!"
+64375	"Ich überwand das Gefängnis des Seth!"
+64376	"Sei gegrüßt", sagt Horus, "zwanzigste Passage, mach mir den Weg (frei)!"
+64377	"(Denn) ich kenne deinen Namen!"
+64378	Gelangen zum Ende der Passagen (der Unterwelt).
+64379	Schweigen seitens der Götter (und) Göttinen.
+64380	"Leidet (denn) das Land (Ägypten) Mangel an mir?"
+64381	"Gibt es (denn) eine Eskorte zu meiner Abgrenzung von ihnen?"
+64382	"Sind (denn) Busiris (und) Abydos (nicht) in Trennung von mir, (wenn) ich die 'Weiße Mauer' (Memphis) sehen würde (und wenn) ich nach Heliopolis gehen würde?"
+64383	"Soll ich (denn) gehen (und) soll ich (denn) einen jeden sehen in anderer Gestalt, ohne sie wieder zu erkennen?"
+64384	So ist es überliefert (gekommen).
+64385	Da befragte ich diese Medja-Leuten mit den Worten: Woher seid ihr gekommen?
+64386	... Monat 4 der Peret-Zeit Tag ... kommen um zu berichten [zu] ... er sagt bezüglich ...
+64387	Ich bin auf der Spur gekommen ... erklären(?) ... [der] ... brachte ihn ... Grenzwache(?)
+64388	Da bin ich gekommen ... so sagte er.
+64389	Alle Dienste des Königshauses, l.h.g., sie sind wohlbehalten und unversehrt.
+64390	Alle Dienste deines Schreibers, l.h.g., sind wohlbehalten und unversehrt.
+64391	Gut ist, wenn dein Schreiber, l.h.g. (es) hört.
+64392	.... der [.?.]-anch sagt zu dem Tempelverwalter [Qemau]:..
+64393	... eine Mitteilung für deinen Schreiber, l.h.g., ist es.
+64394	Eine [Mit]teilung für deinen Schreiber, l.h.g., ist es.
+64395	Gut ist, wenn dein Schreiber hört.
+64396	(Adresse):(An den) Tempel[verwalter] Qemau, l.h.g.
+64397	[Beischrift zum Motiv der verprügelten hethitischen Kundschafter] ⏎ [§8] Der Kundschafter des Pharao LHG [ka]m, [indem] er zwei Kundschafter des [elenden] Feindes [von Chatti] (= Fürst von Chatti) vor Pharao LHG brachte,
+64398	Dann verprügelte man [sie], [um] sie [verraten zu lassen] ⸢den (Ort), an⸣ dem sich der elende Feind von Chatti (= Fürst) aufhält.
+64399	(Übel)täter, (Übel)täter!

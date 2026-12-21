@@ -1,0 +1,100 @@
+31300	Es jubelt dein Ba.
+31301	Dein Leichnam ist wirkungsmächtig.
+31302	Es erhebt dich Horus, Osiris!
+31303	Re, er scheint auf dich.
+31304	Re preist dich, wenn er aufgeht.
+31305	Er ist der Lichtglanz am Eingang deiner Höhle.
+31306	Dein Herz ist nicht müde.
+31307	Re, er legt dich auf deinen Platz an deinem Wohnort, den du nicht zu kennen vermagst.
+31308	Re, er preist deinen Leichnam.
+31309	Er erblickt dich in Regungslosigkeit.
+31310	Erhebe dich doch, "Dessen Name verborgen ist"!
+31311	Horus, er hat das Kopftuch an deinem Kopf befestigt.
+31312	Erhebe dich doch, (du) mit verborgener Gestalt, der mit den Strahlen seiner Augen die Unterwelt erleuchtet!
+31313	Erhebe dich, Orion, Lebensherr!
+31314	Dein Sohn Horus, er gibt dir dein Szepter.
+31315	Erhebe dich, "Der aus dem Sarg aufgeht", Nebeheh-Pflanze an der verborgenen Stätte, die Horus mit seinen Schwingen in Schutz genommen hat!
+31316	Deine Feinde sind vor dem Großen geflohen, dessen Messer an seinem Kopf ist.
+31317	Seth ist gestürzt.
+31318	Du hast ihn dir für immer unterworfen ("unter dich gegeben").
+31319	Ah, du triumphierst!
+31320	Er wird nicht durch Gottesakklamation angerufen werden.
+31321	Erhebe dich, Ältester des Geb!
+31322	Er übergibt dir die Herrschaft der Ufer.
+31323	Nun erhältst du Akklamation in Triumph.
+31324	Nut gebirt dich als Re.
+31325	Erhebe dich, Hapi, Osiris, der am Anbeginn hervorging, der die Erde mit seinen Ausflüssen füllt!
+31326	Erhebe dich, (du) den der Nun genährt hat, den die Erde genährt hat, der persönlich kommt, um den Bedarf der Götter aus seinem Leib zu produzieren!
+31327	Erhebe dich, Großgestaltiger in Ta-wer, der siegreich hervorgeht und die Empörer entfernt!
+31328	Erhebe dich, (du) der aus Paqer gekommen ist!
+31329	Dein erhabener Kopf ist in Rechtfertigung bekränzt.
+31330	Erhebe dich, (du) der in der Flut erscheint!
+31331	Die große Neschmet-Barke geht mit deinem Bild schwanger.
+31332	Die Westbewohner preisen deine Schönheit.
+31333	Erhebe dich, Bildnis auf seiner Standarte, erhabener Schmerzensmann ("zum Schmerz Gehöriger")!
+31334	Erhebe dich, (du) mit zahlreichem Schmuck!
+31335	Heiligtümer und Bezirke sind mit deinen Kultbildern versehen.
+31336	Erhebe dich, Ertrunkener(?)!
+31337	Die Götter, als wꜥb-Priester deiner Figur, lassen dich landen.
+31338	Erhebe dich, Hapi, "Großer Grüner"!
+31339	Cherahe ist über dein geheimes Abbild zufrieden.
+31340	Erhebe dich, Djed-Pfeiler in Busiris!
+31341	Der erste Ankleider, er verbirgt deine Gestalten.
+31342	Erhebe dich, großer Löwe in Tjenenet!
+31343	Erhebe dich, Sokar in der Schetit, erfüllt mit dem Schlachtstier, der durchbohrt unter deiner Figur (liegt)!
+31344	Die Horuskinder trauern über ihn.
+31345	Erhebe dich in der Höhle des Grabs!
+31346	Tatenen, er enthebt (dich?) deines Streites.
+31347	Erhebe dich, Fürst in Theben, Osiris, Herr der beiden Throne der Beiden Länder!
+31348	Wie die Existierenden in deiner Hand sind, sind die Nicht-Seienden bei dir.
+31349	Die beiden Ufer sind in Verneigung.
+31350	Erhebe dich, Ältester der Ältesten, Osiris, Herr der Rechtfertigung!
+31351	Maat ist mit dir.
+31352	Isis ist dein Schutz.
+31353	Dein Sohn Horus ist Oberster der Götter.
+31354	Erhebe dich, vielgestaltiger Gott!
+31355	Die Erde trägt 〈deine〉 mysteriöse Gestalt.
+31356	Die Unterwelt enthält deine Mumie.
+31357	Der Himmel ist mit dem Ba deines göttlichen Sterns gefüllt.
+31358	So stehe doch, erhabener Würdenträger, Osiris, König, lebendiger Ka!
+31359	Mögest du dein Daliegen verjagen!
+31360	Mögest du den Schlaf aus deinen Augen drängen!
+31361	Erhebe dich, Vorsteher der Westlichen!
+31362	Dein Herz gehört dir, dauerhaft an seiner Stelle.
+31363	Dein Brustorgan, seine Mattigkeit ist verdrängt.
+31364	Dein Abscheu ist Schlaf gegen dich, Müdigkeit.
+31365	Du gehörst zu deiner Gestalt und deiner Figur, die über dir ist bei deinem Aufgang aus dem Leib der Nut.
+31366	Erhebe dich, "Million(enfacher)", der die Beiden Länder umkreist, Same am Jahresanfang!
+31367	Alle Seienden hältst du in deinen Armen.
+31368	Für dich sind sie versammelt und ihre Länder und ihre Städte und ihre Bezirke.
+31369	Du magst, das er als er (selbst) handelt (?).
+31370	[Ein Totenopfer für ihn am Neujahrstag (Fest)], Thot-Fest, Jahresanfang (ein Fest), Wag-Fest (Totenfest), Großes Fest (ein Totenfest), Heraustreten des Min (Fest), Monatsfest des Sadj, Aufstellen des Feuerbeckens (ein Fest), Abedu (Fest am 2. Tag nach Neumond), Semdet (Halbmonatsfest am 15. Tag des Monats) und jedem Fest, täglich.
+31371	[Ein Opfer, das der König, gibt, ein Opfer, das Anubis], der vor der Gotteshalle ist, [gibt]:
+31372	Er möge bestattet werden in der westlichen Begräbnisstätte, indem er sehr schön alt ist und indem er auf den schönen Wegen wandelt.
+31373	(Oh) prächtiger Sarg des Osiris, der Sängerin des Amun Achtai, der (du) unter ihr ruhst: Höre mir zu und übermittle, was 〈ich〉 ihr zu sagen habe, denn du bist (an) ihrer Seite (=in ihrer Nähe).
+31374	Wie ist dein Befinden? Wie geht es Dir?
+31375	Du bist es, der es zur ihr sagen soll: 'Oh wehe - nicht dauert (Achtai?) - so sagt er, (nämlich?) dein Bruder und dein Genosse.'
+31376	Oh wehe, die Schöne-Gesichtige, eine Andere ihresgleichen gibt es nicht, und 〈ich〉 fand nichts Schlechtes ..., (noch?) wurde es gefunden bei dir.
+31377	Ich rufe Dich persönlich an zu jedem Zeitpunkt - so antworte (doch?) ...
+31378	Segensreich für mich sind Mutter, Vater, Bruder und Schwester, denn sie kommen - aber du bist weggenommen von mir, so daß es sehr schwer ist, was ich aussprechen muß ... [zu?] ihm.
+31379	Wehe - nicht dauert Achtai, - die, die man weggenommen hat [von mir], indem mein/dein(?) ... und der, der töricht(?) ist, es beweint(?) ..., indem mein/dein(?) ... Umarmung(?), da sie nicht befriedigt ist. ...
+31380	Sie sind im ... ihren Genossen, der kleine ..., indem weggenommen wurde ihr ... (in/aus?) der Stadt.
+31381	Man baute ... die Befestigungsmauer, indem die Dinge entsprechend ihrem Wunsch verliefen, obwohl nicht ...  sie(?) beachten.
+31382	Wehe nicht dauert [Achtai], die ... Achtai, die welche es (das Leben?) durchlaufen hat, obwohl ihr Amt in ... war, (um) dem nahe zu kommen, der sich ihr näherte und gedeihen läßt ..,. damit sie(Achtai) sie(Pl.) sofort sieht.
+31383	Wehe Ichtai, die [schön] war als Ehefrau, die genommen wurde, damit sie auf ihrer Seite (der der Ehefrau?) sei, (aber) sie hatte sich von ihrem Bruder nie gelöst ... in jeder Sache, die in ihrem Herzen war.
+31384	Wenn man auf mich hört - dort, wo du bist, dann sag den Herren der Ewigkeit: 'Laßt meinen Bruder ankommen und macht, (daß) ... in ihrer Mitte(?), sei er groß oder sei er klein.'
+31385	Du bist es, die in einer schönen Erzählung in der Nekropole erzählen soll, daß ich wahrlich nichts Böses gegen dich getan habe, als du auf der Erde warst.
+31386	Also - erfülle meine Angelegenheiten.
+31387	Schwöre zu Gott in jeder Angelegenheit mit den Worten: 'Tue so, wie ich (=Achtai) gesagt habe.'
+31388	Dein Herz soll nicht vernächlässigen, was alles gesagt wird, bis du erreicht werden wirst.
+31389	Sein ältester Sohn, sein Geliebter, der Vorsteher des Platzes der Chentuschi des Palastes Chui.
+31390	[Die Altersschwäche hat eingesetzt. Das hohe Alter] ist eingetreten.
+31391	Der frühere Zustand zeigt sich erneut.
+31392	[Der Mund ist verstummt.] Er kann [nicht] (mehr) reden.
+31393	Die Ohren sind taub.
+31394	[Es] schläft [das Herz ... jeden Tag. Der Geist ist vergeßlich; er kann sich nicht mehr an gestern erinnern].
+31395	[Der Knochen, er schmerzt wegen des] Alters (?).
+31396	[Jeder Geschmackssinn] ist verschwunden.
+31397	Was [das Alter bei den Menschen] anrichtet: [Schlechtes in jeder Hinsicht].
+31398	[Veranlasse, daß (...) und daß] mein Sohn an meiner Stelle stehen wird, (damit/so daß) [ich ihn] belehren [kann in den Reden der Richter und in den Ratschlägen der Vorgänger, die früher für den] Vorfahr [gearbeitet haben].
+31399	Dann mögen [sie für dich das Gleiche] tun, [...

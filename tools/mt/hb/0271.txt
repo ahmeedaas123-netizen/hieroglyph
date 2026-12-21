@@ -1,0 +1,100 @@
+27100	"Mein Stellvertreter ist es, der für mich gehandelt hat", wirst du sagen.
+27101	Sei gegrüßt, in Frieden!
+27102	Möge es dir sehr gut gehen.
+27103	Dieser Teti wird aufhören zu schlafen (?) in seinem Gehöft auf Erden, nachdem die Knochen dieses Teti  gefestigt sind und seine Schädigung beseitigt ist.
+27104	Dieser Teti hat sich mit dem Horusauge gereinigt.
+27105	Dieser Teti wird nicht beeinträchtigt (?) werden.
+27106	Dieser Teti wird nicht (als Angeklagter) im Gottestribunal sitzen."
+27107	Das $pꜣḏ$-Brot dieses Teti ist für oben zusammen mit Re.
+27108	Die Opferspende dieses Teti ist im/aus dem Nun.
+27109	Wie er Kas zuteilt, so nimmt er Kas weg.
+27110	Das Herz/der Wunsch dieses Teti wird nicht abgewiesen.
+27111	Ein Opfer, das der König gibt, 〈〈ein Opfer〉〉 das Anubis, der vor der Gotteshalle ist, 〈〈gibt〉〉:
+27112	Ich bin einer, der in Rasetjau geboren ist.
+27113	Wasserlibation 1 (mal), Feuer 1 (mal), Räucherung 1 (mal), Festduftöl 1 (mal), Hekenu-Öl 1 (mal), Sefetj-Öl 1 (mal), Nechenem-Öl 1 (mal), Tewaut-Öl 1 (mal), bestes Zedernöl 1 (mal), 〈〈bestes〉〉 libysches Öl 1 (mal), grüne Schminke 1 Beutel,  schwarze Augenschminke 1 〈〈Beutel〉〉, Stoffstreifenpaar 2 (mal), Weihrauchfeuer 1 (mal), Duftwasserspende 1 (mal), Opferplatte 1 (mal), Königsopfer 2 (mal), 〈〈Königsopfer〉〉 im Hof 2 (mal), hinsetzen! 1 (mal), Schenes-Gebäck für das Frühstück 1 (mal), Djuju-Krug 〈〈für das Früstück〉〉 1 (mal), Wet-Brot 1 (mal), [Retech-]Brot 1 (mal), Nemeset-Krug des Djeseret-Bieres 1 (mal), 〈〈Nemeset-Krug des〉〉 Chenemes-Bieres 1 (mal), Schenes-Gebäck zum Tragen, A-Krug 〈〈zum Tragen〉〉 1 (mal), Schenes-Gebäck für die Hauptmahlzeit 1 (mal), Djuju-Krug 〈〈für die Hauptmahlzeit〉
+27114	der "einzige Königsfreund", "Gottessiegler" Sebekhotep
+27115	Ich werde die Barke mit dem Lotus an ihrem Bug herausholen.
+27116	Werde sofort getrunken.
+27117	werde ausgepresst;
+27118	das Totenopfer geben, 1;
+27119	Opfergabe des Königs, befindlich in der breiten Halle, [...];
+27120	Sein Sohn, sein Geliebter, [...].
+27121	O du Merire!
+27122	(Datum:) Tag 24.
+27123	Zefet-Flüssigkeit (= [eines der sieben heiligen Öle]) - 4 (Einheiten)
+27124	(Gezeichnet:) Der Chentischi (Pächter ?) Kakai-anchu.
+27125	1 Mal vorhanden
+27126	Verhindere, daß er (Seth) es schluckt.
+27127	2 $ꜥbš$-Weinkrüge.
+27128	Ich lebe in Busiris.
+27129	Das sehr häufige Rezitieren der Verklärungssprüche seitens des Vorlesepriesters.
+27130	Tausend an Brot, tausend an Gebäck, tausend an Bier, tausend an Geflügel, tausend an Geflügel, tausend an Geflügel, tausend an Geflügel, tausend an Geflügel, tausend an Opfern.
+27131	[[Der Einzige Freund Seschem-nefer]].
+27132	Ich bin die reine Lotusblume, die aus dem Lichtglanz hervorgegangen ist, die zu Res Nase gehört.
+27133	Ich werde meine Zeit verbringen.
+27134	Ich werde sie für Horus suchen.
+27135	Der Schreiber Ipi.
+27136	Sefetsch-Öl.
+27137	Dies ist eine Mitteilung zur Information für meinen Herrn.
+27138	O (du) Dessen Ka groß ist, Mundschenk des Horus, Leiter des Speisezeltes des Re, Ältester des Palastes des Ptah!
+27139	spHt-Fleischstücke (an Rippen), [...];
+27140	ASrt-Grillklein, [...];
+27141	Ha-Fleischstück, [...];
+27142	'Einziger Freund' und Vorsteher der beiden kühlen Räume des Palastes, Meru.
+27143	Der Aufseher der Priester von (der Pyramidenanlage) 'Die Plätze des Teti dauern' und Chentischi, der Königssohn und Hatia, der einzige Freund (des Königs) Mery-Teti.
+27144	Der Iri-pat (Rangtitel) Meri, sein leiblicher ältester Sohn, sein Geliebter, der Versorgte bei Anubis, der auf seinem Berg ist Mery-Teti.
+27145	Auftragen vier[mal].
+27146	Ein Polierer.
+27147	Ein Jungtier eines Rindes.
+27148	Meri (Personenbeischrift).
+27149	dessen Würde Atum geschaffen hat in den Herzen der Menschen, Götter, Ach-Geister und Toten,
+27150	Herr mit gutem Andenken im Palast,
+27151	There never happened anything (bad) in it, because of my knowing things.
+27152	Der Vorsteher der Totenpriester der Königsmutter Achet-hetepu.
+27153	der Uräus des Allherrn war auf seinem Kopf (befestigt),
+27154	der Schmuck der beiden Herren (= Horus und Seth) wurde mit seinen Gliedern vereinigt,
+27155	"Gib ihm eine Ewigkeit im Königtum, damit er täglich für uns leuchtet so wie du!
+27156	der klug (wörtl.: mit geöffnetem Herzen) wie Der-südlich-seiner-Mauer (= Ptah) ist,
+27157	[Der ...,] Siegler, Sprecher aller Bewohner von Buto und Vorsteher jeder Arbeit des Königs Ptah-hetepu.
+27158	Das Gehen zum schönen Westen.
+27159	Der Schreiber des Schatzhauses und Aufseher der Totenpriester Sechem.
+27160	Das Betrachten der Feldarbeit seitens der Königsgemahlin, seine Geliebte, Nebet.
+27161	Das Totenopfer.
+27162	Das Rezitieren der Schrift.
+27163	Mögest du an der Spitze der beiden Schreine stehen und die Götter richten.
+27164	Du gehörst zu den Dauernden (Sternen ?), die am Tag im Gefolge des Morgendlichen Gottes leuchten.
+27165	Ich bin am Königshaus vorbeigegangen.
+27166	Der Opferbedarf der Opfergabe: Tausend an Brot, tausend an Bier, tausend an Rind, tausend an Geflügel, tausend an Alabastergefäß, tausend an Kleidung, tausend an allem schönen Frischen (Pflanzen und Früchte).
+27167	Alles schöne Frische (Pflanzen und Früchte).
+27168	Der Aufseher der Nagelpfleger des Palastes Ni-anch-Chnum.
+27169	Das Bringen des Totenopfers.
+27170	Spruch, um die Beiden Meret abzuwehren.
+27171	Horus [hat (es) dir gegeben].
+27172	Der Aufseher der Totenpriester Nefer-hetepu.
+27173	Dir gehört alles.
+27174	Er (Seth) ist gegen dich gekommen und hat gesagt, daß er dich töte.
+27175	Er wird dich nicht töten.
+27176	(Vielmehr) bist du es, der ihn töten wird.
+27177	Du dauerst fort.
+27178	Du bist größer/älter als er: Du bist vor ihm hervorgekommen und dein Wesen ist vor ihm.
+27179	Er möge aufsteigen zum großen Gott.
+27180	Tausend an Brot und Bier, tausend an Alabastergefäßen, tausend an Kleidung.
+27181	Tausend an Langhorn-Jungrindern.
+27182	Der Verwalter des Königsvermögens Teti.
+27183	Nützlich ist es für den, der es auf Erden ausführt.
+27184	"Million" ist der Name des Einen.
+27185	Das ist das rechte Auge des Re in seiner Wut gegen ihn, nachdem er es entsandt hatte.
+27186	Seht, ich bin zu euch gekommen,
+27187	Dort fand er den Ba des Re.
+27188	Variante: Das ist Horus.
+27189	Variante: Das ist der große Horus, Vorsteher von Letopolis.
+27190	Ich bin in dieses Land gekommen.
+27191	Ich bin in meiner Stadt.
+27192	Weiche vor meiner Kraft!
+27193	Ich bin Isis.
+27194	Mein Ansehen ist vor mir.
+27195	Die Menge dient mir.
+27196	Variante: Das ist der Phallus des Re.
+27197	Ein Opfer, das der König gebe und Osiris, der Herr von Busiris, und Chontamenti, der Herr von Abydos, (nämlich) ein Totenopfer für sie am Wag-Fest, am Thot-Fest und am schönen Fest des Gottes.
+27198	Seine Tochter Merut.
+27199	Sein Sohn, der Vorsteher des Teiches Demedj.

@@ -1,0 +1,100 @@
+63900	Der einzige Freund (des Königs), der Vorlesepriester und ..., der Königssohn Neb-kau-Hor.
+63901	Spruch, um nach Heliopolis zu gehen und dort einen Platz zu empfangen.
+63902	Ich bin aus der Unterwelt herausgegangen.
+63903	Ich bin aus dem Bereich der Erde gekommen.
+63904	Leuchtet der See - Variante: Ich habe Nahrung empfangen, mehr als (?) die Eingeweide des Pavians.
+63905	Ich habe den Weg zu den beschirmten Pforten eingeschlagen ("empfangen").
+63906	Ich habe die reinen Gebäude durchwandert, die mit Vorräten(?) (ausgestattet) sind.
+63907	Ich habe die snhw erschlossen - Variante: (andere Determinative) - den beschirmten (Ort), auf den Thot tritt, wenn er meinetwegen den Kampf befriedet, da er nach Pe hingeht - zweimal - und nach Dep kommt.
+63908	... Tjy.
+63909	... ["In seinem Namen] Sonnenlicht, das in der Sonne ist" (=Aton), der König von Ober- und Unterägypten, Nefer-cheperu-Re-Wa-en-Re, möge er (den Zustand) erreichen, dass ihm Leben gegeben ist.
+63910	... [Echnaton], der groß in seiner Zeit ist, [geliebt] von "Es lebt Re-Harachte, der [im] Horizont jubelt in seinem Namen [Sonnenlicht], das [in der Sonne ist]" (=Aton).
+63911	... Nefer-cheperu-[Re]-Wa-en-Re, geliebt von "Re-Harachte, der im Horizont jubelt in seinem Namen Sonnenlicht, das in der Sonne ist" (=Aton).
+63912	... geliebt von "Re-Harachte, der im Horizont jubelt in seinem Namen Sonnenlicht, das in der Sonne ist" (=Aton).
+63913	[Meine Pyramide] war gebaut aus Stein im Bezirk der Pyramiden.
+63914	Jegliches (Grab)inventar, das in die Grabkammer ('Grabschacht') gegeben wird, es wurde für mich dafür gesorgt ("es wurde mir sein Bedarf damit gemacht").
+63915	〈Es wurden mir〉 Totenpriester (und) . . . gegeben.
+63916	[Meine] Statue war mit Gold überzogen, ihr Schurz mit Elektron ('Weißgold').
+63917	〈Dies〉 machte man, (weil) ich ein Königssohn bin!
+63918	Freude über mich ("meine Freude") 〈war es〉, die deswegen herrschte (gemacht wurde) [in] diesem ganzen [Lande].
+63919	So kam es gut (und) unversehrt.
+63920	[O] Osiris Neith, ich habe dir die beiden Horusaugen geholt, die [sein] Herz ausgestreckt haben.
+63921	Jungtier eines Langhornrindes, das aus dem Stall ist.
+63922	... Idu.
+63923	Mehu-achti.
+63924	Anbeten des "Re-heqa-achti, der im Horizont jubelt [in seinem Namen Re], der Vater, der als Aton gekommen ist" (=Aton), der Leben für immer [und ewig] gibt.
+63925	[Sei gegrüßt], im Himmel Aufgehender, der morgens am Horizont des Himmels leuchtet!
+63926	Das g[anze] Land ist wegen deines Erscheinens versammelt, ihre Arme sind [in Lobpreis (erhoben)] wegen deines Aufganges, während sie huldigen.
+63927	Wenn du für sie leuchtest, jubeln [sie in die Höhe des Himmels und empfangen] Freude und Jauchzen.
+63928	Wenn sie deine Majestät sehen, jubeln sie.
+63929	Mögest du mich für immer an den Ort der Gunst in meinem Grab der Rechtfertigung geben.
+63930	Mein Ba: möge [er] heraustreten, [um] deine Strahlen [zu sehen] und um von seinen Opferspeisen zu essen.
+63931	Möge ich die Opfergaben erhalten, die [hervor]kommen.
+63932	[Möge ich $šns$-Gebäck, $bj.t$-Brot, Opferbrote, (Bier)-Krüge], heißes Grillfleisch, (kühles) Wasser, Wein, Milch und alles, was [aus dem Tempel des Aton in Achetaton] hervorkommt, zu mir nehmen.
+63933	Pepi ist der Abgesonderte, der an der Spitze ist, mit aufgerichtetem Vorderteil, [ein Stern, vor dem sich die Götter verbeugen, vor dem die beiden Neunheiten zittern].
+63934	{(Meine)} 〈seine〉 Hand [ist es, die ihn] hochheben wird.
+63935	Tausend an Brot, tausend an Bier und tausend an Alabaster  für Tjy.
+63936	Jahr 17, 2. Monat der Achet-Zeit, Tag 8.
+63937	Seht - ich werde sie zählen in der Residenz.
+63938	Das Machen dieses Emmer zu neuem Emmer ist eine Sache, zu der (man) gelangen muß.
+63939	(Monat) „(Großer) Brand“ – Monat 1 der Peret-Jahreszeit, Tag 9 – Ditto(?).
+63940	(Monat) „(Kleiner) Brand“ – Monat 2 (der Peret-Jahreszeit), Tag 9 – Ditto(?).
+63941	... und veranlasse, daß er stehenbleibt und du sollst deine Aufmerksamkeit auf ihn richten und du sollst ihn stehen lassen vor ...
+63942	... schicken den Brief zu Henu.
+63943	Oh, diesen welcher ...
+63944	...] Böses (?), machen (?) es [...
+63945	...] du/dich sehen (?) [...
+63946	... ... ...]. Es ist die Stunde [... ... ...
+63947	... ... ...] er/ihn beim Ziehen (?) [... ... ...
+63948	... ... ...]. ⏎  ⏎ Hüte dich [... ... ...]!
+63949	[Ko]mm doch, damit ich dich unterrichte [... ...
+63950	Ein Mann ist [... ... ... ⏎ [längere Lücke]
+63951	... ... ...] ihr/euer/euch, um zu sagen [... ... ...].
+63952	Ih[re Zunge] ist nicht parteiisch.
+63953	(Es) ist für [... ...] Ersatz/Bezahlung/Bestechung.
+63954	Mein Ba hat nicht mit mir geredet/übereingestimmt! (?)
+63955	(Es) ist wie mich im Stich zu lassen.
+63956	Mein Ba möge nicht weggehen!
+63957	(Sondern) er möge mir diesbezüglich beistehen!
+63958	[... ... ...] sein/ihn.
+63959	Es wird durch sein Eingreifen (?; wörtl.: seine Hand) nicht passieren, daß er (am) Unglückstag (wörtl.: Tag der Schwierigkeiten) verschwinden kann.
+63960	Was (?) ist seine Art (?) [...] Rücken (?) [...] sein [...].
+63961	Dies ist nämlich einer, der hervortritt, indem/damit er ihn zu sich holt (oder: indem er sich zu ihm bringt). (?)
+63962	Mache den Westen angenehm für mich!
+63963	(Sogar) die Bäume, sie fallen (irgendwann) um.
+63964	Möge Thoth, der die Götter zufriedenstellt, mich beurteilen.
+63965	Möge Chonsu, der wahrhafte Schreiber, mich verteidigen (wörtl.: meinetwegen abwehren).
+63966	Möge Isdes mich verteidigen in der heiligen Kammer, [de]nn meine Not wiegt schwer [mit (?) der Last (?), die] er für mich abgewogen (?) hat.
+63967	Das, was mein Ba zu mir gesagt hat:
+63968	Du bist kein (ehrenwerter) Mann!
+63969	Bist du (überhaupt) am Leben?
+63970	Was ist deine Vollendung? (d.h. was bringt es dir? worauf möchtest du hinaus?)
+63971	Du solltest dir Sorgen machen um das Leben wie ein Besitzer von Reichtum.
+63972	Ich möchte (dazu) sagen:
+63973	Ich bin nicht (dahin)gegangen.
+63974	(Aber) jenes da (der Reichtum?; das sich Sorgen?; das Gehen?) ist unwichtig (wörtl.: für die Erde).
+63975	(Da) wirst du nicht versorgt werden.
+63976	Jeder Verbrecher (?) sagt:
+63977	"Ich werde dich packen".
+63978	Da bist du aber tot,
+63979	(nur) dein Name ist am Leben.
+63980	Der Westen ist eine Landestelle, die schwierige (?) Fahrt [...] Gesicht (?).
+63981	Wenn mein Ba auf mich hört - und ich bin ohne Verbrechen -, und sein Herz mit mir übereinstimmt/einverstanden ist, dann wird er glücklich/erfolgreich sein.
+63982	Wenn du mich derart in den Tod drängst (?; oder: wenn du mich von einem (gut vorbereiteten) Tod dieser Art abhältst/abdrängst), dann wirst du nichts finden, worauf du dich im Westen niederlassen kannst.
+63983	Sei rücksichtsvoll, (o) mein Ba, mein Bruder, bis daß (m)ein Erbe herangewachsen sein wird, einer, der opfern wird und der am Grab stehen wird (oder: sich um das Grab kümmern wird) am Tag der Bestattung, damit er das Totenbett (wörtl.: das Bett der Nekropole) herrichtet (?).
+63984	Da öffnete mein Ba mir gegenüber seinen Mund, damit/wobei er auf das, was ich gesagt hatte, antwortete.
+63985	Höre doch auf mich!
+63986	Siehe, es ist gut für die Menschen, zuzuhören.
+63987	Strebe nach einen schönen Tag!
+63988	Es gibt für sie keine Rückkehr (wörtl.: kein Herauskommen) aus dem Westen für eine andere irdische Existenz (?).
+63989	Ich möchte meinen Kummer ausdrücken um ihre Kinder, im Ei zerbrochen, die das Gesicht des (Krokodilgottes) Chenti gesehen haben, noch bevor sie (überhaupt) gelebt haben.
+63990	Seine Frau, sie sagt zu ihm:
+63991	Wenn er sich (wieder) zu seinem Haus umwendet, ist er wie ein anderer (oder: ein Fremder?).
+63992	Siehe, anrüchig ist mein Name deinetwegen, ⏎ mehr als (der) einer Frau, nachdem dem Ehemann (oder: wegen eines Mannes) über sie eine Lüge erzählt worden ist.
+63993	Zu wem werde/könnte ich heute sprechen?
+63994	Die Brüder sind (sich) (jetzt) böse,
+63995	Die Herzen sind habgierig,
+63996	(und) jedermann greift (sich) die Habe seines Nächsten.
+63997	〈Zu wem werde ich heute sprechen?〉
+63998	Mit dem Schlechten ist (man) zufrieden,
+63999	(und) jedermann greift (sich) 〈die Habe〉 seines Nächsten.

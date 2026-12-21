@@ -1,0 +1,100 @@
+28200	Das Horusauge ist dir gebracht worden;
+28201	So handelte man entsprechend allem, was von seiner Majestät befohl[en] worden war.
+28202	Daraufhin sagte ich zu ihr:
+28203	Da antwortete Djedi:
+28204	Daraufhin sagte Ruddedet:
+28205	Daraufhin sagte er zu ihr:
+28206	Daraufhin ergriff sie ein Krokodil.
+28207	Deine Luft ist Weihrauch, dein Nordwind Rauch.
+28208	Du bist dieser einzige Stern, der auf der östlichen Seite des Himmels hervorkommt, der seinen Leib nicht dem Unterweltlichen Horus gibt.
+28209	Ich bin Thot, der Horus gegen seine Feinde gerechtfertigt hat an jenem Tag des Richtens im großen Fürstenhaus in Heliopolis.
+28210	Ich bin der Busirianer, Sohn des Busirianers.
+28211	In Busiris bin ich empfangen worden.
+28212	In Busiris bin ich geboren.
+28213	Ich bin einer, der die Festordnung des Ba in Busiris verlesen hat.
+28214	Oh, die ihr den trefflichen Bas in Osiris Haus Brot und Bier gebt, möget ihr meinem Ba mit euch täglich Brot und Bier geben!
+28215	Möge er in Osiris Haus wandernd eintreten und friedlich herausgehen!
+28216	Seine Stimme ist wahrhaft.
+28217	Ich bin hierher gegangen.
+28218	Keine Schuld wird bei mir ermittelt.
+28219	Gut sei deine Gesundheit! (d.h. Lebe wohl!)
+28220	Das Garen des Fleisches.
+28221	Der Vorlesepriester Bebi.
+28222	$sfṯ$-Öl.
+28223	Sprich keine Lüge!
+28224	Ein Opfer, das der König gibt, 〈〈ein Opfer,〉〉 das Anubis, der vor der Gotteshalle ist, gibt:
+28225	Er möge gut bestattet werden, der Iri-pat (Rangtitel), Wesir, Vorsteher der Aktenschreiber des Königs und Vorsteher der sechs großen Hallen, Mereri.
+28226	Begib dich zu Geb.
+28227	2 (Schalen) Natronkristalle.
+28228	Osiris Neith, nimm dir das Horusauge und verhindere, daß er (Seth) es ausreißt.
+28229	Es soll nicht geschehen, dass sie verloren geht.
+28230	So wahr mein Vater "Re-Harachte, der im Horizont jubelt in seinem Namen Sonnenlicht, das in der Sonne ist" (=Aton), der Leben für immer und ewig gibt, lebe.
+28231	Richtig verhält sich (wört.: ist) der Bescheidene (wörtl.: der Schweigende), der den Arm beugt.
+28232	Zuverlässig (oder: verdienstvoll; wörtl.: einer mit zutreffendem/tüchtigem Herzen/Geist) ist, wer tut, was gesagt wird.
+28233	Wer mit der Rede vertraut ist (wörtl.: in die Rede eindringt), ist einer, der das Gehörte erklärt (wörtl.: eröffnet).
+28234	Eine niederträchtige Äußerung: sie schadet dem, der sie sagt/gesagt hat (oder: macht den, der sie sagt, zum Narren).
+28235	Wende dein Herz nicht von Gott ab!
+28236	Wer ihn vergißt, wird jemand sein, dem es an Erfolg (wörtl.: Anlanden) mangelt.
+28237	Größer/wichtiger als Millionen Männer ist er für den, den er begünstigt hat.
+28238	Wer sich ihm (dienend) zuwendet, wird einer mit großem Besitz sein (wörtl.: ein Großer, was seinen Bedarf/Anteil angeht).
+28239	Den, den er liebgewonnen hat, motiviert er (?).
+28240	Kann der Tag (oder: die Angelegenheit (?)) der Renenutet fehl gehen? (?)
+28241	Wird ein Tag der Lebenszeit hinzugefügt?
+28242	Oder wird (er) von ihr weggenommen (wörtl.: abgehackt; oder: vermindert, substrahiert)?
+28243	Meschenet ist wie beim ersten Mal.
+28244	Siehe doch (?), groß ist die Gunst des Gottes.
+28245	Der (einst) sehr Verhaßte ist in einen sehr Beliebten verwandelt.
+28246	Großes gehört dir (oder: wird dir gehören) in deiner Hand, (indem/wenn/nachdem) du deine Lebenszeit innerhalb des Planes/der Anweisungen deines Gottes verbracht hast (oder: verbringst).
+28247	Zanke/Streite nicht mit (?) einem, den er liebgewonnen hat (?)!
+28248	Wer sich (der Benutzung) seines (des Königs) Namens enthält, wird ein Versorgter sein, indem/wohingegen er den in Trauer versetzt, der ihm den Hintern zukehrt (wörtl.: gibt) (?).
+28249	[(Schon) im] (Mutter)leib [hat Gott ihn] ausgezeichnet. (?)
+28250	Der Fürsorgliche (oder: der darauf achtet) ruht 〈im〉 Pyramidenbezirk (oder: in seinem (des Königs??) (Pyramiden)bezirk).
+28251	Möge die Nacht dir gnädig sein.
+28252	Mögen die Beiden Herrinnen dir gnädig sein.
+28253	Ein Opfer ist das, was dir gebracht wurde.
+28254	Ein Opfer ist das, was du siehst.
+28255	Ein Opfer ist das, was du hörst.
+28256	Ein Opfer ist vor dir.
+28257	Ein Opfer ist hinter dir.
+28258	Ein Opfer gebührt dir.
+28259	Heiles $pꜣ.t$-Gebäck.
+28260	Seth hat sich mit seinem $šzm.t$-Lendengurt bekleidet, der über sein Land schreitet in/als ...
+28261	Thot hat sich mit seinem $šzm.t$-Lendengurt bekleidet, der über sein Land schreitet in/als ...
+28262	Der Gott(?)/Dewen-anwi(?) hat sich mit seinem $šzm.t$-Lendengurt bekleidet, der über sein Land schreitet in/als ...
+28263	Horus, nimm dir dein Auge, das du im 'Fürstenhaus', das in Heliopolis ist, erkannt hast.
+28264	Die leibliche Königstochter, die er liebt, Meritaton, die die große königliche Gemahlin, Nofretete, sie lebe für immer und ewig, geboren hat. Die leibliche Königstochter, die er liebt, Meketaton, die die große königliche Gemahlin, Nofretete, sie lebe für immer und ewig, geboren hat.
+28265	Dies ist dieses Horusauge, das er Osiris gegeben hat.
+28266	Gut sei dein Befinden.
+28267	Der Kanal des schönen Westens.
+28268	"[Re-heqa-achti, der im Horizont jubelt in seinem Namen Re, der Vater, der als Aton gekommen ist]" (=Aton), der Leben für immer und ewig gibt,
+28269	Ein Lehrmeister.
+28270	(Der) Kanal des schönen Westens.
+28271	Du hast dein Wasser, du hast deinen Ausfluss, du hast deine Wasserfülle, die aus Osiris hervorkommt.
+28272	[Leber, 1.]
+28273	"Die Männer rufen nach dir, die Frauen weinen (um) dich, solange bis du zu ihnen kommst (in der Länge der Zeit (bis) zu deinem Kommen zu ihnen)!"
+28274	"Ich habe gemacht, (daß) du in das Udjat-Auge eintrittst, (denn) das ist das Entstehen der Macht des Osiris!"
+28275	"Dein ist Himmel (und) Erde, dein die Überschwemmungsflut, dein (auch) Alles, was zwischen ihnen ist in diesem deinem Namen des Nils!"
+28276	"Erhebe dich" - zwei Mal -, "komm zu meiner Stimme, (daß) du hörst mein Künden von dem, was ich für dich getan habe!"
+28277	"Ihr Herz soll (doch) nicht leiden aus Liebe zu dir, während der Trennung bis zu deinem Kommen zu ihnen!"
+28278	"Perfekt sind seine Glieder (und) er ist vollkommen an seinem Leib, (daß) er lebe für immer (und) sich verjünge ewiglich!"
+28279	Ich bin der Sohn eures Herrn.
+28280	Möget ihr dem Osiris NN, gerechtfertigt, Brot und Bier geben!
+28281	Möget ihr in ernähren!
+28282	ein Krug mit Dsrt-Getränk, 1, (und ein Krug mit) Bier, 1;
+28283	Osiris wacht auf, der müde Gott erwacht, der Gott steht auf, der Gott hat Macht über seinen Leib.
+28284	Diese{r} Neith ist als Gott ausgestattet.
+28285	(Adresse:) Hausvorsteher Horemsaef.
+28286	Der Vorsteher der Aktenschreiber des Königs und Hüter des Geheimnisses des Königs Seschem-nefer.
+28287	O Osiris Pepi, steh auf, erhebe dich!
+28288	Deine Mutter Nut hat dich geboren, Geb hat dir deinen Mund abgewischt.
+28289	"Trage den, der größer ist als du", sagten sie zu ihm, in deinem Namen 'Große Säge (Schrein)'!
+28290	"Hebe den, der größer ist als du, hoch", sagten sie, in deinem Namen 'Großes Land' (Thinitischer Gau)!
+28291	Deine beiden Schwestern Isis und Nephthys kommen zu dir, damit sie dich heil machen - schwarz und groß (oder: sehr schwarz) in deinem Namen 'Großer Schwarzer' (Bitterseenfestung), grün und groß (oder: sehr grün) in deinem Namen 'Großer Grüner' (Mittelmeer).
+28292	Siehe, du bist kreisförmig und rund als der Umkreis, der die Mittelmeer-Inseln umgibt.
+28293	Deine Schwester Isis kommt zu dir, jubelnd wegen der Liebe zu dir.
+28294	Er soll dich schützen in seinem Namen 'Horus, der Sohn, der seinen Vater schützt'.
+28295	〈〈Ein Opfer, das der König gibt, ein Opfer, das Anubis gibt:〉〉
+28296	Lobpreis dir, o Re, Herr des Horizontes!
+28297	Alle Kriechtiere auf der Erde schlafen.
+28298	Sie sind blind, bis du leuchtest.
+28299	Mögest du gewähren, dass ich an meinem Platz der Ewigkeit ruhe,

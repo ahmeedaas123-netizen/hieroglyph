@@ -1,0 +1,100 @@
+56300	Sorgt Euch nicht um (irgendwelche andere?) Angelegenheiten.
+56301	Der Schreiber Tjary von der Nekropole an den Schreiber Bu-te-Amun von der Nekropole.
+56302	Datteln der Meri-es, Tochter der Im
+56303	O Neith, steh auf und setze dich zu einem {Hals} 〈Tausender〉 an Brot und einem Tausender an Bier.
+56304	Der Gott ist mit dem Gottesopfer versehen worden, diese{r} Neith ist mit diesem {seinem} 〈ihrem〉 Brot versehen worden.
+56305	O Neith, richte dich auf zu mir, begib dich zu mir.
+56306	O, möge (es) für dich bei dir {bei dir} fortdauern.
+56307	O Neith, steh auf, nimm dir dieses dein Brot aus meiner Hand.
+56308	Fürwahr, höre seinem Wunsch (zu).
+56309	Die Horus und Seth schaut, Große des Hetes-Zepters, die Königsgemahlin, seine Geliebte, Nebet.
+56310	Tausend an Bier, tausend an Paut-Gebäck, tausend an Brot, 〈〈tausend〉〉 an Geflügel, 〈〈tausend〉〉 an Rind.
+56311	Die Horus und Seth schaut, die Königsgemahlin Nebet.
+56312	Osiris Unas, nimm dir das Horusauge, zu dem er geht.
+56313	Milz, 1.
+56314	der nach (!) Chemmis herausgekommen ist,
+56315	der mit der Doppelfederkrone (oder: im thinitischen Gau) triumphiert,
+56316	der Herr der Stärke, während er die Wereret-Krone empfängt,
+56317	Osiris, er empfängt die Freude.
+56318	der sein Gemetzel unter seinen Feinden anrichtet,
+56319	Es ist ihr Ehemann Bebi, der dies für sie gemacht hat.
+56320	⸢Geröstete(?)⸣ Gerste, 2 Portionen.
+56321	[Osiris Pepi, nimm dir den, der kommt], damit er sie ankündige.
+56322	Rezitation, vier[mal]:
+56323	[Das Herbeibringen allen Erlesenen, das gebracht wird aus] ihren [Gütern,] aus ihren Dörfern Unter- und [Oberägyptens seitens der Totenpriester als Totenopfer für sie am] Neujahrsfest, am Thot-Fest, am Neujahrstag, am Wag-Fest (Totenfest), am (Sokar)-Fest, am Brand-Fest ewiglich für die durch den Großen Gott Versorgte und die Versorgte bei Anubis, der auf seinem Berg ist, Nedjet-em-pet, ihr Kosename ist Tit.
+56324	[Titelzeile] seine ... für ....
+56325	Vorlesepriester Qar
+56326	Schlange, wende dich um/ab!
+56327	Re hat dich gesehen.
+56328	Der Vorlesepriester, sein Bruder Ni-anch-Chnum.
+56329	Siegler des Königs von Unterägypten und Vorsteher der Arbeitsverwaltung Hetep-kai.
+56330	Aktenschreiber des Königs in (dessen) Angesicht, Senedjem.
+56331	Der Aufseher der Totenpriester Tjenti.
+56332	Siehe nun aber: Das Geheimnis der Geburt.
+56333	He, verkünde doch!
+56334	Sieh: Nimm das Wissen!
+56335	... Hüter des Geheimnisses Djed-nefret.
+56336	[Unas ist die $nꜥ,w$-Schlange, die $kꜣ$-Schlange, die leitet], die ihre sieben Uräen verschluckte - und ihre sieben Halswirbel entstanden -, die ihren sieben Neunheiten ⸢befiehlt⸣, die das Wort des Herrschers hören.
+56337	Unas ist gekommen, damit er Myrrhenharz verschlucke und damit Unas Myrrhenharz empfange, indem sein ... (voll) mit Myrrhenharz ist und indem Unas' Nagel (voll) mit Myrrhenharz ist.
+56338	dient dem Unas, der eure Kas ausstatten wird.
+56339	Gebt das Fleisch des Vorderteils!
+56340	Nimm das Herz raus!
+56341	Paß auf!
+56342	(Ich) halte den Krug (zum Auffangen des Blutes)!
+56343	Anfang der Heilmittel zum Behandeln der Leber:
+56344	Feigen: 1/8 (Dja), Wüstendatteln (?): 1/8 (Dja), $šsp.t$-Teil der Weintrauben: 1/16 (Dja), geritzte Sykomorenfrüchte: 1/8 (Dja), Früchte der $ḫꜣs.yt$-Pflanze: 1/16 (Dja), Gummi: 1/32 (Dja), Weihrauch: 1/64 (Dja), $smt$-Droge: 1/64 (Dja), Wasser: 1/32+1/64 (Oipe = 3 Dja).
+56345	Feigen: 1/8 (Dja), Weinbeeren/Rosinen: 1/8 (Dja), „Haarfrüchte“: 1/16 (Dja), Schilfrohr: 1/16 (Dja), Weihrauch: 1/64 (Dja), Ocker: 1/32 (Dja), Wasser: 1/32 (Dja).
+56346	$ḫꜣ.w$-Blätter des Lotos: 1/8 (Dja), Wein: 1/16 (Oipe = 4 Dja), Mehl von Christdornfrüchten: 1/8 (Dja), Feigen: 1/8 (Dja), Milch: 1/16 (Dja), Wacholderbeeren: 1/16 (Dja), Weihrauch: 1/64 (Dja), süßes Bier: 1/16 (Oipe = 4 Dja).
+56347	Feigen: 1/8 (Dja), geritzte Sykomorenfrüchte: 1/8 (Dja), Wacholderbeeren: 1/16 (Dja), oberägyptische $sjꜣ$-Droge: 1/8 (Dja), Wasser: 1/16 (Oipe = 4 Dja).
+56348	großes Brot: 17 (Stück)
+56349	zweitklassiges Brot: 50 (Stück)
+56350	Brot für den Tempel: 48 (Stück)
+56351	Der [Wedel]träger [zur] Rechten [des Königs], der Schreiber des Königs, der Generalissimus, der Königssohn.
+56352	Sie zieht daher aus dem Eingang des Doppelten Hauses.
+56353	Sie hat die Ach-Macht ihres Vaters übernommen, dieses Edlen als Stier der Renenet.
+56354	Sie empfängt jene ihre Gefolgsleute.
+56355	Über ein Papyrus-Amulett aus Feldspat zu sprechen, auf das dieser Spruch geschrieben ist, indem es an die Kehle des "Verklärten" gelegt wird.
+56356	Re anbeten, wenn er aufgeht im östlichen Horizont des Himmels,  durch Osiris NN, gerechtfertigt an Stimme. Er sagt:
+56357	Gegrüßt seist du, der aufgeht aus dem Nun, der erleuchtet die beiden Länder, nachdem er herausgegangen ist.
+56358	Die vollständige Neunheit preist dich.
+56359	Ihn haben aufgezogen die beiden Herrinnen und seine Untertanen, den schönen Jüngling, der geliebt wird.
+56360	Wenn er aufgeht, lebt das Volk und das Sonnenvolk von Heliopolis jubelt für ihn, die Bas von Heliopolis jauchzen für ihn und die Bas von Buto und Hierakonpolis erheben ihn und durch die Paviane weir er angebetet.
+56361	Jubel zu dir, Mittelpunkt seiner Barke, deine Mannschaft ist in Frieden nachdem sich die Morgenbarke mit dir vereingt hat.
+56362	Dein Herz ist erfreut, Herr der Götter, du hast erschaffen, dass sie Lobpreis für dich geben.
+56363	Die lapislazulifarbene Nut ist an deiner Seite
+56364	Ich bin Osiris NN, gerechtfertigt an Stimme, der wohlbehalten ist auf der Erde. Ich gebe Lobpreis für dein schönes Gesicht, wenn du aufgehst am Horizont des Himmels und ich preise die Sonnenscheibe, wenn er untergeht auf diesem seinem Berg, um leben zu lassen die beiden Länder.
+56365	Die Ehrwürdige und Herrin --Zerstörung--
+56366	Überaus gewaltig ist 〈sein〉 Bestrafen.
+56367	Sein Schicksal (??) wird nicht über Millionen Männer kommen (wörtl.: entstehen). (?)
+56368	Du hast dein Wasser, du hast deine Wasserfülle, du hast deinen Ausfluß, der aus Osiris hervorkam.
+56369	Erhebe dich, Neith, und durchwandere deine südlichen Stätten und durchwandere deine nördlichen Stätten.
+56370	Erhebe dich, Neith, und setz dich auf deinen ehernen Thron.
+56371	Ergreife seine Hand auf dem großen Thron, laß ihn auf dem großen Thron sitzen und und die beiden Aufwege des Wassergebiets (des Himmels) erreichen.
+56372	Sein Mund ist mit $nṯr.j$-Natron und mit $ḥzmn$-Natron gereinigt worden auf den Schenkeln des Chenti-en-irti und seine Finger- und Zehennägel sind gereinigt worden.
+56373	...Nefer-ka-pepi...
+56374	...Gottessiegler...
+56375	...500...
+56376	...Sohn des Kai-wabu...
+56377	Seid gegrüßt, Götter, Herren der Maat, Gerichtshof, der Osiris umgibt, die unter den Übeltätern ein Gemetzel veranstalten, Gefolgsleute der Die-schützt-wenn-sie-zufrieden-ist!
+56378	Seht, Osiris NN, er kommt zu euch!
+56379	Möget ihr alles Böse entfernen, das ihm anhaftet, gleich dem, was ihr für diese 7 Ach-Geister getan habt, die im Gefolge ihres Herrn Sepa sind, deren Platz Anubis eingerichtet hat an jenem Tag des "Komm-doch-zu-uns"!
+56380	Diese Götter, Herren der Beiden Maat, das sind Thot und Isdes, der Herr des Westens.
+56381	Der Gerichtshof, der Osiris umgibt: Amset, Hapi, Duamutef, Qebehsenuef.
+56382	Die an seinem Unrecht ein Gemetzel veranstalten, die Gefolgsleute der "Ist-sie-zufrieden-dann-schützt-sie", das ist Sobek (und?) die Bewohner des Wassers.
+56383	Variante: Das ist die Flammende, die hinter Osiris ist und die sich der Bas seines Feindes (sic: Sg.) bemächtigt.
+56384	Und "alles Böse, das ihm anhaftet": NN, gerechtfertigt, was er unter den Herren der Ewigkeit tat, seit er aus dem Leib seiner Mutter niederkam.
+56385	Das heißt, Anubis setzte sie zum Sarg dazu - Variante: hinter die Balsamierungsstätte des Osiris.
+56386	Und das Totengericht in Naref, sein (Sg.) Name ist "Großer".
+56387	Und jener Tag des "Komm doch zu uns!", das ist, daß Osiris zu Re sagte:
+56388	"Komm doch, daß ich dich sehe!" so sprach er es(sic) Re meinend(sic).
+56389	Osiris NN ist "Der mit seinem Ba(sic: Sg.) inmitten seiner beiden Kinder".
+56390	Das ist Osiris, als er nach Mendes eintrat.
+56391	Dort fand er den Ba des Re vor.
+56392	Daraufhin umarmte der Eine den Anderen.
+56393	Variante: "Der mit seinem Ba(sic: Sg.) inmitten seiner beiden Kinder", das ist der Ba des Re, und das ist der Ba des Osiris.
+56394	Das ist der Ba des Schu.
+56395	(Und) das ist der Ba der Tefnut.
+56396	Das ist der Ba des "Ba, Herr von Mendes".
+56397	(Und) das ist der Ba des Osiris.
+56398	Denn NN ist dieser große Kater, der in Heliopolis neben sich die Balanites-Bäume spaltet in jener Nacht des Kämpfens und des Durchführens der Bewachung der Rebellen, an jenem Tag, an dem die Feinde des Allherrn vernichtet werden.
+56399	Der große Kater, das ist Re selbst.

@@ -1,0 +1,100 @@
+28500	1 mal Sut-Rindfleisch
+28501	2 Portionen Wasser
+28502	2 Portionen Natron
+28503	1 mal Schenes-Gebäck für das Frühstück
+28504	1 mal Djuju-Getränkekrug für das Frühstück
+28505	2 mal Hetja-Brot
+28506	2 mal Neheru-Doppelbrot
+28507	4 mal Depet-Brote
+28508	4 mal Pezen-Brote
+28509	4 mal Schenes-Gebäck
+28510	4 mal Imita-Brot
+28511	4 Portionen Chenfu-Kuchen
+28512	4 mal Hebennenut-Brot
+28513	4 mal Qemehu-qema-Brot
+28514	4 mal Idat-Brot, hinter-Dir
+28515	4 mal Paut-Gebäck
+28516	4 mal Ascher-Brot
+28517	4 Portionen Zwiebeln
+28518	1 Vorderschenkel
+28519	1 Iwa-Fleischknochen
+28520	1 mal Zechen-Fleisch
+28521	1 mal Sut-Fleisch
+28522	1 mal Rippenfleisch
+28523	4 mal Grillklein
+28524	1 Leber
+28525	1 Milz
+28526	1 mal Hau-Fleisch
+28527	1 mal Fleisch vom Vorderteil
+28528	1 Graugans
+28529	1 Bläßgans
+28530	1 Spießente
+28531	1 Es-Gans
+28532	1 Taube
+28533	1 mal Zif-Brot
+28534	2 (Paar) Schaut-Kuchen
+28535	2 Napf Nepaut-Kuchen
+28536	2 Portionen Weizenspeise
+28537	2 Portionen Djeseret-Krug-Getränk
+28538	2 Napf Djeseret-Jatet-Getränk
+28539	2 Portionen Bier
+28540	2 Portionen Sechepet-Getränk
+28541	2 Portionen Pecha-Saft
+28542	2 mal Sescher (Gemolkenes?) im Djuju-Krug
+28543	2 Portionen Feigen
+28544	2 Portionen weiße (=gemahlen) Gerste
+28545	2 Protionen grüne (=frisch) Gerste
+28546	Röstgut: 2 Portionen Weizen
+28547	2 Portionen Christusdorn-Früchte
+28548	Tu mir nichts an!
+28549	Die Schwangere, sie legt ihre Last ab.
+28550	Ich habe die Sykomore umarmt.
+28551	Ich kenne das Geheimnis von Hierakonpolis:
+28552	Sie sagt:
+28553	Das ist die Entstehung der Reuse.
+28554	Dann sagte Re:
+28555	Und Horus sagte:
+28556	"Sie sind mit dir.
+28557	Ich habe geschossen.
+28558	Deine Zähne sind Sopdu, (du) Nicht-Untergehender.
+28559	Deine Arme sind Hapi und Duamutef:
+28560	Deine Glieder sind die beiden Kindchen des Atum, (du) Nicht-Untergehender.
+28561	Du bist der Ka.
+28562	Gib ihm das Horusauge, damit er damit zufrieden sei.
+28563	Das Bringen des ausgelösten Fleisches.
+28564	Sechem-Ra.
+28565	Er soll deine Zähne herausreißen und dein Gift abzapfen mit diesen vier Riemen an (lit. hinter) Osiris' Sandale.
+28566	$kꜣ$-Schlange, kriech davon!
+28567	Nimm den Arm des Pepi Neferkare zum Himmel im Gefolge des Re!
+28568	Ein Opfer, das der König gibt, 〈〈ein Opfer〉〉, das Osiris, Herr von Abydos, 〈〈gibt〉〉:
+28569	Ich bin dein Bruder, wie Sopdu.
+28570	Dein Schenkel ist im thinitischen Gau, sein (lies: dein?) Bein in Ta-seti.
+28571	Ein Opfer, das der König gibt, ein Opfer, das Anubis, der vor der Gotteshalle ist (Anubis, Osiris), der Imiut (Anubis), der auf seinem Berge ist (Anubis), gibt:
+28572	Ein Totenopfer für ihn am Neujahrstag (Fest), am Thot-Fest, am Jahresanfang (ein Fest) und am Wag-Fest (Totenfest) für den einzigen Freund (des Königs) Scheschi.
+28573	Was gemacht wird als Einlauf danach:
+28574	Werde handwarm (wörtl.: in der Wärme eines Fingers) getrunken.
+28575	Ich habe dich gerettet, 〈ich habe〉 dich beschützt, vor allen schlimmen (und) bösen Angelegenheiten, vor allen bösen Zaubern, die sie gegen dich ausgesprochen haben.
+28576	Es ist (zu Ende) gekommen.
+28577	Seine Breite kann nicht genannt werden.
+28578	Nachdem ich aus meiner Stadt kam und aus meinem Gau herausging, wurde ich in diesem meinen Grab bestattet, weil ich die Wahrheit, die der Gott täglich liebt, sprach.
+28579	Das ist ein Gutes.
+28580	Ich sprach vor dem König, indem (es) nützlich für den Menschen ist.
+28581	Das Bringen des Totenopfers ...
+28582	Erscheint er, dann ist das Land in Jubel, ⏎ dann ist jeder Bauch (oder: jedermann?/jede Generation) erfreut.
+28583	Man kann nicht von echtem Lapislazuli essen: ⏎ Getreide ist die Grundlage für (wörtl.: ist unter dem Anfang von) Wachstum/Leistungsfähigkeit.
+28584	Erstes Tor:
+28585	Zweites Tor:
+28586	Chenut.
+28587	Ein Opfer, das der König gibt --Zerstörung--
+28588	Mögest du Brot-in-der-Erde am Speisenhügel (ON in Abydos) essen.
+28589	Dein Herz ist jeden Tag froh.
+28590	Ein Königsopfer in allen deinen Würden.
+28591	Ich werde (in dir?) (hoffentlich) einen Tapferen sehen, der es nachahmt, (und zwar indem) er noch mehr getan haben wird, als das, was ich getan habe.
+28592	(Denn) Schande (?) ist bei einem elenden Erben.
+28593	Zahlreich sind die zugehörigen Wege, die durch die Berge beschwerlich sind.
+28594	Er meldet den Tag mit dem Kampf (?) nicht an, wie ein Dieb, den die Gemeinschaft ausgewiesen hat.
+28595	Sorge dich nicht um ihn (wörtl.: stelle dein Herz nicht hinter ihn)!
+28596	Seine Mauern sind kampfbereit;
+28597	sein Heer ist zahlreich.
+28598	Beamte sind in ihr seit der Zeit der Residenzstadt (d.h. seit dem Alten Reich).
+28599	Befestigt sind die Grenzen;

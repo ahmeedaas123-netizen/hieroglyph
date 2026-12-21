@@ -1,0 +1,100 @@
+48000	Wen Teti sieht, der wird nicht leben.
+48001	Auf wen das Gesicht/der Blick des Teti fällt, dessen Kopf wird nicht (wieder) angeknüpft werden.
+48002	Ein Opfer, das der König gibt, 〈〈ein Opfer〉〉, das Anubis, der auf seinem Berge ist, der Imiut, Herr der Nekropole, der vor der Gotteshalle ist, Herr des (schönen) Begräbnisses 〈〈gibt〉〉 dem Aufseher der Priester von (der Pyramidenanlage) 'Das Leben des Neferkare dauert', Hatia (Rangtitel), Siegler des Königs von Unterägypten, den Aufseher der Priester von (der Pyramidenanlage) 'Die Vollkommenheit des Pepj dauert', Siegler des Königs von Unterägypten, Vorsteher der Arbeitsverwaltung, einziger Freund (des Königs) Hetep-kai.
+48003	Drück du doch!
+48004	--Beischrift_zerstört-- Wein.
+48005	Der Sem-Priester, Leiter des Schurzes, Siegler des Königs von Unterägypten, einziger Freund (des Königs) und Ältester des Senut-Heiligtums Ibi.
+48006	Eine Mitteilung ist es ...... herausgehen(?) ... (Totentempel namens) 'Sesostris, der Gerechtfertigte, ist mächtig' vom Jahr 30 an bis zu diesem Zeitpunkt.
+48007	Dann bin ich gegangen, um es zu zählen zusammen mit dem Wab-Priester des Königs Mik(?).
+48008	Aber er wollte es mir nicht geben.
+48009	[...] für den Herrn, l.h.g.
+48010	Gut ist, wenn der Herrn, l.h.g. es hört.
+48011	(Adresse:) Der Herrn, l.h.g., der Hausvorsteher [...(PN)], l.h.g.
+48012	(Absender): Von Sobekhetep.
+48013	[O] ⸢Osiris⸣ Pepi!
+48014	[...] hat dir [...] geholt [...]
+48015	Horus [ist gekommen], damit er [dich] zuweise [...]
+48016	[Die Götter haben dich wohlbehalten sein lassen, weil sie dich lieben.]
+48017	[Die Götter haben dich für Horus gemacht in deinem Namen ...]
+48018	[Er soll dir nicht entkommen.]
+48019	Steige hinab (?), indem du [von ihm] abgesondert bist.
+48020	[Steige empor, stell dich auf ihn.]
+48021	[Lass ihn zurückweichen, spring auf ihn ...] Leben.
+48022	[Schlinge deine Arme um ihn - zweimal - in deinem Namen] 'Taube'(?) [...].
+48023	[Laß ihn nicht los], er soll [dir] nicht entwischen.
+48024	[Horus hat dir deine Feinde unter dich gelegt], übergesetzt(?)/blockiert(?) und geleitet(?).
+48025	[Thot hat sie dir zugewiesen] und er führt [sie] ⸢dir⸣ herbei, [er hat sie für dich] ⸢unter⸣ dich [geworfen, er hat] gegeben ... das Horus[auge], damit [du] zufrieden seist [...] es für dich [...].
+48026	[Horus] hat dich [vollständig mit seinem Auge] gefüllt [in] seinem (des Auges) ⸢Namen⸣ 'Opfergabe'.
+48027	[Horus hat sein Auge] vor Seth [gerettet und es dir gegeben].
+48028	[Oh, möge (es) bei dir fortdauern.]
+48029	[...] deine ⸢Glieder⸣ [...] hat heil gemacht [...]
+48030	[Du bist aufgestiegen ...]
+48031	[Horus hat dich hingestellt.]
+48032	⸢Wanke⸣ [nicht!]
+48033	Frohlocke, sei hochgemut [...].
+48034	Horus hat dir seine Kinder gegeben, damit sie dich tragen, [damit sie dir folgen] und du Macht über sie hast.
+48035	[Horus' Kinder] haben dich hochgehoben in deinem Namen ...] in deinem Namen 'Sokar'.
+48036	Mögest du leben und dich [jeden Tag] hin und her bewegen [in deinem Namen 'Horizont'], aus dem Re hervorkommt, indem du angesehen und spitz bist [... Ewigkeit].
+48037	Ihet.
+48038	Dies hier ist deine Höhle, die Halle des Osiris, Pepi. (?)
+48039	Die, die Nilflut sehen, wie sie strömt, werden zittern;
+48040	die Sumpfgebiete werden lachen, die Ufer überschwemmt sein;
+48041	Die Gottesopfer werden hinabsteigen; der Gesicht der Menschen wird sich erhellen und das Herz der Götter jubeln.
+48042	"Mögest du diesen Pepi retten vor dem Spruch(?)/Knoten(?) derer, die das Leben aufhalten, ...(?) der/die Götter," (kommt) aus dem Mund derer, die zu ihnen (ihren Kas) gegangen sind an jenem schönen Tag des Eilens.
+48043	"Seth ist dargebracht(?); wie richtig (?) ist Osiris," (kommt) aus dem Mund der Götter an jenem schönen Tag des Herausgehens auf den Berg.
+48044	Die auf der Erde werden/sollen Überfluß haben, da der, der als sein Ba eilte, zu seiner Höhle zurückgekehrt ist.
+48045	Weiche zurück, geh weg davon!
+48046	"Das ist für Re und seinen Ka!"
+48047	"Das ist für Pharao und seinen Ka!"
+48048	"Re ist gekommen, indem er stark ist!"
+48049	"Re ist gekommen, indem er siegreich ist!"
+48050	"Re ist gekommen, indem er erhaben ist!"
+48051	"Re ist gekommen, indem er tüchtig ist!"
+48052	"Re ist gekommen in Jubel!"
+48053	"Re ist gekommen in Wohlstand!"
+48054	"Re ist gekommen als unterägyptischer König!"
+48055	"Re ist gekommen in Freude!"
+48056	"Re ist gekommen im Triumph!"
+48057	"Komm doch zu Pharao l.h.g. (und) vertreibe ihm alle seine Feinde, so wie er dir Apophis niederwarf!"
+48058	"Wie er (ja) für dich tagtäglich alle deine Feinde niederwirft!"
+48059	Rezitation: "Erhebe dich nun Re (und) vertreibe deine Feinde!"
+48060	"Denn Pharao l.h.g. vertreibt für dich alle deine Feinde!"
+48061	"Denn Re hat Macht über dich, Apophis!"
+48062	"Ihr Gluthauch ist wirksam gegen dich!"
+48063	"Ihr Feuer kommt gegen alle Feinde des Re!" - vier Mal (rezitieren) -
+48064	"〈Ihr〉 Feuer kommt gegen alle Feinde des Pharao l.h.g.!"
+48065	Rezitation: "Horus hat seinen ehernen Speer ergriffen (und) die Köpfe der Feinde des Re zerschmettert!"
+48066	"Horus hat seinen ehernen Speer ergriffen (und) die Köpfe der Feinde des Pharao l.h.g. zerschmettert!"
+48067	"Ja, Horus hat seinen ehernen Speer ergriffen (und) die Köpfe der Aufrührer vor seiner Barke zerschlagen!"
+48068	"Das Schwert vollzog (es) an Apophis!"
+48069	"Erhebe dich nun, Pharao 〈l.h.g.〉, gerichtet ist dein Widersacher!"
+48070	"Das Schwert vollzog (es) an deinem Feind!"
+48071	"Komm doch, Re, aus deinem Horizont (hervor)!"
+48072	"Sie preisen Dich in deiner Schönheit!"
+48073	"Deine Zauberkraft ist der Schutz deines Leibes!"
+48074	"Pharao 〈l.h.g.〉 preist 〈dich〉, Re!"
+48075	"Er stößt seinen Speer in Apophis!"
+48076	"(So) richtet er den Leichnam deines Feindes!"
+48077	"Das Feuer hat (auch) Euch, Feinde des 〈Pharao〉 l.h.g. (und) es wird euch verzehren!"
+48078	"In Flammen gesetzt ist Apophis!"
+48079	"Sie sind ohne Frieden, sie sind ohne Frieden!"
+48080	"(Und) vertreibe für ihn alle seine Feinde!"
+48081	"(Denn) er verehrt Re wahrhaftig!"
+48082	"Re triumphiert über Apophis!" - vier Mal rezitieren -
+48083	Rezitation: "Gefesselt ist (jetzt) der, der (zuvor) fesselte!"
+48084	"Du kannst nicht verstehen, was du getan hast, Apophis?"
+48085	"Ihr könnt nicht (mehr) kopulieren!"
+48086	"Ihr könnt euch (auch) nicht entziehen unter seinen Fingern!"
+48087	"Fälle den 'Feind des Re' mit deinem Messer!"
+48088	"Fälle den Feind des Pharao 〈l.h.g.〉 mit deinem Messer!"
+48089	"Zertrennt seid ihr wegen eurer Bosheit!"
+48090	Rezitation: "Das Feuer hat dich (ist an dir), Apophis, du ("jener") Feind des Re!"
+48091	"Bemächtige dich, Horusauge, des Bas (und) des Schattens von Apophis!"
+48092	"Friß, Flamme des Horusauges, von allen Feinden des 〈Pharao〉 l.h.g. tot (oder) lebendig!"
+48093	(Zu) rezitieren als Zauberspruch beim Apophis ins Feuer Werfen, Rezitation: "Du sollst (dies) auskosten, (da) du vernichtet bist, Apophis!"
+48094	"Weiche zurück, entferne dich, Feind des Re!"
+48095	"Falle, gleite davon, weiche zurück!"
+48096	"Ich habe dich zurückgetrieben!"
+48097	"Ich habe dich zerstückelt!"
+48098	"Du sollst (dies) auskosten, Apophis!" - vier Mal rezitieren -
+48099	"Zurück mit dir, Frevler, zunichte bist du!"

@@ -1,0 +1,100 @@
+60100	Seine Sonnenscheibe ist deine Sonnenscheibe.
+60101	Seine Strahlen sind deine Strahlen.
+60102	Seine Ureret-Krone ist [deine Ureret-Krone].
+60103	[Seine Größe] ist deine Größe.
+60104	Seine Kronen sind deine Kronen.
+60105	Seine Schönheit ist deine Schönheit.
+60106	Sein Duft ist dein Duft.
+60107	Seine Weite ("Aktionsradius"?) ist deine Weite.
+60108	Sein Sitz ist [dein Sitz].
+60109	[Sein Thron ist dein Thron].
+60110	Sein Erbe (m.) ist dein Erbe.
+60111	Sein Schmuck ist dein Schmuck.
+60112	Seine Abrechnung ist deine Abrechnung.
+60113	Seine Dinge sind deine Dinge.
+60114	Sein Wesen ist [dein] Wesen.
+60115	Sein Schutz ist dein Schutz.
+60116	Wie er nicht sterben kann, kannst du nicht sterben.
+60117	Wie er keine Feinde gegen sich hat, so hast du keine Feinde gegen dich
+60118	Wie ihm nichts Schlimmes widerfahrn kann, so kann dir kein [Unheil (o. ä.)] widerfahren.
+60119	Du bist der Große, sehr Kräftige.
+60120	Er wird alles Schlechte verjagen, das an dir ist.
+60121	Dein Fleisch ist dir zusammengefügt.
+60122	Deine Glieder sind dir vereint.
+60123	Deine Knochen sind dir versammelt.
+60124	Dein [Herz?] ist dir gebracht.
+60125	Erhebe dich also, Osiris!
+60126	(Ich) habe dir deinen Arm gegeben.
+60127	Ich werde dich ewig lebendig aufstehen lassen.
+60128	Dein Vater Geb wischt dir deinen Mund.
+60129	Die Große Neunheit hat dich geschützt ---.
+60130	Sie werden nicht vor dir entkommen am Eingang des Tores der Unterwelt.
+60131	Deine Mutter Nut hat ihre Arme um dich gelegt.
+60132	(So) schützt sie dich.
+60133	Sie erneuert ("wiederholt") deinen Schutz.
+60134	Du bist [der Große] von großer Nachkommenschaft (oder Geburt?).
+60135	Deine beiden Schwestern Isis und Nephthys werden zu dir kommen.
+60136	Sie umfangen dich in Leben-Heil-Gesundheit.
+60137	Du bist ist durch sie erfreut.
+60138	Wegen deiner Liebe jubeln sie über dich.
+60139	Sie beschwören dir Alles in deine Hände.
+60140	Und alle Götter häufen die Speisen auf.
+60141	Dabei preisen sie dich ewiglich.
+60142	Schön bist du, Osiris.
+60143	Du bist erschienen, machtvoll und "verklärt".
+60144	Mögest du deine Gestalt festigen!
+60145	Dein Gesicht ist (das des) Anubis.
+60146	Re jubelt über dich.
+60147	Er vereint sich deiner Schönheit.
+60148	Du hast dich auf deinen reinen Platz gesetzt, den dir Geb gemacht hat, der dich liebt.
+60149	Mögest du ihn (Re) auf deinen Armen mi Westen empfangen!
+60150	Mögest du täglich den Himmel überfahren!
+60151	Mögest du ihn zu seiner Mutter Nut gehen lassen!
+60152	Täglich möge er in der Barke des Re in Leben im Westen untergehen mit Horus, der dich liebt!
+60153	Res Schutz ist dein zꜣ-Schutz.
+60154	Thots Ach-Macht ist (schützend) hinter dir.
+60155	Der Amulettschutz der Isis erfüllt deine Glieder.
+60156	Zu dir bin ich gekommen, Herr des abgeschirmten Landes, Osiris, Chontamenti, Wennefer, der bis in Ewigkeit und Unendlichkeit existieren wird.
+60157	Mein Sinn ist rechtschaffen.
+60158	Meine Hände sind rein.
+60159	Ich habe die Gaben ("Dinge") ihrem Herrn gebracht, Opferspeisen dem, der sie geschaffen hat.
+60160	Ich bin hierher, zu euren Orten gekommen.
+60161	Ich habe Gutes auf Erden getan.
+60162	(Ich) habe dir deine Feinde als Rinder geschlagen (als Opferweihung).
+60163	(Ich) habe dir (die Feinde als) Jungstiere geschlachtet.
+60164	Ich werde sie sich für dich 〈auf〉 ihre Gesichter fallen lassen.
+60165	Ich habe deine Feste sauber durchgeführt (o. ä.).
+60166	[Ich habe ...] auf deinem Altar geopfert für deinen Ba, für deine "Macht" (Kultbild) und für die Götter und Göttinnen in deinem Gefolge.
+60167	Icgh machte dieses für ihn wegen der Würde, sein Sohn Ptah-User.
+60168	Weri.
+60169	Deine Hand ist von Re ergriffen worden, dein Kopf ist von den beiden Neunheiten hochgehoben worden.
+60170	Der Himmel empfängt dich zusammen mit Orion; die Unterwelt gebiert dich zusammen mit Orion.
+60171	Lebe, lebe auf den Befehl der Götter, daß du lebest.
+60172	Zusammen mit Orion steigst du auf der östlichen Seite des Himmels empor;
+60173	zusammen mit Orion steigst du auf der westlichen Seite des Himmels hinab.
+60174	Euer Dritter ist Sothis, die mit reinen Plätzen.
+60175	Das Säen von Gerste und Emmer seitens des Gutsverwalters.
+60176	So geh, hüh, geh!
+60177	Füge (dich) dem Menschen, Milchkuh!
+60178	Der einzige Freund (des Königs) und der von seinem Herrn Geliebte Tjy.
+60179	Der Gottessiegler der Barke, Vorsteher jeder Arbeit des Königs, Schmücker/Vollender (?) des Anubis und einziger Freund (des Königs) Mer-ib.
+60180	Tauisend an Graugans, tausend an Bläßgans, tausend an Spießente.
+60181	Tausend an Brot, Bier und Pezen-Fladen, tausend an Kleidung.
+60182	Tausend an Alabastergefäß, tausend an Brot, Bier und Pezen-Fladen.
+60183	Tausend an Brot, Pezen-Brot und Bier.
+60184	Das Aufnehmen (wegwischen) der Fußspur.
+60185	Der Nagelpfleger des Palastes, Aufseher der Nagelpfleger des Palastes und Vertrauter des Königs, ein von seinem Herrn Geliebter, Chnum-hetepu.
+60186	Mögest Du sehr tüchtig beim ackern sein!
+60187	Habe du sehr acht, daß mein Saatkorn beschützt werde; und daß all mein Eigentum beschützt werde.
+60188	Habe du sehr acht auf all mein Eigentum!
+60189	Wenn es für Euch bequem ist, 2/4 Acker (5 Aruren) dort zu bestellen, (so) bestellt es.
+60190	Steige aber nicht auf das Ackerland irgendeines Menschen herab!
+60191	Ihr sollt es von Hau, dem Jüngeren, erbitten.
+60192	Wenn ihr bei ihm nichts findet, dann sollt ihr vor Herunefer gehen.
+60193	Siehe aber, als ich hierher südwärts gekommen war, hast du mir (schon) die Pacht von 3/4 Acker (7 1/2 Aruren), allein in unteräg. Gerste, aufgezählt.
+60194	Habe du sehr acht (darauf) und hüte (dich davor), auch nur (um) einen Sack von unteräg. Gerste zu betrügen!
+60195	Arbeite nicht mit der zu ihm (dem Acker?) gehörigen unteräg. Gerste, denn du hast die Pacht, die mir gehört, (bereits) geschädigt, indem es allein die unteräg. Gerste gibt und ihr Saatgut.
+60196	Denn siehe doch, wenn gearbeitet wird mit unteräg. Gerste  - (dann) sind 69(?) Sack unteräg. Gerste von 3/4 (7 1/2 Aruren) Acker entsprechend 9 Sack unteräg. Gerste von 1 Arure Acker.
+60197	Habe du sehr acht und hüte dich (davor), daß du (auch nur) mit einem Scheffel von der unteräg. Gerste (zu) dreist bist, denn dies ist nicht ein Jahr des Untätigkeitseins eines Mannes gegenüber seinem Herrn, seinem Vater (oder) seinem Bruder!
+60198	Was ferner anbetrifft das alles, was Hetis Sohn Nacht in Per-haa für mich tun will: siehe, ich habe (erst) nicht Einkünfte (als) Überschuß über einen Monat hinaus für ihn berechnet als Sack unteräg. Gerste,  - aber (jetzt) habe ich noch eine andere zweite (Zuteilung) an unteräg. Gerste berechnet, (nämlich) 5 Scheffel für seine Angehörigen am ersten Monatstag.
+60199	Siehe, wenn du dies (=das Maß) überschreitst - dann werde ich es dir als Diebstahl anlasten.

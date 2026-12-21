@@ -1,0 +1,100 @@
+65000	Sein Sohn, der Einzige Freund Schepespu-Min.
+65001	Fische stechen [...].
+65002	Anenu-Früchte des Sebekhotep, des Sohnes der Ipi
+65003	Der Einzige Freund und Vorlesepriester, der durch den Großen Gott Versorgte Khenti-ka.
+65004	(Oh) Mächtigster über das, was existiert, Stiere mit ihren Messern, Lockenhaar aus ihrem Türkis, "Greis", Erglänzender mit wirksamer Kraft, NN, gerechtfertigt, gehört zur Erde, doch sein Unheil(?) reicht bis zum Himmel, und umgekehrt!
+65005	Meine Stärke ist es, die den Sieg errang und bis zum Himmel hoch gelangte ("die Himmelshöhe machte"), (und es ist) der Respekt vor mir, der die Weite des Himmels ausgemacht hat.
+65006	Mein Gang führt bis zu den Städten des Jenseits.
+65007	Möge ich dahingehen!
+65008	Ich habe die Götter auf ihren Wegen zurückgelassen.
+65009	Kenne ich nicht den "Zauberer"?
+65010	Ich bin dieser Wildstier, der aufgemalt ist.
+65011	Rede der Götter zu denen, die sie/sich beklagen:
+65012	Das Gestern ist über (= vor?) euch, da es ja zu sich gekommen ist.
+65013	Ihr werdet nicht bewacht.
+65014	der Rest ist in meinem Leib.
+65015	Nicht sage ich es, Hu/den Ausspruch.
+65016	Das Unrecht war gestern, heute ist Wahrheit.
+65017	Maat/Wahrheit eilt über die Augenbrauen der Nacht.
+65018	..zerstört.. Sohn des Chui-en-Chenemu
+65019	Ein Totenopfer zur Zeit jedes Jahres täglich für Kai-pi.
+65020	Ein Totenopfer: Tausend an Rind- (und) Geflügel
+65021	Icheri.
+65022	Der Königliche Siegler und Einzige Freund Panehsi, der Gerechtfertigte.
+65023	... und Vorsteher des Platzes der Chentuschi des Palastes Chnum-hetepu.
+65024	𓍹Chakaure𓍺
+65025	Tuy, seine Ehefrau.
+65026	Sopdu-Hor-nechet.
+65027	Beku.
+65028	Bebi.
+65029	Hornacht.
+65030	Ich bin ein kühler Beamter [...]
+65031	[... im] Bereich des Himmels!
+65032	Wünscht [ihr, daß Atum lebt, daß ihr euch mit] Salbe [salbt], daß [ihr Kleider] ⸢anlegt⸣, [...].
+65033	Er wird den Himmel durchziehen, er wird die in den Ansiedlungen leiten, [Pepi Neferkare wird] die $wrr.t$-Krone dort [ergreifen] wie [Horus, der Sohn des Atum].
+65034	Unas ist der Stier des (doppelten ?) Lichtglanzes, der inmitten seines Auges ist.
+65035	Unas' Mund ist unversehrt im Gluthauch.
+65036	Unas' Kopf ist (wie ?) das Gehörn des Herrn von Oberägypten.
+65037	Unas geleitet den Gott;
+65038	Unas hat Macht über die Neunheit;
+65039	Unas läßt Lapislazuli wachsen;
+65040	Unas hat die Hanf(?)-Taue geknüpft.
+65041	Unas hat die Himmel vereint, indem Unas Macht hat über die südlichen und nördlichen Länder, (er) der Gott der früheren/(ihr) früheren Götter (?).
+65042	Unas hat die Gottesstadt gebaut entsprechend/bis zu ihrer ...(?).
+65043	Unas ist der Dritte bei seinem Erscheinen.
+65044	Ziehe (die Reuse) ordentlich zu mir!
+65045	Regierungsjahr 3, Monat 4, Achet-Jahreszeit (Überschwemmungszeit), Tag 25.
+65046	Die, welche rein sind im Tempel:
+65047	Meri-Djehuti-Kakai;
+65048	Die, welche bei den beiden Säulen sind.
+65049	Der Priester Kakai-anchu;
+65050	Der Chentischi (Pächter ?) Ni-tawi-Kakai
+65051	Der Priester Ipi;
+65052	Die, welche bei dem Totenopfer im Zelt sind:
+65053	(Bei folgenden Gegenständen aus) Silber:
+65054	1 Waschkrug - der Priester Ipi.
+65055	1 Andju-Gefäß - der Chentischi (Pächter?) Kakai-anchu;
+65056	2 Wasserflasche (Kultgefäß) - Ni-tawi-Kakai, Sohn des Weha;
+65057	1 Nemest-[Krug];
+65058	1 Räuchergefäß-Deckel;
+65059	1 Räuchergefäß-Topf;
+65060	1 Andju-[Topf];
+65061	1 Weihrauch-Kasten;
+65062	2 (Einheiten) Leinenstoff;
+65063	6 (Einheiten) guter Leinenstoff.
+65064	Wein von Buto, 2;
+65065	Pelusiumwein, 2;
+65066	(Wein von) Unterägypten(?), [...];
+65067	(Wein von) Ham(?), 2;
+65068	Hbnnwt-Brot, 1+x;
+65069	He caused me to enter/assume this office because my plan(s) were excellent in his heart.
+65070	One reported to me the laws of this land, because I was energetic in the heart of my lord.
+65071	I am one stable of legs, excellent of counsel, one whose actions his lord praises.
+65072	The troops of Thebes loved me.
+65073	The great ones praised me,
+65074	the great ones bowed,
+65075	There is no other who can say the same.
+65076	Alle guten Sachen für deinen Ka.
+65077	Seine geliebte Ehefrau, die Hathorpriesterin Menechet, gerechtfertigt von Stimme.
+65078	Erlesene Fleischstücke; Speisenbedarf für das Totenmahl.
+65079	Der Lagerhausvorsteher Ipi-anch.
+65080	Sein geliebter Sohn Mennu.
+65081	It is that, which I have indeed done.
+65082	I went out and descended through their streets.
+65083	There was no [one like me] there according to the command of Montu, a strong one of the plan of [...].
+65084	Jäger der Totenstiftung.
+65085	Der Gutsvorsteher Chnum-hetepu.
+65086	Teti's Abscheu ist Hunger, er wird ihn nicht essen.
+65087	Teti's Abscheu ist Durst, Teti trinkt ihn nicht.
+65088	Teti ist in der Tat der, der den Seienden Brot gibt.
+65089	Sie ist es, die dafür sorgen wird, daß Teti lebt.
+65090	In der Nacht wurde Teti empfangen; in der Nacht wurde er geboren.
+65091	Im Nun wurde Teti empfangen; im Nun wurde Teti geboren.
+65092	Teti ist gekommen, indem er für euch das Brot derer, die er dort antraf, bringt.
+65093	Osiris Chontamenti, Herr von Abydos.
+65094	Lobpreis geben für Osiris und die Götter, die in seinem Gefolge sind, durch den Hatia Wahka, wobei er sagt:
+65095	Sei gegrüßt Osiris Chontamenti.
+65096	Möge man mir ein Totenopfer geben (bestehend aus) Brot, Bier, Rindern und Geflügel von den Altären des Wenennefer, des großen Gottes, Herrn von Abydos, und Upuaut, des Herrn von Tadjeser.
+65097	Wenn ihr wünscht, dass eure Stadtgötter euch loben sowie jeder, der an diesem Grab vorbeigehen wird, so sollt ihr sagen:
+65098	... ... ...], siehe (?), Gott hat den vortrefflich gemacht, der ihn vortrefflich macht.
+65099	Mögest du über ihn wachen!

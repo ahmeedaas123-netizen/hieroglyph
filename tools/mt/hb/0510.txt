@@ -1,0 +1,100 @@
+51000	Jeder, dem ich mein Gesicht (freundlich) zuwende,
+51001	Die Götter, sie machen Könige, die Menschen, sie machen Könige
+51002	Amun (aber) ist es, der mich schuf.
+51003	$[sekundär angebrachte Beschrift über Kopf des Königs]$: ⏎ [Piye]
+51004	Das Bearbeiten (des Holzes) seitens des Zimmermanns als Stab.
+51005	Das Glätten (des Holzes) als Bett seitens des Zimmermanns.
+51006	Das (mit dem Wurfholz) Jagen --Zerstörung-- [des Sumpfgeflügels] in den Marschen.
+51007	Binsengefilde - der Gott darin: Re
+51008	Imehet - der Gott darin: "Der die Fische fällt"
+51009	Erdberg
+51010	Berg des Wassers - der Gott darin: "Größter der Mächtigen"
+51011	Fluß - feurig ("als Feuer") brennt er.
+51012	"Schöner Westen" der Götter
+51013	Man lebt darin von Schenes-Brot.
+51014	Der einzige Freund (des Königs), Hüter des Diadems, Oberhaupt von El-Kab und Hüter des Geheimnisses des Morgenhauses, Tjy.
+51015	... der Verwalter des Königsvermögens, Ni-su-seanch.
+51016	Osiris Pepi, [nimm für dich deinen Kopf in Empfang].
+51017	Die Neunheit hat dir deinen Feind unter dich gegeben, nachdem er "Siehe, mehr als ich (?)" gesagt hat in deinem Namen Osiris Neith.
+51018	Horus hat veranlaßt, daß dein Zauber groß ist in deinem Namen 'Zauberreicher'.
+51019	Horus hat dich in der Henu-Barke (des Sokar) befördert, indem er dich als Sokar trägt.
+51020	Du hast Macht über Oberägypten als dieser Horus, durch den du Macht hast; du hast Macht über Unterägypten als dieser Horus, durch den du Macht hast.
+51021	Du wirst mächtig sein und deinen Leib vor deinem Feind schützen.
+51022	Du bist der einzig mächtige Gott.
+51023	Horus hat dir seine Kinder gegeben, damit sie dich tragen.
+51024	Geb hat dir alle Götter von Oberägypten und Unterägypten gegeben, damit sie dich tragen und du Macht über sie hast.
+51025	Umfange dir alle Götter in deinen Armen und auch ihre Länder und alle ihre Sachen und sie werden deine Kraft schützen.
+51026	Du bist geschützt; mögest du leben und dich jeden Tag bewegen, ohne daß etwas an dir gestört werden kann.
+51027	Horus hat dich geschützt und du hast als(?) Gestaltwerdung seines Kas Gestalt angenommen.
+51028	Sie möge schön bestattet werden.
+51029	Mut, Herrin von Ischeru.
+51030	"[---] [an] deine Nase (?), (du) vollkommener Gott, der leben möge wie Re."
+51031	König von Ober- und Unterägypten 𓍹[Mencheperre]𓍺, der ewiglich leben möge.
+51032	Lieblich (erscheint) die Liebreizende dem König von Ober- und Unterägypten, 𓍹Mencheperre𓍺, dem Leben geschenkt werde.
+51033	nie wurde eine ihr Gleiche gesehen.
+51034	Ihr Haar ist schwärzer als die Schwärze der Nacht, als die Trauben Ägyptens.
+51035	Ihre Brüste sind wohlplatziert (?) an ihrem Brustkorb. [---]
+51036	Der Große ist auf seine Seite gefallen, (doch) wie ein Gott aufgestanden, sein $sḫm$-Szepter bei ihm und seine $wrr.t$-Krone auf ihm.
+51037	Dieser Pepi Neferkare ist auf seine Seite gefallen, (doch) Pepi Neferkare wird wie ein Gott aufstehen, sein $sḫm$-Szepter bei ihm und seine $wrr.t$-Krone auf ihm wie die $wrr.t$-Krone des Re, wenn er im Horizont aufgeht und von {[von]} Horus im Horizont begrüßt wird.
+51038	Empfange dir deine Würde, die die beiden Neunheiten dir bereitet haben, und sei auf dem Thron des Osiris als Stellvertreter des Chontamenti.
+51039	[Nimm dir sein $sḫm$-Szepter, pack dir] seine $wrr.t$-Krone.
+51040	Wie schön ist dies, wie groß(artig) ist dies, was dein Vater Osiris für dich getan hat:
+51041	Er hat dir seinen Thron gegeben, damit du Denen mit geheimen Stätten Befehle erteilst und ihre Vornehmen leitest.
+51042	[Alle] Achs werden dir [in diesem ihrem Namen 'Tote'] folgen.
+51043	〈O Pepi Neferkare!〉
+51044	Freue dich und sei froh, (denn) du gehörst zu dem, von dessen Tat du nicht entfernt bist.
+51045	Re ruft dich in diesem deinem Namen, vor dem sich alle Achs fürchten, und die Furcht vor dir (befällt) das Herz [der Götter] wie [...].
+51046	[O] du Pepi Neferkare, dessen Gestalt geheim ist wie (die des) Anubis, der auf seinem Leib ist: Du hast das Gesicht eines Schakals empfangen.
+51047	Steh auf und setz dich zu deinem Tausend an Brot, deinem Tausend an Bier, deinem Tausend [an Rind, deinem Tausend an Geflügel, deinem Tausend an allen Dingen, von denen ein Gott lebt].
+51048	Reinige dich und Re wird dich mit deiner Mutter Nut stehend antreffen.
+51049	Sie wird dich auf den Wegen des Horizonts leiten und du wirst dort deinen Aufenthalt nehmen, so daß es gut ist  zusammen mit deinem Ka ewiglich.
+51050	Der Siegler Seschem-nefer.
+51051	Tausend an Kleidung, tausend an Alabastergefäß.
+51052	Das Niederlegen des Opfers
+51053	... Verwalter der Zuwendungen des Lebenshauses Debeheni.
+51054	'Steig herab/fall herunter!'
+51055	Wenet (Ort im Jenseits).
+51056	Ḥtp-kzn [männlicher Personenname].
+51057	Ida [Ortsname].
+51058	Heqeq [männlicher Personenname].
+51059	Das Bringen des ausgelöstes Fleischstücks
+51060	Osiris Unas, nimm dir das Horusauge, mit dem er zufrieden war.
+51061	Ein Totenopfer bei Osiris für den Fürsten und Hatia, Einzigen Freund und Priestervorsteher Tjeti.
+51062	⸢Seid gegrüßt⸣, ihr beiden Einträchtigen, Töchter der vier Götter, die an der Spitze des Großen Gutes sind, die ihr die Stimme für Unas hervorkommen laßt, entblößt.
+51063	Unas hat auf euch geschaut, wie Horus auf Isis schaute.
+51064	Unas hat auf euch geschaut, wie Nehebu-kau auf Selkis schaute.
+51065	Unas hat auf euch geschaut, wie Sobek auf Neith schaute.
+51066	...(seine Frau/Tochter) [Chentit]-kaues.
+51067	Füg (dich) dem Menschen, Milchkuh!
+51068	Das Ackerbestellen durch eine Schafherde.
+51069	Beeil Dich doch, eifriger Mann.
+51070	Nu kommt, Genossen!
+51071	Genosse.
+51072	Das Zusammenhäufen der Gerste auf der Tenne.
+51073	Das Dreschen auf der Tenne.
+51074	Geh Du da doch mal!
+51075	Das Zusammenharken der 60 Haufen
+51076	Er möge bestattet werden (in) der [westlichen]  Begräbnisstätte, [indem er (sehr) schön alt ist] ...
+51077	Christusdorn-Früchte der Im, der Tochter der Meri-es
+51078	Türkis
+51079	"Geht zu Re [...]"
+51080	(Auch) wenn [du ihn] ⸢nicht kennst⸣ [...].
+51081	[Du bist] hinabgestiegen [...]
+51082	[...] dein Ka gehöre mir und ich will dein Haus ordnen und dein Tor fest machen.
+51083	An offering which the king gives and Anubis: an invocation offering to the royal seal-bearer, the sole friend (of the king) Ded, who says:
+51084	I was one beloved of his lord and praised of his city.
+51085	I gave a field to the fieldless, a house to the houseless.
+51086	What one said in an evil way to me, I said in a good way to (my) lord.
+51087	I beat everyone (oder: ich kämpfte für meinen Herrn) with a staff of copper.
+51088	Osiris Neith, nimm dir das Horusauge, das er aufgefischt hat, und öffne deinen Mund damit.
+51089	(Wein) aus Hamu, 2 Portionen.
+51090	Der Vornehme des Königs Meschetj.
+51091	[4. Monat der Achet-Jahreszeit (Überschwemmungszeit), Tag 4] ... der Pächter Nefer-hetepu.
+51092	Der Verwalter des Königsvermögens Sechem-kai...
+51093	Der Höfling Seanch-wj-Ptah...
+51094	Die Chentischi (Pächter ?): Zechen-Opferfleisch...
+51095	Die Königsmutter Chentit-kaues ...
+51096	Der Unteraufseher der Priester Wer-ka ...
+51097	Der Nagelpfleger am Palast Rudj ...
+51098	Die Höflinge ...
+51099	Der Vorsteher der Mannschaftsschreiber Nefer ...

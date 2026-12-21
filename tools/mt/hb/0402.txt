@@ -1,0 +1,100 @@
+40200	Vater des Teti, Atum in der Dunkelheit!
+40201	⸢...⸣ ihn [...]
+40202	⸢...⸣ die beiden(?) Falken [...]
+40203	... für den Ka des Leiters des Speisezeltes Rensi.
+40204	Wovon dieser lebt, davon lebt (auch) Teti.
+40205	Wovon dieser ißt, davon ißt (auch) Teti.
+40206	[Wovon dieser trinkt], davon trinkt (auch) Teti.
+40207	Schenkelstück und $sꜣšr.t$-Gebäck, das ist Teti's Spende.
+40208	Pack du doch richtig zu!
+40209	Ich werde schlagen.
+40210	Sieh doch, ich bin beim Zupacken.
+40211	Die Ehrwürdige ... Henketi.
+40212	Die Priesterin der Hathor, Herrin des Sykomorenheiligtums, Schepsit-[kau], die Priesterin der Neith.
+40213	O du mit der Faust (?), Fährmann des Binsengefildes!
+40214	Bring dies (die Fähre) dem Nemti-em-za-ef Merenre und setze Nemti-em-za-ef Merenre über.
+40215	Ich machte (es) davon gemäß dem, was du loben wirst.
+40216	Der Totenpriester Ni-kau-Ptah.
+40217	[Der Totenpriester _-]Anch
+40218	Der Gutsvorsteher (und) Totenpriester Ka[_] --Zerstörung--.
+40219	〈Der königlich unterägyptische Siegelbewahrer und einzige Freund (des Herrschers).〉
+40220	(Da) war die Residenz in Schweigen.
+40221	Nun hatte seine Majestät aber ein Heer gegen das Land der Timehu-Libyer ausgesandt.
+40222	Um 〈mich〉 zu trennen vom Wege (und) von dem, der 〈auf〉 ihm geht, schlug (begab) ich mich in (zwischen) die Büsche.
+40223	Ich plante (aber) nicht (dachte nicht daran), zu dieser Residenz zu gelangen, (da) ich vermutet hatte, (daß) ein Aufruhr entstehen würde.
+40224	(Denn) ich meinte nicht, nach diesem (noch) zu leben.
+40225	Aus Furcht, (daß) 〈mich〉 die Wache auf der Mauer, die gerade Dienst hatte ("in ihrem Tag befindlich war"), sähe, duckte ich mich in einem Gebüsch ab ("nahm meine gebückte Haltung ein").
+40226	(Nun folgt) Mein Nachtmarsch ("Machen des Ganges zur Nachtzeit").
+40227	(Als) das Land sich erhellte, erreichte [ich] ⸢Peten⸣.
+40228	Ich hatte mich niedergelassen auf einer [Insel des] Kem-wer, (als) ein Anfall von Durst mich ereilte (ein Fallen von Durst, es ereilte mich).
+40229	(Als) ich (aber) die Brüll〈stimme〉 von Vieh hörte, [faßte] ich wieder Mut ("ich richtete ich mein Herz auf") (und) 〈nahm mich (meinen Leib/ meine Glieder) zusammen〉.
+40230	Daraufhin gab er mir Wasser (und) erwärmte [mir] Milch.
+40231	Ich ging mit ihm zu seinem Stamm (und) Gutes war es, was sie 〈mir〉 taten.
+40232	(Nachdem) mich [Fremdland] an Fremdland (weiter)gegeben hatte, kam ich (auch) von Byblos ab (und) geriet [nach] Qatna.
+40233	(Denn da) er (von) meinem (guten) Charakter erfahren hatte (und da) er (von) meiner Erfahrung gehört hatte, die die Ägypter, welche dort bei ihm sind, [für mich] bezeugt hatten, sprach er so (sagte er dies).
+40234	Daraufhin sagte ich zu ihm: "[Es ist so], (daß) Sehetep-ib-re zum Horizont gewandelt ist, man weiß nicht, was geschehen kann deswegen."
+40235	"(Da) mein Herz schwach war, brachte es mich auf den Weg der Flucht."
+40236	"Man [hatte] nicht 〈in mein Gesicht〉 [gespuckt] (und) mir war (auch) nichts vorgeworfen worden!"
+40237	(Und) [ich sagte ihm meinerseits]: "Freilich, sein Sohn ist (schon) eingetreten in den Palast (und) er [hat] das Erbe seines Vaters angetreten ('ergriffen')!"
+40238	"Er ist der, der die Fremdländer bezwang, (während) sein Vater im Innern seines Palastes war, (und) er meldete ihm (vollzogen), was er zu geschehen bestimmt hatte!"
+40239	"Ein Beherzter ist er, [(wenn) er die Menge sieht], er läßt nicht 'sitzen' was auf ('hinter') [seinem] Herzen ist!"
+40240	"Kämpft er, (so) sieht er den Ausgang (des Kampfes) (schon) voraus, (und) er wartet nicht [auf] das Weitere!"
+40241	"[Seine Stadt] liebt [ihn] mehr als sich selbst ('ihre Glieder'), jubelnd ist sie über ihn mehr als (über) ihren Gott!"
+40242	"(Schon) im Ei hat er erobert, (denn) sein Blick ist darauf gerichtet, [seit] er geboren wurde!"
+40243	"Ein Vermehrer ist er derer, die geboren wurden mit ihm, ein Einzigartiger ist er, 〈von (der Art〉, die) Gott gibt!"
+40244	"Dieses Land (Ägypten) kann sich freuen, dessen Herrschaft er angetreten hat, [(denn) ein Ausdehner] seiner [Grenzen] ist er!"
+40245	"Er wird [die südlichen Länder] erobern, (aber) er wird keine Absichten hegen [gegen] die nördlichen Fremdländer!"
+40246	"(Aber auch) um ⸢die Asiaten⸣ zu [schlagen] (und) die Beduinen niederzutreten, wurde er erschaffen!"
+40247	"Sende zu [ihm], laß ihn deinen Namen erfahren, [sinne (aber) nicht auf] Abfall ("Trennung") von [seiner] Majestät!"
+40248	"[Tue für ihn alles?], (damit) er für dich [das] tut, [was sein Vater getan hat], (denn) er wird gewiß Gutes tun dem [Fremdlande, das] ihm loyal ("auf seinem Wasser") sein wird!"
+40249	[Da sagte er mir gegenüber: "So geht es Ägypten (ja) gut, (und) Dir geht es] ⸢gut⸣, weil Du [bei mir bist]!"
+40250	"Bleib Du (also) hier [bei mir], [Gutes tue ich Dir]!"
+40251	[Er setzte mich] ⸢an die Spitze⸣ [seines] ⸢Stammes⸣, . . ..
+40252	Aus dem Erlesensten, [das er besaß an seiner Grenze] zu einem anderen Fremdlande, [ließ er mich aus] seinem [Fremdlande für mich auswählen]!
+40253	Ein [gutes] Land ist es, Jaa [ist sein Name], 〈es gibt nicht Seinesgleichen auf Erden〉.
+40254	Feigen [sind in ihm] und ⸢Weintrauben⸣, (und) mehr Wein hat es [als Wasser].
+40255	Reichlich ist [sein] Honig, [zahlreich seine] Moringaölbäume (und) ⸢jegliche⸣ [Früchte sind auf seinen Bäumen].
+40256	[Gerste ist in ihm und Emmer, es gibt (auch) kein] ⸢Ende⸣ [jeglichen] ⸢Viehs⸣.
+40257	. . ., [setzte er mich ein als] ⸢Herrscher⸣ ⸢eines Stammes⸣!
+40258	. . . [Geflügel vom] ⸢Grill⸣ (als Gegrilltes), dazu noch . . .
+40259	(Ich) war ruhmvoll in seinem Herzen . . .
+40260	. . . an die Spitze seiner Kinder.
+40261	. . . [eines Kriegers] von Retenu, . . .
+40262	. . . nicht gibt es seinen Zweiten, (denn) [er] hatte . . . bezwungen.
+40263	. . . [mit] mir, (weil) [er] geplant hatte . . .
+40264	. . . [er] ⸢hielt⸣ Rat . . .
+40265	". . . (so daß) [ich] ⸢frei herumgehen könnte⸣ in seinem Lager!"
+40266	"Gewiß, [ich bin] wie ein Stier der Hu-Rinder inmitten einer anderen Herde!"
+40267	". . . der Stier ⸮der Herde?, der Langhornstier [greift] nach ihm!"
+40268	⸮Nicht? . . .
+40269	Nun kam er [auf] mich [zu] ('Kommen war es, was er machte zu mir'), (während) ich da stand, (nachdem) ich mich in seine [Nähe] begeben hatte.
+40270	Jedes Gemüt litt wegen mir (mit den Worten): "Gibt es (nicht) einen anderen Krieger, der gegen ihn kämpfen kann?"
+40271	Daraufhin machte er seinen Angriff [gegen mich], (denn) er meinte, mich berauben zu können.
+40272	(Als) er auf mich losging, [erschoß ich ihn] . . .
+40273	fallen . . . sein Hals . . .
+40274	. . . auf seine Nase . . . ihn mit seiner Axt.
+40275	Ich gab . . . sein Rücken, (während) jeder Asiat . . .
+40276	[Ich pries] (gab [Lobpreis] dem) Monthu, (während) seine Anhänger . . .
+40277	[Dieser Herrscher] Ammu-nansi, er nahm mich in [seine] Arme (gab mich in [seine] Umarmung).
+40278	. . . ich tat es ihm an.
+40279	Ich nahm (mir), was in [seinem Zelte] war . . .
+40280	Wird er [mich] wiederkehren lassen dorthin, wo ich das Land erschütterte (Landesverrat beging), zu dem Ort, von wo er mich holte (wegbrachte)?
+40281	. . . kam [er] dazu, dieses Herumgehen [zu machen] (und) dieses Eilen zu machen aus der Stadt.
+40282	. . . diese seine Flucht . . .
+40283	. . . ⸮schlägt? man das ⸮Übel? . . .
+40284	[Er] ereilte . . .
+40285	[Meine] Beine . . .
+40286	. . . mitteilen/sagen . . .
+40287	. . . über mir . . .
+40288	Der Schreiber des Königs, Kammerdiener [des Königs], erster Diener des Aton [im] Aton[tempel] in [Achet]aton, [Ober]arzt Pentu.
+40289	... Ewigkeit/ ewiglich ...
+40290	Die Menschen der Behörde(?) und alle Untergebenen des Hauses von ...
+40291	[Die Generationen schwinden dahin] seit der 〈Z〉eit Gottes,
+40292	andere kommen an ihre Stelle.
+40293	Diejenigen, die (sich) (Grab)häuser sowie Pyramiden bauten, ruhen im Wes[ten ---]
+40294	Siehe, er ist in Frieden gekommen.
+40295	Gebt/Veranlasst [---] die Maat/Gerechtigkeit.
+40296	Er lässt sie euch in hohem Grade zuteil werden, während sie an seiner Brust/seinem Körper ist -
+40297	Lass [dein Herz] nicht müde werden [---]
+40298	[Folge] deinem Herzen zeit seiner Existenz (wörtl.: [Folge] deinem Herzen zu der Zeit des: es existiert).
+40299	Feiere einen schönen Tag, o Fürst!

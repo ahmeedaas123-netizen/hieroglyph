@@ -1,0 +1,100 @@
+66800	Der Herr der Beiden Länder, Nefer-cheperu-Re-wa-en-Re, Herr der Kronen, Echnaton; die große königliche Gemahlin Nofretete; dem Leben gegeben ist, der groß in seiner Zeit ist.
+66801	Die große [königliche] Gemahlin, die er liebt, die Herrin der Beiden Länder, Nofretete, sie lebe und sei jung für immer und ewig.
+66802	Die [leibliche] Königstochter, die er liebt, Meritaton, die die große königliche Gemahlin Nofretete, sie lebe [für immer, geboren hat].
+66803	Die [leibliche] Königstochter, die er liebt, Meketaton, die die [große] königliche Gemahlin [Nof]retete, sie [lebe] für immer, geboren hat.
+66804	Die leibliche Königstochter, die er liebt, Anchesenpaaton, die die [große] königliche Gemahlin Nofretete, sie lebe für immer, geboren hat.
+66805	Die leibliche Königstochter, die er liebt, Neferneferuaton, [die Kleine, die die große königliche Gemahlin Nofrete]te, sie lebe [für immer], geboren hat.
+66806	1 (mal) Libation, 1 (mal) Weihrauch-Feuer, 1 (mal) Festduftöl, 1 (mal) Hekenu-Öl, 1 (mal) Sefetj-Öl, 1 (mal) Nechenem-Öl, 1 (mal) Tewaut-Öl, 1 (mal) Bestes des Koniferenöls, 1 (mal) Bestes des libyschen Öls, 1 Beutel grüne Schminke, 1 Beutel schwarze Schminke, 2 (mal) ein Stoffstreifenpaar, 1 (mal) Weihrauch-Feuer, 1 (mal) Wasserspende (mit) 2 (Duft-)Kugeln, 1 Opferplatte, 2 Königsopfer im Hof, 2 Königsopfer, 1 (mal) hinsetzen, 1 (mal) Frühstücksbrot und 1 (mal) Frühstücks-Getränkekrug, 1 (mal) Wet-Brot;
+66807	1 (mal) Reteh-Brot, 1 Nemeset-Krug Djeseret-Bier, 2 Nemeset-Krug Bier, 1 Trageportion Brot, 1 (mal) Hauptmahlzeitsbrot und Hauptmahlzeitskrug, 1 (mal) Sut-Fleisch, 2 (mal) eine Portion Wassr, --Spatium-- Portion Natron, 2 (mal) Frühstücksbrot und Frühstückskrug, 1 (mal) Wet-Brot, 1 (mal) Reteh-Brot, 2 (mal) Hetja-Brot, 2 (mal) Neheru-Brot, 4 (mal) Depet-Gebäck, 4 (mal) Pezen-Brot, 4 (mal) Schenes-Gebäck, 4 (mal) Imi-ta-Brot, 4 Stück Chenfu-Kuchen, 4 Stück Hebenenut-Brot, 4 (mal) Qemehu-Qema-Brot;
+66808	Hol(t) bitte dies für Pepi [Neferkare]!
+66809	[...] der Bote des Atum.
+66810	Es trägt Pepi Neferkare dieses $szf$-Gewand des Herrschers, [mit dem das Horusauge] abgewischt wird, [...].
+66811	Hol bitte für Pepi [Neferkare] ...
+66812	Es trägt Pepi Neferkare dieses $szf$-Tuch des Herrschers, womit das Horusauge ⸢abgewischt wurde⸣ und das Seths Fingern entrissen wurde.
+66813	[Pepi Neferkare] wird zu ihm in Frieden übersetzen, Pepi Neferkare wird für [ihn] das Land befrieden(?) in Frieden.
+66814	Pepi Neferkares Arme sind [..., Pepi Neferkares Knie sind] an (seinem) Herzen.
+66815	(hochheben) für Pepi Neferkare (hochheben) [...], den Pepi Neferkare hochgehoben hat in dieser Nacht [des schwarzen(?) ...].
+66816	[Hol bitte dies für Pepi Neferkare.]
+66817	[Pepi Neferkare ist] der Sohn der Hesat, [der Bote des Atum.]
+66818	[...] Horusauge, (nehmen) [...] unter (der Aufsicht) des Gottes.
+66819	Es [trägt] Pepi Neferkare [dieses $szf$-Tuch des Herrschers, womit] das [Horus]auge abgewischt wurde.
+66820	Richte dich auf, mein großer Vater, und setz dich an ihre Spitze.
+66821	Das Loch des 'Blickenden' (Himmelsgegend) öffnet sich für dich [...].
+66822	⸢Ha⸣!
+66823	Der beliebte einzige Freund, Hüter des Diadems, Leiter der Friseure des Palastes, Versorgter bei seinem Herrn, Hüter des Geheimnisses des Morgenhauses, Vorlesepriester, Hüter des Geheimnisses der Gottesworte, Vorsteher des Teiches, Vorsteher des Schlachtviehs, Vorsteher aller Pflanzen, der tut, was sein Herr wünscht, Vorsteher des Sonnenheiligtums des Neferirkare, Vorsteher der Pyramide des Neferirkare, Vorsteher des Sonnenheiligtums des Sahure, einziger Freund (des Königs), Hüter des Diadems, der von seinem Herrn Geliebte Tjy.
+66824	Sein Sohn, der Verwalter des Königsvermögens, der von seinem Herrn Geliebte Tjy.
+66825	1 (mal) bestes Salböl, 4-Faden-Qualität wertvoller Leinenstoff, Königsopfer (mit) Brot und Bier;
+66826	Milz, Vorderschenkel, Ha-Fleisch, Brustfleisch.
+66827	Er hat ihn geschaffen;
+66828	(aber) er ist mächtiger als er.
+66829	Unas' Kas sind hinter ihm.
+66830	Seine Götter sind über ihm.
+66831	Seine Uräen sind an seinem Scheitel.
+66832	Unas ist einer, der ausgestattet ist, der seine Ach-Kräfte vereint.
+66833	Mit seinem Rücken zu Geb sitzt er da.
+66834	Unas ist einer, der Menschen ißt und von Göttern lebt, ein Herr von Boten, der Aufträge erteilt.
+66835	Das ist der Bote, den er um Vergeltung zu üben ausgesandt hat.
+66836	Er hat die beiden Himmel insgesamt umrundet.
+66837	Tausende gehen für ihn umher/dienen ihm.
+66838	Er hat die Herzen der Götter weggenommen.
+66839	Er ist zufrieden damit, von Herzen und ihren Zauberkräften zu leben.
+66840	Es geht ihm gut/Er ist gesättigt/er erholt sich:
+66841	Ihre Zauberkraft ist in seinem Bauch.
+66842	Ihr Ba ist ja in Unas' Bauch, ihre Wirkungsmächtigkeit ist bei Unas als ein Mehr an seiner Speise über die (der) Götter hinaus, erhitzt für Unas mit ihren Knochen.
+66843	Ihr Ba ist ja bei Unas, ihre Schatten sind von ihren Besitzern (entfernt).
+66844	Festduftöl, Hekenu-Öl, Sefetj-Öl, Nechenem-Öl, Tewaut-Öl, Bestes Zedernöl, Bestes libysches Öl.
+66845	Der Scheunenschreiber und Totenpriester Nefer.
+66846	Der Totenpriester Nefer-her-en-Ptah.
+66847	Der Totenpriester Neferi.
+66848	Der Totenpriester Chenu.
+66849	DerTotenpriester Reri.
+66850	DerTotenpriester Kai.
+66851	[… … …] ist […] für Re, der vollständig ist jeden Tag.
+66852	Das Anstrahlen [… … … NN], den die NN geboren hat.
+66853	Siehe, ich habe Horus gefunden, seine beiden Augen (waren) [… … … NN], den die NN geboren hat, was in deiner Pupille ist.
+66854	Nicht wird [… … …].
+66855	Zu rezitieren 〈über〉 einem Udjat-Auge, das mit Ocker gezeichnet worden ist.
+66856	[...] aus(?) [...]
+66857	[... Patjenf]i, der Gerechtfertigte, [...]
+66858	[...] Patjenfi, der Gerechtfertigte, [...]
+66859	⸢Gib⸣ ihn zur ⸢Erde⸣!
+66860	'[... von] Heliopolis'.
+66861	Ein Opfer, das König gibt, ein Opfer, das Anubis, der vor der Gotteshalle ist, Herr der Nekropole, 〈〈gibt〉〉:
+66862	Er möge bestattet werden in der Nekropole der westlichen Wüste indem er sehr schön alt ist.
+66863	"[Wie schön] ist es für das Sehen, wie befriedigend für das Hören, dass Osiris aufsteht", (kommt) aus dem Mund der Götter deines Grabes (?), Neith.
+66864	Der mit dem verletzten Herzen und den verborgenen Plätzen öffnet [dir] das Tor des Himmels und macht [dir das Tor des Wassergebiets (des Himmels)] auf.
+66865	[Er wird dir den Weg bereiten, damit du auf ihm hervorkommen kannst] zusammen mit den Göttern, indem du als dein Ba lebst.
+66866	Du bist nicht wirklich gestorben, (sondern) bist wirklich aufgelebt zusammen mit ihnen, den ⸢unvergänglichen⸣ Achs.
+66867	[Die Überschwemmungszeit kommt], ⸢der Ausfluss⸣, der aus Osiris hervorgekommen ist, [verteilt sich (?)].
+66868	Horus wird von dem gereinigt werden, was sein Bruder Seth ihm angetan hat, Seth wird von dem gereinigt werden, was sein Bruder Horus ihm angetan hat, diese{r} Neith wird von allem Bösen gegen {ihn} 〈sie〉 gereinigt werden, [die Wächter des(?) Horus werden gereinigt werden], wenn er 〈seinen〉 Vater Osiris umarmt.
+66869	Er wird das ⸢Tor⸣ öffnen, [das 〈die Rechit ?〉 abwehrt, denn ich habe für ihn getan], was (für ihn) als Einzigen Stern, der nicht Seinesgleichen unter ihnen, den Göttern hat, zu tun ist.
+66870	Mögest du auf 〈deinem〉 großen Sitz sitzen.
+66871	Richte dich auf, Neith, denn ich habe dir deine Knochen zusammengefügt und [du hast] deinen Kopf empfangen.
+66872	Die {...} 〈Götter〉 haben verfügt, daß du dich zu deinem $tʾ-wr$-Brot setzt, einen Vorderschenkel auswählst von der großen Schlachtbank und daß dir Rippenstücke von Osiris' Schlachtbank gegeben werden.
+66873	Du sollst 〈deine〉 Flügel wachsen lassen, deine Federn auf deinem Kopf, deine Federn auf deinen Schultern.
+66874	... dir den Himmel/Der Himmel ... für dich, indem du zu ihnen leuchtest wie ein Gott, indem du an der Spitze des Himmels etabliert bist wie der Unterweltliche Horus.
+66875	Anbeten des Osiris.
+66876	Sei gegrüßt, Osiris-Vorderster-der-Westlichen, an diesem schönen Tag, an dem du erschienen bist;
+66877	dem die Wereret-Krone in Herakleopolis gegeben wurde,
+66878	dem Re seine Furchtbarkeit gegeben hat, dessen Würde Atum geschaffen hat in den Herzen der Menschen, Götter, Ach-Geister und Toten,
+66879	dessen Ba in Mendes und dessen Würde in Herakleopolis gegeben ist,
+66880	groß an Beliebtheit auf Erden,
+66881	dem die Rechtfertigung gegeben wird in Anwesenheit des Geb und der versammelten Götterneunheit,
+66882	für den ein Gemetzel angerichtet wird in der Halle, die in Herwer ist,
+66883	für den sich die Großen von ihren Matten erhoben haben,
+66884	für den das Sonnenvolk in Heliopolis jubelt.
+66885	Osiris Chontamenti, [Herr von Busiris, großer Gott, Herr von Abydos. Ich bete dich an.]
+66886	[Sei gegrüßt, Osiris Chont]amenti, (ich) bin zu dir gekommen. [Ich bin dein Sohn Horus.]
+66887	[Ich rette dich an diesem schönen Tag dieses] schönen [Invokationsopfers] für Osiris Chontamenti.
+66888	[Ein Opfer, das der König, Osiris] Chontamenti und Upuaut, der Herr von Tadjeser, geben.
+66889	Spruch, daß man einem Mann nicht sein Herz wegnimmt
+66890	Ich bin Re, der in der Nacht leuchtet.
+66891	Er veranlaßt für Horus den Aufgang in der Nacht zur Freude für Osiris.
+66892	Denn er ist einer von diesen.
+66893	Sein Feind ist aus dem Hofstaat vertrieben.
+66894	Ich bin ein Gefolgsmann des Re, der sein "Erz" ergriffen hat.
+66895	Nun gelange ich zu dir, mein Vater Re!
+66896	Als Schu bin ich einhergezogen.
+66897	Ich habe den Großen gerufen.
+66898	Ich habe diesen Hu/Ausspruch ausgestattet.
+66899	Ich bin "verklärt" geworden.

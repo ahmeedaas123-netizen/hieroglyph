@@ -1,0 +1,100 @@
+39600	Ach, richte dich auf, Pepi!
+39601	Empfange dir diese deine vier $nms.t$- und $ꜥꜣb.t$-Krüge und reinige dich im Schakal-See und säubere dich im Duat-See.
+39602	Du wirst den Himmel durchziehen und deinen Aufenthalt im Opfergefilde unter den Göttern, die zu ihren Kas gegangen sind, nehmen.
+39603	Empfange dir deine Keule und dein $ꜣms$-Szepter und leite die im Nun, erteile den Göttern Befehle und setze den Ach-Geist in seine Ach-Macht ein.
+39604	Pepi, richte dich auf.
+39605	Geh in deiner Ach-Macht.
+39606	Dieser Unas wäscht sich, während Re erscheint und die große Neunheit leuchtet.
+39607	Dieser Unas nimmt die $pꜥ.t$-Leute als eines seiner Glieder.
+39608	Dieser Unas ergreift die $wrr.t$-Krone aus der Hand der beiden Neunheiten.
+39609	Horus wird ihn an seine beiden Finger (d.h. an seine Seite?) nehmen.
+39610	Möge er das Fleisch des Ka dieses Unas und sein eigenes abwischen mit dem, was auf den Schultern des Re ist im Horizont, das er empfängt, wenn die Beiden Länder leuchten und er den Blick der Götter öffnet.
+39611	Er wird den Ka dieses Unas und seinen eigenen zum Großen Gut führen.
+39612	Hallen werden für ihn gemacht werden.
+39613	Dieser Unas wird die Nicht-Untergehenden (Sterne) leiten.
+39614	Er wird zu den Binsengefilden übersetzen.
+39615	Die Horizontbewohner werden ihn rudern;
+39616	Dieser Unas ist sehr vortrefflich, seine Arme werden nicht gehen (d.h. ihn im Stich lassen?).
+39617	Dieser Unas ist weit vorn, sein Ka ist zu ihm gelangt.
+39618	[Das Herbeibringen (o.ä.)] der sehr großen Feld[erträge] zum Betrachten.
+39619	Der Vorlesepriester und Versorgter durch Osiris Chui.
+39620	["Re-heqa-achti, der im Horizont jubelt in seinem Namen Re, der Vater, der als Aton gekommen ist]" (=Aton), der Leben für immer und ewig gibt, der [große] lebende [Aton, Herr] des Jubiläumsfestes, Herr [von allem, was] die Sonne [umkreist], Herr des Himmels, Herr der Erde im Atontempel von Achetaton.
+39621	"[Re-heqa-achti, der im Horizont jubelt] in [seinem Namen Re, der Vater, der als Aton gekommen ist]" (=Aton), der Leben für immer und ewig gibt, der große lebende Aton, Herr des Jubiläumsfestes, Herr von allem, was die Sonne umkreist, Herr des Himmels, Herr der Erde im Atontempel von Achetaton.
+39622	Der Herr der Beiden Länder, Nefer-[cheperu]-Re-wa-en-[Re], dem Leben [gegeben ist].
+39623	Der Herr der Kronen, [Echnaton], der groß [in seiner Zeit ist].
+39624	Die Herrin der Beiden Länder, [Nofretete, sie lebe für immer und ewig].
+39625	Die Verwalterin des Königsvermögens, die Versorgte bei dem großen Gott Nit-anch-Hathor.
+39626	Die Verwalter zählen die Kostbarkeiten vor.
+39627	[...(eine Gänseart)], 1;
+39628	mzwt-Weizenspeise(?), 2;
+39629	Dsrt-Getränk [und jAtt-Milch(?)], 2;
+39630	Bier [der xnms-Bierart(?)], 2;
+39631	Ein Opfer, das der König gibt: Ein Totenopfer für ihn am Neujahrstag (Fest) und jedem Fest, täglich und ewiglich, dem Senior-Verwalter der Provinz Pehui-nefer.
+39632	[Kartusche]: Nefer-cheperu-Re-wa-en-Re.
+39633	Ein Opfer, das der König gibt, ein Opfer, das Osiris, Herr von Busiris, gibt: Ein Totenopfer für ihn am Abedu-Fest, Semdet-Fest, Thot-Fest (und) Wag-Fest, (nämlich) dem Vorsteher jeder Arbeit des Königs, [Bau]meister [des Königs in den zwei Häusern und Vorlesepriester].
+39634	Der Sem-Priester, Leiter jedes Schurzes, Verwalter und einziger Freund (des Königs) Nefer-seschem-Ptah.
+39635	(Zerstört:) [2*Titel]+[Name]
+39636	Der Gutsvorsteher Qar.
+39637	(Zerstört:) [Titel]+[Name]
+39638	Aufseher der Totenpriester und Schreiber (zerstört:) [Name].
+39639	Totenpriester (zerstört:) [Name].
+39640	... (ein oder zwei Titel/Epiteta mit Personenname) Merut.
+39641	Die Verwalterin des Königsvermögens und Versorgte bei dem großen Gott Merut.
+39642	Die Verwalterin des Königsvermögens und Versorgte bei Anubis, der auf seinem Berg ist, Merut.
+39643	Die Verwalterin des Königsvermögens, Priesterin der Neith, die Versorgte Merut.
+39644	Der Aufseher der Ser-Beamten (und) der Prospekteure Kai.
+39645	Gerste der Meri-es-i
+39646	Die Königstochter, seine Geliebte Hemet-Re.
+39647	Der Vorsteher der Totenpriester Senebu-kai.
+39648	Der Verwalter des Königsvermögens, ihr Sohn Ra-schepsesu, der Jüngere.
+39649	Ich sage täglich zu Re-Harachte, wenn er aufgeht und wenn er untergeht: gib, daß du gesund seist, gib daß du lebst und gib, daß du jung seist.
+39650	Und der Vorsteher der zwei Schatzhäuser des Pharao, l.h.g., kam (zurück?) und brachte mir eine Kopie des Schreibens mit seiner (eigenen) Hand zu den 1000 Stück Holz und den 50 Stück Holzkohle.
+39651	Nun bin ich stromauf gefahren und habe gehört, daß du stromab gefahren bist und so habe ich einen Diener von mir gesendet und [ihn?] kommen lassen ... mit der Ladung.
+39652	Nun - ich befahl ihm, auf dich zu achten und daß man dir ein Bündel ... Gemüse gebe.
+39653	Sobald er dich erreichen wird, sollst du deine Aufmerksamkeit auf ihn richten und du (?), du sollst nicht zulassen, daß meine Leute geschädigt werden, so wünsche [ich es (?)].
+39654	Laß nicht zu, daß ich (mich) mit dir zanken werde!
+39655	Also siehe - ich habe dir die Kopie des Schriftstückes  zugesandt.
+39656	I came out of my city, I descended from my nome, after I had done what people loved and what gods praised,
+39657	after I made the god satisfied with what 〈he〉 liked,
+39658	I have never done anything evil against any people.
+39659	O living ones, who are on earth, who shall pass by this tomb 〈of〉 the necropolis, may you say: "A thousand of bread, beer, bulls and fowl for the ka of Mentuhotep, justi[fied]!"
+39660	One truly beloved of his lord, overseer of the storehouse Mentuhotep.
+39661	The dignified Senet, conceived of Senet, justified, mistress of dignity.
+39662	Seine Tochter, die er liebt, Iti.
+39663	Nut, falle über deinen Sohn Osiris Neith!
+39664	Ein Opfer, das der König gibt, 〈〈ein Opfer〉〉,das Anubis, dem Herrn der Nekropole, 〈〈gibt〉〉:
+39665	Der Vorsitzende Große der Zehn von Oberägypten, Vorsitzender und Leiter der Arbeiten für den König, der Vorsteher der westlichen Wüsten, 〈〈der Königssohn Khaef-chufu〉〉.
+39666	Die Tochter [seiner] Tochter Chenu-[...].
+39667	--Zerstörung-- das Spielen (Schlagen) der Harfe. --Zerstörung--
+39668	[...] sein Liebling(?) [...] Einzige [Schmückerin des Königs?], [...] [...], ihr Kosename (ist) Q[...] [...].
+39669	Sein Arm/sein Dokument möge empfangen werden seitens des Gottes.
+39670	Der Fürst und Bürgermeister, Großwesir, Vorsteher der Aktenschreiber des Königs, Vorsteher jeder Arbeit des Königs, Kammerdiener des Königs, Stab [=Leiter] des Volkes, Pfeiler der Leopardenhaut, Vorsteher der beiden Schmuckwerkstätten, Vorsteher der beiden Goldhäuser, Vorsteher der beiden Scheunen, Vorsteher der beiden Schatzhäuser, Vorsteher der Teiche, Vorsteher der Aufträge, sein ganzer Name ist Neferseschemre, sein Rufnahme ist Scheschi.
+39671	Es ist der [...] (und) [Vorsteher des] Tempels Senwosret, der spricht zu dem Schreiber [...(PN?)], mit den Worten: Man soll dich wissen lassen, daß das Opferverzeichnis gemacht wurde ... ... jedes (Abedu-Fest?), das gehalten wurde, um den Schaden ebenso abzuweisen ... und (und) danach befriedige sich der Gott an seinem Gottesopfer durch ... .
+39672	Nicht werde ich im Tempel während des Festes sagen: 'Ach mögest du für ihn Schaden vertreiben!'
+39673	Was aber anbetrifft jeden Mann aus der Stundenpriesterschaft des Tempels ...  Gottesopfer dort durch den Vorlesepriester.
+39674	Nicht sind die 2 Stück Stiere vorhanden.
+39675	Sobald er (der Stier?) danach gefunden wird (und zwar) bezüglich seiner Stückzahl gemäß dem Fest ...,
+39676	Was die Stundenpriesterschaft des Tempels betrifft ... Fest(?) ....'
+39677	(Adresse:) Dem Tempelschreiber Horemsaef. Regierungsjahr 18, vierter Monat des Sommers, Tag 3.
+39678	Regierungsjahr 18, vierter Monat des Sommers, Tag 3.
+39679	Der von seinem Vater her Versorgte Sechem-kai.
+39680	Er möge bestattet sein (in) der Nekropole der westlichen Begräbnisstätte indem er sehr schön alt ist.
+39681	Mache ihm ein Totenopfer (am) Neujahrstag (Fest), Thot-Fest und jedem Fest, täglich.
+39682	Oh Vierer(trupp)!
+39683	Ich bin wie diese.
+39684	[... ... ... lord of the] sacred land
+39685	[... ... ...] him (?) [... ... ...]
+39686	I was noble [... ... ...]
+39687	[... ... ... as] (I) desired.
+39688	(I) built a house in its midst;
+39689	its walls reached the height of heaven. [... ... ...]
+39690	There is no place on which I have not built any monuments.
+39691	I built a first (quality) monument of hard (?) stone [... ... ...]
+39692	I was a $ḥzk,y$-priest who renews his ka, one noble and unique, local prince of the officials, one knowledgeable, who has no equal, [... ... ...]
+39693	[... ... ... May] Khontamenty [reveal (?)] his face (?) on his festivals of eternity, so that I may adore his beauty at the fore of the great ones and the dignitaries, and so that I might kiss earth for Wepwawet, when he traverses the courses (?) of the Thinite nome.
+39694	[... ... ... eter]nity, shining in his form, while I am in his following every day,
+39695	O living ones who are on earth, officials of the Thinite nome, counts of Abydos, inspectors of priests [... ... ...] who are in life upon earth and in the following, may you say:
+39696	Her beloved personal servant, who does what she praises every day, Senenu.
+39697	His beloved wife, the sole ornament of the king, Abkau.
+39698	"Dein Gesicht sei dem Leben zugewandt!
+39699	May you accept the collars!

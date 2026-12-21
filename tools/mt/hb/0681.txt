@@ -1,0 +1,100 @@
+68100	Werde daran (d.h. an das Auge) gegeben.
+68101	Ein anderes Heilmittel für das Beseitigen von Blut in den Augen:
+68102	Weihrauch: 1, Sellerie: 1.
+68103	Bleiglanz: 1, Papyrus: 1, Roter Ocker: 1, „Großer-Schutz“-Droge: 1, Honig: 1.
+68104	Bleiglanz: 1, Papyrus: 1, Johannisbrot: 1, „Fauliges-Holz“-Droge: 1, $gsfn$-Droge: 1.
+68105	Werde mit Wasser vermengt.
+68106	Die Augen eines Schweines, indem das Wasser davon genommen wird, echter Bleiglanz: 1, Roter Ocker: 1, „Selbstentstandenes“ von Honig: 1.
+68107	Werde in das Ohr des Mannes gegossen, so dass er sofort gesund wird.
+68108	Handle (so) und du wirst (den Erfolg) sehen!
+68109	Und so sollst du als Zauber sagen:
+68110	Zwei Mal (zu sprechen).
+68111	Getrocknete Myrrhe.
+68112	Werde in gegorenem Pflanzenbrei zermahlen.
+68113	Werde in Honig zerstoßen.
+68114	Bleiglanz: 1, $ṯr.w$-Ocker: 1, Johannisbrot: 1, $gsfn$-Droge: 1, „Männliches“ vom Bleiglanz: 1.
+68115	Ein anderes (Heilmittel) zum Beseitigen der Weißen (Stellen) in den Augen:
+68116	Donner ist am südlichen Himmel am (?) Abend (und) Unwetter am nördlichen Himmel.
+68117	Ich bin es, der ihn holen wird.
+68118	Ich bin es, der ihn finden wird.
+68119	Ich habe eure Köpfe geholt.
+68120	Ich habe eure Nacken angeknüpft.
+68121	Ein anderes (Heilmittel) zum Beseitigen von Hitze in den Augen:
+68122	Werde fein in Wasser zermahlen.
+68123	Werde dem Mann an den „Rücken“ seiner Augen gegeben, so dass er sofort gesund wird.
+68124	Werde in kaltem Wasser zerstoßen.
+68125	Ein anderes (Heilmittel) für die Schläfe:
+68126	Sellerie.
+68127	Werde in kaltem Wasser zerkleinert.
+68128	Werde ins Innere des Auges gegeben.
+68129	Ein weiteres (Heilmittel) zum Beseitigen von Hitze:
+68130	Oberägyptische $sjꜣ$-Droge.
+68131	Werde in das Auge gegeben, so dass er gesund wird.
+68132	Bleiglanz: 1/32 (Dja), $snn$-Harz: 1/16 (Dja), $ḥtm$-Mineral: 1/16 (Dja), $ṯr.w$-Ocker: 1/64 (Dja), frische Myrrhe: 1/64 (Dja), oberägyptische $sjꜣ$-Droge: 1/64 (Dja).
+68133	Werde in die Augen gegeben, so dass sie sofort gesund werden.
+68134	Echter Bleiglanz.
+68135	Werde in einem Hin-Topf ins Wasser gegeben 4 Tage lang.
+68136	Die Handlung werde wiederholt über 4 Tage hinweg in (der Form, dass) es in Spießentenfett gelegt (ist).
+68137	Werde veranlasst, dass es trocknet über 9 Tage hinweg.
+68138	Dann soll es zermahlen werden.
+68139	Erstes Mittel, nach seiner (d.h. des Wütens) Beschwörung:
+68140	Zweites Mittel:
+68141	Ein anderes Mittel 〈zum〉 Öffnen der Seh(kraft):
+68142	Bleiglanz: 1/8 (Dja), „Fauliges-Holz“-Droge: ein viertel (Dja), $snn$-Mineral: ein viertel (Dja), $ṯr.w$-Ocker: 1/64 (Dja), oberägyptische $sjꜣ$-Droge: 1/64 (Dja), Myrrhe: 1/64 (Dja).
+68143	Ein weiteres (Heilmittel):
+68144	werde zu einer Masse gemacht
+68145	werde durch Tücher geseiht (?).
+68146	Ein anderes (Heilmittel) zum Beseitigen von „Weißen (Stellen)“ im Auge:
+68147	Blätter der Dornakazie: 1, Mehl vom Johannisbrot: 1, Granit: 1.
+68148	Die Augen werden darüber verbunden.
+68149	Ein anderes (Heilmittel) zum Beseitigen von Blut an den Augen:
+68150	Zwei Schalen aus Mergelton, die eine mit Mehl von $mjmj$-Getreide und Milch einer (Frau), die einen Knaben geboren hat, die andere mit Milch.
+68151	Nach diesem (Verfahren) sollst du die Augen mit dieser Milch waschen 4 Mal jeden Tag.
+68152	(Diese) Worte (sind) zu sprechen über Malachit.
+68153	$gw$-Gras werde für sie/zu ihnen dazu (?) zerstoßen.
+68154	Werde an das Auge gegeben.
+68155	Werde auf den „Rücken“ der Augen gegeben.
+68156	Was zu tun ist vom 3. Monat der Peret-Jahreszeit bis zum 4. Monat der Peret-Jahreszeit:
+68157	Bleiglanz, oberägyptische $sjꜣ$-Droge, $ḥtm$-Mineral, „Fauliges-Holz“-Droge: Teil 〈zu〉 Teil (d.h. zu gleichen Teilen).
+68158	Ein anderes (Heilmittel) 〈zum〉 Schminken, das gemacht wird in der Schemu-, der Peret- und der Achet-Jahreszeit.
+68159	Bleiglanz.
+68160	ohne (es) aufs Feuer fallen zu lassen (?).
+68161	Werde damit in der Nacht geschminkt.
+68162	Bleiglanz: 1, „Fauliges-Holz“-Droge: 1/8 (Dja), $snn$-Droge: 1/16 (Dja), $ḥtm$-Mineral: 1/16 (Dja), $ṯr.w$-Ocker: 1/64 (Dja) getrocknete Myrrhe: 1/64 (Dja), Früchte der $tntj$-Pflanzen: 1/64 (Dja).
+68163	Ein anderes Heilmittel für das Auge, dem irgendeine üble Sache geschehen ist:
+68164	Werde in zwei Hälften geteilt;
+68165	seine (eine) Hälfte werde in Honig gelegt (und) das Auge damit am Abend geschminkt, und seine (andere) Hälfte werde getrocknet, fein zermahlen (und) das Auge werde damit am Morgen geschminkt.
+68166	Ein anderes (Heilmittel) für das Stärken der Seh(kraft), das gemacht wird vom 1. Monat der Peret-Jahreszeit bis zum 2. Monat der Peret-Jahreszeit:
+68167	Werde an/in die Augen gegeben.
+68168	Johannisbrot, Bleiglanz, Honig: Teil zu Teil (d.h. zu gleichen Teilen).
+68169	Ein anderes (Heilmittel) zum Öffnen der Seh(kraft):
+68170	Bleiglanz: 4, Honig: ((3)).
+68171	Eine anderes Schminkmittel:
+68172	Bleiglanz: 2, Honig: 4, Malachit: ein viertel (Dja), Ocker: ein viertel (Dja), echter Lapislazuli.
+68173	Bleiglanz: 2, Gänsefett: 2, Wasser: 4.
+68174	Bleiglanz: 1, „Fauliges-Holz“-Droge: 1.
+68175	Afrikanisches Ebenholz, Bleiglanz, Wasser.
+68176	$smj$-Dickmilch, Milch.
+68177	Johannisbrot, Blätter der Dornakazie, Malachit, Milch von einer (Frau), die einen Knaben geboren hat.
+68178	Bleiglanz: 2 (Dja), Honig: 1/64 (Dja), Ocker: 1/16 (Dja), Roter Ocker: 1/8 (Dja), $snn$-Mineral: 1/16 (Dja).
+68179	Roter Ocker: 1/32 (Dja), Ocker: ein viertel (Dja), Bleiglanz: 1/32 (Dja), $snn$-Mineral: 1/16 (Dja), „Selbstentstandenes“ vom Honig: ein viertel und 2 (Dja) (?).
+68180	Schwarzer Feuerstein: 1/32 (Dja), Weihrauch: 1/8 (Dja), Fayence: 1, Honig: 1.
+68181	Roter Ocker: 1/64 (Dja), Ocker: 1/64 (Dja), „Selbstentstandenes“ vom Honigs: 1/8 (Dja), Bleiglanz: 1/8 (Dja), $snn$-Mineral: 1/32 (Dja).
+68182	Ein weiteres (Heilmittel) zum Öffnen der Seh(kraft):
+68183	$smj$-Dickmilch, Milch einer (Frau), die einen Knaben geboren hat.
+68184	werde getrocknet;
+68185	werde in Wasser zerstoßen.
+68186	Malachit: 2, $ṯr.w$-Ocker: 1, Bleiglanz: 2 und ein halbes (Dja?), Natron: 1, Ocker: 1/8 (Dja).
+68187	Werde in Wasser zermahlen.
+68188	Roter Ocker: 1, Gänsefett: 1.
+68189	Der „Rücken“ der Augen werde damit gesalbt.
+68190	Werde damit geschminkt über 4 Tage hinweg.
+68191	Siehe, ein ordungsgemäßes (Heilmittel) ist es!
+68192	Bleiglanz: 1, Malachit: 1, oberägyptische $sjꜣ$-Droge: 1, unterägyptische $sjꜣ$-Droge: 1, Roter Ocker: 1, „Fauliges-Holz“-Droge: 1, „Selbstentstandenes“ vom Honig: 1.
+68193	werde durch Tücher durchgeseiht;
+68194	werde in „Selbstentstandenes“ vom Honig eingeschlossen.
+68195	Malachit, Weihrauch, Roter Ocker.
+68196	Werde in das Heilmittel gegeben.
+68197	Ein anderes (Heilmittel) 〈zum〉 Beseitigen von Kügelchen im Auge:
+68198	Das Auge werde damit geschminkt.
+68199	Ein anderes Heilmittel zum Beseitigen einer Einkrümmung des Haares im Auge:

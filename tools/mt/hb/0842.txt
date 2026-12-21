@@ -1,0 +1,100 @@
+84200	Der Gottessiegler Tscheti
+84201	[...] Binde [...]
+84202	Bestes Öl des Zedernöls.
+84203	Der Iri-pat (Rangtitel), Hatia (Rangtitel), Wesir und Vorsteher der Arbeitsverwaltung Mehu.
+84204	Die Versorgte bei Anubis, die Priesterin der Hathor Henit.
+84205	[Das Melken] einer Kuh.
+84206	Anfang der Heilmittel zum Beseitigen des Hustens:
+84207	Werde in einem neuen $ḥn.w$-Topf in Wasser gegeben.
+84208	Werde gekocht mit süßem Bier.
+84209	Ein Dja (?) davon werde getrunken über 4 Tage hinweg.
+84210	So sollst du ein $rmn.t$-Gefäß (bereit)stellen, dessen (eine) Hälfte mit Wasser und die (andere) Hälfte mit Johannisbrot (gefüllt) ist.
+84211	So sollst du es 4 Tage ruhen (wörtl.: verbringen) lassen, wobei es (tagsüber) dem Sonnenlicht ausgesetzt ist und nachts dem Tau ausgesetzt ist.
+84212	Veranlasst werde (weiterhin), dass der mit dem Husten es über 4 Tage hinweg trinkt, so dass er sofort gesund wird.
+84213	Mehl von Datteln: ein Hin-Maß.
+84214	(Das heißt, das Mehl) werde in zwei Schalen gegeben;
+84215	(diese) werden aufs Feuer gestellt;
+84216	Und es soll folglich (vom Feuer) genommen werden, nachdem dies getan wurde.
+84217	Werde von einem Mann in angenehmer Wärme gegessen, so dass er sofort gesund wird.
+84218	Kuhmilch.
+84219	Werde mit Milch, die gekocht wurde, über 4 Tage hinweg geschluckt.
+84220	Kerne von Datteln.
+84221	Ins Feuer werde sie (d.h. die Maische?) gelegt.
+84222	Der (so entstandene?) $ꜣḥ$-Brei werde (vom Feuer) genommen.
+84223	Wasser werde ihm (dem Inhalt) (zu)gegeben.
+84224	Werde ausgepresst, wie es getan wird  bei der Bier(herstellung).
+84225	Nachdem es gekocht und ausgepresst wurde, sollst du es (zu) trinken geben über 4 Tage hinweg.
+84226	Mehl von Datteln: 1/64 (Oipe = 1 Dja).
+84227	Werde über einen Tag hinweg gegessen.
+84228	Kuhmilch, Erdmandeln.
+84229	Nachdem (es) gekocht wurde, soll der Mann diese Erdmandeln kauen.
+84230	Werde mit dieser Milch über 4 Tage hinweg hinuntergeschluckt.
+84231	Honig, $smj$-Milch.
+84232	Werde gegessen,
+84233	(und) werde mit Bier des „Dritten (Abgusses)“ (?) über 4 Tage hinweg hinuntergeschluckt.
+84234	werde in vier $fqꜣ$-Kuchen gefüllt.
+84235	Flüssigkeit vom Datteltrester (?), Honig, $smj$-Milch.
+84236	Werde mit $fqꜣ$-Kuchen gegessen über 4 Tage hinweg.
+84237	Mehl vom $mjmj$-Getreide: 1/64 (Oipe = 1 Dja), Gänsefett 1/64 (Oipe = 1 Dja), Honig: 1/64 (Oipe = 1 Dja).
+84238	Mehl von Datteln: 1/32 (Dja), $šnf.t$-Früchte: 1/32 (Dja), $tjꜥm$-Pflanzen: 1/8 (Dja), „Erdhaar“-Früchte: 1/8 (Dja).
+84239	werde in 1/16 (Oipe = 4 Dja) Bier gegeben;
+84240	$tjꜥm$-Pflanzen: 1/32 (Dja), $ꜥmꜣ$-Pflanzen: 1/32 (Dja).
+84241	werde aufs Feuer gestellt.
+84242	werde zu einem Fladen gemacht.
+84243	Werde über 2 Tage hinweg gegessen.
+84244	Werde handwarm (wörtl.: in Wärme des Fingers) gegessen.
+84245	(Es) werde davon ein Hin-Maß täglich getrunken über 4 Tage hinweg.
+84246	Und so holst du (dann) 7 Steine.
+84247	Und so nimmst (wörtl.: holst) du (folglich) einen davon.
+84248	Und so gibst (folglich) du (etwas) von diesem Heilmittel darauf.
+84249	(Werde) ebenso (verfahren) mit jedem (anderen) Stein.
+84250	Die Priesterin der Hathor an allen ihren Plätzen Nebu-nebti.
+84251	Sein Sohn Hemu.
+84252	Deine magischen Spruchtexte wurden eingewickelt vo[n] Denen-mit-zerstückelnder-Macht (?) wegen/für(?) ihre Mutter, [Isis], die Große, die inmitten des Flusses/Nils ist, die schwanger [ist mit] diesen 4 (?) [Göttern], (d.h. mit) dem Samen(erzeugnis) des Haroeris, der seinen [Vater] vor dessen Feinden schützt, (d.h. mit) Amset, Hapi, Duamutef (und) Qebehsenuef.
+84253	Diese Frau ist Isis, [die schwanger (?) ist.]
+84254	Möge sie (d.h. Isis?) sagen: "Es lebe der, der in ihrem (d.h. der schwangeren Frau?) Bauch ist, dieses (männliche) Kind, [ewiglich (?)]."
+84255	Mögen sie nicht krank sein!
+84256	Mögen sie nicht verstört sein!
+84257	Mögen sie das, was in ihnen ist, nicht auf den Boden werfen!
+84258	Möge sie (sg., d.h. die schwangere Frau) in Frieden aufwachen!
+84259	Möge ihr Bauch in Frieden aufwachen!
+84260	Möge ihre Gebärmutter in Frieden aufwachen!
+84261	Möge ihr $mšd$-Körperteil (Vaginaöffnung?) in Frieden aufwachen!
+84262	Möge das, was in ihrem Schoß (wörtl.: ihren beiden Beinen) ist, in Frieden aufwachen!
+84263	Möge das, was in ihrem Oberschenkelbereich ist, in Frieden aufwachen!
+84264	Möget ihr (pl.) das, was in ihnen (d.h. dem Schoß/Oberschenkelbereich?) ist, nicht auf den Boden werfen!
+84265	Mögen sie deinen Schutz geben/bestellen als Vorfälle (oder: mit Heilmitteln) der Isis.
+84266	Worte zu sprechen über eine (Pflanze namens) Sehne-des-Phönix.
+84267	(Sie) werde mit 7 Knoten hergestellt;
+84268	(sie) werde der Frau für ihren Anus gegeben.
+84269	Oh Himmel, oh Erde, oh Unterwelt, oh Flut, oh jene Götter, die in ihnen sind! ⏎  ⏎ Kommt, damit ihr alles, was ich [sage], hören werdet.
+84270	Ich bin Nut, die die Götter geboren hat in die[sem ihren Namen] von Neith.
+84271	Worte zu sprechen über diese Göt[ter(figuren), die gemalt wurden/sind auf] einem neuen Papyrusblatt.
+84272	(Es) werde um den Hals der Frau gelegt.
+84273	(Es ist) [wirklich] millionenfach [vorzüglich]. ⏎  ⏎ (oder: (Es ist [wirklich vorzüglich] (und) millionenfach (erprobt))
+84274	sie erlauben nicht, dass für sie (d.h. Frau NN) ein männlicher Sohn oder eine weibliche Tochter (über)lebt.
+84275	Wie wird es also diesem Land ergehen, wenn die Majestät/Inkarnation des Seth nicht in ihm ist?
+84276	Da sind die Schafe gestorben,
+84277	(und) da sind ihre Lämmer dahingeschieden.
+84278	Wie wird es also diesem Land ergehen, wenn die Majestät/Inkarnation des Ba(-neb-ded?) nicht in ihm ist?
+84279	Nun hörten es die Rinder.
+84280	Da sind die Rinder gestorben,
+84281	Nun [hörten] es die Ziegen.
+84282	[Da sind] die Ziegen gestorben,
+84283	Beraubt (wörtl.: leer) ist also dieses Land von der Majestät/Inkarnation der Unut.
+84284	Wie wird es also diesem Land ergehen, wenn 〈〈die Majestät/Inkarnation der〉〉 Unut nicht [in ihm] 〈〈ist〉〉?
+84285	[Nun] hörten die [Schweine] darauf / auf sie.
+84286	Da sind die Schweine gestorben,
+84287	Beraubt (wörtl.: leer) ist also [dieses Land von der Majestät/Inkarnation] des Schesemu.
+84288	[Wie] wird es also diesem Land ergehen, wenn die Majestät/Inkarnation des [Schesemu nicht] in ihm ist?
+84289	Nun hörten die Hun[de] darauf / auf sie.
+84290	Da sind die Hunde [gestorben],
+84291	(und) da sind ihre [Welpen] dahingeschieden.
+84292	Beraubt (wörtl.: leer) ist also dieses Land von der [Majestät/Inkarnation des Ba]ba.
+84293	Wie wird es [also diesem Land] ergehen, wenn die Majestät/Inkarnation des Ba[ba] nicht [in] ihm ist?
+84294	Nun hörten es die Fische.
+84295	[Da sind] die Fische [gestorben],
+84296	[Beraubt (wörtl.: leer)] ist also [dieses] Land [von der Majestät/Inkarnation des] Sobek.
+84297	Wie wird es also 〈diesem〉 Land ergehen, [wenn die Majestät/Inkarnation des Sobek nicht] in ihm ist?
+84298	Nun hörten e[s die Vögel].
+84299	[Da sind die Vög]el [gestorben],

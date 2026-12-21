@@ -1,0 +1,100 @@
+64500	Wenn du für sie leuchtest, jubeln sie in die Höhe des Himmels und empfangen Freude und Jauchzen.
+64501	Wenn sie deine Majestät sehen, jubeln [sie].
+64502	Mögest du mich für immer an den Ort der Gunst in meinem [Grab] der Rechtfertigung geben.
+64503	Mein Ba: möge er heraustreten, um deine Strahlen zu sehen und um von seinen Opferspeisen zu essen.
+64504	Möge ich die Opfergaben erhalten, die hervorkommen.
+64505	Möge ich $šns$-Gebäck, $bj.t$-Brot, Opferbrote, (Bier)-Krüge, heißes Grillfleisch, (kühles) Wasser, Wein, Milch und das, was aus dem Tempel des Aton in Achetaton hervorkommt, zu mir nehmen.
+64506	Der Herr der Beiden Länder: Nefer-cheperu-Re-wa-en-re; der Herr der Kronen: Amun-hetep-netjer-heqa-Waset-aa-em-ahauef
+64507	Für den Ka des Hatia (Rangtitel), Gutsverwalter und einzigen Freund (des Königs) Ibi.
+64508	Das Schlagen der Fischestecher.
+64509	Schau diese Ware (Fische).
+64510	Der Wirkliche Hatia, [...], sm-Priester, Leiter aller Schurze, Leiter ..., [...], Oberste Vorlesepriester, Älteste des Palastes, Helfer des Morgendlichen, Befreite, unteräg. Siegler, Einzige Freund, Priestervorsteher, Stolist des Min, das Große Oberhaupt des Achmim-Gaues, der Geheimrat des Gottesschatzes, der Versorgte Kai-hep, sein Kosename (ist) Tjeti.
+64511	Der Hatia, Einzige Freund, Priestervorsteher, [...] sein Kosename (ist) Tjeti.
+64512	Die [Titel] ... 1 (Einheit)
+64513	(Die [Titel]): 1 (Einheit), 2 (Einheiten) ...
+64514	(Die [Titel]): 10 (Einheiten), 13 (Einheiten), 7 (Einheiten) ...
+64515	Die Priester: 1 (Einheit), 1 (Einheit), 1 (Einheit) ...
+64516	Die [Titel] ...
+64517	--Zerstörung-- [der von] seinem [Herrn Geliebter Za]-ib.
+64518	--Zerstörung-- tausend an --Zerstörung--, tausend an --Zerstörung--, tausend an --Zerstörung--, tausend an --Zerstörung--, als jede gute Sache täglich (für) Za-ib.
+64519	Das Herbeiführen des Besten eines Langhornrindes für den Kammerdiener des Königs, dem Würdigen Scheschi.
+64520	Jungtier eines Stall-Langhornrindes und einer Antilope.
+64521	Jungtier eines Stall-Langhornrindes für den Ka des Scheschi.
+64522	(Die betroffene Stelle) werde damit jeden Tag eingerieben.
+64523	$sꜣr$-Pflanzen.
+64524	Werde in Honig zerkleinert.
+64525	Roter Ocker: 1, Honig: 1.
+64526	„Spitzer-Stein“-Droge: 1, Dattelsaft: 1, $špnn$-Droge: 1, Honig: 1, $šnf.t$-Früchte: 1.
+64527	Honig: 1, Dattelsaft: 1, $šnf.t$-Früchte: 1.
+64528	Roter Ocker: 1, Öl/Fett: 1, Johannisbrot: 1.
+64529	Nilpferdhaut, ausgeglüht: 1, Öl/Fett: 1, $špnn$-Droge: 1, Johannisbrot: 1.
+64530	Werde fein zu einer Masse zermahlen.
+64531	Nilpferdfett: 1, Mehl von der $jbsꜣ$-Pflanze: 1, Myrrhe: 1, $gsfn$-Droge: 1, „Großer-Schutz“-Droge: 1.
+64532	Werde zu einer Masse zermahlen
+64533	Der Kopf werde damit über 4 Tage hinweg eingerieben.
+64534	Roter Ocker: 1, Frisches Johannisbrot: 1, Öl/Fett: 1.
+64535	Osiris Neith, nimm dir das Horusauge, mit dem er zufrieden war.
+64536	Er möge begraben werden in der westlichen Begräbnisstätte, indem er sehr schön alt ist, der Versorgte beim großen Gott und Verwalter des Königsvermögens Nefer-bau-Ptah.
+64537	[Es ist der königliche Schreiber] und 〈Ober〉vorsteher der Rinder des Amun[rasonther, Nebmare-nachti, der dem Schreiber Wenemdiamun mitteilt:]
+64538	[Zur Sache:]
+64539	Ein guter Ruf gebührt dem, der es ausübt.
+64540	[---] seine/ihn [---] Große.
+64541	〈Zu〉 denen, die bedeutender sind als er, gesellt er sich.
+64542	Freude/Sich freuen [---].
+64543	[Schreibe] mit deiner Hand,
+64544	lies mit [deinem] Mund!
+64545	Handle gemäß dem, was ich gesagt habe!
+64546	[---] dich [---].
+64547	Rufen [---] [dich] (?).
+64548	Ich liebe dich mehr [als ---].
+64549	[---] weil (?) ich dich unterrichte.
+64550	Du wirst es als nützlich empfinden.
+64551	[--- mit Brot] und Bier.
+64552	Hebe dich b[ei] deinen [Vorgesetzte]n (?) hervor (?)!
+64553	Du wirst mit einem Auftrag geschickt werden [---]; [nähere dich nicht (?) der Faul]heit.
+64554	Schätze das Schreiben, hasse das Vergnügen, damit du ein fähiger Beamter sein wirst!
+64555	Richte dein Herz nicht nach der Höhe!
+64556	Verbringe den Tag 〈mit〉 dem Schreiben mit deinen Fingern, während du nachts liest!
+64557	Geselle dir die Buchrolle und die Schreibpalette zu!
+64558	Angenehmer ist es als $šdḥ$-Wein.
+64559	Was das Schreiben für den, der es kann, angeht: Nützlicher ist das als jedes Amt!
+64560	Angenehmer ist es als Nahrung und Bier, als Kleidung und als Salböl.
+64561	Pass auf deinen Kopf auf, [nachdem] du dich von deiner Nachlässigkeit [befrei]t hast!
+64562	Du bist [bejahr]t.
+64563	Bedenke du den Tag der Ablieferung des Tributs, während du vor dem 〈König〉 unter dem Erscheinungsfenster vorbeiziehst!
+64564	(Da) zitterst du vor Angst,
+64565	deine Knie (eigentlich: Hand) sind (ganz) weich,
+64566	du weißt nicht, ob Tod oder Leben vor dir steht
+64567	(und) du richtest voller Leidenschaft eine Bitte [an] deine Götter:
+64568	"Rettet mich!
+64569	Lasst mich dieses eine Mal wohlbehalten sein!"
+64570	Der unteräg. Siegler, der Vertraute des [...(Kanawati:) Königs im Haus des Min] [...].
+64571	Anfang des Geheimwissens des Arztes,
+64572	Kenntnis vom Gang des $ḥꜣ.tj$-Herzens (und) Kenntnis vom $ḥꜣ.tj$-Herzen (insgesamt):
+64573	Die Gefäße (führen) daraus zu jedem Körperteil.
+64574	Vier Gefäße sind in seinen Nasenlöchern/Nasenhöhlen.
+64575	Zwei sind es, die Blut geben.
+64576	Was den Lufthauch angeht, der in der Nase eindringt: Er dringt zum $ḥꜣ.tj$-Herz und der Lunge vor.
+64577	Sie sind es, die (ihn?) dem ganzen Bauch geben.
+64578	Was das angeht, durch das die Ohren taub werden: Es sind zwei Gefäße, die das verursachen (und) die zur Wurzel des Auges führen.
+64579	So ergreift er für sich seine Lufthauche.
+64580	Was (die Sache) angeht, dass das $jb$-Herz überfließt: Das ist die Flüssigkeit des Mundes.
+64581	Vier Gefäße (führen) zu den zwei Ohren, und (???) zwei Gefäße an seine rechte Schulter (und) zwei Gefäße zu seiner linken Schulter.
+64582	In das rechte Ohr tritt der Hauch des Lebens ein.
+64583	In das linke Ohr tritt der Hauch des Todes ein.
+64584	Sechs Gefäße führen zu den Beinen, drei zum rechten Bein, drei zum linken Bein, um die Fußsohle zu erreichen.
+64585	Sie sind es, die den Samen geben.
+64586	Zwei Gefäße (führen) zu den Hinterbacken, eins zu einer Hinterbacke, das andere zur (anderen) Hinterbacke.
+64587	Vier Gefäße (führen) zur Leber.
+64588	Vier Gefäße (führen) zur Lunge und zur Milz.
+64589	Zwei Gefäße (führen) zur Blase.
+64590	Sie sind es, die Urin geben.
+64591	Vier Gefäße sind zum After hin geöffnet.
+64592	Was (die Sache) angeht, dass sich sein $jb$-Herz ausbreite (oder: dass sein $jb$-Herz dahinschwinde): Das bedeutet, dass die Gefäße des $ḥꜣ.tj$-Herzens unter Kot (leiden).
+64593	Was alle „Bitternis“-Krankheiten angeht: Sie (d.h. jede einzelne) tritt im linken Auge ein, und aus dem Bauchnabel kommt sie heraus.
+64594	Kochen(d) kochen 〈sie〉 in seinem gesamten Fleisch.
+64595	Was das Einknicken (?) des $jb$-Herzens angeht: Das bedeutet, dass sein $jb$-Herz zusammengeschnürt wurde, wobei sein $ḥꜣ.tj$-Herz an seinem Platz in (?) dem Blut der Lunge ist.
+64596	Das bedeutet, dass das $ḥꜣ.tj$-Herz heiß wird;
+64597	und so wird sein $jb$-Herz infolgedessen müde.
+64598	(und) so entfernt es sich von seinem Platz.
+64599	Es ist nicht (mehr) an seinem Platz.

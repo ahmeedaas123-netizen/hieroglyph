@@ -1,0 +1,100 @@
+57600	Deine Verwundung geht zu Boden.
+57601	Wir haben dein Unheil vertrieben, das dir anhaftet.
+57602	Tritt doch ein in Rosetau.
+57603	Damit du vorbeigehen kannst an den geheimen Pforten des Westens.
+57604	Dir wird ein Kuchen, ein Krug und ein pzn-Brot gegeben.
+57605	Du gehst hinaus und trittst ein so viel du willst, wie die gelobten Verklärten, die jeden Tag im Inneren des Horizontes gerufen werden.
+57606	Spruch für ein Djed-Amulett aus Gold, indem es an des "Verklärten" Kehle gelegt ist
+57607	Dein Rückgrat für dich, Herzensmatter!
+57608	Wende dich auf deine Seite!
+57609	Ich will dir Wasser unter dich geben (scil.: dich mit Wasser versorgen)!
+57610	Schnurstracks wird er an allen Toren der Unterwelt eintreten.
+57611	Er spricht im (Zustand des) Schweigen.
+57612	Er wendet sich auf seine Seite am Tag des Jahresanfangs, (wie die/mit den) Gefolgsleute des Osiris.
+57613	Er wird nicht von den Toren des Westens abgewiesen werden.
+57614	Man wird ihm Gebäck und einen Krug voll spenden und Opferkuchen und ein großes Stück Fleisch auf dem Altar des Re - Variante: des Osiris-Wennefer.
+57615	Er wird im Totenreich über seine Feinde obsiegen - als etwas millionenfach wirksam erwiesenes.
+57616	Sei gegrüßt, 'Korn'!
+57617	Seid gegrüßt, ihr Götter [...]!
+57618	[Möget ihr veranlassen], daß [Merire] von der 'Großen Flut' ißt, möget ihr veranlassen, daß dieser Pepi von den Resten des Re ißt, indem ich (= Pepi) auf dem Thron des 'Lichtglanzes' sitze.
+57619	Mögen sie veranlassen, daß [ich/er] Macht hat [über ...] und daß ich sie zusammenraffe wie der an der Spitze der beiden Neunheiten, der von der 'Großen Flut' lebt.
+57620	Ich strecke wirklich [diesen] meinen linken [Daumen] gegen dich aus.
+57621	Fürwahr, ich sage (es) zu dem (Übel)täter. (?)
+57622	Der Senior-Schreibergehilfe und Versorgter bei Ptah-Sokar, der beliebte Iqeri.
+57623	Das Herbeibringen seitens der Totenpriester aller Jahresopfer, die aus seinen Gütern und seinen Dörfern Unter- und Oberägyptens gebracht wurden.
+57624	erste Stätte: grüne Farbe
+57625	Oh jene Stätte des Westens, in der man von Gebäck und ?? lebt!
+57626	Löst eure Kopftücher bei meinem Nahen, das heißt (das) des Größten von euch!
+57627	Möge er meine Knochen anfügen!
+57628	Möge er meine Knochen vollzählig sein lassen!
+57629	Möge er die Ureret Krone Atums festigen!
+57630	Festige mir meinen Kopf, Nehebkau!
+57631	"Vollzählig - zweimal - und gefestigt ist die Wirbelsäule,
+57632	so daß du über die Götter herrschst".
+57633	Min ist es, der baut(?).
+57634	Ich bin einer mit großem Anteil im Binsengefilde.
+57635	Oh, jenes Binsengefilde!
+57636	Ihre (der Ähre) Halme messen 3 Ellen.
+57637	Ihre (der Ähre) Halme messen 4 Ellen.
+57638	Es sind "Verklärte" von 9 Ellen Größe jedes Einzelnen davon, die es ernten, zur Seite Re-Harachtes.
+57639	Ich kenne das mittlere Tor des Binsengefildes, aus dem Re als dem östlichen (Tor) des Himmels herausgeht, dessen Süd(ende) im Gänsesee liegt, dessen Nord(ende) im Graugänse-Gewässer liegt, den Ort, aus dem Re mit Wind und Rudern fährt.
+57640	Ich bin einer von den Peitschen/Riemen(?) im Gottesschiff.
+57641	Ich kenne diese beiden Sykomoren aus Türkis, zwischen denen Re heraustritt, indem er auf der Erhebung des Schu geht richtung jenen Tores des Ostherrn, aus dem Re heraustritt.
+57642	Ihr (Ähre) Halm mißt 3 Ellen.
+57643	Ihr (Ähre) Halm mißt 5 Ellen.
+57644	Es sind "Verklärte" von jeweils 9 Ellen Größe, die es neben den östlichen Bau ernten.
+57645	Dritte Stätte - grüne Farbe.
+57646	Oh, jene Stätte der "Verklärten", über die es keine Fahrt gibt,
+57647	(da) sie "Verklärte" trägt!
+57648	Ihre Flamme ist aus brennendem Feuer ("Feuer des Brandes").
+57649	Oh, jene Stätte der "Verklärten"!
+57650	Eure Gesichter seien in diesem (Land)!
+57651	Ich bin der Große der Roten Krone, die auf dem Scheitel des "Glanzes" ist, die die Beiden Länder und die Menschheit durch die Flamme ihres Mundes belebt, die Re vor Apophis rettet.
+57652	Vierte Stätte - grüne Farbe
+57653	Die beiden hohen, großen (= sehr hohen) Berge
+57654	Oh, der auf der geheimen Stätte ist, oh jener sehr hohe Berg im Totenreich, auf dem der Himmel ruht!
+57655	300 Hundert-Ellen mißt er in seiner Länge, 150 Hundert-Ellen in seiner Breite.
+57656	Ihr Name ist "Werfer der beiden Messer".
+57657	70 Ellen mißt er bei seinem Eilen.
+57658	Er lebt vom Köp〈pfen〉 der "Verklärten" und Toten im Totenreich.
+57659	Meine Fußspur ist in deinem Bereich.
+57660	Richtig ist die Fahrt.
+57661	Möge ich den Weg zu dir sehen!
+57662	Ich bin einer, der für deinetwegen versammelt ist.
+57663	Ich bin der Mann, der deinen Kopf verhüllt.
+57664	Unversehrt bin ich unversehrt.
+57665	Ich bin der Zauberreiche.
+57666	Meine Augen haben meine Ach-Kraft dort gegeben.
+57667	Das ist ein "Verklärter".
+57668	Der auf seinem Bauch kriecht, seine Kraft entspricht seinem Berg.
+57669	Siehe, ich bin zu dir gegangen.
+57670	Ich bin der mit erhobener Kraft.
+57671	damit ich für Re die Aker-Götter raube.
+57672	(So) ist er meinetwegen am Abend zufrieden.
+57673	Ich umkreise diesen Himmel.
+57674	Das ist es, was auf Erden gegen dich befohlen ist.
+57675	5. Stätte - grüne Farbe
+57676	Oh, jene Stätte der "Verklärten", an der nicht vorbeigegangen werden kann!
+57677	Die "Verklärten" in ihr messen 7 Ellen an ihren Hinterseiten.
+57678	Sie leben von den Schatten der Müden.
+57679	Oh, jene Stätte der "Verklärten", öffnet mir eure Wege!
+57680	damit ich an euch vorbeigehen kann.
+57681	Möge ich zum schönen Westen gehen!
+57682	Ich lebe von meiner Ach-Kraft.
+57683	Ich bin einer, der jedes Monatsfest durchgeführt und jedes Halbmonatsfest bezeugt hat.
+57684	Ich habe das Horusauge umkreist.
+57685	Mein Schreibbehälter folgt Thot.
+57686	Jeder Gott und jeder Tote, der seinen Mund in meiner Gegenwart ablecken sollte an diesem Tag, der wird in den Abgrund fallen.
+57687	6. Stätte - grüne Farbe
+57688	Oh, jene Unterwelt, abgeschirmter als die Götter, geheimer als die "Verklärten", schlimmer als die Toten!
+57689	Der Gott in ihr, sein Name ist "Der den Tausendfüßler(?) beugt".
+57690	Sei gegrüßt, jene Unterwelt!
+57691	Ich bin gekommen, um die Götter in dir zu sehen.
+57692	Öffnet eure Gesichter, enthüllt eure Kopftücher bei meinem Nahen, das ja dem (des) Größten von euch ähnelt!
+57693	Ich bin gekommen, um eure Opferfladen zuzubereiten.
+57694	"Der den Tausendfüßler(?) beugt" wird keine Macht über mich haben.
+57695	Die Messerdämonen werden nicht hinter mir her kommen.
+57696	Die Unheilvollen werden nicht hinter mir her kommen.
+57697	Ich lebe von den Opferspeisen, die zu euch gehören.
+57698	7. Stätte - grüne Farbe
+57699	Rerek-Schlange, übel bekleidet(?)

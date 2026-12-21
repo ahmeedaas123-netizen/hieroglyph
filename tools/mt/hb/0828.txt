@@ -1,0 +1,100 @@
+82800	[§312] Sieh, deine ba-Mächtigkeit ist groß.
+82801	[§316] Siehe, du bist gestern (zurück)gekommen, indem du Hunderttausende getötet hast.
+82802	[§317] Heute bist [d]u zurückgekommen
+82803	[§318] und ließest keinen Erb[e]n übrig.
+82804	[§320] Nützlicher ist Frieden 〈als〉 Krieg.
+82805	Gib uns den Lebensatem!"
+82806	[§321] Da kehrte Seine Majestät LHG in Leben und Wohlergehen zurück/um wie sein Vater Month in seinem Augenblick [§322].
+82807	[§323] 〈Dann〉 brachte Seine Majestät LHG jeden Obersten des Heeres und der Wagenkämpfertruppe [§324] und der Fußtruppen, die an einem Ort versammelt waren, herbei, [§325] um sie hören zu las[sen] [§326] die Worte, betreffs derer der Großfürst von Chatti (= Muwatalli) ... gesandt hatte ... Pharao LHG.
+82808	[§327] Da antworteten sie, indem sie sprachen zu Seiner Majestät LHG:
+82809	[§328] "Sehr gut, sehr gut ist (es) Herzensjubel zu geben beim Herrscher LHG, unserem Herr!
+82810	[§329] Es gibt keinen Tadel am Frieden, wenn man (= Ramses II.) ihn schließt.
+82811	[§330] Wer kann ihn (= Ramses II.) zurückweisen am Tag deiner Wut?"
+82812	[§331] Da sandte Seine Majestät LHG um zu Hören ihre Worte.
+82813	[§332] Er reichte seine Hände(?) in Frieden und 〈zog〉 nach Süden.
+82814	[§333] Friedlich (Zurück)gehen 〈nach〉 Äg[yp]ten zusammen mit seinen Würdenträgern, seinem Heer und seiner Wagenkämpfertruppe
+82815	[§334] in Leben und Wohlergehen bei ihm [§335] beim [Vertreiben] für ihn alle Länder 〈aus〉 Furcht vor 〈ihm〉.
+82816	[§337] Alle Fremdländer kamen wegen seines Namens.
+82817	Ihre (= der Länder) Großen huldigten und priesen sein Gesicht.
+82818	[§339] Ausruhen in seinem Palast LHG des Lebens und Wohlergehens wie Re auf seinen beiden Thronen.
+82819	[§341] "Will〈kom〉men (daheim), du unser geliebter Sohn, Ramses-meriamun LHG!"
+82820	[§342] [Sie ga]ben [ihm] Million[en] Sedfeste ewiglich auf seinen beiden Thronen des Atum, Herrn 〈der Beiden Länder und von Heliopolis〉.
+82821	[§343] Alle Länder lagen niedergeworfen unter seinen Sohlen, nachdem er [alle] Länder und [alle Fremdländer] für [immer und ewig] vertrieben hatte.
+82822	Es wird 〈dich〉 (gewiß) vor Abgaben/Arbeitsverpflichtung bewahren.
+82823	Es wird 〈dich〉 (gewiß) vor jeglicher (körperlicher) Arbeit schützen.
+82824	Es wird 〈dich〉 von Quälerei fernhalten, ⏎ damit 〈du〉 nicht unter vielen Herren existieren mußt ⏎ und unter zahlreichen Vorgesetzten.
+82825	Der Mensch kommt (derart eingestellt/vorbestimmt) aus dem Bauch seiner Mutter hervor, ⏎ daß er (gleich schon) zu seinem Vorgesetzten rennt.
+82826	Das Kind ist Gefolgsmann/im Gefolge eines Soldaten;
+82827	Der Bursche/Jüngling ist ein Mega-Soldat (Rekrut?; Aufklärer?).
+82828	Der Alte (Altgediente?) ist als Feldarbeiter eingesetzt;
+82829	Der (erwachsene) Mann (guter Herkunft): er wird Soldat werden.
+82830	Der Pro〈phet〉 steht als Feldarbeiter bereit;
+82831	Der Wab-Priester vollzieht den (Gottes)dienst.
+82832	Er verbringt die Zeit damit, weil es drei (Dienste) gibt, ⏎ sich in den Fluß einzutauchen (, um sich zu reinigen).
+82833	Er unterscheidet nicht zwischen Winter und Sommer, ⏎ (auch nicht, ob) der Himmel aus Wind und Wasser (d.h. Regen) besteht (d.h. er muß sich reinigen, egal was für ein Wetter es ist).
+82834	Sein Gespann ist [im Feld] zurückgelassen, ⏎ [nachdem] Gerste/Emmer seiner Frau überlassen/ausgegeben wurde.
+82835	Anders der Schreiber: Er ist es, der leitet ⏎ jede (Art von) Arbeit, die es in diesem Land gibt.
+82836	Ein Opfer, das der König gibt, ein Opfer, das Anubis, der vor der Gotteshalle ist, der auf seinem Berge ist, der Imiut, gibt:
+82837	Er möge bestattet sein in der Nekropole, indem er sehr schön alt ist vor dem Großen Gott.
+82838	Er möge wandeln auf den schönen Wegen, auf denen die Ehrwürdigen sehr friedlich wandeln vor Osiris, Herr der Nekropole.
+82839	Ein Vorlesepriester - das Aufrufen seines Opferbedarfs.
+82840	Ein Vorlesepriester - das Verklären, so dass er verklärt ist.
+82841	Ein [?Schreiber?] des Gottesbuches (und) Siegler.
+82842	Nechenem-Salböl.
+82843	Der Totenpriester Nesuti und der Herrscher Mer-ib.
+82844	[Reste einer Opferliste; vornehmlich Mengeneinheiten:] 1, 1 Schenes-Brot;
+82845	2 mal --Zerstörung--, 2 Portionen mzyt-Speise, 2 Portionen Dsrt-Getränk, 2 Portionen Bier, 2 Bier, [(genauer)  xnms], 2 Portionen sxpt-Getränk, 2 Portionen pxA-Getränk, 2 Krüge von sSr-Opfersache, 2 Portionen Feige, 2 Portionen Wein, Wein, 2 abS-Krüge, 2 Portionen Wein von Buto, 2 Portionen xnfw-Kuchen, 2 Portionen --Zerstörung--, 2 Portionen jSd-Früchte, 2 Portionen weiße Gerste, 2 Portionen grüne Gerste, 2 Portionen --Zerstörung--, 2 Portionen Röstgetreide, 2 Portionen --Zerstörung--, 2 Portionen Christdorn-Frucht, x Portionen Christdorn-Brot, x Portionen Erdmandeln, x mal alle süßen Sachen, x mal jedes frische Gemüse, x mal alle Hnkt-Opfer, 2 Portionen gsw-Brot, 2 Portionen pXr-Speisen, 2 mal Auserlesenes, 2 mal das Beste vom Opferständer.
+82846	Spruch, um jede Schlange abzuwehren.
+82847	O Rerek, rühre dich nicht!
+82848	Siehe, Geb und Schu haben sich gegen dich gestellt!
+82849	Du hast eine Maus gefressen, den Abscheu des Re.
+82850	Du hast die Knochen eines verwesten Katers (ab)genagt.
+82851	Der König von Ober- und Unterägypten, Nefer-cheperu-Re-[wa-en-Re, leiblicher] Sohn des Re, [Echnaton] ... [Nofretete, sie lebe] für immer und ewig.
+82852	Die leibliche Königstochter, die er liebt, Meketaton, die die gr[oße königliche Gemahlin Nofretete], sie lebe für immer und ewig, geboren hat.
+82853	... [Mek]et[aton], die ... Nofretete, sie lebe für immer und ewig, geboren hat.
+82854	Der Versorgte, der Vorlesepriester und Vornehme des Königs Hesesi.
+82855	Das Si[eben] des Korns.
+82856	Das Bringen der aus Unter- und Oberägypten gebrachten Gabe jeder schönen Frischware.
+82857	Das Bringen der als Totenopfer gebrachten Feigen, Isched-Früchte und Wein.
+82858	Das Herbeibringen der aus seinen Dörfern Unter- und Oberägyptens zum Fest als Tagesbedarf täglich gebrachten Gerste, Djeseret-Getränks und jeder schönen Sache.
+82859	Aufseher der Kꜣ-Priester der Jmj-weret-Phyle.
+82860	Aufseher der Ka-Priester.
+82861	[Das Bringen] ... der aus seinen Gütern Unter- und Oberägyptens gebrachten [(Opfergabe)] .
+82862	[Das Bringen] des Ausgelösten und jeder schönen Sache seitens der Totenpriester seiner Totenstiftung.
+82863	[Geh fort und gebiete den] Hügeln des Horus!
+82864	[Geh fort] und gebiete [den Hügeln des Seth]!
+82865	[Geh fort und gebiete den] Hügeln des Osiris!
+82866	[Ein Königsopfer] von [allen deinen Würdezeichen an allen deinen Plätzen]!
+82867	[Dein Lotosknospen-Szepter ist an der Spitze der Lebenden, dein Stab] ist an der Spitze der Verklärten, [wie Anubis, der an der Spitze der Westlichen ist, wie Anedjti, der an der Spitze der östlichen Gaue ist].
+82868	[Wie befriedigend ist dein] ⸢Befinden⸣!
+82869	Sei gegrüßt, du Großer Gott, Herr der Beiden Maat!
+82870	Um deine Schönheit zu schauen, bin ich zu dir gekommen.
+82871	Siehe, ich kenne euch, Herren der Maat!
+82872	Ich habe euch Gerechtigkeit gebracht.
+82873	Ich habe euch Unrecht vertrieben.
+82874	Ich habe keinem Menschen Unrecht angetan.
+82875	Ich habe keine Leute getötet.
+82876	Ich war nicht elend.
+82877	〈Ich〉 habe nicht befohlen 〈zu töten〉.
+82878	Ich habe nichts am Gewicht der Handwaage vermindert ("vernichtet").
+82879	Ich habe 〈keine〉 Milch vom Mund des Säuglings weggenommen.
+82880	Ich habe kein Kleinvieh über seinem Futter angegriffen.
+82881	Ich habe keine Vögel von den Harpunenspitzen (=aus dem Revier?) der Götter gefangen.
+82882	Ich habe keine Fische aus ihren Lagunen gefischt.
+82883	Ich habe keinen Damm für fließendes Wasser dämmend gebaut.
+82884	Ich habe kein Feuer in seiner Stunde gelöscht.
+82885	Ich habe mich nicht an Tagesrationen(?) ("Weggang des Tages") bezüglich des erlesenen Opferfleischs vergangen.
+82886	Ich habe kein Vieh des Gottesbesitzes vertrieben.
+82887	Ich habe keinen Gott 〈bei〉 seiner Prozession behindert.
+82888	Denn ich bin jene Nase des Herrn des Windes, die alles Volk belebt an jenem Tage des Füllens des Udjat-Auges, dem letzten Tag des zweiten Wintermonats, vor dem Herrn dieses Landes.
+82889	Nichts Böses wird mir in diesem Land und in der Halle der Beiden Maat zustoßen.
+82890	Oh Flammenumarmer, der aus Cheraha stammt, ich war nicht habsüchtig.
+82891	Oh Ruti, der aus dem Himmel stammt, ich habe das Maß nicht verringert.
+82892	Oh, Dessen Augen aus Feuer bestehen, der aus Letopolis stammt, ich habe kein Unrecht begangen
+82893	Oh, Der der Flamme befiehlt, der aus Memphis stammt, ich habe nichts weggenommen.
+82894	Oh Weißzahn, der aus dem Fayum stammt, ich habe nicht gefrevelt.
+82895	Oh Eingeweidefresser, der aus der Schlachtbank stammt, ich habe kein Gottesrind geschlachtet.
+82896	Oh, Dessen-Gesicht-hinter-ihm-ist, der aus der Höhle der Überfahrt(?) stammt, ich habe keine Unzucht getrieben,
+82897	Oh, Hebefuß, der aus der Dämmerung stammt, ich war nicht nachlässig.
+82898	Oh Bringer seiner Opfergabe, der aus Sais stammt, ich war nicht gewalttätig.
+82899	Oh Herr der Herren, der aus Sais stammt, (ich) war nicht geschwätzig bei einer Rede.

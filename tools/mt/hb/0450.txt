@@ -1,0 +1,100 @@
+45000	Wasser-Libation 1, Weihrauchfeuer 1, Festduftöl 1, Hekenu-Öl 1, Sefetj-Öl 1, Nechenem-Öl 1, Tewaut-Öl 1, Bestes des Koniferen-Öls 1, Bestes des libyschen Öls 1, Doppelbeutel grüner Schminke 1, 〈〈Doppelbeutel〉〉 schwarzer Augenschminke 1, Stoffstreifen-Paar 1, Weihrauchfeuer 1,  Wasserspende (mit Duft-)Kügelchen 1, Opferplatte 1, Königsopfer 1, 〈〈Königsopfer〉〉 im Hof 1, Hinsetzen 1, Schenes-Gebäck 1, Djuju-Krug 1, Wet-Brot 1, Retech-Brot 1, Nemeset-Krug (mit) Djeseret-Bier 1, Bier der Chenemes-Art 1, Schenes-Gebäck 1, 〈〈Schenes〉〉-Napf-Trage-Gebäck 1, Schenes-Gebäck der Hauptmahlzeit 1, Djuju-Krug 1, Sut-Fleisch 1, Wassernapf 1, Natron-Napf 1, --Zerstörung-- 1, Djuju-Krug 1;
+45001	Wet-Brot 1, Retech-Brot 1, Hetja-Brot 2, Neheru-Brot 2, Depet-Brot 4, Pezen-Brot 4, Schenes-Gebäck 4, Imi-ta-Brot 4, Portion Chenfu-Kuchen 4, Portion Hebenenut-Brot 4, Qemehu-Qema-Brot 4, Idat-Brot hinter dir 4, Paut-Brot 4, Ascher-Brot 4, Portion von Zwiebeln 4, Schenkel 1, Iwa-Fleisch 1, Zechen-Fleisch 1, Sut-Fleisch 1, Fleischstück von den Rippen 1, Grillklein 1, Leber 1, Milz 1, Hau-Fleisch 1, Brustfleisch 1, Graugans 1, Bläßgans  1, Spießente 1, Es-Gans 1, Taube 1, Zif-Brot 1, Schaut-Kuchen 2, Nepat-Kuchen 2;
+45002	Mezut-Speise 2 Portionen, Djeseret-Bier 2 Portionen, fermentiertes Djeseret-Bier 2 Portionen, Bier 2 Portionen, Chenemes-Bier 2 Portionen, Sechepet-Bier 2 Portionen, Pecha-Getränk 2 Portionen, Djuju-Krug von Sescher-Opfergabe 2 Portionen, Feigen 2 Portionen, Wein 2 Portionen, Abesch-Wein 2 Portionen, Butischer Wein 2 Portionen, Pelusischer Wein 2 Portionen, Hamu-Wein 2 Portionen, Hebenenut-Brot 2 Portionen, Chenfu-Kuchen 2 Portionen, Isched-Frucht 2 Portionen, weiße Sechet-Körner 2 Portionen, frische Sechet-Körner 2 Portionen, Weizen-Röstlinge 2 Portionen, (Gersten-)Röstlinge 2 Portionen, Babat-Körner 2 Portionen, Christusdorn-Frucht  2 Portionen, Christusdorn-Fruchtbrot 2 Portionen, Erdmandeln 1 Portion,  jede süße Sache 1, jedes Frischzeug 1, Henket-Opfer 1,  Brothälften 1, Opferumlauf 1
+45003	Und ich? 〈du/man〉 [sagte〈st〉?] zu deinem Herrn: Ich tue es- ich tue es.
+45004	Achte auf die Menschen, wegen der ich aussandte, um sie dort (aus) dem Haus zu vertreiben.
+45005	Und dann komme ich selbst nordwärts nach dem Vorgebirge (dem Ort El-Hibe) am frühen Morgen.
+45006	Tausend an Leinenstoff der -??-Qualität und der -??-Qualität.
+45007	Tausend an schön dünnes Leinen der -??-Qualität und der -??-Qualität.
+45008	Regierungsjahr 11, 1. Monat der Überschwemmungszeit, Tag 20: Das Begräbnis des Fürsten und Sieglers des Königs von Unterägypten Nikauisesi in der Nekropole.
+45009	[...] Anubis, Der auf seinem Berg, der Imiut, der Herr der Nekropole, (nämlich) ein Totenopfer für ihn am Fest [...].
+45010	der "einzige Königsfreund", Vorlesepriester Sebekhotep
+45011	Das Bringen der Einkünfte für den Tagesbedarf zum Ausschütten.
+45012	Der Senior und Schreibervorsteher Nikauisesi.
+45013	[Worte sprechen], vier Mal:
+45014	Salböl für Horus, Salböl [für ..., Salböl für] Osiris, Salböl für (meinen) Vater, Salböl für [diesen Pepi ...].
+45015	Nimm (es) zu seinem Arm, zu seinem Kopf; er werde damit gesalbt.
+45016	[...] unaufhörlich in alle Ewigkeit.
+45017	Der Versorgte bei Osiris Hepi.
+45018	Der einzige Freund (des Königs), Vorlesepriester, Kammerdiener des Königs und Vorsteher der Chentuschi Sobek-hetepu.
+45019	(Regierungsjahr X) unter der Majestät des Königs von Ober- und Unterägypten, des Herrn der Beiden Länder, des Herrschers der Neun Bogenvölker, 𓍹User-Maat-Ra Setep-en-Ra𓍺 L.H.G., ⏎ des Sohnes des Re, des Herrn der Kronen wie Atum, [... ... ...
+45020	Anfang der Geschichte der Errungenschaften des Herrn von Ägypten.
+45021	Es befindet sich zwischen Djahi (die Küste Palästinas) und Ta-meri (Ägypten), ⏎ und ist voll mit Nahrung und Speisen.
+45022	Es hat das Aussehen des oberägyptischen Heliopolis (hier wohl Theben, nicht Armant);
+45023	Seine Lebensdauer ist wie (die von) Memphis.
+45024	In seinem Doppel(?)-Horizont geht das Sonnenlicht (gemeint: der König als Sonnengott) auf;
+45025	In seinem Innern geht es unter.
+45026	Alle Leute haben ihre (Heimat-) Städte verlassen;
+45027	sie sind (jetzt) in seiner Umgebung angesiedelt.
+45028	Sein westlicher Bereich ist der Tempel des Amun;
+45029	Sein südlicher Bereich ist der Tempel des Seth.
+45030	Astarte ist in seinem Orient (oder: seiner Morgenseite) entstanden/aufgewachsen, ⏎ Wadjit in seinem Norden. ⏎ (oder: In seinem Orient befindet/manifestiert sich Astarte, ⏎ in seinem Norden Wadjit.)
+45031	Das Schloß, das sich in seinem Innern befindet: ⏎ es ist wie der Doppel(?)-Horizont des Himmels.
+45032	Das Land hat den ihm gebührenden Platz (?) eingenommen (wörtl.: ist zu seiner Stellung hinuntergegangen).
+45033	"Mach dich bereit, damit wir nach Ägypten gehen, ⏎ damit wir sagen: 'Die Macht Gottes hat sich manifestiert' ⏎ und damit wir User-Maat-Re LHG schmeicheln." ⏎ (oder: "Mach dich bereit! Wir wollen nach Ägypten gehen und sagen 'Die Macht Gottes hat sich manifestiert', damit wir (User-Maat-Re) LHG schmeicheln.")
+45034	Er hat Atemluft gegeben dem, den er liebt; ⏎ (oder: (Nur) dem, den er liebt, wird er Atemluft geben;)
+45035	jedes Fremdland ist nach seinem Belieben (oder: auf seinen Wunsch hin) entstanden. ⏎ (oder: jedes Fremdland existiert (jetzt) nach seinem Belieben).
+45036	Chatti allein ist in seiner Machtmanifestation:
+45037	Gott akzeptiert seine (d.h. die von Chatti) Opfergaben nicht;
+45038	[...] durchtränken - Haar [...]
+45039	1 (mal) Milz, 1 (mal) Cha-Fleisch, 1 (mal) Brust-Fleisch, 1 (mal) Ser-Gans, 1 (mal) Tscherep-Geflügel, 1 (mal) Zet-Geflügel, 1 (mal) Es-Gans, 1 (mal) Taube], 1 (mal) Zif-Brot, 2 (mal) Schat-Kuchen, 2 Portionen Nepat-Kuchen, 2 Portionen Weizenspeise, 2 Portionen Djseret-Getränk, 2 Portionen Djseret-Getränk, 2 Portionen Bier, 2 Portionen Bier, 2 Portionen Sechepet-Getränk, 2 (mal) Sut-Fleisch, 2 (mal) --Zerstörung--, 2 [Portionen] Feigen, 2 (mal) Wein.
+45040	Sei gegrüßt, Pepi Neferkare!
+45041	Die Fackel anzünden.
+45042	Er soll zu seinem Arm und zu seinem Mund führen.
+45043	Malz des "einzigen Königsfreundes" Heru
+45044	Anfang der Heilmittel zum Geschmeidigmachen des Knies:
+45045	$gy.t$-Pflanzen: 1, fettes Fleisch: 1, Mehl vom $sw.t$-Emmer: 1, Honig: 1.
+45046	Das Knie werde darüber verbunden.
+45047	Ein anderes (Heilmittel) für das Knie, wenn es zurückweicht:
+45048	(Das Knie) werde darüber verbunden, so dass es ihm (d.h. dem Patienten) sofort gut geht.
+45049	(Das) kann bei jedem Körperteil, (bei dem) du (es) möchtest, getan werden.
+45050	Ein anderes (Heilmittel) zum Beseitigen von Schmerzen im Knie:
+45051	Werde in süßem Bier zerkleinert;
+45052	Werde mit „Selbstentstandenem“ vom Dattelsaft vermengt.
+45053	Die Knie werden darüber verbunden.
+45054	$sskꜣ$-Pflanzen: 1, „Selbstentstandenes“ vom Dattelsaft: 1, Früchte/Samen der $tḥwꜣ$-Pflanze: 1, unterägyptisches Salz: 1, Rinderfett: 1, Knochenmark vom Rind: 1, Fleisch vom Rind: 1, Milz vom Rind: 1, Bodensatz von süßem Bier: 1, Honig: 1, $ꜥfꜣ$-Lattich: 1, „Stechholz“: 1.
+45055	Werde in einer Masse zusammengeschlossen.
+45056	Werde mit Öl/Fett vollständig ausgeglüht.
+45057	Die Beine werden damit gesalbt.
+45058	$šꜣšꜣ$-Früchte.
+45059	werde mit Wasser der $mstꜣ$-Flüssigkeit vermengt.
+45060	(Das Knie) werde darüber verbunden, so dass er (d.h. der Patient) gesund wird.
+45061	(Die schmerzende Stelle) werde darüber verbunden.
+45062	Ein anderes (Heilmittel) zum Beseitigen des „Fressens“ in den Beinen:
+45063	„Haarfrüchte“: 1, Früchte/Samen der $tḥwꜣ$-Pflanze: 1, Früchte/Samen der $šꜣms$-Pflanze: 1, Rinderfett: 1.
+45064	(Die Beine) werden darüber verbunden über 4 Tage hinweg.
+45065	Neith ist als euer Sechster gekommen, (ihr) Nicht-Untergehenden, die die Annalen für [Chepri] machen.
+45066	... das Grab des Einzigen Freundes Tjy.
+45067	Ein Opfer, das der König gebe und Anubis, 'Der auf seinem Berge', 'Der in wt Befindliche', der Herr der Nekropole, (nämlich) ein Totenopfer für den Versorgten bei dem großen Gott, den Ältesten der Zimmerleute Idi, sein Kosename (ist) Iti.
+45068	"Große Ortschaft", hiermit gelange ich dorthin.
+45069	Ich werde meinen Überfluß zurechnen.
+45070	Ich bin der Stier, der aus Lapislazuli aufgerichtet ist, der Herr des Feldes, Stier, der/den Sothis zu ihrer Zeit nennt.
+45071	Möge ich über ausgewählte Stücke Rindfleisch und Geflügel verfügen!
+45072	Ich werde die Kas begleiten.
+45073	Möge ich Kleidung anziehen!
+45074	Ich habe das sjꜣ.t-Gewand angelegt, Re gleich, der im Himmel ist.
+45075	Möge ich die Götter begleiten!
+45076	Möge ich Re begleiten, der im Himmel ist!
+45077	"Starke"* vor dem Gebäude, (ich?) habe Hu geboren.
+45078	Gerste und Emmer, Gottesgau, hiermit gelange ich in dich.
+45079	Ich werde als Träger der Roten Krone seinen Arm abwehren.
+45080	Ich begleite vor dir.
+45081	Ich habe der Nachtbarke Lobpreis gespendet.
+45082	Sie (die beiden Barken?) sind (nun) "verklärt".
+45083	Osiris NN, gerechtfertigt beim Großen Gott, tritt in Frieden ein!
+45084	Schlage den schönen Weg zum Opfergefilde ein!
+45085	Ich existiere in ihm (Opfergefilde), wie sein Bewohner.
+45086	Ich habe überreichlich von seinem Wasser.
+45087	Ich esse von seinem Brot.
+45088	Ich lande an seinem Land.
+45089	Ich setze im Gottesschiff über.
+45090	Ich kenne die Ortschaften und Bezirke, die in ihm sind, um zu pflügen und Gerste zu ernten, um seine Nahrung zu sammeln, jeden Tag durch Osiris NN, gerechtfertigt.
+45091	〈Osiris NN, gerechtfertigt,〉 er sagt:
+45092	Horus ist von Seth gepackt worden.
+45093	Das Westgebirge würde(?) gebaut sein(?) im Opfergefilde.
+45094	Du löstest Horus und Seth.
+45095	Geöffnet ist dieser(?) Weg im Himmel.
+45096	Dabei ist dieser(?) bei der Überfahrt des Hotep.
+45097	Ich bin es, der es (Opfergefilde) aus/in Schus Raum genommen hat.
+45098	Ich rudere in seinem (des Opfergefildes) See zu seinen Ortschaften.
+45099	Ich habe von ihrem (Pl.) Kämpfer die Trauer* abgeschnitten.

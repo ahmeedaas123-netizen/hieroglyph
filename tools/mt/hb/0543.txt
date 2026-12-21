@@ -1,0 +1,100 @@
+54300	Tausend an Geflügel, tausend an Geflügel, tausend an Kleidung, tausend an Rind, tausend an Brot, Bier und Gebäck, tausend an Geflügel, tausend an Geflügel, tausend an Geflügel, tausend an Alabaster.
+54301	Zechen-Fleisch.
+54302	Nepat-Kuchen.
+54303	Christusdorn-Früchte.
+54304	Osiris Unas, nimm dir das Horusauge, das an seinem Antlitz ist.
+54305	$ḥꜥ$-Fleischstück, 1.
+54306	... {{Versorgter bei Anubis}}.
+54307	{{Er sei bestattet in der Nekropole, (nämlich) der Wesir und Vorsteher der ... [Jhy]}}.
+54308	--Zerstörung-- {{und veranlasse es anzulanden!}}
+54309	{{Ich bewege das Steuerruder.}}
+54310	Das Treideln.
+54311	{{Ptah hat ein Begräbnis für Jhy gemacht.}}
+54312	Der königliche Aktenschreiber Ra-wer.
+54313	Spruch, um sich in einen Ba zu verwandeln und nicht in die Richtstätte zu geraten.
+54314	Wer ihn kennt, kann nicht vergehen.
+54315	Ich bin der Erschaffer der Nahrung.
+54316	Ich will es nicht sehen!
+54317	Ich bin der Herr der Maat.
+54318	Ich bin Hu, der nicht vergeht, in jenem meinem Namen "Ba".
+54319	Ich bin selbst entstanden, gleichzeitig mit dem Nun, in jenem meinem Namen "Gestalt" (urspr. Chepri), als der ich mit jedem Tag entstehe.
+54320	Das "Landen" ist mir zuwider.
+54321	Ich werde nicht die Richtstätte der Unterwelt betreten.
+54322	Mir wird nichts von diesem Abscheu der Götter angetan werden.
+54323	Denn ich bin einer, der für Osiris "Verklärungen" durchgeführt hat.
+54324	Sie sollen Furcht vor mir einflößen!
+54325	Sie sollen mein Ansehen 〈bei〉 Denen in ihrer Urzeit auslösen!
+54326	Ich bin nämlich auf meiner Standarte erhoben und auf diesem meinem Sitz.
+54327	Die Übeltäter werden mich nicht attackieren.
+54328	Ich bin der Älteste der Urzeitlichen.
+54329	(Meine) Ba-Macht ist die Ba-Macht der Ewigkeits-Götter.
+54330	Mein Ba ist gealtert hierher gekommen.
+54331	Ich habe die Dunkelheit im Bereich des Himmels oben gemacht.
+54332	Ich möchte, daß ich an ihre (Pl.) Grenze gelange.
+54333	Ich gehe auf meinen Füßen.
+54334	(Ich) trage meine Standarte herbei.
+54335	Ich überfahre das Firmament - sie sind gefüllt gemacht (?).
+54336	Ich halte den Schritt fern vom Herrn des Jubels, dem Ba.
+54337	Mein Leib ist (der von) Uräen.
+54338	Er soll nicht vergehen.
+54339	Ich bin der Ba, den Nun erschaffen (hat), gemacht an seinem Platz im Totenreich.
+54340	Mein Nest wird nicht gesehen.
+54341	Das Ei wird nicht aufgebrochen.
+54342	Ich bin der Herr des Urhügels.
+54343	Ich habe mein Nest im Bereich des Himmels geschaffen.
+54344	Ich werde zu Gebs Land hinabsteigen.
+54345	Ich werde mein Übel - Variante: der/den/des Herrn des Abends - vertreiben.
+54346	Osiris NN, gerechtfertigt, wird seinen Körper in Heliopolis riechen.
+54347	Ich werde Die im Dunkel versorgen (auf) der westlichen Stätte (des) Ibis.
+54348	Tausend von jedem Salböl für den Iri-pat Meri, sein Sohn, der einzige Freund (des Königs) und Aufseher der Priester von (der Pyramidenanlage) 'Die Vollkommenheit des Pepj dauert', Königssohn, Hatia (Rangtitel) Mery-Teti.
+54349	Christusdorn-Früchte des "einzigen Königsfreundes" Sebekhotep
+54350	Das Tragen der Speise ...[--Zerstörung--].
+54351	[Präsentation des Königs]: Das Herbeibringen der Tribute seitens des vollkommenen Gottes zu seinem Vater Amun-Re, dem Herrn des Thrones der beiden Länder, als er zurückkam aus dem Fremdland von Chatti und als er zerstört hatte die aufrührerischen Fremdländer, als er niedergetampelt hatte die Asiaten in ihren Wohnsitzen - bestehend aus Silber, Gold, Lapislazuli, Türkis und bestehend aus allem herrlichen Edelstein - so wie er (Amun) ihm Sieg und Kraft über alle Fremdländer gegeben hatte.
+54352	[König und Geiergöttin]: Wadjet, sie gebe Leben und Wohlergehen (dem) König von OÄg. u. UÄg.: Men-Maat-Re, dem Sohn des Re: Sety-mer-en-Imen, auserwählt von Re in der Barke des ...
+54353	[Gefangene]: Die großen Oberen vom elenden Retjenu, die seine Majestät gebracht hatte durch seinen Sieg über das Fremdland Chatti, um zu füllen die Magazine seines herrlichen Vaters Amun-Re, des Herrn des Throns der beiden Länder, so wie er (=Amun-Re) Macht gegeben hat über den Süden und Sieg über den Norden,
+54354	Die Großen der Fremdländer, sie sagen, um zu ehren seine Majestät, l.h.g. und um seine Kraft noch zu vergrößern: Gegrüßt seist Du, König von Ägypten und Sonne über die Neunbogenvölker.
+54355	Groß ist deine Macht, Herr der Götter, die du gebracht hast bis weit in das Fremdland, und du hast sie niedergebeugt unter die Füße deines Sohnes Horus, der die zwei Länder belebt.
+54356	[Gefangene]: Groß ist dein Ruhm, starker König.
+54357	Wie groß ist deine Kraft!
+54358	Du bist wie Month über jedes Fremdland, du bist stark wie er.
+54359	[Amun] Zitation: Ich gebe dir alle Kraft und alle Stärke.
+54360	Zitation: ich gebe dir alle Länder und jedes der  Fremdländer unter deine Füße.
+54361	Zitation: Ich gebe dir die Lebenszeit des Re und die Lebensjahre des Atum.
+54362	Zitation: Ich gebe dir die Ewigkeit an den Festen des Re.
+54363	Zitation: Ich geben dir alle Nahrung und Speise.
+54364	Zitation: ich gebe dir alles Leben, Dauer, Wohlergehen und Gesundheit (als) Amun-Re, Herr des Throns der beiden Länder, Erster von Karnak.
+54365	[Mut-Bastet]: Mut, die Große, Herrin von Ascheru und Bastet, die Herrin von Karnak, Herrin von Imau, die süß an Beliebtheit ist:
+54366	Ich gebe dir ... von Geb und die Lebenszeit des Amun-Re im Himmel.
+54367	[Maat]: Zitation durch die Maat, Tochter des Re: Mein geliebter leiblicher Sohn, Herr der beiden Länder, Herr der Kraft Men-maat-Re: 'Ich gebe dir Ewigkeit im Fest-zustand wie Re.'
+54368	Ein Totenopfer für den einzigen Freund (des Königs) Heneni.
+54369	Sein geliebter Helfer, der Schreiber Nefer-senut.
+54370	Folgendes:  ⏎ Ich habe Elephantine erreicht.
+54371	(Und) ich habe meine Aufgabe voll in Angriff genommen.
+54372	(Und) ich habe eine Registrierung/Schätzung vorgenommen von Heer und Streitwagentruppen, (von) Tempeln und Hilfspersonal, (von) den Jünglingen der Stätten/Büros und den Großen seiner Majestät LHG.
+54373	Siehe, ich bin zurückgekehrt, um Bericht zu erstatten beim großen Doppeltor,
+54374	(Und) mein Auftrag {ist eingeschlagen} 〈ist (überall) hingeströmt〉 wie die Überschwemmung.
+54375	Mache dir um mich keine Sorgen (wörtl.: Stelle dein Herz nicht hinter mich)!
+54376	[§1] Regierungsjahr 5, dritter Monat, Schemu-Jahreszeit, Tag 9 unter der Majestät des Horus Kanacht-merimaat [§2], des Königs von OÄ und UÄ Usermaatre-setepenre, des Sohnes des Re Ramses-meriamun, dem ewig Leben gegeben ist.
+54377	[§3] Seine Majestät befand sich [al]so in Djahi (= Region des heutigen Nordsyrien) auf seinem zweiten siegreichen Feldzug.
+54378	[§4] Gutes Erwachen in Leben-Heil-Gesundheit im Zelt Seiner Majestät im südlichen Hügelland von Qadesch.
+54379	[§9] "Uns〈er〉e Brüder, die die (Funktion von) Großen des Stammes bei Dem von Chatti (= Fürst) haben, waren es, [§10] die uns zu Seiner Majestät (= Ramses II.) schickten, um zu sagen:
+54380	[§11] 'Wir wollen Untertanen des Pharao LHG werden und uns von dem Feind (= Fürst) von Chatti entfernen!'"
+54381	[§16] Er fürchtet sich vor Pharao LHG und kommt nicht nach Süden." [§17]
+54382	[§18] Diese Schasu sprachen aber [di]ese Worte, die sie zu [Seiner] Majestät (= Ramses II.) sagten, als Unwahrheit, [§19] denn es war (in Wahrheit) der von Chatti (= Fürst), der sie aussandte, um den (Ort) auszukundschaften, an dem Seine Majestät sich aufhielt, [§20] mit der Absicht zu verhindern, dass sich ⸢das⸣ [Heer] Seiner Majestät (= Ramses II.) zum Kampf mit dem Feind von Chatti bereit macht.
+54383	[§21] Der Feind von Chatti [§22] war hingegen (bereits) [§23] mit den Großen (= Fürsten) [eines jeden Fremdlandes] (an)gekommen.
+54384	[§24] Das Heer und ihre Wagenkämpfer, [§25] die er (= Fürst von Chatti) als Krieger mit sich gebracht hatte, [§26] standen aufgestellt, formiert und (kampf)bereit [hinter] Qadesch-ta-Iset,
+54385	[§27] ohne dasss Seine Majestät wusste, 〈dass sie〉 dort standen. [§28-30]
+54386	[§31] Sitzen Seiner Majestät auf dem [Thr]on aus Elektron. [§32]
+54387	[§33] Da kam ein Kundschafter aus dem Gefolge Seiner Majestät, [§34] der zwei Kundschafter des Feindes von Chatti herbeibrachte, die vor (Seine Majestät) geschleift wurden.
+54388	[§35] Zu ihnen sprechen durch Seine Majestät:
+54389	[§36] Da antworteten sie:
+54390	[§38] Sprechen 〈zu〉 ihnen durch Seine Majestät:
+54391	"Wo ist er  - e〈r〉, der Feind (= Fürst) von Chatti?
+54392	[§39] Siehe, ich hörte, dass er im Land A〈le〉ppo sei!"
+54393	[§40] Sie antworteten sie:
+54394	"Siehe, der Feind (= Fürst) von Chatti ist (bereits an)gekommen [§41] zusammen mit vielen Fremdländern be〈i〉 ihm, nachdem er sie als Krieger [§42] aus allen Fremdländern, die im (Herrschafts)bereich des Landes Chatti sind, mit sich gebracht hatte, [§43] (nämlich aus) dem Land Naha[rina], [§44-47] [§48] (und) dem gesamten Qadi.
+54395	[§49] Sie sind ausgerüstet mit ihren Heeren, ihren Wagenkämpfern und ihren Waffen.
+54396	[§50] Zahlreicher sind sie 〈als〉 die Sandkörner des Ufers.
+54397	[§52] Da li〈e〉ß Seine Majestät die Würdenträger zu (sich) rufen, [§53] um sie alle Worte hören zu lassen, die die zwei Kundsch[after] von Chatti, die vor (Seiner Majestät) waren, gesprochen hatten.
+54398	[§57] 'Der von Chatti (= Fürst) hält sich im Land Aleppo auf.
+54399	[§58] Er ist vor Seiner Majestät geflohen, seit er hörte:

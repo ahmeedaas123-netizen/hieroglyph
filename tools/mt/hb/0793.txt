@@ -1,0 +1,100 @@
+79300	... Babat-Körner, ... Christusdorn-Frucht, ... Christusdorn-Fruchtbrot, ... Erdmandeln, ... mal jede süße Sache, ... jedes Frischzeug, ... Henket-Opfer, ... Brothälften, ... auserwählte Dinge... bestes des Opferausschüttung ...;
+79301	für den Gutsverwalter, Siegler des Königs von Unterägypten, einziger Freund (des Königs), dem Versorgten Ibi.
+79302	(1A-) Gebrachtes in den Lieblingsort des Re (Sonnenheiligtum des Neferirkare):
+79303	Werg (Geweberohstoff) - Stückzahl 30, 3-Faden-Qualität entnommen 13 (Einheiten), eingenommen 13 (Einheiten)
+79304	〈〈Werg (Geweberohstoff)〉〉 - Stückzahl  [--Zerstörung-]-, 2-Faden-Qualität entnommen 10 (Einheiten), eingenommen 10 (Einheiten)
+79305	Seschep-Gewand - entnommen 30 (Einheiten), eingenommen 30 (Einheiten).
+79306	Guter Leinenstoff - entnommen 10 (Einheiten), eingenommen 10 (Einheiten)
+79307	Natron - entnommen [x] (Einheiten), eingenommen (als) 1 Gottesopfer
+79308	Seneb-Faserknoten - entnommen 100 (Einheiten), eingenommen (als) 1 Gottesopfer
+79309	feinster Leinenstoff - entnommen 20 (Einheiten), eingenommen (als) 1 Gottesopfer
+79310	(1B-) Entnommenes aus dem Magazin:
+79311	Tempeleigentum: Leinenzeug - entnommen 10 (Einheiten), eingenommen 10 (Einheiten).
+79312	Werg (Geweberohstoff) in 3-Faden-Qualität - entnommen 1 (Einheit), eingenommen 1 (Einheit).
+79313	Werg (Geweberohstoff), 12 Stück in 2-Faden-Qualität - entnommen 1 (Einheit), eingenommen 1 (Einheit).
+79314	(2) Spezifizierung [der Sachen:]
+79315	Zuteilung der Bettwäsche:
+79316	Ra-schepsesu - [x Einheiten].
+79317	Isesi-mer-netjer - [x Einheiten].
+79318	Inechi - [x Einheiten].
+79319	[⸮_?]-kꜣ,w
+79320	Gesamtsumme (Ist:) 13 (Einheiten).
+79321	Ihebu - 2 (Einheiten).
+79322	Nefer-nemtut - 2 (Einheiten).
+79323	Chui-wi-nefer - 1 (Einheit)  Ist-Bestand.
+79324	Mereri - 1 (Einheit)  Ist-Bestand.
+79325	Nachti - 1 (Einheit)  Ist-Bestand.
+79326	[⸮_?]-kakai - 1 (Einheit)  Ist-Bestand.
+79327	Erwache, erwache, Osiris [...]
+79328	[Erhebe dich von] dieser deiner linken Seite, begib dich auf deine [rechte] Seite.
+79329	Dieses Horusauge soll dir gebracht werden, du sollst es dir auf deine Arme plazieren, damit es ⸢dir⸣ den Weg öffne wie der Arm des Upuaut.
+79330	[...] Federn, die ⸢...⸣ Ehrwürdigen werden zu dir [in] ⸢Verneigung⸣ kommen.
+79331	Du sollst dein [...] fassen in(?) ihm mit dem $ꜥbꜣ$-Szepter, du sollst [...] leiten mit [deinem] Ruten-Szepter.
+79332	Du sollst die vor [dir] Befindlichen schlagen [...]
+79333	Damit 〈ich〉 dich verehre, bin ich zu 〈dir〉 gekommen.
+79334	Für den Ka des Ptah, des Gottes (?), meines Herrn, damit er mir den süßen Lufthauch an meine Nase gebe.
+79335	Der Ehemann seiner Schwester, Qutjat(?).
+79336	Sein Bruder Nefer-hotep.
+79337	Seine Mutter, die Herrin des Hauses, Weben-resch.
+79338	Seine Schwester Aamet, die Gerechtfertigte.
+79339	Sein Freund(?) Pa-[...].
+79340	Seine Schwester Senebes-eni.
+79341	Die Herrin des Hauses Senebes-eni.
+79342	Seine Schwester Iti-seneb.
+79343	Seine Schwester Dedet-neschmet.
+79344	Die Herrin des Hauses Kemtu [...]
+79345	Nefer-[...]
+79346	Ein Opfer, das der König, Horus Behedeti und Osiris Chontamenti, Herr von Abydos, geben.
+79347	Er (sic!) möge ein Totenopfer geben (bestehend aus) Brot, Bier, Rindern, Geflügel und jeder schönen und reinen Sache, von der ein Gott lebt, für den Ka des Versorgten Pepu, (genauer) seines Sohnes, des Gottesdieners Tjeni, und für den Ka all derjeniger, die im Inneren dieses Grabes sind.
+79348	Mögest du auf den Himmelsgewässern fahren, mögest du im Horizont umhergehen.
+79349	Mögen (dir) die, welche im Überfluss sind (oder: in denen der Überfluss ist), ihren Arm in der Nekropole darreichen.
+79350	Mögen dich die Großen von Busiris und der Hofstaat der Herren von Abydos verklären.
+79351	Mögest du den Weg, den du gewünscht hast, in Frieden zur Nekropole (oder: zum Westen) öffnen.
+79352	Möge dir "Willkommen in Frieden" gesagt werden 〈durch〉 die Götter, die in der Nekropole sind.
+79353	〈Mögen dir〉 Arme 〈in〉 der Neschmet-Barke 〈gegeben werden auf〉 dem Weg der [Verklärten].
+79354	Mögest du das Ruder in der Nachtbarke [ergreifen], mögest 〈du〉 in der Tagesbarke segeln.
+79355	Ich bin einer, der einen vorderen Platz im Tempel einnimmt;
+79356	mit reinen Händen bei den Kulthandlungen;
+79357	der das Darbringen des Gottesopfers veranlasst für die Götter, die in Edfu sind;
+79358	ein Starker, der mit seinen beiden Armen handelt, wobei er sagt:
+79359	Ich bin einer, der vortrefflich für seine Geschwister ist;
+79360	der dem Elenden hilft, der die Geringen beschenkt;
+79361	der sagt "Willkommen" zu jedem(?), der kommt;
+79362	der doch gelobt wurde am Tag des St[erbens], der die Alten(?) bestattete ... ... ... Leben.
+79363	Ich habe ein Haus auf dem Grundstück (meiner) Väter errichtet.
+79364	[...] an seinem Ruheplatz.
+79365	Seine Ehefrau [...].
+79366	Ein Opfer, das der König gibt [... ... ...]
+79367	Festduftöl, [Hkn-Öl], sfT-Öl, nXnm-Öl, twAwt-Öl, bestes Zedernöl, bestes libysches Salböl.
+79368	... jedes frische Grünzeug dort als Totenopfer für ihn am Neujahrsfest ... (für) Nikauisesi.
+79369	Ein Totenopfer für ihn am Neujahrstag (Fest), Thot-Fest, Jahresanfang (ein Fest), Wag-Fest (Totenfest) und an jedem Fest täglich, (für den) Leiter des Speisezeltes Sechem-Ptah.
+79370	[Ni-anch-]Re und Anch-[?_?].
+79371	Spruch, um an der Seite Thots zu sein und einen Mann in der Nekropole verklärt sein lassen
+79372	Ich bin Der über seinem Auge.
+79373	Ich bin gekommen, damit ich Re Wahrheit gebe.
+79374	Pfeiler in der Nachtbarke, Uas-Szepter des Anubis, diese "Verklärten" aus dem Gefolge des Herrn der Speisen sind meinetwegen zufrieden.
+79375	Ich bin der Herr der Felder auf ihr Befehlen hin.
+79376	Ich bin der Vater von "Überfluß", der den Durst vertreibt und die Seen bewacht.
+79377	Schaut mich doch, ihr großen und erhabenen Götter, die den Bau von Heliopolis vorstehen!
+79378	Ich bin hoch über euren Köpfen.
+79379	Ich bin ein Vorzüglicher unter euch.
+79380	Siehe, ich bin rein wegen meines großen und erhabenen Ba.
+79381	Ich bin nicht jenem Unheil übergeben worden, das aus eurem Mund hervorgeht.
+79382	Das Ungemach(?), es hat sich nicht gegen mich gewandt.
+79383	Indessen sind alle früher Gerechtfertigten erfrischt.
+79384	Kommen welche, die die Maat abgewiesen haben, so bin ich der Zeuge der Wahrheit, der in der Erde ist.
+79385	Ich bin der Übersetzer seines Spruches, das Machtszepter des alleinigen Herrn, des großen Re, der von Wahrheit lebt.
+79386	Kein Schaden soll mir zugefügt werden.
+79387	Enthüllt ist der Tag vor mir bezüglich Allem.
+79388	[Sein Sohn] ... Senedjem-ib.
+79389	[Ein Opfer, das der König gibt], ein Opfer, das Anubis, der vor der [Gotteshalle] ist gibt: --Zerstörung-- (Ein Totenopfer an speziellen Festen) und an jedem [Fest täg]lich dem Verwalter des Königsvermögens.
+79390	Das Tränken des Kalbes.
+79391	Das Melken der Kuh für den Ka des Izi, Gottessiegler.
+79392	Zieht --Spatium-- das Holz.
+79393	Der Versorgte bei dem [großen Gott(?)].
+79394	Die Messer-/Krankheitsdämonen werden dir nicht zu nahe kommen im Augenblik deines Schicksals.
+79395	Mögest du die Strahlen der Sonnenscheibe betrachten, damit du durch sie (d.h. die Sonnenscheibe) stark wirst;
+79396	Mögest [du] empfangen [... ...] das Alter, deine Hand auf dem $ḏꜥm$-Zepter,
+79397	..., indem (?) [... ... an] allen deinen Stätten.
+79398	Deine beiden Augen sind wie die Vorzüglichkeit (?) deiner ...?...
+79399	Die große Renenet [... su]chen (?).

@@ -1,0 +1,100 @@
+50600	1 mal Wasserspende, 1 mal Weihrauch fürs Feuer, 1 mal Festduftöl, 1 mal Hekenu-Öl, 1 mal Sefetj-Öl, 1 mal Nechenem-Öl, 1 mal Tewaut-Salböl, 1 mal Bestes des Koniferenöls bzw. des libyschen Öls, 2 Beutel grüner Schminke bzw. scharzer Schminke, 2 mal ein Stoffstreifen-Paar, 2 mal Weihrauch fürs Feuer, 2 mal Wasserspende (mit) Kügelchen, 1 mal eine Opferplatte, 2 Königsopfer, 2 im Hof befindliche Opfer, 1 mal Hinsetzen, für das Frühstück 1 Schenes-Gebäck bzw. 1 Djuju-Krug, 1 Ut-Brot, 1 Retech-Brot, 1 Krug des Djeseret-Getränks bzw. des Chenemes-Bieres, 1 Schenes-Trage-Gebäck bzw. 1 Ai-Napf, für die Hauptmahlzeit 1 Schenes-Gebäck bzw. 1 Djuju-Krug, 1 Rindfleischstück, 2 Portionen Wasser, 2 Portionen Natron, für das Frühstück 1 Schenes-Gebäck bzw. 1 Djuju-Krug.
+50601	1 Ut-Brot, 1 Retech-Brot, 2 Chetja-Brote, 2 Necheru-Brote, 4 Deptu-Brote, 4 Pezen-Brote, 4 Schenes-Brote, 4 Imi-ta-Brote, 4 Protionen Chenfu-Kuchen, 4 Portionen Chebenenut-Brot, 4 mal Kemechu-kema-Brot, 4 Idat-Brote - hinter dich ablegen -, 4 mal Paut-Gebäck, 4 Ascher-Brote, 4 Portionen Zwiebeln, 1 Portion Vorderschenkel, 1 mal Fleischknochen, 1 Portion Zechen-Fleisch, 1 Sut-Rindfleischstück, 4 Fleischstücke der Rippen, 1 Portion Grillklein, 1 Portion Leber, 1 Portion Milz, 1 Portion Cha-Fleisch, 1 Portion Fleisch vom Besten, 1 Portion Ra-Graugans, 1 Portion Bläßgans, 1 Portion Zet-Gans, 1 Portion Ser-Graugans, 1 Portion Taube, 1 Zif-Brot, 2 Schaut-Kuchen, 2 Portionen Nepat-Kuchen
+50602	2 Portionen Meziet-Speise, 2 Portionen Djeseret-Getränk, 2 Portionen fermentiertes Djeseret-Getränk, 2 Portionen Bier, 2 Portionen Chenemes-Bier, 2 Portionen Sechepet-Getränk, 2 Portionen Pecha-Getränk, 2 Djuju-Krüge des Sescher-Opfers, 2 Portionen Feige, 2 Portionen Wein, 2 Abeschkrüge Wein, 2 Portionen Wein von Buto, 2 Portionen Wein von Pelusium, 2 Portionen Wein von Ham, 2 Portionen Chebenenut-Brot, 2 Portionen Chenfu-Kuchen, 2 Portionen Isched-Früchte, Gerste: 2 Portionen weiße (bzw.) 2 Portionen grüne, Röstgut: 2 Portionen Weizen (bzw.) 2 Portionen Gerste, 2 Portionen Babat-Körner, 2 Portionen Frucht des Christusdornes, 2 Portionen Christusdornfrucht-Brot, 2 Portionen Erdmandeln, 3 mal alle süßen Sachen, 3 mal alles Gemüse, 3 mal alle Chenket-Opfergaben, 3 mal Gesu-Brote, 3 mal Opfer
+50603	Osiris Unas, nimm dir nach Wunsch (?).
+50604	Der Schreiber des Schatzhauses Kai-em-anch.
+50605	[Richte dich auf, Neith!]
+50606	Deine Knochen sind dir zusammengefügt worden, deine Glieder sind zu dir umgwendet worden.
+50607	Dein Wasser kommt [aus Elephantine, ...].
+50608	Du sollst mit deinem Arm gegen deine Feinde schlagen, die dir Anubis, der vor der Gotteshalle ist, übergeben hat, als er [dich, Neith, an die Spitze der Westlichen] plazierte.
+50609	Richte dich auf, Neith, zu deinem Tausend [an Brot, ...].
+50610	[Du sollst] die Götter [leiten], du sollst den Westlichen Befehle erteilen, denn du bist [ein Ach mit großer Kraft, ...].
+50611	[Neith, du sollst dort Macht haben], (da) der Gott  befohlen hat, daß du dich vor {ihnen} 〈der Rede〉 deines Feindes schützen sollst, Neith, denn du bist [der, den Osiris auf seinen Thron plaziert hat, ...].
+50612	... Gebietsverwalter ...
+50613	Der kommt, um zu schubsen, ich werde nicht zulassen, daß du schubst.
+50614	Man spreche diesen Spruch über einem Ziegel aus frischem Ton, auf dem dieser Spruch eingeritzt ist.
+50615	Mache dafür eine Nische in den Wänden der "Unterwelt" (Grabkammer) und lege ein Bild aus Jmꜣ-Holz von 7 Fingern Länge, dessen Mund geöffnet ist, indem es auf diesem Ziegel befestigt ist auf der Nordwand mit seinem Gesicht nach Süden!
+50616	Man spreche diesen Spruch über einem Ziegel aus frischem Ton.
+50617	Mache dafür eine Nische in der Südmauer mit seiner Vorderseite nach Norden!
+50618	Mache über ihm zu!
+50619	Ich habe die Kraft des "Wütenden" abgewehrt.
+50620	Man spreche diesen Spruch über einem Anubis (aus) frischem Ton, vermischt mit Weihrauch, der auf einem Ziegel aus Ton befestigt ist, auf dem dieser Spruch eingeritzt ist!
+50621	Mache dafür eine Nische in der Ostmauer, mit seinem Gesicht nach Westen!
+50622	Der den Gang zu hemmen suchend kommt, mit verhülltem Gesicht, indem er seine Verhüllung erleuchtet, ich bin es, der hinter dem Djed-Pfeiler steht.
+50623	Stopfe über ihm mit Erde zu!
+50624	Unter dem ꜥrw-Baum sein, die Feinde des Osiris abwehren, die in jeder seiner (sic!) Formen kommen.
+50625	Spruch für die Fahrt in der Barke des Re.
+50626	Von NN, gerechtfertigt, zu sprechen, um am Hofstaat des Feuers vorbeizugehen:
+50627	Jenes Feuer, dieses, das lodert, Zugehöriges um Re, das um 〈ihn〉 geflochten ist, dessentwegen der Himmel(?) die Barke des Re fürchtet, lodere, du Abschirmendes!
+50628	Ich habe die gesehen, die zu Maat geleiten vor den Doppellöwen, zu denen sie gehören/die zu ihnen gehören.
+50629	Wir jubelten.
+50630	Ich leuchte als Glanz.
+50631	"Wer denn?", sagt die Neunheit.
+50632	Das Falkenweibchen der Isis.
+50633	Seht, es zeugt für ihn sein Vater, der Herr der Bewohner.
+50634	Ich habe Tefnut gebracht.
+50635	"Komm und gehe" - zweimal -, sagt er dann.
+50636	"Komm!", rufe ich am Abend, seiner Stunde.
+50637	Ich habe ihm die Kinnbacken (aus) Rosetau gebracht.
+50638	Möge ich vorbeigehen!
+50639	Seht, ich bin einer von den Göttern.
+50640	Möge ich vorübergehen!
+50641	Die beiden Barken gehören dem Herrn des Denkens.
+50642	Möge ich neben den Großen dahingehen!
+50643	Möge ich die Insassen seiner Barke erkennen!
+50644	Auf euer Gesicht, umwindende Schlangen!
+50645	Möget ihr mir den Weg freimachen,
+50646	damit ich vorbeigehe!
+50647	Ich bin der Würdenträger des Herrn der Maat.
+50648	Ich habe Uto geschaffen.
+50649	Ihr Schutz und mein Schutz sind Res Schutz.
+50650	Seht, ich ich nehme an seinem Gang teil in den beiden Feldern des Hotep, ein größerer Gott als du, der seine Neunheit unter die Speisenzuteilung rechnet.
+50651	Die Türflügel des Himmels öffnen sich, die Türflügel des Wassergebiets (des Himmels) gehen auf für den Horus der Götter, damit er bei Tagesanbruch herausgehe, nachdem er sich im Binsengefilde gereinigt hat.
+50652	Die Türflügel des Himmels öffnen sich, die Türflügel des Wassergebiets (des Himmels) gehen auf für den Östlichen Horus, damit er bei Tagesanbruch herausgehe, nachdem er sich im Binsengefilde gereinigt hat.
+50653	Die Türflügel des Himmels öffnen sich, die Türflügel des Wassergebiets (des Himmels) gehen auf für den Horus von $Šzm.t$, damit er bei Tagesanbruch herausgehe, nachdem er sich im Binsengefilde gereinigt hat.
+50654	Die Türflügel des Himmels öffnen sich, die Türflügel des Wassergebiets (des Himmels) gehen auf für Osiris, damit er bei Tagesanbruch herausgehe und sich im Binsengefilde reinige.
+50655	Die Türflügel des Himmels öffnen sich, die Türflügel des Wassergebiets (des Himmels) gehen auf für diesen Pepi Neferkare, damit er bei Tagesanbruch herausgehe und sich im Binsengefilde reinige.
+50656	Jemand ist also bei Tagesanbruch herausgegangen, nachdem er sich im Binsengefilde gereinigt hat: Horus der Götter ist bei Tagesanbruch herausgegangen, nachdem er sich im Binsengefilde gereinigt hat.
+50657	〈Jemand ist also bei Tagesanbruch herausgegangen, nachdem er sich im Binsengefilde gereinigt hat〉: Horus von $Šzm.t$ ist bei Tagesanbruch herausgegangen, nachdem er sich im Binsengefilde gereinigt hat.
+50658	Jemand ist also bei Tagesanbruch herausgegangen, nachdem er sich im Binsengefilde gereinigt hat: Osiris ist bei {bei} Tagesanbruch herausgegangen, nachdem er sich im Binsengefilde gereinigt hat.
+50659	Jemand ist also bei Tagesanbruch herausgegangen, nachdem er sich im Binsengefilde gereinigt hat: Pepi Neferkare ist bei Tagesanbruch herausgegangen, nachdem er sich im Binsengefilde gereinigt hat.
+50660	Die Erde wird hoch unter Pepi Neferkare's Füßen.
+50661	Tefnut ergreift den Arm des Pepi Neferkare.
+50662	Sokar ist es, der Pepi Neferkare reinigen wird.
+50663	Re ist es, der seinen Arm Pepi Neferkare reichen wird.
+50664	Pepi Neferkare wird also vorn sein an der Spitze der Neunheit.
+50665	Pepi Neferkare wird seinen Platz, der im Wassergebiet (des Himmels) ist, einnehmen.
+50666	Nehmt Pepi Neferkare mit euch!
+50667	Der Diener der Stiftung Sen-bubu ist es, der spricht:
+50668	Ich sende aus wegen der Mitteilung darüber mit den Worten: Der Diener da, er möge alles das machen, was der Herr, l.h.g., sagen wird.
+50669	Das Bringen eines Langhornrindes (als) Totenopfer.
+50670	Das Bringen eines Ochsens.
+50671	Es lebe mein (sc. des Königs) Vater "Re-[heqa-achti, der im Horizont jubelt in seinem Namen Re, der Vater, der als Aton gekommen ist]" (=Aton), der Leben für immer und ewig gibt.
+50672	Der König von Ober- und Unterägypten, der von der Maat lebt, Herr der Beiden Länder, Nefer-[cheperu]-Re-[wa-en-Re], dem [Leben] gegeben ist.
+50673	[Die große] königliche [Gemahlin], die [er] liebt, [Herrin der Beiden Länder, Nofretete], sie lebe für immer und ewig.
+50674	Es lebe [mein] (sc. des Königs) Vater "[Re]-heqa-[achti, der im Horizont] ju[belt in seinem Namen Re, der Vater, der als Aton gekommen ist]" (=Aton), der Leben für immer und ewig gibt.
+50675	Der Sohn des Re, der von der Maat lebt, Herr der Kronen, [Ech]naton, der groß in seiner Zeit ist.
+50676	Es lebe [mein] (sc. des Königs) Vater "[Re-heqa-achti, der im Horizont jubelt in seinem Namen Re, der Vater, der als Aton gekommen ist]" (=Aton), [der Leben] für immer und ewig [gibt].
+50677	Der König von Ober- und Unterägypten, der von der Maat lebt, Herr der Beiden Länder, Nefer-cheperu-[Re-wa]-en-[Re], dem Leben gegeben ist.
+50678	Die große königliche Gemahlin, die [er] liebt, Herrin der Beiden Länder, [Nofretete, sie lebe für immer und ewig].
+50679	Es lebe [mein] (sc. des Königs) Vater "[Re-heqa-achti, der im Horizont jubelt in seinem Namen Re, der Vater, der als Aton gekommen ist]" (=Aton), der Leben für immer und ewig gibt.
+50680	Mit seiner Schönheit (d.h. als Mond) erleuchtet er die Erde.
+50681	Seine Liebe/Beliebtheit ist überreichlich vorhanden (oder: überschwappend) über/auf seinen Augenbraue〈n〉;
+50682	Öffnet er seinen Mund, dann um (einen) zu beleben.
+50683	Fröhlichkeit/Herzensfreude gehört meinem Torgebäude, ⏎ seit der (göttliche) Hund (d.h. Thoth als Hundskopfaffe?) in ihm hineingegangen ist, ⏎ wobei es erfolgreich und (gut) etabliert ist, ⏎ seit mein Herr (d.h. Thoth) es betreten hat.
+50684	Möge euer Herz glücklich sein, ihr Leute meiner Straße!
+50685	Freut euch, ihr alle meine Angehörigen/Nachbarn!
+50686	Seht! (Das ist) mein Herr! Er ist es, der mich erschaffen hat.
+50687	Folglich sehnt sich mein Herz nach ihm.
+50688	Oh Thoth, du wirst für mich zum Helden/Besieger!
+50689	(Und) Ich werde mich nicht vor dem (bösen) Auge fürchten.
+50690	(Oh) Lotse, der das Wasser kennt, ⏎ (oh) Amun, Steuerruder/Steuermann [des ...], ⏎ der Nahrung dem gibt, der keine hat, ⏎ der einen Diener seines Hauses am Leben erhält:
+50691	Ich habe mich nicht mit einem Besitzer von Eigentum zusammengetan.
+50692	Mein Anteil ist nicht in die Obhut (wörtl.: unter der Armeskraft) eines Mannes (guter Herkunft) gesetzt worden, ⏎ der (?) im Haus [...] war.
+50693	Mein Herr ist ein Beschützer, ⏎ und ich kenne seine Kraft, ⏎ das heißt: ein Beschützer, stark an (göttlicher) Armeskraft;
+50694	nur er allein ist stark.
+50695	Amun, der sich umwenden kann (d.h. der Mitleid kennt), ⏎ der hört auf den, der zu ihm ruft, ⏎ Amun-Re, König der Götter, ⏎ der Stier mit starker Armeskraft, der Armeskraft liebt.
+50696	Möge man tun ... damit man gelangt (an) dieses Schriftstück.
+50697	... die Haremsinsassen registriere(?).
+50698	Man möge bringen, ... sofort auf einem [Schriftstück(?)].
+50699	Jahr 10 + x -... 10(?)

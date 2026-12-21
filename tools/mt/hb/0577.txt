@@ -1,0 +1,100 @@
+57700	Seine Glut ist aus Feuer.
+57701	Eine Flamme ist in ihm.
+57702	Ihm sind 7 Ellen Länge an seinem Rücken zueigen.
+57703	Er lebt von "Verklärten", die in ihrer Ach-Kraft vollkommen sind.
+57704	Dein Gift ist kraftlos.
+57705	Du wirst nicht gegen mich kommen.
+57706	Es gibt kein Schicken deines Giftes in mich.
+57707	Dein "Fieber" liege in der Erde.
+57708	Deine Lippen seien in der Höhle.
+57709	Es falle sein Ka wegen der Sedjeh-Schlange und umgekehrt.
+57710	Ich bin geschützt.
+57711	Dein Kopf ist vom "Geparden" abgeschnitten.
+57712	8. Stätte - grüne Farbe
+57713	Kleid des "Hohen, der untergehend herabgestiegen ist"
+57714	Oh, ("Kleid" dessen,) der untergehend herabgestiegen ist", sehr großes, dessen Wasser in ihm man nicht beherrschen kann wegen der Größe der Furcht vor ihm und wegen der Lautstärke seines Rauschens ("Gebrülls").
+57715	Ein Gott ist darin.
+57716	Sein Name ist "Hoher, der untergehend herabgestiegen ist".
+57717	Er ist es, der es bewacht zwecks des ihm nicht nahe-Kommens.
+57718	Ich habe den Bedarf der Erde zu Atum gebracht.
+57719	Mein Ansehen ist den Opferherren gegeben.
+57720	Ich werde nicht zur Gottes-Richtstätte geraubt werden.
+57721	Ihr Wunsch wird nicht an mir vollendet werden.
+57722	Ich bin es, der zum nördlichen Horizont geführt hat.
+57723	Neunte Stätte - gelbe Farbe
+57724	Der Ikesi, der anblickt, den er packen wird
+57725	Oh, jene Ikesi, geheimer als die Götter, vor der sich die "Verklärten" (schon) bezüglich der Kenntnis ihres Namens fürchten, von der es kein Herauskommens derer gibt, die in sie eintraten außer jenes vornehmen Gottes, der in seinem Ei ist, der die Furcht vor sich den Göttern einflößt und seinen Schrecken den "Verklärten".
+57726	Ihre Atemluft ist vernichtend für Nasen und Münder.
+57727	Er hat das für sein Gefolge gemacht,
+57728	Er hat das gemacht, um in ihr zu sein, damit kein Nahen in sie stattfindet, außer (am) Tag der großen Zeremonie.
+57729	Ich bin zu dir gekommen, um in deinem Gefolge zu sein.
+57730	Möge ich über ihre Opferspeisen verfügen!
+57731	Die (Schlange) über dem Eingang des Bereichs (liegt)
+57732	Bezwinger des Gewandes (??)
+57733	zu Boden, Bewohner ihrer Stätten!
+57734	Legt euch auf eure Bäuche!
+57735	bis ich an euch vorbeigegangen bin.
+57736	Meine Ach-Macht wird nicht geraubt werden.
+57737	Möge mir Weihrauch geopfert werden.
+57738	Mögen mir die Gaben geopfert werden.
+57739	Isis ist vor meinem Gesicht.
+57740	Man bahnt mir den Weg.
+57741	Nau-Schlange, Stier, Nut, Nehebkau, zu euch, diesen Göttern, bin ich gekommen.
+57742	Möget ihr mir für ewig meine Ach-Macht verleihen!
+57743	11. Stätte - grüne Farbe
+57744	Oh, jene Stadt im Totenreich, die den Leib verhüllt, die Macht über die "Verklärten" gewinnt, die ohne Herauskommen der in sie Eingetretenen ist in der Furcht des Enthüllens dessen, was in ihr ist!
+57745	Die Götter sehen es in ihm als etwas Wunderbares.
+57746	Die Toten sehen es in ihm als sein Gemetzel, außer den Göttern, die in ihm sind in seiner (größeren) Verborgenheit als die der "Verklärten".
+57747	Ich bin der Zauberreiche, der Gewälttätige, der aus Seth hervorgegangen ist.
+57748	Ich bin erschienen und stark durch jenes Auge des Horus, das mein Herz erhoben hat, indem es (jetzt) Ach-mächtig im Himmel und stark in der Erde ist.
+57749	Man hat mich auf jenem Bereich des Sees niederschweben lassen.
+57750	Ich stehe auf ihm auf.
+57751	Ich setze mich auf ihm hin.
+57752	Ich bin als Gott erschienen.
+57753	Ich habe von den Speisen der beiden Hotep-Felder gegessen.
+57754	Ich bin zum Ufer der Untergegangenen hinabgestiegen.
+57755	Die Maat-Türflügel sind mir geöffnet.
+57756	Die Türflügel des frischen Gewässers sind mir aufgetan.
+57757	Ich knüpfe eine Leiter zum Himmel unter den Göttern.
+57758	Ich habe als Gans geredet,
+57759	damit die Götter meine Stimme hören, die ich für Sirius wiederhole.
+57760	12. Stätte - grüne Farbe
+57761	Idjedet im Westen
+57762	Oh, jene Stätte von Wenet, die vorne in Rosetau liegt.
+57763	Die Götter können sie nicht erreichen.
+57764	Die "Verklärten" können sich ihr nicht vereinigen (=sie betreten).
+57765	Vier Uräen sind auf ihr.
+57766	Oh, jene Stätte von Wenet, ich bin der Größte von den "Verklärten", der in dir ist.
+57767	Ich bin ein Zirkumpolarstern, der in dir ist.
+57768	Ich werde nicht untergehen.
+57769	Mein Name wird nicht untergehen.
+57770	"Oh, Gottesduft!" sagten sie, die Götter, die in der Wenet-Stätte sind.
+57771	Ihr werdet mich mehr lieben als eure Götter.
+57772	Ich werde für immer mit euch zusammen sein.
+57773	13. Stätte - grüne Farbe
+57774	Bereich von Wasser
+57775	Oh, jene Stätte der "Verklärten", über die keiner Macht gewinnen kann.
+57776	Ihr Wasser ist aus Feuer.
+57777	Ihre Brandung ist aus Feuer.
+57778	Ihr Gluthauch ist aus der Flamme des Brandes, damit (sie) sie nicht trinken, um ihren Durst zu löschen mit dem, was in ihnen ist, wegen der Größe ihrer Furcht und der Höhe ihres (der Stätte) Ansehens.
+57779	Götter und "Verklärte" sehen ihr Wasser (nur) aus der Ferne.
+57780	Ihr Durst löscht sich nicht.
+57781	Ihre Herzen sind nicht zufrieden, weil sie ihnen nicht nahen können ("wegen des ihnen nicht-Nahen").
+57782	Ich trinke von der Flut wie jener Gott, der in der Stätte des Wassers ist.
+57783	Er ist es, der sie stets bewacht mit der Furcht der Götter ihr Wasser zu trinken und indem er sie von den "Verklärten" fernhält ("mit dem sie-fernhalten von...").
+57784	Sei gegrüßt, jener Gott, der in der Stätte des Wassers ist!
+57785	Mögest du veranlassen, daß ich über Wasser verfüge, daß ich von der Flut trinke, wie das, was du für jenen großen Gott getan hast, zu dem der Nil gekommen ist, für den das Gemüse entstanden ist, für den die Grünpflanzen gewachsen sind, der Gleiches den Göttern bei seiner Ausfahrt gibt, indem er zufrieden ist!
+57786	14. Stätte - gelbe Farbe
+57787	Oh, jene Stätte von Cheraha, die den Nil von Busiris abhält, die veranläßt, daß der Nil mit dem Cha-Maß abgemessen kommt, die ihn zum Mund des Essenden leitet, die den Göttern Gottesopfer gibt und den "Verklärten" Totenopfer.
+57788	Diese Schlange gehört dazu in den Quellöchern Elephantines, an der Quelle des Nils.
+57789	Er kommt mit dem Wasser.
+57790	Er steht bei jenem Bezirk von Cheraha, bei dem Kollegium über der Flut, bis er gesehen wir in seiner Stunde der Beruhigung des Abends.
+57791	Götter von Cheraha, Kollegium über der Flut, öffnet mir eure Kanäle, tut mir euer Henet-Wasser auf!
+57792	Möge ich durch die Flut zufrieden sein!
+57793	Möge ich Getreide essen!
+57794	Möge ich durch eure Speisen zufrieden sein!
+57795	(damit) mein Herz groß sei, indem es dem (des) Gottes gleichkommt, der in Cheraha wohnt.
+57796	Eure Opfer seien mir bereitet, indem ich durch die Ausflüsse vollendet bin, die aus Osiris ausgetreten sind.
+57797	Ich werde ewig nicht von ihm gelöst.
+57798	Ende gut!
+57799	[Ein Mahl wird] Teti gegeben werden.

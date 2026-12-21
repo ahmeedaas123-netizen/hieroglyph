@@ -1,0 +1,100 @@
+62600	Komm, trefflicher "Verklärter"!
+62601	Bringe die Maat dem dar, der sie liebt!
+62602	Ich bin ein "Verklärter", besser ausgestattet als alle "Verklärten", der den Mumien/Edlen von Heliopolis, Busiris, Herakleopolis, Abydos, Panopolis und dem Palast(?) gleich ist.
+62603	Osiris NN, gerechtfertigt, ist gerechtfertigt gemeinsam mit jedem Gott und jeder Göttin, die im Totenreich verborgen sind.
+62604	Ich komme zu dir, damit ich deine Schönheit preise, o Aton, der die Beiden Länder erleuchtet.
+62605	Möge er Leben, Heil und Gesundheit gewähren.
+62606	Der Senior-Schreiber Mechu.
+62607	Der Senior-Schreiber Ia-ib.
+62608	... 10 (Objekte vorhanden) ...
+62609	... läßt sich sehr oft entfernen, 1 (Objekt), vorhanden ...
+62610	... es ist äußerst locker; 1 (Objekt), vorhanden ...
+62611	Steige also hinab zu [...]
+62612	Gerste der "Königsschmückerin" Ipi der jüngeren
+62613	Ein Totenopfer für ihn, den Hatia (Rangtitel) und einzigen Freund (des Königs) ...
+62614	[Das Herbeibringen von Auserlesenem], das gebracht wird für ihn aus seinen Gütern, seinen Dörfern von Unter- und Oberägypten als Totenopfer dort am Neujahrs- und Thotfest für den Königssiegler und ... Oberägyptens, Nikauisesi.
+62615	Sei gegrüßt, der am Tage aus dem Horizont aufget, der (du) für dich den Himmel friedlich überquerst bei der Rechtfertigung aller Leute, die ob deines Anblicks jubeln, der geht, wobei er vor ihnen verborgen ist.
+62616	Mögest du dich am Morgen jeden Tages begeben!
+62617	Deine Fahrt ist fest unter deiner Majestät.
+62618	Deine Strahlen sind in ihrem Angesicht, ohne daß man kennen kann.
+62619	Die beiden (sic!) Länder der Götter, hiermit sehen sie alle Schriften von Punt, da man angesichts ihrer die Verborgenen bewertet.
+62620	Du hast dich alleine gemacht, nämlich als sich deine Gestalt über dem Urozean befand.
+62621	Laß mich genauso gehen!
+62622	Und ich gehe.
+62623	Wie deine Majestät, Re, der ohne größeren Herrscher ist, werde ich kein Zurückweichen ausführen.
+62624	Du bist fern um Millionen und Hunderttausende von Meilen.
+62625	Es ist ein kleiner Moment, daß du es tust.
+62626	Du läßt dich nieder, da du die Stunden - Variante: Tage und Nächte - entsprechend vollendest.
+62627	Du hast sie geregelt.
+62628	Mögest du dich (selbst) geben (mit) deinen Armen, Re, da du aus dem Horizont aufgehst"
+62629	Der Herr der Beiden Länder, Nefer-[cheperu]-Re-wa-en-Re, dem Leben gegeben ist; der Herr der Kronen, Echnaton, der groß in seiner Zeit ist.
+62630	Die leibliche Königstochter, die er liebt, Meritaton, die die große königliche Gemahlin N[ofretete], sie [lebe] für immer und ewig, geboren hat.
+62631	Oberst der Polizeitruppe von Achetaton, Mahu, der Gerechtfertigte.
+62632	Der Verwalter des Königsvermögens, der Versorgter beim großen Gott Kai-debehen.
+62633	"Willkommen ist (gekommen in Frieden) Tait in diesem ihrem Namen der 'Herrin von Hetpet', die nach vorn gekommen ist, um die Frevler niederzuwerfen in jenem ihrem Namen der 'Hathor, Herrin von Hut-Nini-Nisut (Herakleopolis)'!"
+62634	"Oh, siehe, ich, Pharao l.h.g, tue das, was du liebst!"
+62635	"Oh, siehe, ich, Pharo l.h.g., tue das, was du lobst!"
+62636	"Oh, 'angenehm Duftender ("der angenehm ist an Duft") im oberen (himmlischen?) Djed(et)'!"
+62637	"O komm, 'Der die Furcht vor sich unter den Verschwörern verbreitet'!"
+62638	Der Königsnoble und Vorsteher der Dolmetscher Hepi.
+62639	Der Vorlesepriester und Schreiber des Gottesbuches Wer-nuu.
+62640	Tausend an Brot, tausend an Bier, tausend an Geflügel.
+62641	Der Versorgte Wer-nuu.
+62642	Tausend an Geflügfel, tausend an Rindern, tausend an Brot.
+62643	Spruch zum Öffnen des Grabes für den Ba und für den Schatten, am Tage herauszugehen, über beide Beine zu verfügen.
+62644	Was zu öffnen ist, steht offen für den Ba, der darin ist.
+62645	Horusauge, das mich fortgenommen hat, das meine [schöne Erscheinung] am Scheitel Res festgesetzt hat.
+62646	(Du) mit weitem Schritt und gestrecktem Knie, bereite mir den Weg, (du) mit großem Bezwingerkörper(?) ("groß an Körper, der niederschmettert").
+62647	Ich [---] sein Vater, der durch seine Stimme seinen Vater geholt hat und die "Große" geholt hat.
+62648	Öffne einen Weg für meinen Ba, der über seine Füße verfügt,
+62649	Er soll den großen Gott sehen [--- im Inn]ern der Barke des Re, der die Bas zählt!
+62650	Mein Ba ist dort ganz vorne unter dem Zähler der Jahre.
+62651	Komm, nimm für mich meinen Ba heraus [---]!
+62652	[---] ich/mein, meinen Schmuck an Res Scheitel.
+62653	Dämmerung ist vor ihnen, die in Osiris Gliedern sind.
+62654	Ihr sollt meinen Ba nicht einsperren!
+62655	Ihr sollt meinen Schatten nicht bewachen.
+62656	Öffnet einen Weg für meinen Ba und Ach [--]!
+62657	Er soll am Tag der Ba-Zählung den Großen Gott im Innern des Schreins sehen!
+62658	Er soll Osiris Rede denen mit geheimen Orten weiterberichten, den Hütern von Osiris Gliedern!
+62659	Es gibt keine, die Bas und Achs bewachen, die den Toten und die Tote wegschließen, die mir Böses angetan haben oder die mir Böses antun werden.
+62660	Geh, der Weg ist für mich und für deinen Ka gemeinsam mit dir, mein Ba!
+62661	Ausgestattete "Verklärte", sie führen dich!
+62662	Du wirst dich an die Spitze der Großen setzen, deren Plätze an der Spitze sind.
+62663	Keine gibt es, die Bas und Achs/"Verklärte" bewachen, die den Toten und die Tote wegschließen.
+62664	Nefertjen[tet].
+62665	Der ... Neferseschemre.
+62666	Der ...Vorsteher aller Arbeiten des Königs ... Neferseschemre.
+62667	Der ... Versorgte Neferseschemre.
+62668	Der ... Vorsteher aller Arbeiten des Königs, Diener des Königs, ... Versorgter durch Anubis, der auf seinem Berg ist, Scheschi.
+62669	Der ... Vorsteher der Aktenschreiber des Königs, Vorsteher der 6 Gerichtshöfe, ... der Versorgte Neferseschemre.
+62670	Der ... Einziger Freund und Vorlesepriester Scheschi.
+62671	Der Fürst und wirkliche Bürgemeister Neferseschemre.
+62672	... Totenopfer [für ihn am] Neujahrstag (Fest), Thot-Fest, Jahresanfang (ein Fest), Großes Fest (ein Totenfest) ...
+62673	Zahlreich sind die Dinge, die Aton geben kann, um sich (selbst) zu erfreuen.
+62674	Sei nicht in Unkenntnis des Unas, Gott, denn du kennst ihn und er kennt dich {er kennt dich}.
+62675	Sei nicht in Unkenntnis des Unas, Re, denn du kennst ihn und er kennt dich.
+62676	Sei nicht in Unkenntnis des Unas, Re.
+62677	Es wird zu dir gesagt: "Größter aller Vergänglichen insgesamt (?)."
+62678	Sei nicht in Unkenntnis des Unas, Thot, denn du kennst ihn und er kennt dich.
+62679	Sei nicht in Unkenntnis des Unas, Thot.
+62680	Sei nicht in Unkenntnis des Unas, In-der-Unterwelt-Befindlicher, denn du kennst ihn und er kennt dich.
+62681	Sei nicht in Unkenntnis des Unas, In-der-Unterwelt-Befindlicher.
+62682	Es wird zu dir gesagt: "Der unversehrt aufwacht."
+62683	Es wird zu dir gesagt: "Dieser $nḫḫ$-Stern."
+62684	Siehe, Unas ist gekommen, siehe, Unas ist gekommen, siehe, Unas ist emporgestiegen.
+62685	Unas ist (aber) nicht von selbst gekommen.
+62686	Es war eine Botschaft, die zu ihm gekommen ist.
+62687	Sein Fährgeld ist auf der großen Fähre nicht genommen worden.
+62688	Es gibt niemand, der ihn von der Kapelle der Großen abweist auf der $msq.t$ der Stern(e).
+62689	Siehe doch, Unas hat die Höhen des Himmels erreicht.
+62690	Er hat seine Kobra in der Abendbarke gesehen.
+62691	Unas ist es, der in ihr rudert.
+62692	Er hat die Uräusschlange in der Morgenbarke erkannt.
+62693	Unas ist es, der sie ausschöpft.
+62694	Die $ḥnmm.t$-Leute haben ihn bezeugt und die Unwetter des Himmels haben ihn mitgenommen, damit sie Unas zu Re emporsteigen lassen.
+62695	Der Vornehme des Königs, sein Bruder Pepy-anchu, der Schwarze.
+62696	Das Tanzen seitens der  Haremsinsassen (Koll.) und das Singen seitens der Sänger für den in der Umgebung Gottes Gutes sagenden und Geliebtes wiederholenden, den Hatia (Rangtitel), Siegler des Königs von Unterägypten, Vorsteher von Oberägypten, großes Oberhaupt des Thinitischen Gaues, großes Oberhaupt von Atfet, den Versorgten bei Matit, der Herrin von Iakmet, Djau.
+62697	Mach schon, sieh den Vorlesepriester und das Vollziehen des Opfers
+62698	Der einzige Freund (des Königs), Vorlesepriester und Oberhaupt Izi.
+62699	Der Sem-Priester und Leiter jedes Schurzes Hem-Re.

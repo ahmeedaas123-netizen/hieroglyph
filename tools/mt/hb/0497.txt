@@ -1,0 +1,100 @@
+49700	Unas ist gegen dich gekommen:
+49701	[Außerdem gab es einen ...] namens [...].
+49702	"[O, ...], schön ist es, für dich Brot zu verarbeiten.
+49703	Angenehm ist es, für dich alles [... ...] zu verarbeiten.
+49704	Was aber wirst du für uns machen lassen (wörtl.: Was aber wirst du veranlassen, daß für uns gemacht wird) [... ...] es?"
+49705	Spruch zur Fahrt in der Barke des Re.
+49706	Ich werde in ihr (Barke) mit Re fahren.
+49707	Ich werde in ihr mit dem "Affen" (=Thot?) fahren.
+49708	Ich werde mich Nuts Wegen nähern, hin zur Treppe der Gesundheit/des Gesunden(sic).
+49709	[Die Übergabe der Urkunde] um zu betrachten.
+49710	Ein/Der Gutsvorsteher [NN].
+49711	--Zerstörung-- der Totenstiftung.
+49712	[Das Betrachten aller Arbeit auf] den Feldern (und in den) Teichen umd Marschen.
+49713	Osiris Pepi Neferkare, Geb hat dir [alle Götter Ober- und Unterägyptens] gegeben, [damit] sie dich [tragen] und damit du Macht über [sie] hast.
+49714	Sie können dich nicht abweisen in ihrem Namen ["die Beiden Schreine"].
+49715	[Osiris] Pepi Neferkare, Horus hat sie dir vereint zugewiesen.
+49716	Osiris Pepi Neferkare, [du bist geschützt], du lebst und bewegst dich jeden Tag hin und her.
+49717	Osiris Pepi Neferkare, es gibt [an dir] nichts, das gestört ist.
+49718	Osiris Pepi Neferkare, du bist der Ka aller Götter.
+49719	Horus hat dich geschützt, [du] bist [sein Ka] geworden.
+49720	Das Auge ist in deinem Kopf hervorgekommen als die oberägyptische Zauberreiche.
+49721	Sei rein in 〈deinen〉 (eigenen) Augen (wörtl.: gemäß der Betrachtung deiner Augen; d.h. wie du es nach deinen eigenen Maßstäben sein solltest)!
+49722	Wenn du dazu in der Lage bist, dann sollst [du deinen Haushalt grün]den.
+49723	[Nimm dir eine Frau, und zwar eine "Herrin] des Herzens" (d.h. eine, die vernünftig ist)!
+49724	(Dann) möge dir ein männlicher Nachkomme (wörtl.: männlicher Sohn) geboren werden. ⏎ (Pause: Strophenende)
+49725	Bildest du dein Haus für 〈deinen〉 Sohn, so hast du (zugleich) einen Ort erschaffen, an dem du (für immer) sein wirst.
+49726	[Mache dein Haus] der Nekropole (d.h. dein Grab) [hervorragend]!
+49727	Hat man akzeptiert, daß der Tod für 〈uns〉 erniedrigend ist, so hat man akzeptiert, daß das Leben [für uns erhaben ist]. (?)
+49728	Die Namen der Hüter der 7 Tore kennen.
+49729	Der Hüter des ersten Tors: "Gesicht nach unten, Vielgestaltiger"
+49730	Der Hüter des zweiten Tors: "Stirn-Vorstrecker"
+49731	Der Name seines Anmelders: Wsꜥꜣw(?)
+49732	Der Name seines Wächters: "Mit wachem Verstand"
+49733	Der Name seines Anmelders: "Großgesicht, der den Wüterich abwehrt"
+49734	Der Name seines Wächters: "Antworter"
+49735	Was bei Tagesanbruch des Fest(tag)es auszuführen ist.
+49736	Oh ihr Hüter der 7 Tore, die die Tore über Osiris machen(?)*, die ihre Tore bewachen, oh, die jeden Tag den Bedarf bei den Türen des Osiris melden, Osiris NN, gerechtfertigt, kennt euch und kennt eure Namen!
+49737	Er ist einer, der in Rasetjau geboren ist, der die Götter leitet, der dem Horizontherrn "Verklärung" gibt.
+49738	Osiris NN, gerechtfertigt, hat in Rasetjau Beifall entgegengenommen, als die Götter als Hofstaat um Osiris über den Horizont geleitet wurden.
+49739	Osiris NN, gerechtfertigt, ist ein "Verklärter", Herr der "Verklärten".
+49740	Der "Verklärte", den ich, Osiris NN, gerechtfertigt, machen werde, jener wird existieren.
+49741	Osiris NN, gerechtfertigt, ist der Ausrichter des Monatsfestes, der am Vollmondfest meldet.
+49742	Oh, Osiris NN, gerechtfertigt, das Horusauge, das Horus gab und das Thot gab in der Nacht, möge umwandeln!
+49743	Er möge den Himmel in Triumph und in Frieden überfahren!
+49744	Er möge in der Barke fahren!
+49745	Siehe, dieser Osiris NN, gerechtfertigt, ist der Gewaltigen und dem Großen um der Maat willen gegeben.
+49746	Der Abscheu des Osiris ist das Erdaufhacken.
+49747	Der Schutz des Osiris NN, gerechtfertigt, ist der Schutz des Horsemsu-Re, für den sein Verstand gehandelt hat.
+49748	Osiris NN, gerechtfertigt, hat dort in Besitz genommen (?).
+49749	Es wird nicht von dem Tor abgewehrt werden.
+49750	Osiris NN, gerechtfertigt, ist der Ausstatter Rutis.
+49751	Osiris NN, gerechtfertigt, gehört zum Gefolge des Chontamenti als tägliches Ereignis jeden Tages.
+49752	Seine Felder liegen im Opfergefilde unter denen, die die Kundigen (sic) kennen, unter denen, die für Osiris die Speisen herstellen.
+49753	〈Osiris〉 NN, gerechtfertigt, ist ein Schreiber an Thots Seite unter den Opferbereitern.
+49754	Anubis überweist die Opferempfänger ("Zugehörigen der Opferspeisen").
+49755	Osiris NN, gerechtfertigt, begleitet ihn.
+49756	Es gibt keinen, der ihn von ihm (Anubis) entführt durch die Beutemacher ("Zugehörigen der Beute").
+49757	Osiris NN, gerechtfertigt, ist wohlbehalten, wie der Horizont des Himmels unzugänglich ist.
+49758	Osiris NN, gerechtfertigt, ist am Horizonttor angekündigt.
+49759	Die Götter jubeln ihm zu beim Nahen des Osiris NN, gerechtfertigt.
+49760	Die Torhüter werden ihn nicht attackieren.
+49761	Osiris NN, gerechtfertigt, ist der Geheimgesichtige im Innern des "Palastes" inmitten des Heiligtums des Gottes, des Herrn der Unterwelt, bei diesen Toren, in das (sc. Heiligtum) Osiris NN, gerechtfertigt, hinter Hathor gelangen will.
+49762	Osiris NN, gerechtfertigt, ist einer, der den Weg bahnt, der Re die Maat darbringt, der die Gewalt des Apophis verjagt.
+49763	Osiris NN, gerechtfertigt, ist es, der das "Firmament" öffnet, der die beiden(?) Manschaft(en?) des Re belebt.
+49764	Dieser Osiris NN, gerechtfertigt, läßt Opfergaben zu dem Ort aufsteigen, der unter ihm ist.
+49765	Osiris 〈NN〉 hat veranlaßt, daß die Barke einen schönen Lauf 〈voll〉füh〈rt〉.
+49766	Ein schöner Weg ist dem Osiris NN, gerechtfertigt, bereitet, so daß er also herausgehe.
+49767	Er ist ein Herr der wsr.t-Macht.
+49768	Osiris NN, gerechtfertigt, kennt die Beruhigtheit im Horizont, nämlich als ein Großer über euch.
+49769	Bereitet eurem Herrn den Weg, dem Osiris NN, gerechtfertigt!
+49770	Zu sprechen über dieses Bild, das als Malerei ("Schriftstück") mit nubischem Ocker über das Kollegium der Barke des Re gemalt ist.
+49771	Opfert vor ihnen für euch Brot, Bier, eine große Opferspende und Weihrauch über dem Feuer!
+49772	Eine Belebung dieses "Verklärten", indem er vor sie gesetzt ist.
+49773	Du wirst (dadurch) veranlassen, daß er zu jedem Tor mit diesen Göttern gelangt.
+49774	Etwas, das am Eingang jedes Tores zu sprechen ist bei seinem Opfer für jedes davon in Form von Vorderschenkeln und einem Stier von der roten Rinderart.
+49775	Bringe ihnen 7 Schalen dar!
+49776	Etwas, das zu sprechen ist, wenn jedes einzelne abgewischt ist nach Ausführung des Auszuführenden bei der Herstellung dieses Bildes, wenn die 4. Stunde am Tag begonnen(?) hat ("herausgegangen ist").
+49777	Hüte dich sehr - zweimal - vor dem Mittag(sstand) am Himmel!
+49778	Du sollst diese Buchrolle ausführen, ohne zuzulassen, daß sie irgendein Auge sieht!
+49779	Es bedeutet, den Gang eines "Verklärten" in Himmel, Erde und im Totenreich zu weiten.
+49780	Denn es ist nützlich für den "Verklärten", für den es getan wird.
+49781	Die Angelegenheiten seinesbezüglich werden dauern an diesem Tag - als etwas millionfach wirksam erwiesenes.
+49782	Nun aber, wenn du dies tust, dann bist du bewandert in den Schriften.
+49783	Was die {Schriften und Listen} 〈Schreiber und Gelehrten〉 seit der Zeit derer, die nach den Göttern entstanden sind, angeht, diejenigen, die das, was kommen würde, ankündigten/vorhersagten - (und) es ist geschehen -: ihr Name ist fest bis in Ewigkeit.
+49784	(Und doch) sind (auch) sie (dahin)gegangen:
+49785	Sie haben ihre Lebenszeit vollbracht
+49786	(und) alle ihre Verwandten sind vergessen worden.
+49787	Sie haben sich keine Pyramiden aus Metall/Kupfer errichtet, (mit) zugehörigen (Grab)stelen aus (Meteor)eisen.
+49788	Sie wußten nicht Erbe zu hinterlassen, bestehend aus [ihren (?)] Kindern, [die sich ihrer erinnerten (?)] beim Aussprechen ihrer Namen.
+49789	(Aber) sie haben sich Erben gemacht, bestehend aus den Schriften und den Weisheitslehren, die sie verfaßt haben.
+49790	Die Weisheitslehren sind ihre Pyramiden;
+49791	Die Schreibbinse ist ihr Sohn;
+49792	Die Steinoberfläche (wörtl.: Rücken des Steines) ist (ihre) Frau.
+49793	(Denn) was den Schreiber angeht: er ist ihr Oberhaupt.
+49794	Man hat für 〈sie〉 Tür〈e〉 und (Grab)häuser errichtet:
+49795	sie sind aufgelöst/aufgegeben.
+49796	Ihre (Grab)stelen sind mit Erde bedeckt;
+49797	Ihre Gräber sind vergessen.
+49798	(Aber) ihr Name wird ausgesprochen wegen ihren Buchrollen, die sie verfaßt haben, als sie noch existierten.
+49799	Vollkommen ist die Erinnerung an ihn 〈als〉 den, der sie verfaßt hat, in Zukunft und bis in Ewigkeit.

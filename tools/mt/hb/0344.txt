@@ -1,0 +1,100 @@
+34400	Die Schreiber sind allesamt versammelt in Ermangelung an einem Weisen unter ihnen.
+34401	"Du bist ein erfahrener Schreiber.
+34402	Mein Freund, entscheide schnell für uns!"
+34403	Man hat einen einzigen (nämlich dich) an diesem Ort gefunden, um (den Ruf von) weiteren 30 (Schreibern?) zu vergrößern.
+34404	Laß nicht zu, daß man über dich sagt, daß es etwas gibt, das du nicht weißt.
+34405	Hallo Mapu (oder: Wer-du-auch-bist), (du) aufmerksamer/wachsamer Schreiber, der an der Spitze des Heeres steht, ⏎ mit ausgezeichneter Stellung am großen Doppeltor, ⏎ (und) mit eleganter Verbeugung unter dem (Erscheinungs)fenster!
+34406	Ein Obelisk ist neu angefertigt worden, ⏎ graviert auf den Namen seiner Majestät LHG, ⏎ von 110 Ellen (Länge) an der Pfeilerkante (wörtl.: Pfeiler der Nase).
+34407	Der Umfang seiner Unterseite/seines unteren Endes (d.h. die Grundfläche) beläuft sich auf 7 Ellen (Länge) an allen seinen Seiten.
+34408	(Denn) siehe, man hat sie schon erwartet.
+34409	Bereite den Weg für den (Kron)prinzen!
+34410	Das Kind (oder: das Abbild) der Sonnenscheibe ist eingetroffen (oder: Mesaton nähert sich).
+34411	Entscheide für uns den Bedarf an Menschen, die ihm unterstellt sein werden.
+34412	(Denn) siehe, du bist derjenige, der sie/es dir ausgesucht hat.
+34413	Mach dich auf den Weg! Vorwärts!
+34414	Siehe, du sollst dich auf den Weg machen.
+34415	Ich will dein Herz froh sein lassen.
+34416	Ich habe anfangs wie du [ge...].
+34417	Laß uns gemeinsam in die Schlacht ziehen (wörtl.: die Truppen aufstellen), ⏎ weil mein Herz erprobt (wörtl.: geprüft) ist und meine Finger gehorchen, ⏎ so daß 〈ich〉 (in dem Maße) weise bin, wie du in die Irre gehst.
+34418	(Und) weine nicht (so verzweifelt?)!
+34419	Du sollst Leute damit beauftragen, Kiste〈n〉 anzufertigen, um Briefe in sie hineinzulegen.
+34420	(Denn/aber) siehe, du bist derjenige, der sie/es sich ausgesucht/verlangt hat.
+34421	Sie (die Statue) beträgt 30 Ellen (in der Länge/Höhe), ausgestreckt auf dem Boden, mit einer Breite (von) 20 Ellen, ⏎ so daß (?) 〈sie〉 an 100 (?) $šmm.t$-Kammern/Gängen(?), die mit Flußufersand gefüllt sind, vorbeigeht (?).
+34422	Es ist dir (als Aufgabe) vorgesetzt worden, in Erfahrung zu bringen, was sich davor (d.h. vor der Statue?) befindet (oder: was einem bevorsteht?).
+34423	(Zwar) sind sie motiviert (wörtl.: ist ihr Herz rechtschaffen), (jedoch) ist ihr Herz (zu) klein, um es schon vor Anbrechen der Mittagszeit abgetragen/abgerissen zu haben.
+34424	(Sobald) die Statue an ihrem Platz aufgestellt werden wird, wird MAN (d.h. der König) wünschen, sie in schönem Zustand zu sehen.
+34425	(Du) Fackel in der Dunkelheit an der Spitze der $mnfꜣ.t$-Truppen - wobei er (?) ihnen leuchtet:
+34426	Du bist mit einem Auftrag nach Djahi (Palästina oder Palästinensische Küste?) geschickt an der Spitze des siegreichen Heeres, ⏎ um jene Aufständischen niederzutrampeln, die man Na'aruna nennt.
+34427	Die Anzahl der Leute ist (aber) zu zahlreich/viel für dich (oder: die Berechnung der Leute ist (aber) zu aufwendig für dich).
+34428	Zudem sind die Sachen (d.h. der Proviant) zu wenig für sie:
+34429	Das Heer ist zu zahlreich.
+34430	Die Sachen (d.h. die Lebensmittel) sind unzureichend (oder: zu niedrig eingeschätzt), ebenso wie das, was du von (?) ihnen (?) abgenommen hast (oder: das, was du mit (?) ihnen (dem Heer?) mitgenommen hast).
+34431	Du hast ihn (den Proviant) in Empfang genommen, (so daß er jetzt) im Feldlager liegt.
+34432	Die $mnfꜣ.t$-Truppe steht bereit und ist gerüstet.
+34433	Das, was einem jeden Mann zusteht, ist für seine Hand bestimmt.
+34434	Die Schasu-Beduinen beobachten (schon) mit diebischen Absichten.
+34435	(und) das Feldlager ist heiß/aufgeheizt.
+34436	Es wurde gesagt (?): "(Es ist) Zeit zum Aufbruch (wörtl.: des Aufbruchs)."
+34437	Was soll das: "Es gibt überhaupt [k]ein(e) Brot(ration)"?
+34438	Was soll das doch, Mapu (oder: Wer-du-auch-bist), daß Du uns schlägst, obwohl (gerade) Du (doch) ein erfahrener Schreiber bist?!
+34439	Aus Mangel an einem Schreiber vom Herrscher LHG, kommst du (erst) dazu, als (schon) sechs (?) Stunden vom Tag vergangen sind, die Nahrung herauszugeben.
+34440	Daß Du (dich) dazu gebracht hast, uns zu schlagen: Das ist keine schöne Sache!
+34441	Siehe, 〈sie〉 werden dich (gewiß) belohnen mit dem, wonach sie verlangen (d.h. die provozierenden Sticheleien führen zu "Belohnungen", d.h. Reaktionen).
+34442	So wie du es wünschtest, hast du dich beladen.
+34443	"ICH bin ein Schreiber und ein Maher-Elitesoldat", so hast du des Weiteren beim Reden gesagt.
+34444	Wenn es etwas Wahres gibt in dem, was du gesagt hast, ⏎ dann komm nach draußen, damit du geprüft wirst.
+34445	Du sollst die Zügel loslassen und du sollst den Bogen nehmen, ⏎ damit wir sehen können, was deine Hand hinbekommt.
+34446	Ich will dir das Wesen des Maher-Elitesoldaten erklären.
+34447	Ich will dich sehen lassen, was es für ihn zu tun gibt.
+34448	Du hast dich nicht in das Land Chatti begeben.
+34449	〈Die〉 Koniferen, sie haben den fernen Himmel erreicht.
+34450	Auf! Komm (?), damit [du] (den Ort) [_]barati [siehst].
+34451	Du bist seine (des Ortes?) Anhöhe (?) hinaufgestiegen (?; oder: Du hast gezaudert(?) vor seinem Aufstieg/dem ihn Hinaufsteigen(?)), ⏎ nachdem du [seinen] Str[om] ihretwegen (wegen der Anhöhe?) überquert hattest.
+34452	Dein Streitwagen liegt an/auf deiner Schulter.
+34453	Du bist aufgewacht, als es die Stunde des Aufbrechens/Aufbruchs nach (wörtl.: von, aus) einer schlimmen Nacht (oder: in der allzu kurzen Nacht) war, wobei du zum Anschirren ganz alleine warst -
+34454	Kein Bruder ist zum Bruder gekommen (um zu helfen).
+34455	Das Pferd ist losgebunden;
+34456	(und) der/das [...] ist in der Nacht abhanden gekommen (oder: zurückgewichen);
+34457	Deine Kleider wurden gestohlen.
+34458	Ihm ist bewußt geworden, was er getan/angerichtet hatte (nämlich Schlafen, statt Wache zu halten), so daß (?) er den (übriggebliebenen) Rest genommen hat.
+34459	Er ist denen, die böse sind, beigetreten (d.h. zum Feind übergelaufen);
+34460	Er ist in die Sippen der Schasu-Beduinen aufgenommen (wörtl.: vermischt);
+34461	Er hat sich das Aussehen eines Asiaten gegeben.
+34462	Der Feind (Kollektiv) ist gekommen, um auf diebische Weise zu marodieren(?).
+34463	〈Man〉 hat dich übermüdet vorgefunden.
+34464	(Und doch) haben sie deine Sachen (weg)getragen.
+34465	(Da) bist du (wirklich) zu einem voll ausgerüsteten Maher-Elitesoldaten ausgewachsen!
+34466	Du sollst dich ans Ohr fassen (und aufmerksam zuhören)!
+34467	Ich will dir von einer anderen geheimnisvollen Stadt erzählen: Ihr Name ist Byblos.
+34468	Wie sieht sie aus? (Wie ist) ihre Göttin?
+34469	(Das ist) ein weiterer Fall (für den gilt): Du hast sie (die Stadt) nicht betreten!
+34470	Man sagt: (Es gibt) eine weitere Stadt im Meer (oder: Man spricht von einer weiteren Stadt im Meer):
+34471	In/mit den Baris-Schiffen wird Wasser zu ihr gebracht.
+34472	Sie ist reicher an Fischen als an Sand.
+34473	Wer wird ihn ausfüllen (oder: bewältigen?)?
+34474	Wie sieht sein Fluß (gemeint: der Jordan) aus?
+34475	Belehre mich bitte doch über seinen (des Soldaten) Weg.
+34476	Weiche nicht davor zurück, (uns) zu belehren (wörtl.: weiche nicht vor deiner Belehrung zurück)!
+34477	(Sondern) führe uns das Wissen über sie (die Städte) zu!
+34478	Komm, damit ich dir andere/weitere Städte nenne, die oberhalb (?) von ihnen liegen.
+34479	(Es ist) die Stätte, die ein/das Schlachtgetümmel aller Helden gesehen hat.
+34480	Du hast den Bogen gegriffen;
+34481	Es gibt unter ihnen welche von 4 Ellen [2,09m] und von 5 Ellen [2,62m] 〈von〉 ihrer Na〈se〉 bis zum {Fußbereich (?)} 〈Fuß〉.
+34482	(Es sind Leute) mit grimmigen Gesichtern. Ihr Herz pflegt nicht milde zu sein;
+34483	{Entscheide dich} 〈Du hast dich entschieden〉, vorwärts zu gehen, obwohl du den Weg nicht kanntest.
+34484	Dein Ba liegt auf deiner Hand (d.h. du bist halb tot vor Angst).
+34485	(Und) das Gebirge steht an auf deiner anderen (Seite).
+34486	Dein Streitwagen liegt auf seiner Seite.
+34487	Falls es (das Pferd) in die Tiefe geworfen wird, dann bleibt dein "Handholz" (Kummet?, Achse?, Speichenkranz?, Nabe?) entblößt/ungeschützt zurück (?) (Var.: ..., dann hüte dich [... zurückzulassen?]).;
+34488	Du müßtest das Gespann ausschirren, um das "Handholz" (Kummet?, Achse?, Speichenkranz?, Nabe?) {oberhalb von} 〈mitten in〉 dem Engpaß zu {töten} 〈erneuern〉.
+34489	(Aber) 〈du〉 bist nicht kompetent in der Art es (das "Handholz") zusammenzubinden.
+34490	Das Gespann ist (schon) zu schwer, um es (das Holzteil) aufzuladen/zu transportieren.
+34491	Dein Herz hat die Nase voll.
+34492	Du hast dich aufgerafft, um davonzutrotten.
+34493	Der Himmel ist (jetzt) offen (d.h. du kommst im Freien und bist nicht mehr im Gebüsch).
+34494	Daher wähnst du (zwangsläufig) den Feind hinter dir.
+34495	Du hast eine schmerzhafte Erfahrung gemacht (wörtl.: einen schmerzhaften Geschmack gesehen).
+34496	Du hast (das Herrschaftsgebiet der Stadt) Joppe betreten.
+34497	Du hast das $šꜣ$-Land (Wiese oder Gartenland) blühend zu seiner (Jahres)zeit vorgefunden.
+34498	Du hast das (sprichwörtliche) schöne Mädchen gefunden, das die Weingärten hütet.
+34499	Sie hat dich zu sich gesellt als (ihr) (Liebes)partner (d.h sie hat dich verführt).

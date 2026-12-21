@@ -1,0 +1,100 @@
+83800	Werde damit verbunden; es wird veranlasst, dass es von selbst aufbricht.
+83801	Langbohnen, $[bs]bs$-Pflanze/Frucht, Johannisbrotfrucht, Rizinussamen, […], $šꜣms$-Pflanze (Pyrethrum?), Früchte der $ḏꜣjs$-Pflanze.
+83802	Werde der Mann [damit] beräuchert.
+83803	Werde gegeben auf sieben Töpferscheiben, nachdem es im Feuer erhitzt worden ist; werde mit Pflanzenschleim (und) dem Urin einer Jungfrau abgelöscht.
+83804	Werde 〈ins〉 Feuer gegeben;
+83805	Werde (der Mann damit) beräuchert.
+83806	Honig, frisches Behenöl, unterägyptisches Salz, Urin einer Jungfrau, Kot eines Esels, Kot eines Katers, Kot eines Schweines, $jnnk$-Pflanze (Konyza?), "Stechholz".
+83807	Werde zu einer einheitlichen Masse zerrieben.
+83808	$njꜣjꜣ$-Pflanze (Minze?).
+83809	Werde fein in Behenöl zerrieben.
+83810	(Dazu) „Großer-Schutz“-Mineral.
+83811	Räuchermittel zum Beseitigen eines Toten (oder) einer Toten:
+83812	Beginn von dem, was man macht (als) Räuchermittel, in Zusammenstellung (o.ä.):
+83813	Ein anderes (Heilmittel) zum Entfernen eines ⸢Toten⸣ im Ohr:
+83814	Räuchermittel zum Beseitigen der Krankheitsauslöser (?) bei jedweder Krankheit:
+83815	Werde der Mann damit geräuchert und gesalbt.
+83816	"Stechholz".
+83817	"Stechholz", Wachs, „Großer-Schutz“-Mineral, $njꜣjꜣ$-Pflanze (Minze?), „Spitzer-Stein“-Mineral, Fett vom Kleinvieh.
+83818	Werde auf das Feuer gegeben.
+83819	Werde damit beräuchert.
+83820	Ein anderes (Heilmittel) für einen Gestochenen:
+83821	Unterägyptisches Salz, Bodensatz von süßem Bier.
+83822	Salbmittel, das hergestellt wird, (um) die $šmm.t$-Hautentzündung zu beseitigen:
+83823	Werde in Honig zerrieben.
+83824	Fett der Eidechse.
+83825	Werde der Mann damit intensiv gesalbt.
+83826	Ein Beseitigen jeder bösen Sache (bewirkt es).
+83827	Werde gekocht in Fett / Öl.
+83828	Werde in frischem Behenöl zerrieben.
+83829	Frisches Myrrhenharz, Ocker, Milchsaft der Sykomore, "Stechholz".
+83830	Werde eingeschlossen in Fett / Öl.
+83831	Kerne (?) der $ḥmꜣ.yt$-Frucht: 1/8 (Dja), Mehl der Johannisbrotfrucht: 1/8 (Dja), Öl / Fett: 1/8 (Dja), $jbr$-Öl: 1/4 (Dja).
+83832	Werde auf Sellerie gelegt.
+83833	Früchte der $twn$-Pflanze: 1 (Dja), Blätter der Sykomore: 1 (Dja), Myrrhenharz: 1/16 (Dja), Ocker: 1/32 (Dja), Wachs: 1/8 (Dja), Weihrauchharz: 1/64 (Dja), Honig: 1/8 (Dja).
+83834	Bestes Salböl, Zyperngras (?).
+83835	$kꜣkꜣ$-Pflanze, nachdem sie (mit Wasser?) übergossen worden ist, süßes Fett, frisches Weihrauchharz.
+83836	Werde der Mann viele Male gesalbt.
+83837	Vorzüglich.
+83838	Eine andere Salbe ⸮…?:
+83839	Schweinefett.
+83840	Was gemacht wird als Salbe (für) einen Mann, der unter dem Schatten eines Toten ist, (um) gänzlich (lit.: von der Erde) zu beseitigen die Krankheit:
+83841	Werde eingeschlossen in einer Masse.
+83842	$jšd$-Frucht, "Stechholz", Honig, Dickmilch, Milch.
+83843	Wenn irgendwelche schmerzende Stellen (damit) gesalbt werden, werden sie sogleich gesund.
+83844	Fett vom Kleinvieh, Honig.
+83845	Wurzel der $ḫꜣs.yt$-Pflanze, "Haarfrucht".
+83846	Werde zerrieben; werde in Bier vermischt.
+83847	Werde getrunken; werde ausgespien.
+83848	Werde in Pflanzenschleim gekocht.
+83849	Werde vom Mann getrunken; werde ausgespien.
+83850	Salbmittel zum Beseitigen der $ns.yt$-Krankheit / des $ns.yt$-Krankheitsdämons:
+83851	Was man macht für einen Mann, der von der $nsy.t$-Krankheit / dem $nsy.t$-Krankheitsdämon befallen ist, die / der von außen eingedrungen ist:
+83852	Werde (der Mann) damit gesalbt.
+83853	Werde gekocht; werde durchgepresst.
+83854	Werde in Honig gekocht.
+83855	"Haarfrucht", Zyperngras (?), $šꜣšꜣ$-Frucht, „Großer-Schutz“-Mineral, Milch vom Menschen.
+83856	Werde jeden Morgen vom Mann getrunken.
+83857	Was man vor dem Schlafen Gehen tun soll:
+83858	Zyperngras (?), "Haarfrucht", $šꜣšꜣ$-Frucht, Honig.
+83859	Werde vor dem Schlafen Gehen getrunken.
+83860	Heilmittel zum erfolgreichen (lit.: wirklichen) Behandeln des Herzens:
+83861	Feigen: 1, Ocker: 1/32 (Dja), Blätter der Dornakazie: 1/32 (Dja), Honig: 1/64 (Dja), Wasser: 1/16+1/64 (Oipe = 5 Dja).
+83862	Heilmittel zum Beseitigen eines Ein-Tages-Geschwulstes:
+83863	Ein Entleeren des Magens (bewirkt das).
+83864	Heilmittel zum Beseitigen der $jn.wt$-Keime (?) der Krankheitsauslöser (?) aus dem Kopf und jedwedem Körperteil:
+83865	Feigen: 1/8 (Dja), Weintrauben / Rosinen: 1/8 (Dja), Datteln: 1/8 (Dja), Gummi: 1/16 (Dja), Wasser: 1/64 (Oipe = 1 Dja).
+83866	Fettes Fleisch: die Hälfte von 1/64 (Oipe = 0,5 Dja), Wein: 1/64 (Oipe = 1 Dja), Dattelsirup: 1/4 (Dja), die zwei Hälften der $psḏ$-Schoten/Hülsen: 1/4 (Dja), frisches Brot: 1/8 (Dja), Wacholderbeeren: 1/32 (Dja), Weihrauchharz: 1/64 (Dja), Kreuzkümmel: 1/64 (Dja), $jnnk$-Pflanze (Konyza?): 1/8 (Dja), süßes Bier: 1/16 (Oipe = 4 Dja).
+83867	(Wenn) er es getrunken hat, dann werde veranlasst, dass er eine kurze Zeit mit Hin- und Herlaufen zubringt.
+83868	Werde damit gesalbt, nachdem mehrmals getrunken worden ist.
+83869	Ein Abtöten der Krankheitsauslöser (?) in den Beinen (bewirkt es).
+83870	Ein anderes (Heilmittel) zum Beseitigen von Schmerzen in den Unterschenkeln:
+83871	Werde gemischt in Fett / Öl.
+83872	Heilmittel zum Beseitigen von Schwellungen an den Beinen:
+83873	$mjmj$-Körnerfrucht, Honig, Wein.
+83874	〈Werde〉 damit 〈verbunden〉.
+83875	$šꜣšꜣ$-Frucht, Natron, Honig.
+83876	Natron, süßes Fett, Flüssigkeit der Dattelpresse.
+83877	Blätter der Dornakazie, Ocker, Fett / Öl.
+83878	Früchte der $twn$-Pflanze, Natron, Honig.
+83879	Früchte der $twn$-Pflanze, Erbsen, Honig.
+83880	Feigen: 1/8 (Dja), Weintrauben / Rosinen: 1/16 (Dja), Kreuzkümmel: 1/64 (Dja), Blätter der Dornakazie: 1/64 (Dja), roter Ocker: 1/64 (Dja), $njꜣjꜣ$-Pflanze (Minze?): 1/32 (Dja), $gngn.t$-Pflanze (Rauke?): 1/8 (Dja), süßes Bier: 1/8 (Dja).
+83881	Flüssigkeit der Gerste.
+83882	Eindickung bis 6/64 (Oipe = 6 Dja).
+83883	Heilmittel zum Veranlassen, dass alle Schleimstoffe abgehen, die umherziehen im Fleisch des Mannes:
+83884	Werde nacht dem Tau ausgesetzt.
+83885	Diese zerstoßene Gerste werde gewaschen (d.h. eingeweicht); werde veranlasst, dass das gesamte Heilmittel nachts dem Tau ausgesetzt ist.
+83886	Früh am Morgen gibst du es in einen Kessel zusammen mit fünf Hin Wasser.
+83887	Werde getrunken, vier Tage lang
+83888	Heilmittel zum Beseitigen von Schleimstoffen, wenn sie Leiden verursachen in der $šm.w$- oder der $pr.t$-Jahreszeit in irgendwelchen Körperteilen:
+83889	Werde in süßem Bier zerstoßen.
+83890	Heilmittel zum Beseitigen von Schleimstoffen, wenn sie Leiden verursachen in irgendwelchen Körperteilen in der $pr.t$-Jahreszeit:
+83891	Blätter des Christdorns: 1/64 (Oipe = 1 Dja), Blätter des "Stechholzes": 1/64 (Oipe = 1 Dja), Brei (aus Datteln): 1/4 (Dja), Fett des Rindes: die Hälfte von 1/64 (Oipe = 0,5 Dja); Sägemehl der Konifere: 1/64 (Oipe) = 0,5 Dja)
+83892	Heilmittel zum Beseitigen von Schleimstoffen, wenn sie Leiden verursachen an der Unterseite der rechten oder linken Brust:
+83893	Ein anderes (Heilmittel) zum Herausholen von Schleimstoffen durch Ausscheiden (= Urinieren):
+83894	„Erdhaar“-Frucht: 1/8 (Dja), süßes Bier: 1/64 (Oipe = 1 Dja).
+83895	„Erdhaar“-Frucht: 1/8 (Dja), Honig: 1/4 (Dja).
+83896	„Erdhaar“-Frucht: 1/8 (Dja), Honig: 1/4 (Dja), Milch: 1/64 (Oipe = 1 Dja).
+83897	$ꜥꜥꜣm$-Pflanze: 1/32 (Dja), Mehl der Johannisbrotfrucht: 1/8 (Dja), Honig: 1/8 (Dja), „Erdhaar“-Frucht: 1/8 (Dja).
+83898	Werde gegessen, einen Tag lang.
+83899	Wein: 1/64 (Oipe = 1 Dja), Honig: 1/8 (Dja), „Erdhaar“-Frucht: 1/8 (Dja).

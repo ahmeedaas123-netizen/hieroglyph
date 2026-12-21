@@ -1,0 +1,100 @@
+83200	(siehe Wortübersetzungen)
+83201	Spruch, um als Lotusblume Gestalt anzunehmen
+83202	Von Osiris NN, gerechtfertigt in Frieden, zu sprechen:
+83203	Oh du ("diese") Lotusblume dieses Bildes des Nefertem, ich bin ein Mann!
+83204	Ich 〈kenn〉e 〈die〉se Sprüche.
+83205	Ich kenne den Namen derer, die unter den Göttern da sind, den Herren des Totenreichs.
+83206	Möget ihr mich die Götter sehen lassen, die die Unterwelt leiten!
+83207	Möget ihr mir doch einen Platz im Totenreich zuweisen, an der Seite der Herren des Westens!
+83208	Ich habe meinen Platz im "Heiligen" (Land) eingenommen.
+83209	Möge ich in Gegenwart der Herren der Ewigkeit "Zählungen" (=Opfergaben) entgegennehmen!
+83210	Mein Ba möge zu jedem Ort herausgehen, den er gewünscht hat, ohne daß er vor der Großen Neunheit abgewiesen wird!
+83211	Pepi Neferkare wird auf jener östlichen Seite des Himmels emporsteigen, auf der die Götter geboren werden.
+83212	Wie Horus, wie der Horizontische wird Pepi Neferkare geboren werden.
+83213	Die Schwester des Pepi Neferkare ist Sothis, der Abkömmling des Pepi ist der Morgendliche Gott.
+83214	Pepi Neferkare hat die wohlausgestatteten, durch ihren Mund Verklärten auf den beiden Ufern des $zḥzḥ$-Vogel-Sees sitzend angetroffen, dem Trinkplatz eines jeden wohlausgestatteten, durch seinen Mund Verklärten.
+83215	"Wie ist dir denn dies geschehen", sagen sie zu Pepi Neferkare, nämlich die wohlausgestatteten, durch ihren Mund Verklärten, "dass du zu diesem Platz gekommen bist, der erhabener ist als jeder (andere) Platz?"
+83216	Pepi Neferkare ist zu diesem Platz gekommen, der erhabener ist als jeder (andere) Platz, (weil:)
+83217	Pepi Neferkare wird auf jener östlichen Seite 〈des〉 Himmels emporsteigen, auf der die Götter geboren werden.
+83218	Wie Horus, wie der Horizontische ist Pepi Neferkare geboren worden.
+83219	Jubel für Pepi Neferkare, Jubel für den Ka des Pepi Neferkare!
+83220	Die Schwester des Pepi Neferkare ist Sothis, der Abkömmling des Pepi Neferkare der Morgendliche Gott.
+83221	Pepi Neferkare wird von dem essen, wovon ihr esst.
+83222	Pepi Neferkare wird von dem leben, wovon ihr lebt.
+83223	Pepi Neferkare wird sich mit dem kleiden, womit ihr euch kleidet.
+83224	Pepi Neferkare wird sich mit dem salben, womit ihr euch salbt.
+83225	[Pepi]/[Neferkare] wird an der Spitze der großen Kapelle sitzen und Pepi Neferkare wird jedem wohlausgestatteten, durch seinen Mund Verklärten Befehle erteilen.
+83226	Weihrauch (als) Brandopfer(aufs) Feuer, 1;
+83227	zwei Beutel mit grüner Augenschminke, 2, (und) mit schwarzer Augenschminke;
+83228	die Opfergabe, die in der breiten Halle befindlich ist, 1;
+83229	ein Krug mit Dsrt-Getränk, 1, (und) mit Bier der xnms-Bierart, 1;
+83230	Frühstück: Sns-Gebäck, 1;
+83231	zwei HTw-Brote, 2;
+83232	[Das Singen zur Ha]rfe.
+83233	Das Harfe[spielen.]
+83234	Das Flötespi[elen].
+83235	Ein Totenpriester; ein Totenpriester.
+83236	Der Kapitän der Schiffsmannschaft Chat...
+83237	Mehl des Abeb
+83238	Und er sagt ... diese Scheffel Emmer.
+83239	(Adresse:) Der Tempelschreiber Horemsaf.
+83240	Osiris Neith, ich habe dir das Horusauge gebracht/hiermit bringe ich dir das Horusauge, das er genommen hat, an deine Stirn.
+83241	Osiris Neith, mögest du zu mir hinabsteigen.
+83242	Das Backen und Schlagen des Chadju-Brotes.
+83243	Der Aufseher der Priester Qereri.
+83244	Der vollkommene Gott, der Sohn des Osiris, der Schützer des Wenennefer, der nützliche Nachkomme des Herrn des Totenreiches, ... als er herausgekommen ist aus dem Leib - überreicht wurde seine Königsherrschaft von den zwei Armen der Isis, der Gottesmutter.
+83245	Es ist Re, der seine Majestät erzeugt hat.
+83246	Er ist es, der seine Schönheit erschaffen hat.
+83247	Er erwählte ihn aus Millionen von Männern, um König von OÄ und UÄ auf seinem Thron zu sein.
+83248	Er formte ihn zu einem Starken ... ein Vornehmer - (ja) jeder Gott ist am Jubeln über ihn.
+83249	Geschaffen (wurde?) ... für ihn (alles) das, was bei ihm  existiert.
+83250	Was die Sonne umkreist ist unter seiner Aufsicht.
+83251	Die Götter haben sich vereinigt, um ihn zu schützen und um das Herz des Wennefer zu erfreuen.
+83252	Sie haben ihn eingeführt in den prächtigen Palast.
+83253	Sie freuten sich mit den Worten: Willkommen, Sohn des Wennefer.
+83254	Du wirst der Erbe des Beschützer seines Vaters, des  Osiris Chontamenti, sein.
+83255	Das Herz des Herrn der Nekropole ist erfreut, wenn es dich sieht auf der Thronestrade wie Re, während du auf der Erde bist und Ägypten anleitest, die Tempel festlich zu schmücken.
+83256	(Oh) Erbe - du läßt Abydos immer wieder geschützt und seine Bewohner verjüngt sein durch das, was du angeordnet hast.
+83257	Du hast seinen Tempel (=den von Abydos) erbaut wie den Horizont des Himmels indem sein (des Tempels) Strahlen das Antlitz beleuchtet.
+83258	Vergoldet wurden alle Kultbilder des Thinitischen Gaues, und die Götterbilder ruhen an ihrem Platz.
+83259	Ihre Gestalten sind wahrhaftig wie zur Zeit des Re, prächtiger Edelsteine ist in ihre Prozessionsbarken eingelassen.
+83260	Du gibst ihnen täglich die Wahrheit, weil dies das ist, wodurch sie leben.
+83261	Du hast für sie mit fließendem Wasser libiert an dem Ort, den er wünscht, um die Herren des Totenreiches zu versorgen.
+83262	Der Palast in ihm (dem Tempel v. Abydos) ist reich  geschmückt mit echtem Weißgold, vom Besten der Fremdländer.
+83263	Man sieht ihn (den Tempel) und die Herzen sind in Jubel, weil selbst  die Herren sich in (huldsame) Verbeugung begeben.
+83264	Dieses sein Ansehen verleiht ihm Macht - so wie der Horizont des Re bei seinem Aufgang.
+83265	Man ist erfrischt, wenn man seine Formen sieht.
+83266	Der See vor ihm ist wie das Meer und man erkennt sein Ausmaß (gar) nicht beim Anschauen
+83267	Er ist ein Klarer so wie die Farbe Lapislazuli und seine Mitte besteht aus Papyruspflanzen, Schilfrohr und Lotos für einen Überfluß an täglichen Bedarf.
+83268	Die große heilige Barke des Osiris in Abydos - sie sticht in ihren (heiligen) See, um den Vater seines Tempels-Monumentes zu fahren, wenn man ihn dorthin rudern soll.
+83269	Und er ist wirklich im Jubel und seine Begleiter freuen sich.
+83270	Die Horusdienerschaft ..?.. sagt: Gebt ihm Ewigkeit an Sedfesten, um seine Lebens-Jahre auf Erden zu verdoppeln und in der Königsherrschaft des Atum zu agieren.
+83271	Ihre Geheimnisse (steigen auf) hoch bis zum höchsten Himmel, wo man umarmt wird mit liebendem Herzen.
+83272	Wasser fließt und man empfängt (es) täglich im Flußbett ohne daß es unterbrochen wird dank?/durch? der?/die? Hände erfahrener Vorlesepriester.
+83273	Ihre Münder sind exzellent an Ratschläge und  Aussprüchen, die sein Herz zufriedenstellen - um die Duat zugunsten der Ermüdeten (=der Toten) in ihr zu versorgen.
+83274	Seine Götterneunheit ist vereinigt/atmet(?) (mit) Atem des Lebens.
+83275	Es wurden eingeführt für ihn Priester und Wab-Priester, die opfern ... ? / Opfergaben und Bier (?)/ ...
+83276	Die Stimme ruft (zum) Ritual für die Herren der gesamten Nekropole und sie werden erweckt an jedem Morgen, um (das Ritual:) 'Enthüllung des Gesichts' durchzuführen für den Vater (mit) Millionen und Hunderttausenden aller reinen und vollkommenen Opfer - ohne Zahl, (alles) um zu opfern für den erhabenen Vater - bestehend aus dem, was ihm sein Sohn, der er wahrhaftig ist.
+83277	Geordnet (?) ... in diesem Tempel, indem sie preisen den Re-Harachte in seinem Horizont
+83278	Die Magazine dort enthalten Speisen (und) die Gottesopfer vermehren sich zu Millionen.
+83279	Die Diener dort sind die Kinder der Großen, die er aus dem Fremdland von Retjenu gebracht hat.
+83280	Jeder Mann wird bekannt gemacht mit seinen Pflichten in Form jeglicher Anweisung des Priesterdienstes.
+83281	Er hat ihm (=dem Tempel) die Wasservogelgebiete im seinen Sumpfländern zugewiesen - so zahlreich wie Sand am Ufer.
+83282	Sein Tempel wird wie das (vogelreiche) Sumpfgebiet von Chemnis angesehen, gemäß dem Geschrei der Wasservögel, der Gänse und jedes Vogels der Wassergebiete.
+83283	Die Ställe sind gefüllt mit Ochsen, Jungkühen, Langhornrindern, Ziegen, Gazellen.
+83284	Auch Rinder sind dort zu Hunderttausenden - zahllos ist  ihrer Menge.
+83285	Sie sind zahlreich, die zinspflichtig gemacht werden als Abgabe zur ihren Terminen nach den Anweisungen des Rituals.
+83286	Er ...[richtete ein?]... die Rituale ..[für?].. den, der ihn geboren hat.
+83287	Er hat die Maat zu seinem Ka emporsteigen lassen, damit er ihm darbringt, was die Sonnenscheibe umkreist - zusätzlich zu dem Personal seines Tempels.
+83288	Er hat für ihn alle Herden an Kleinvieh vergrößert, die im Land verteilt sind.
+83289	Die Stiere begatten, die weiblichen Tiere empfangen Nachwuchs.
+83290	Die Pflanzen strotzen von Blättern.
+83291	Die Schilfrohre sind (pünktlich) zur Saison herausgekommen und sie vermehren sich (zu) Millionen.
+83292	Ihre Zahl verdoppelt sich auf's neue und gegeben wird ihnen von außerhalb immer wieder auf's neue.
+83293	Zugewiesen wird ihnen Futter in Form von Vogel-[(Nist)Plätzen?] in Sumpfländereien sowie als Blätter und frische Pflanzen.
+83294	Überlassen wurde ihnen dieses Land zum (freien) Herumlaufen (=als Weide), ohne dass es (unrechtmäßig) übertreten werden darf.
+83295	Die Rinder und Langhornrinder sind zwischen den  Sumpfländern und den Ufern eingesperrt.
+83296	Es wurden für ihn Schiffe als Frachtschiffe geschaffen, um die Pflanzen in seinem Tempel zu vermehren.
+83297	Ihre Zahl hat das Meer bedeckt.
+83298	Sie sind beladen mit Pflanzen des Gotteslandes.
+83299	Sie landen an der herrlichen Uferzone um den Wüstenrand des Thinitischen Gaues zu versorgen.

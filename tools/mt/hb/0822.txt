@@ -1,0 +1,100 @@
+82200	Diese Pyramide des Pepi Neferkare und dieses sein (Bau)Werk sind Osiris.
+82201	Begib dich zu ihm!
+82202	Sei nicht fern von ihm in seinem Namen 'Pyramide'.
+82203	Horus hat dir die Götter gegeben, er hat sie zu dir als Binsen gebracht, damit sie dein Gesicht in den Weißen Kapellen erhellen.
+82204	Spruch, um nicht zuzulassen, daß man das Brustorgan eines Mannes im Totenreich von ihm raube.
+82205	Ich bin der Schößling(?).
+82206	Die Schlachtbank ist mein Abscheu.
+82207	Er (Herz oder Osiris) hat Seth gesehen.
+82208	Gemetzel - Variante: Umdrehen - folgte ihm.
+82209	Er ist geschlagen.
+82210	Er ist fortgenommen, da er zurückgetrieben ist.
+82211	Dieses mein Herz möge sich setzen!
+82212	Es soll sich selbst beweinen vor Osiris, da sein Holz in (meiner ?) Hand ist.
+82213	Wer sich von mir (etwas) erbat, dem habe ich dort (oder: "davon"?) gegeben.
+82214	Osiris-Vorsteher-des-Westens möge den Osiris NN, gerechtfertigt, bewerten, den "Heißherzigen" am Platz Dessen mit weit (schweifenden) Blicken ("Gesichtern")!
+82215	Dieses mein Herz soll nicht geraubt werden!
+82216	Ich bin es, dessen Stelle ihr vorn sein laßt als sich-Kümmern um die Herzen ihm gemäß (?) im Opfergefilde.
+82217	Die Jahre sind stärker als sein Abscheu!
+82218	Nimm Nahrung von deinen Dingen mit deiner Faust und deiner Kraft!
+82219	Deine Glieder sind deine Gefolgsleute.
+82220	Dieses Brustorgan ist auf seine Annalen gelegt worden.
+82221	Atum, er führt mich zu Seths Höhle.
+82222	Ihm ist nicht(s) gegeben worden von Osiris-Vorsteher-des-Westens und Osiris NN, gerechtfertigt, dieses/diesem gewalttätigen Brustorgan, das er im Gerichtshof im Totenreich niedergeworfen(?) hat - Variante: ersonnen ist ("mit seinem Herzen/Verstand gemacht worden ist").
+82223	Er ist getreten.
+82224	Leinen(binden) sind es, die sie fanden und bestatteten.
+82225	Tausend an Brot, tausend an Bier, tausend an Geflügel für den Würdigen Ibi.
+82226	[Gott nach rechts, ihm zugewandt nach links König mit Gott dahinter:] ⏎ [Beischrift linker Gott:] ... "(Ich) gebe dir hiermit das heqa-Zepter, damit du jedes Land beherrschst ... dein Leib."
+82227	[Beischrift rechter Gott, hinter König stehend:]  ⏎ ... "(Ich) gebe dir hiermit die Sedfeste des Re.
+82228	Jedes Land ist unter deinen Sohlen. ..."
+82229	Lege sie (eine weibliche Gazelle) zu seinem Opfer mit diesem ... (unklare Zeichenkombination; evtl. nur Namensbeischrift zu einer Person).
+82230	Ein weibliches Tier.
+82231	Der Totenpriester ⸮_?ḏet-Ptah.
+82232	[$qmḥ.w$-Brot, 4.]
+82233	... ... ... of] his [heart?], praised [... ... ...
+82234	... ... ...] the road with his mission.
+82235	And after [he] became wise [... ... ...
+82236	... ... ...] in order to strike the robber in silence, without reproaching and without striking with a stick ... [... ... ...
+82237	... ... ...] for the lord (??).
+82238	[I] have, however, heard [... ... ...
+82239	... ... ...] a beloved servant, spreading the love of his lord.
+82240	What happened is [... ... ...
+82241	[a ...], one whose speech his lord receives, who says a speech because it is true, one free of harming (?) his lord, without robbing, without stealing his things.
+82242	I did not hunger for the wife of a husband;
+82243	I did not desire the love of a junior.
+82244	As for any son of a man who does this - his father leaves him alone at the court.
+82245	I did not accept things of the evil man (?).
+82246	I received the one who made a petition to me, (for) it is what god loves on earth.
+82247	I swear (?) with my mouth ... [...] (oder: Leben für den Vorsteher der Siegler) Khety, justified.
+82248	May life be united with every heir of his,
+82249	may he govern with success (?) [... ...
+82250	All that I have said on this [tomb chape]l is [the truth ... ... ...
+82251	Anderer Spruch
+82252	Opferspeisen sind in deiner Faust.
+82253	Du stehst aufrecht am Bug der Barke deines Vaters beim Niederschlagen des Bösartigen.
+82254	Du spendest Maat am Bug seiner Barke.
+82255	"Spytkhrspsrmkk-rmt" ist dein Name.
+82256	Preis dir, die siegreicher ist als die Götter!
+82257	Die Achtheit, die lebendigen Bas, die in ihren Schreinen sind, jubeln dir zu als Preisung deines Ansehens.
+82258	Du bist ihre Mutter.
+82259	Du bist ihr Anbeginn, die ihnen einen Platz bereitet hat, um sich in der geheimen Unterwelt niederzulassen.
+82260	Erhalte (ihre) Knochen heil, so daß sie heil gegen den Schrecken (scil.: das Schreckliche) sind!
+82261	Mögest du sie am Platz der Ewigkeit vergöttlichen!
+82262	Erhalte sie heil vor der bösen Halle!
+82263	"Der geheime Löwe" ist der Name des einen, Sohn des Zwergs 〈ist der Name des anderen〉.
+82264	"Udjat-Auge der Sachmet, der Großen, der Gebieterin der Götter" ist dein Name.
+82265	"Tit-Amulett" ist der Name der Mut.
+82266	Göttlich sind ihre (sg.) Bas.
+82267	Heil sind ihre (sg.) Leichname.
+82268	Heil sind sie gegenüber der Richtstätte der Widersacher, die in der bösen Halle sind.
+82269	Es gibt keinen, der sie(Pl.) einfängt.
+82270	Es spricht die Göttin mit ihrem eigenen Mund:
+82271	"Ich werde ausführen, was ihr sagt:
+82272	Die Jungen des Ba, sie sollen für ihn ein Begräbnis durchführen!"
+82273	(Es ist) zu malen mit getrocknetem Myrrhenharz (vermischt) mit ("auf") frischem Weihrauch und nachzuzeichnen ("wiederholen") mit Tinte auf eine Binde aus rotem Stoff.
+82274	Er ist ihr zugewandt ("sein Gesicht ist zu ihr hin") und trägt die Doppelfeder.
+82275	Er erhebt den Arm und hat zwei Gesichter, das eine als Gesicht eines Falken, das andere als Gesicht der Urbevölkerung.
+82276	Wessen Brust mit ihr (der Binde) umwickelt ist, der ist göttlich gemeinsam mit den Göttern im Totenreich.
+82277	Er wird in Ewigkeit und immerfort nicht abgewiesen werden.
+82278	Er trinkt Wasser aus ("über") dem fließenden(?) Wasser des Flusses.
+82279	Man gibt ihm einen Acker im Binsengefilde.
+82280	Man gibt ihm einen Stern des Himmels.
+82281	Man wird 〈seinen〉 Ba{s} nicht einsperren.
+82282	Komm du doch!
+82283	Dies ist heiss.
+82284	Komm du doch deswegen zu dir!
+82285	Ich bin doch die Aufseherin!
+82286	... Handwerker und Priester ...
+82287	...mein/ich ...  das Bringen der ...
+82288	[Die beiden Schilfbündel des Himmels sind] für Re zum Himmel [gelegt worden], damit Re zum [Horizont] übersetzen kann.
+82289	Die beiden Schilfbündel des Himmels sind für [...] zum Himmel [gelegt] worden, damit [... zum Horizont übersetzen kann].
+82290	[Dieser Pepi ist empfangen worden] und dieser Pepi wird geboren werden [...]
+82291	Steht auf, ihr vier Götter, verkündet(?) [...]
+82292	Sagt den Namen dieses Pepi dem Re [...], sprecht den Namen dieses Pepi zu Nehebkau.
+82293	Dieser Pepi ist ⸢empfangen⸣ worden und dieser Pepi wird geboren werden für den Morgendlichen Gott [...]
+82294	[---] ihr/sie/es [---], [---], [---]
+82295	[---] der das Land (Ägypten) dauerhaft sein lässt: Nicht wird zerstört, was er begonnen hat.
+82296	Er ist umgewendet, 〈um den aufzurichten,〉 den er niedergeworfen hat (?).
+82297	[Machthaber, der nicht] von dem, was er wünscht, abgehalten werden (kann), mit spitzen Pfeilen und großer Macht, [---]
+82298	Dass er sein [---] sah (?) [---].
+82299	(Beginn der Opferformel: [Ein Opfer, das der König gibt...])

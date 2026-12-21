@@ -1,0 +1,100 @@
+58900	Möge ich mich zwischen diese großen Götter des Unterhimmels setzen!
+58901	Die beiden Gefilde des Hotep sind für mich vor mir niedergelegt.
+58902	Möge ich als er (Hotep) essen!
+58903	Ich bin "verklärt" als er.
+58904	Ich habe Überfluß und fühle mich (entsprechend) wohl.
+58905	Nepri hat mir eine Kehle gegeben (zum Essen).
+58906	Ich verfüge über den/das an meinem Kopf.
+58907	Der Kammerdiener des Königs und Vorsteher der Aufträge der Gottesopfer in den beiden Häusern Iri.
+58908	Tausend an Brot, tausend an Bier, tausend an Pezen-Fladen.
+58909	Der Sem-Priester Chui.
+58910	Einziger Freund (des Königs) und Großes Oberhaupt von Atfet Henqu.
+58911	Der Versorgte bei Osiris Jy[⸮_?]f.
+58912	Mögest du Pepi Neferkare Brot geben.
+58913	Mögest du Pepi Neferkare Bier geben.
+58914	Mögest du Pepi Neferkare gedeihen lassen.
+58915	Mögest du den Opfertisch des Pepi Neferkare gedeihen lassen.
+58916	Dürstet Pepi Neferkare, dürstet Nechbet.
+58917	Du hast also den Geruch deiner $hdn$-Pflanze nicht gegen Pepi Neferkare zu bringen.
+58918	... und daß man aussendet zu mir ...
+58919	[Der Vorsteher der Chentuschi am Palast Hetep-eni-Ptah]
+58920	Tausend an Jungtieren des Langhornrindes.
+58921	Das Bringen eines Langhornrind-Jungtieres zum Betrachten.
+58922	Gerstenmehl der jüngeren Ipi, Tochter des Sebekhotep, gemacht im Haushalt ihres Vaters Sebekhotep
+58923	Das Gottesopfer [zuwenden].
+58924	[O Osiris Pepi], ⸢wende⸣ [dich] ⸢um⸣ [zu diesem deinem Brot]!
+58925	[Viermal] ⸢rezitieren⸣:
+58926	[... ... ...] auf/über Leber, es triumphiert (?) die $wfꜣ$-Lunge über (?) die Milz, Eingeweide [... ... ...]
+58927	Beseitigen von „Hunger der beiden Knie“: ((Gut!))
+58928	(Es) werde [damit] verbunden [... ... ...]
+58929	$njꜣjꜣ$-Pflanze: Werde zerkleinert.
+58930	(Es) werde mit Stoff gesiebt.
+58931	(Es) werde an [...] eines Mannes gegeben, der an [...] leidet.
+58932	[(Titel des Falles) ...] Zwiebeln: werden zerkleinert.
+58933	Erbse(?) ...?... $kꜣkꜣ$-Pflanze [... ... ...]
+58934	[... ... ...], bis seine Flüssigkeit kommt.
+58935	Heilen einer Verbrennung:
+58936	Wachs: Werde ausgeglüht [...]
+58937	Beseitigen von [...] ((Gut!))
+58938	(Es) werde ihm gegeben, damit er gesund werde.
+58939	Beseitigen der $tpꜣ.w$-Krankheit [...].
+58940	$apnn.t$-Tier: Werde geteilt, werde ausgeglüht und in $mrḥ.t$-Öl (gegeben).
+58941	Wenn sein Fleisch dadurch heiß wird, so wende [es] nicht bei ihm an.
+58942	Wenn [sein Fleisch] dadurch nicht [heiß wird], so salbe viele [Male], nachdem er am frühen Morgen beräuchert wurde.
+58943	Beseitigen einer $srf.t$-Hautentzündung.
+58944	(Es) werde davon gegeben [...] in ihren Saft (?).
+58945	(Es) werde an die $srf.t$-Hautentzündung gegeben.
+58946	Veranlassen, dass ein Kind (die Brust) annimmt, wenn es nicht saugt. ((Gut! Mache (es)!))
+58947	Schlucke!, sprach Horus.
+58948	Schließlich ist dir D[urst] (?) gegeben worden [... ... ...]
+58949	[... ...] bei einem Kind oder bei einem Mann:
+58950	[... ... ...]; (es) werde nach links gedreht.
+58951	(Es) werde mit Pflanzenschleim befeuchtet.
+58952	(Es) werde ein Knoten hinein gemacht.
+58953	(Es) werde dem Kind oder dem Großen gegeben.
+58954	Löschen des Durstes eines Kindes.
+58955	Dein Hunger werde fortgenommen durch [(den Gott) ...].
+58956	[Du] trinkst [deinen Durst] nicht.
+58957	Der Mann spreche diesen Spruch über einem Teig(?) aus Erde(?).
+58958	(Es) werde auf Leinen von [...] gegeben [...]
+58959	(Es) werde zu [...] gemacht [...]
+58960	[... ... ...] wahrhaftig.
+58961	Ende/Pause.
+58962	Beseitigen des Durstes [eines Mannes] (oder) eines Kindes:
+58963	[... ...], (es) werde nachts im Wasser gelassen.
+58964	(Es) werde am frühen Morgen herausgenommen.
+58965	(Es) werde zerstoßen und mit einem T[uch] gefiltert.
+58966	(Es) werde ihm in einem Hin-Gefäß gegeben.
+58967	Ich [mache es...]
+58968	Der Bürgermeister, Sem-Priester, Leiter jedes Schurzes, Einziger Freund (des Königs), Leiter der beiden Throne und Leiter des schwarzen Hatjes-Topfes Chenti-ka.
+58969	[...(Hierogl.spuren)].
+58970	Der Versorgte bei seinem Herrn, der tut, was sein Herr wünscht, Mersu-anch.
+58971	Großer Himmel, reiche Pepi Neferkare deinen Arm!
+58972	Große Nut, reiche Pepi Neferkare deinen Arm!
+58973	Pepi Neferkare ist gekommen, damit er zum Himmel emporsteige
+58974	Pepi Neferkare wird das Wassergebiet (des Himmels) öffnen.
+58975	Pepi Neferkare wird seinen Vater Re grüßen und der wird ihn als Horus krönen, als welcher Pepi Neferkare gekommen ist.
+58976	Er wird Pepi Neferkare ein neues Erscheinen geben.
+58977	Er wird für Pepi Neferkare seine beiden Göttlichen Augen befestigen.
+58978	Die, die an der Spitze von Himmel und Erde sind, werden zu ihm in Verneigung kommen - nämlich die beiden Leiterinnen (Uräusschlangen), die Schakale, die oberen und unteren Achs des Seth -, gesalbt mit Duft, gekleidet in feines Leinen, von Opfern lebend.
+58979	Pepi Neferkare wird Befehle erteilen.
+58980	Pepi Neferkare wird Kas ausstatten.
+58981	Pepi Neferkare wird Opfer geben.
+58982	Pepi Neferkare wird die Spenden leiten.
+58983	Er ist Pepi Neferkare.
+58984	Pepi Neferkare ist der Einzige des Himmels, der Machthaber, der an der Spitze der Nut.
+58985	Fehlbestand: ein Stück aus Elektrum ...
+58986	Der einzige Freund (des Königs) Scheschi.
+58987	Spruch um einzutreten durch(?) den Osiris NN, er sagt:
+58988	Seid gegrüßt, ihr Götter, Neunheit mit verborgenen Plätzen hinter denen, die ewiglich und immer fortdauernd existieren!
+58989	Möget 〈i〉hr mir euren Weg öffnen!
+58990	Möge ich bei euren Toren eintreten!
+58991	Denn ich kenne die Namen*, kenne die Geheimnisse der verborgenen Plätze.
+58992	Zur dir bin ich gekommen, Wennefer, der ewiglich existiert.
+58993	Die Höhlengötter, die die Bas schützen, die richten und Recht von Unrecht trennen, die Höhlengötter, Neunheit in der geheimen Unterwelt, die die Luft abschneiden
+58994	Über eine Statue(tte) des Osiris (NN) zu sprechen, die aus jmꜣ-Holz gefertigt ist und in deren Innern die Neunheit gelegt ist, indem sie dem Mann fürs Totenreich (mit)gegeben wird.
+58995	Dann wird der Mann als erhabener Gott in schönem Zustand sein.
+58996	Er wird unter diesen Göttern sein.
+58997	Er wird nicht von den Toren der Unterwelt abgewiesen, sondern wird eingeführt werden.
+58998	Rede durch Amset
+58999	Rede durch Hapi

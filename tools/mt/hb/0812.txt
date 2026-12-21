@@ -1,0 +1,100 @@
+81200	--Zerstörung-- 2 (mal) --Zerstörung--, 1 (mal) Nechenem-Öl, 1 (mal) Tewaut-Salböl, 1 (mal) Koniferen-Öl erster Klasse, 1 (mal) Tjechnu-Öl erster Klasse, 1 (mal) grüne Augenschminke, schwarze Augenschminke 1 (mal), 1 (mal) Zeugstreifen, 1 mal Weihrauch-Feuer, 2 (mal) Wasserspende (mit) beiden (Duft)kugeln, 1 Opferplatte, 2 (mal) Königsopfer, 2 (mal)  Hofopfer, 'Hinsetzen!' 1 (mal), 2 (mal) Brot und Bier zum Frühstück, 2 (mal) Wet-Brot, 1 Retech-Brot, --Zerstörung--.
+81201	Der [--zerstörter_Titel--] Nefer-nisut.
+81202	Die Priesterin des ... Horus, Königsgemahlin, Große des Hetes-Zepters, die groß an Gunst ist Bu-nefer.
+81203	Das Geleiten der Reput (vornehme Frau) ins Grab.
+81204	--Unklare und teilzerstörte Beischrift--
+81205	Spruch, um die Gestalt einer Lotosblume anzunehmen
+81206	Ich bin die reine Lotosblume, die aus dem Lichtglanz hervorgegangen ist, die zu den Nüstern des Re gehört.
+81207	Ich will Jubel ausführen!
+81208	Ich will ihn für Horus suchen.
+81209	Ich bin die reine Lotosblume, die aus Res Feldern hervorgegangen ist.
+81210	1000 (an) Alabaster, 1000 (an) Brot, 1000 (an) Bier, 1000 (an) Rind, 1000 (an) Geflügel, 1000 (an) Gewand.
+81211	Oh ihr Lebenden, die auf der Erde sind, oh alle Schreiber, Vorlesepriester und Wab-Priester, die zu diesem Opferstein kommen werden, ihr sollt sagen:
+81212	Seine Tochter Ibi.
+81213	Seine Tochter Inet-uau [...].
+81214	Ich bin ein Schweigender, der frei von Lüge ist; ein vortrefflicher Einzigartiger, den seine Stadtbewohner lieben.
+81215	Ich habe viele Aufträge ausgeführt beim Stromaufwärtsfahren nach Kusch.
+81216	Nicht hat (man) sich über mich beschwert; nicht wurde über mich berichtet, daß ich schlafen würde, mit dem Ergebnis, daß ich zurückgehalten worden wäre [... ... ...].
+81217	Regierungsjahr 3, 1. Monat des Sommers, Tag 17: ⏎ Ankunft, welche vollbracht haben die Truppenobersten der Brunnen(stationen) von (Merenptah Hetep-her-maat) LHG, die sich 〈in〉 den Bergen befinden, ⏎ um eine Untersuchung/Inspektion durchzuführen in der Festung, die sich in Sile befindet.
+81218	Was er bei sich hat (auf dem Weg) 〈zu〉 dem Ort, wo MAN (d.h. Pharao) ist (d.h. zur Residenz): 2 Depeschen. ⏎ Im einzeln: (für) den Garnisonskommandanten Pa-Ra-em-hab: 1 Depesche; ⏎ (für) den Stellvertreter Pa-Ra-em-hab: 1 Depesche.
+81219	Regierungsjahr 3, 1. Monat des Sommers, Tag 25: ⏎ Abreise (wörtl.: Aufstieg) des Ini-wau, Wagenlenker des Großen-Stalles-des-Ba-en-Re-Meri-Amun von der Residenz.
+81220	Ein Opfer, das der König gibt, ein Opfer, das Anubis, der Herr von Sepa, gibt:
+81221	Der Westen möge seine beiden Arme zu ihm reichen.
+81222	Er möge sehr friedlich den Himmelsozean durchkreuzen, der Einzige Freund Mereri.
+81223	Er möge wandeln auf den schönen Wegen, auf denen die Erwürdigen wandeln, der Vorsteher der Chentuschi, der Versorgte durch seinen Herrn, der Einzige Freund Mereri.
+81224	Für deinen Ka, Nefer-hetepes.
+81225	Totenpriester
+81226	1 (mal) das Ausgießen von Wasser, 1 (mal) Weihrauch (aufs) Feuer, 1 (mal) Festduftöl, 1 (mal) Hekenu-Öl, 1 (mal) Sefetj-Öl, 1 (mal) Nechenem-Öl, 1 (mal) Tewaut-Salböl, 1 (mal) Koniferen-Öl erster Klasse, 1 (mal) libysches Öl erster Klasse, 1 (mal) 2 Beutel grüne Augenschminke, 1 (mal) 2 Beutel schwarze Augenschminke, 1 Paar Zeugstreifen, 1 (mal) Weihrauch (aufs) Feuer, 1 (mal) Wasserspende (mit) beiden (Duft)kugeln, eine Opferplatte, 2 (mal) Königsopfer, 1 (mal) Königsopfer im Hof, 'Hinsetzen!' 1 (mal), 1 (mal) Schenes-Frühstücksgebäck, 1 Djujw-(Frühstücks)krug , 1 (mal) Wet-Brot, 1 (mal) Retech-Brot, 1 Nemeset-Krug Djeseret-Bier, 1 Nemeset-Krug Bier, 1 (mal) zum Tragen Schenes-Gebäck, 1 (mal) zum Tragen Schenesa-Gebäck,1 (mal Hauptmahlzeits-) Schenes-Gebäck, 1 (mal) Hauptmahlzeits-Getränk
+81227	1 (mal) Rippenfleisch, 1 (mal) Bratenstück, 1 (mal) Leber, 1 (mal) Milz, 1 (mal) Ha-Fleisch, 1 (mal) Bestes vom Iuf-Fleisch, 1 (mal) Graugans, 1 (mal) Bläßgans, 1 (mal) Spießente, 1 (mal) Graugans, 1 (mal) Taube, 1 (mal) Zif-Brot, 2 (mal) Schat-Kuchen, 2 Portionen Nepat-Kuchen, 2 Portionen Weizenspeise, 2 Portionen Djeseret-Krug-Getränk, 2 Portionen Djeseret-ijatet-Getränk, 2 Portionen Bier, 2 Portionen Chenemes-Bier, 2 Protionen Sechepet-Getränk, 2 Portionen Pecha-Saft, 2 (mal) Sescher-Getränk im Djuju-Krug, 2 Portionen Feigen, 2 Portionen Wein, 2 (mal) Abesch-Krug-Wein, 2 Portionen Buto-Wein, 2 Portionen Pelusium-Wein, 2 Portionen Ham-Wein,  2 Portionen Chenefu-Kuchen, 2 Portionen Hebenenut-Brot,  2 Portionen Isched-Früchte,  2 Portionen weiße (=gemahlen) Gerste,  2 Protionen grüne (=fri
+81228	Ich gebe ihm ein Königsopfer.
+81229	Viele Verklärungssprüche seitens der Vorlesepriester.
+81230	Ein Vorlesepriester
+81231	Das Auslösen der Fleischstücke.
+81232	--zerstört--
+81233	Der Totenpriester [...]n.
+81234	Der Totenpriester Ni-maat-Re.
+81235	Der ... Jn...
+81236	Hetep-Satet, Tochter der Ipi
+81237	Der Einzige Freund, Diener des Königs und Vorsteher der Aufträge Nebi.
+81238	⸢Worte sprechen:⸣
+81239	[...] Pepi [...] zu [...] Pepi zu ⸢...⸣, den er wünschte (?), ⸢...⸣ der Götter.
+81240	Dieser Pepi wird gehen [...]
+81241	[...] der Lebende, Sohn der Sothis.
+81242	Dieser Pepi wird also als Reiher zum Himmel aufsteigen wie(?) der Unterweltliche Horus [...]
+81243	[Es gibt kein Wort] gegen diesen Pepi auf der Erde bei den Menschen;
+81244	Er [schmäht] nicht den König.
+81245	Er hilft(?) nicht der Bastet.
+81246	Dieser Pepi [...] vor euch, (ihr) mit ⸢verborgenen⸣ [...].
+81247	Ich schärfe das Messer.
+81248	Ja du bist trefflich für dich (?) hier (i. Jensseits) und einer, der gerühmt wird von seinen Nachkommen.
+81249	Mögest du packen diesen Toten und diese Tote.
+81250	Mögen sie beide seine Angelegenheit nicht sehen, denn es soll keinen geben, der stimmgewaltig ist gegen Euch beide hier.
+81251	Er möge bestattet werden in der Nekropole in der westlichen Wüste, indem er schön alt ist, als Versorgter beim großen Gott ...
+81252	Spruch, um im Totenreich von Atemluft zu leben, den man zur Abwehr der Beiden Meret spricht.
+81253	Bewohner ihrer Halle, führt mich!
+81254	Bewohner ihrer Höhle, gebt mir den Weg frei!
+81255	Ich teile seine Worte der Menge mit.
+81256	Ich melde ("wiederhole") seine Worte dem "Engkehligen".
+81257	Am Abend habe ich mich um meinen Vater gekümmert.
+81258	Möge ich vom Leben kosten!
+81259	Möge ich in Busiris lebendig sein!
+81260	Möge ich mein Leben nach dem Sterben wiederholen wie Re, jeden Tag.
+81261	Der Kammerdiener des Königs, Stab der Rechit-Leute, Stütze der Kenmut (Leopardenfell-Leute?) und Priester der Heket {{Hesi}}.
+81262	Das Vermischen und Durchseihen jeder schönen Sache ... für Nikauisesi.
+81263	Für den Ka des Nikauisesi.
+81264	Das Erhitzen.
+81265	Sein Sohn, den er liebt, K[...].
+81266	Sein Sohn, sein Geliebter, der Vorsteher einer Priesterphyle Schepes-pu-Min.
+81267	Der Hüter des Diadems Kai-em-nofret.
+81268	Der Totenpriester Hor-anchu --⸮einWort?--.
+81269	Der --Zerstörung-- und [Versorgte] beim großen Gott Meri-Hor.
+81270	Geb hat 〈dir〉 deine Augen gegeben, damit du zufrieden seist.
+81271	Ein Totenopfer für den Versorgten bei Min, dem Herrn von Achmim, Tjet.
+81272	Verhalte dich nicht schändlich als Herr von {Lebensdauer} 〈Reichtum〉!
+81273	... ... ...] Furcht.
+81274	Erbitte nicht (etwas) zugunsten jemandes, der sich zeigt als einer, der in seinem Unrecht ist! (???)
+81275	Stehe nicht [...] ebenso (?), ⏎ wie das, was aus dem Mund des [...] hervorkommt.
+81276	--Zerstörung-- der Hatia (Rangtitel), Wesir, Leiter der breiten Halle, Siegler des Königs von Unterägypten, Sprecher aller Bewohner von Buto, Kammerdiener des Königs, --Zerstörung-- Liebling seines Herrn, Liebling seines Herrn, Vorsteher jeder Arbeit des Königs, Vorsteher der Aktenschreiber des Königs, Höfling und Vorsteher der Balsamierungsstätte/Werkstatt Sechem-anch-Ptah.
+81277	(Empfänger-)Name des im Kasten zugestellten Schutzamuletts:
+81278	(Empfängername des im Kasten zugestellten Schutzamuletts:)  ⏎ - der Aufseher der Wab-Priester [...]
+81279	(Empfängername des im Kasten zugestellten Schutzamuletts:)  ⏎ - der Chentischi (Pächter ?)..., ⏎ - Renpet-neferet
+81280	(Empfängername des im Kasten zugestellten Schutzamuletts:)  ⏎ - Ni-maat-Ptah, ⏎ - Mer-nefer.
+81281	... sehr.
+81282	... sehr viel.
+81283	... sehr - 1 mal; (Erläuterung:)  Das, was nicht aus Gold vorhanden ist, ist durchstoßen vom (ausblühenden) Kupfer.
+81284	Das, was nicht vorhanden durch (ausgeblühtes) Kupfer ist, umfaßt 2 Handbreiten in der Länge und hat eine Breite von 1 Finger - (Vorkommen:) 1 Mal (= vorhandenesTeilstück?).
+81285	Länge: 2 Handbreiten, Breite: [...]
+81286	... 1 (mal).
+81287	Das Knüpfen des Netzes durch einen Fischer der Totenstiftung.
+81288	Ein Opfer, das der König gibt, 〈〈ein Opfer, das〉〉 Anubis, der auf seinem Berge ist, der Imiut ... 〈〈gibt〉〉.
+81289	Spruch, um sich in eine Lotusblume zu verwandeln.
+81290	Ich bin die reine Lotusblume, die aus dem "Glänzenden" hervorgegangen ist, die zum Nasenloch des Re gehört, die zur Nase der Hathor gehört.
+81291	Ich werde die Sendungen ausführen.
+81292	(Ich) werde ihn(?) suchen, Horus.
+81293	Ich bin die reine Lotusblume, die aus Res Gefilde hervorgegangen ist.
+81294	Sei nicht (?) milde wegen eines Falles/Fehlers, (sondern) ergreife [... !]
+81295	Du sollst bestrafen (?) [... ... ... ⏎ (oder: ..., wenn du bestrafst [... ...])
+81296	... ...] ihre/sie [...] wegen jeden Wortes (oder: bei jeder Angelegenheit).
+81297	Es ist der Anfang des [...
+81298	[Wenn du eine ... vorfindest (?),] deren [...] geschehen ist, der die hinterhältigen Feinde zahlreich macht (?) [... ... ...
+81299	... ... ...]-Leute und [ihre] Plä[ne gegen] dich (?).

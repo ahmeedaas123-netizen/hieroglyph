@@ -1,0 +1,100 @@
+65700	Festduftöl, [...];
+65701	Hknw-Öl, [...];
+65702	sfT-Öl, [...];
+65703	nXnm-Öl, [...];
+65704	twAwt-Öl, [...];
+65705	bestes Zedernöl, [...];
+65706	bestes libysches Salböl, [...];
+65707	[grüne Augenschminke(?)], ein Beutel;
+65708	[schwarze Augenschminke(?)], ein Beutel;
+65709	[ob: Zeugstreifen(?)], [...];
+65710	Weihrauch [(aufs) Feuer], [...];
+65711	eine Wasserspende [und zwei Kügelchen (Natron)(?)], [...];
+65712	eine Opferplatte, [...];
+65713	Opfergabe, [befindlich in der breiten Halle](?), [...];
+65714	setz dich [doch!](?), [...];
+65715	Er soll Meri-Re seinem Vater, dem Mond, zuweisen.
+65716	Der Abkömmling des Meri-Re ist der Morgendliche Gott.
+65717	Er soll Meri-Re jenen vier Kindern zuweisen, die auf der östlichen Seite des Himmels sitzen.
+65718	Groß ist sein Vater, groß ist sein Vater, Meri-Re wird ein Großer seines Vaters sein.
+65719	Er möge bestattet werden in der Nekropole als einer, der Opfer gemacht hat, und einer, der ausgestattet ist (mit) Würde.
+65720	Gott möge seine Hand/(Urkunde) ergreifen zu den reinen Plätzen des schönen Westens unter den erhabenen Verklärten, den Herren des Besitzes von Würden beim Großen Gott und Ptah-Sokar, Ni-anch-Pepi.
+65721	Ein Totenopfer für ihn am Wag-Fest (Totenfest) und Thot-Fest, der tägliche Bedarf eines jeden Tages.
+65722	Er möge wandeln auf jenen schönen Wegen, auf denen der Würdige wandelt.
+65723	Der einzige Freund, Vorlesepriester und Vornehmer des Königs Ni-anch-Pepi.
+65724	Es wurde mir gesagt, dass du das Schreiben aufgegeben hast, dass du in Vergnügungen herumgewirbelt bist.
+65725	Dein Gesicht ist wie das der Kuhantilope.
+65726	Du bist bereit und im Begriff, aufzufliegen, ⏎ du bist bereit zu flüchten.
+65727	Legt man die Fußfessel an deine Füße, ⏎ so würdest du Feuer an sie legen in der Nacht, ⏎ und du würdest über die hohen Mauern klettern ⏎ an der Stelle, wo du dich (gerade) befindest.
+65728	Bist du etwa eine Wachtel; ⏎ bist du etwa das Junge einer Kuhantilope; ⏎ (nur) wegen deiner Geburt in den Wintermonaten, ⏎ zusammen mit den Gazellen?
+65729	Du hast dich benommen wie eine Mücke hinter den Schakalen,  ⏎ als wärest du unter vögelnden Vögeln.
+65730	Hör auf, auf- und abzufliegen.
+65731	Du bist (doch) am Ort deiner Vervollkommnung.
+65732	Du bist (schließlich) ein Mann von 30 (Jahren).
+65733	Ein Schreiber, der sein Metier kennt, hat es gut, ⏎ und nach ihm sehnt sich sein Gott.
+65734	Mögest du es (dir) merken.
+65735	Der Müdegemachte ist von der $nꜥw$-Schlange gebissen worden.
+65736	O Re, beiße für Unas die Erde, beiße für Unas Geb!
+65737	Beiße für Unas den Vater dessen, der ihn beißen wollte.
+65738	Es war dieses Wesen, das Unas beißen wollte, ohne daß Unas es gebissen hätte/Unas hat es nicht gebissen; es war es, das (feindlich) zu Unas gekommen ist, ohne daß Unas (feindlich) zu ihm gegangen wäre/Unas ist nicht (feindlich) zu ihm gegangen - im zweiten Augenblick(?), da es Unas sah, im zweiten Augenblick(?), da es auf Unas blickte.
+65739	Beißt du Unas, wird er dich allein sein lassen (?);
+65740	siehst du Unas (nur) an, wird er deinen Zweiten geben (?).
+65741	Seine Frau, die er liebt, Hepi.
+65742	Die Einzige Schmückerin des Königs und Priesterin der Hathor Nebet-itef.
+65743	Mehl des Hati-a-Fürsten Ii-en-chent
+65744	Das schöne und sehr friedliche Geleiten der Grabstatuen zum großen Gott.
+65745	Der Aufseher der Totenpriester Sechem.
+65746	Der Nagelpfleger am Palast und Aufseher der Totenpriester Kai-her-setef.
+65747	Das Geleiten der Grabstatuen zum Grab.
+65748	Das, was er gemacht hat, um seinen Ka vollkommen zu machen.
+65749	Das Herbeiführen eines Langhorn-Kalbes für das Abendopfer.
+65750	Unter (= füg dich!) den Menschen Mutterkuh!
+65751	Neith [ist] auf dem Wulst, der an dem "Scheitel" (der Standarte) ist, zum Himmel emporgestiegen.
+65752	[Seine] (des Himmels) Sohle ist gepackt worden.
+65753	Neith ist eine Nase, die atmet.
+65754	I came from my city, I descended from my nome,
+65755	I satisfied the god with what he loved.
+65756	I gave bread to the hungry, clothes to the naked.
+65757	I rescued the oppressed from the one who was more powerful than him,
+65758	I gave the lie to one who said it, truth to the one who came with it,
+65759	so that my name would be good therewith in front of the great god, lord of heaven, and so that my name be good upon earth.
+65760	Possessor of dignity before the king, overseer of scribes, chief lector priest Khetyankh.
+65761	one to whom the great ones come [bowing at the double gate of the palace?],
+65762	one dignified in front of the Great God, lord of the sky, overseer of the temple, chief lector priest Khetyankh.
+65763	One revered in front of the great god, lord of the sky, overseer of scribes Khety.
+65764	Thousand of bread, thousand of beer, thousand of bulls, thousand of birds, thousand of alabaster, linen and all fresh vegetables ...
+65765	... for the dignified one, the seal-bearer of the king of Lower Egypt, overseer of the temple, Khety.
+65766	A funerary meal of bread and beer.
+65767	An offering which the king gives so that Osiris, lord of Busiris, Khentamenty, lord of Abydos, may give an invocation offering for him perfectly in his tomb at the necropolis: the revered one, overseer of the temple Khetyankh.
+65768	One dignified in front of Osiris, lord of the west, hereditary noble, seal-bearer of the king of Lower Egypt, the unique friend, who gives commands to Upper Egypt and missions to Lower Egypt, the [chief] lector priest [Khety]ankh.
+65769	His beloved eldest son, ...?..., Sehetepibreankh.
+65770	O Neith, der Arm deines Kas ist vor dir.
+65771	O Neith, der Arm deines Kas ist hinter dir.
+65772	[O Neith, das Bein deines Kas] ist hinter dir.
+65773	Osiris Neith, hiermit gebe ich dir das [Horusauge].
+65774	[Versieh] dein [Gesicht] ⸢mit⸣ [ihm].
+65775	[Der Duft des Horusauges hafte(?) an dir/breite sich (?) zu dir aus.]
+65776	... auf dieser Spur (?), so sagt er ... (und) brachte deswegen.
+65777	Der Diener legte [sie] auf ... ,(wenn) der Diener aussendet ... (dann) kommen sie um zu berichten [zu?] ... Diener deswegen betreffs dieser ... (als das, was) eine Festung einer (anderen) Festung gibt.
+65778	Eine Mitteilung [ist dies darüber].
+65779	Alle Dienste des [Königsshauses, l.h.g. sind wohlbehalten] und unversehrt.
+65780	Alle Dienste des Herrn, [l.h.g. sind wohlbehalten und unversehrt.]
+65781	Der Gottessiegler der Barke (namens) Ba-netjeru Mer-ib.
+65782	Mach Dich rum mit ihnen!
+65783	Mögest du (doch) kommen.
+65784	Sieh dir [dein Tun] an!
+65785	Los, runter dort zu mir!
+65786	Der Schreiber Nianchmin.
+65787	Ein Totenopfer für ihn ...[8 Quadrate zerstört]... Vorlesepriester.
+65788	Da er, der Leitende (in) der Provinzverwaltung, Großer der Zehn von Oberägypten, Sechemanchptah, das Geheimnis täglich überprüft, rezitiert für ihn die Sprüche.
+65789	Spruch, um auf dem oberen Weg von Rasetjau dahinzugehen
+65790	Ich bin es, der die Flut abgegrenzt und die Beiden Genossen getrennt hat.
+65791	Ich bin gekommen, da ich die Äcker von Osiris entfernt habe.
+65792	Tausend an Brot, tausend an Bier, tausend an Pezen-Brot, tausend an Rind, tausend an Alabastergefäß, tausend an Kleidung, tausend an Antilope, tausend an Steinbock, tausend an Gazelle, tausend an Es-Gans, tausend an Graugans, tausend an Bläßgans, tausend an Taube, tausend an Geflügel für Ii-eni-Hor.
+65793	Osiris Pepi, nimm dir das weiße Horusauge und verhindere, [daß er es als Stirnband trägt].
+65794	[Weiße] $sẖ.t$-Körnerfrucht, 2 Portionen.
+65795	Höre nicht auf, nach deinem Herzen zu handeln, bis der Tag des Landens (d.h. des Sterbens) kommt, und bis der kommt, der sieht, aber nicht gesehen wird, der keinen Termin hat (am) [Tag, der] die Herzen [zerstört], der veranlasst, dass sich das Haus zu [Boden] wirft, wenn er ankommt, der alle Arbeit zunichte macht, die als seine gemacht wurde (oder: die man als seine (eigene) gemacht hat).
+65796	Es gibt keinen, der gegangen und zurückgekommen ist.
+65797	Es lebe mein Vater "Re-Harachte, der im Horizont jubelt in seinem Namen Sonnenlicht, das in der Sonne ist" (=Aton), der Leben für immer und ewig gibt, der große lebende Aton, der im Fest ist im Atontempel in Achetaton ist.
+65798	Und ich höre (auf) seine Stimme, ohne Unterlass.
+65799	Das Ergebnis dessen ist die Gunst eines hohen Alters in Frieden.

@@ -1,0 +1,100 @@
+35100	Ich bin Horus, der Gerechtfertigte.
+35101	Ich bin gekommen, da ich meinem Vater Osiris-Wennefer, gerechtfertigt, beistand, dem Sohn des Geb, den Nut geboren hat.
+35102	Ich will veranlassen, daß die Götter mit dem vereint sind, der sich(?) sieht.
+35103	Die Götter im "Großen Tempel", sie sollen ihm Lobpreis spenden!
+35104	Heute komme ich nun an das Tor des Westens - Variante: alle Tore der Unterwelt.
+35105	Ich bin gekommen, da ich das Unheil von meinem Vater Osiris vertrieben habe und seine Feinde auf jener Sandbank, diesem Nedyt, der großen Zerteilung, zerstückelt habe.
+35106	Herren eurer Opferplatte, gebt mir den Weg frei!
+35107	Meine Mutter Isis beschützt mich.
+35108	Ich bin gekommen, da ich meinem Vater Osiris Leben und Glück gebracht habe.
+35109	Heute komme ich nun an das Tor der Höhle, da ich das Geheimnis kenne, das in ihm ist.
+35110	Heute komme ich nun an das Tor des Herrn der Höhe.
+35111	Herren der Ewigkeit, gebt mir den Weg frei!
+35112	Ich bin Horus, Sohn des Osiris, Erbe des Wennefer.
+35113	Heute komme ich nun als Träger ("unter") der beiden(? sic, 2mal Sonne als Det.*) Lichter, da ich die Dunkelheit geöffnet habe.
+35114	Bewohner der Tenenet, gib mir den Weg frei!
+35115	Heute komme ich nun an das Tor des Jauchzens.
+35116	"Herren des Jauchzens", gebt mir den Weg frei!
+35117	Heute komme ich nun hierher, in die Große Stadt.
+35118	Ich bin Re am Morgen.
+35119	Ich will Osiris den Lebensodem spenden!
+35120	Heute komme ich nun an das Tor des Hohen(?), der gekommen ist, Re(?) - Variante: Serqet/Skorpion -, da ich den Termin des Tages kenne.
+35121	Heute komme ich nun an das Tor der Herren von Cheraha, gemeinsam mit den Magistraten des Allherrn.
+35122	Heute komme ich nun an das Tor des Feuers.
+35123	Heute komme ich nun an das Tor des "Zauberers".
+35124	Ihr tausend gewalttätigen Widersacher(?)*, die an seiner Seite sind, gebt mir den Weg frei!
+35125	Oberste der Stadt, gebt mir den Weg frei, so daß ich fürwahr geleitet werde!
+35126	Rein, rein ist Osiris NN, gerechtfertigt - 4 Mal!
+35127	Er wäscht sein Gesicht mit der Heset-Vase des Re an jenem Tag des Neujahrsfests.
+35128	Er ist zum trefflichen "Verklärten" geworden ("hat ... gemacht") in Gegenwart des Osiris an dessen schönen Fest des Entgegennehmens der Weißen Krone.
+35129	[Ein Opfer, das der König gibt, ein Opfer, das Anubis,] der vor der Gotteshalle ist, [gibt:]
+35130	Er [möge bestat]tet werden [in der Nekropole,] indem er [sehr schön] alt ist... --Zerstörung--
+35131	Gerstenmehl des "Sieglers des unterägyptischen Königs", "einzigen Königsfreundes" Ii-en-chent, gemacht im 〈Haushalt〉 seines Sohnes Sebekhotep
+35132	[... ein Opfer, das ...] gebe, (nämlich) ein Totenopfer [...].
+35133	[$jꜣ.tt$-Getränk, $ḏsr.t$-Getränk], 2.
+35134	[Kopie] des Schriftstückes, das geschickt worden ist zur (Pyramidenstadt Sesostris II.) 'Sesostris, der Gerechtfertigte, ist zufrieden'.
+35135	Gebracht vom Vorsteher des See(nlandes) ...
+35136	[Der Diener] der Stiftung Imeni-senebu sagt:
+35137	Eine Mitteilung ist es für den Herrn, l.h.g. ...
+35138	... (des?) Tempels von (der Totentempelanlage Sesostris II.) 'Sesostris, der Gerechtfertigte, ist mächtig', (genauer) dem Pyramidenbezirk (?).
+35139	[...] ⸢Herausgehen⸣ für Pepi.
+35140	Ihr über dem Himmel, öffnet [für] ihn [...] er hat das Herausgehen für diesen Pepi gemacht [...] (schlimm sein).
+35141	[...] Pepi auf den Stäben des Re.
+35142	Die in ⸢...⸣ die Seen der Nicht-Untergehenden (packen) mit der Hand.
+35143	Der über den $ḥnmm.t$-Leuten ist [...] den die beiden Neunheiten loben, ⸢der auf dem Lichtglanz⸣ ist [...]
+35144	(sich reinigen) [...] Ka.
+35145	[Pepi sitzt] an der Spitze der Götter.
+35146	〈Er〉 wird sich selbst(?) nähern, damit er ⸢die Uräusschlange⸣ hochhebe [...] Götter.
+35147	Horus erscheint, nachdem ihm sein Auge gegeben wurde [...] (bleiben lassen) [...] Geb (schultern) [...].
+35148	Er wird sich auf den Arm des Pepi stützen [...] (bleiben) [...] Horizont.
+35149	Er hat (es) als sein Denkmal für seine Vater Amun-Re  und seine Götterneunheit ausgeführt: Das Errichten eines Tempels für sie auf's Neue, in dessen Inneren die Götter  ruhen und einer, vor dem er einen Brunnen gegraben hat.
+35150	So sagen sie von Mund zu Mund: Amun, gib ihm Neheh-Ewigkeit und verdoppele ihm die Djet-Ewigkeit.
+35151	Götter, die zu der Wasserstelle gehören, möget ihr ihm eure Lebenszeit geben, weil er uns den Weg zum Durchqueren geöffnet hat.
+35152	Er (der Weg) war versperrt für unsere Gesichter - der  〈über den wir sagten〉 'mögen wir ihn passieren und mögen wir unversehrt sein.'
+35153	Und wir 〈sagen〉 (nun): Wir haben ihn ereicht und wir sind (noch) lebendig.
+35154	Der geheimnisvolle Weg, der auf unseren Herzen lag, er ist zu einem guten Weg geworden.
+35155	Jeder Rekrut, der künftig sein wird - er wünscht ihm Ewigkeit und daß er Jubiläumsfeste feiern möge, wie Atum und daß er jung sei wie Horus von Edfu - weil er ein Denkmal gesetzt hat in der Wüste für alle Götte und weil er einen Brunnen gegraben hat in die Berge, die so weit weg von den Menschen waren.
+35156	Jede (Fuß-)Spur, die durch die Wüste führt, ist in   Leben, Dauer und Gesundheit für(wegen) den(s) Königs(s) von OÄ und UÄ Men-Maat-Re, den Amon-Re, der König der Götter liebt.
+35157	qmHw-Brot, 3+[1];
+35158	jdAt-Brot hinter dich!, 4;
+35159	... Chenut.
+35160	Steh auf und setz dich auf Osiris' Thron, dein Körper vollständig als Atum, dein Gesicht [(das) ein(es) Schakal(s)].
+35161	Richtest du dein Wort an Re, schlägt er für dich das Unheil nieder entsprechend dem, was du sagst, und lobt deine Rede.
+35162	Willkommen in Frieden bei deinen Vätern!
+35163	Du wirst über deinen Leib verfügen, bekleidet mit deinem Leib.
+35164	Du sollst (daher) dem Heer eine Rast gönnen, damit sie ihre $Schat$-Kuchen (?) in Empfang nehmen können.
+35165	(Sobald) die Statue an ihrem Platz aufgestellt worden ist, wird MAN (d.h. der König) wünschen, sie in schönem Zustand zu sehen.
+35166	(Du) Fackel in der Dunkelheit an der Spitze der $mnfꜣ.t$-Truppen: du bist der, der ihnen leuchtet.
+35167	Du bist mit einem Auftrag nach Djahi geschickt an der Spitze des siegreichen Heeres, ⏎ um jene Aufständischen niederzutrampeln, die man Na'aruna nennt.
+35168	[... ...]; unterschiedliches Geflügel: 120 (Stück).
+35169	Das Singen seitens der Haremsdamen.
+35170	[...] der die Beiden Länder durchdringt (?);  ⏎ [jedermann] [...]  ⏎ der tötet (?) [...] die $jwn.tj$-Nomaden [...]
+35171	[...] bezüglich (?) meines Vorhabens in / über (?) [..].
+35172	Ich vertrieb den, der [...] war (?) [...]
+35173	[...] gegen (?) sie [...] indem du / sie (?) weit bist / ist [...]
+35174	Nicht [...] behäbig (?) [...] Weg (?) [...].
+35175	[...] ihr Sohn [...] die Zirkumpolarsterne [...] die zwei Teile von [...] Pe und Dep [...]
+35176	[...] vor (?) [...] lieben den, der aufgeht als einsamer Stern bei ihnen,  ⏎ [...] beim Sein voller Sorge um dieses Land.
+35177	Der Schatten des Gottes [...]
+35178	[...] von / für Ägypten [..] Menschen [...]
+35179	Jedermann [grüßt seine Majestät].
+35180	Das Sonnenvolk [...]
+35181	[...] was ist in [...]
+35182	[...] sein / existieren [...] die (?) geschehen sind (?) [...]
+35183	Die Lebenden nämlich [...] mehr als Millionen [...]
+35184	[...] die Sonnenscheibe [...] alles, was er [...] hat [...]
+35185	[...] vor deiner Majestät [...]
+35186	[...] nach [...] was die Götter [wünsch]ten (?), die gemacht haben (?) [...]  ⏎ die [...], die kommen aus deinem Munde.
+35187	Südwärts fahren [...] wie sie geben.
+35188	Ein wahrer [...] ist er.
+35189	So nennen sie dich.
+35190	Vortrefflich ist der Schützer seines (göttlichen)Vaters.
+35191	Sie haben dich aufgezogen, denn du warst [die]ser (?) Zögling auf (?) [...]
+35192	[...] segeln (?).
+35193	[Hap]i, er fließt über.
+35194	Die $sk.tj$-Schiffe und die königliche Flotte sind in Formation (?).
+35195	Der Fluß [...]
+35196	Erfreut ist ihr Herz über [...] ... (?) seine 6 (?), nachdem (?) [sie] getragen hatten (?) [...]
+35197	[...] [indem?] die Neun Bogen den Massakern [anheimfallen] [...]  ⏎ die [Hau]-nebut, die herauskommen (?) [...]
+35198	[...] sich umwenden (?) gegen dich ... (?) [...] in (?) [...]
+35199	[...] auf (?) [...] Herz

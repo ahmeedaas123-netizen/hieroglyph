@@ -1,0 +1,100 @@
+66700	Lass mich dein Angesicht sehen!
+66701	Habe ich dir nicht drei Rinder geopfert [...] als(?) Herr(?) des Landes(?)?
+66702	Ich habe veranlasst, dass sie dir alle fünf(?) Tage von Jahresanfang bis Jahresende zur Verfügung stehen.
+66703	Du bist ihr Leben, ihr Heil, ihre Gesundheit und ihre lange und vollkommene Lebenszeit.
+66704	Du bist der König.
+66705	(Ich) habe für dich [jedes] Fest [von Jahresanfang bis] Jahres[ende] vollzogen.
+66706	(Ich) habe dir 13 Gefäße(?) von [...], 10 goldene [...] und 10 [Bestes(?) von ...] gegeben.
+66707	[...], sagte ich.
+66708	Regierungsjahr 5, Monat 2 Achet, Tag 19: Ich gab sie dir, nämlich 10 (Krüge) Bier auf/wegen de[in ...] 9(?) [... von] Jahres[anfang] bis Jahresende.
+66709	Du bist es, der (mir) Leben, Heil, Gesundheit und eine [lange und vollkommene] Lebenszeit gewährt.
+66710	(Ich) habe [dir(?)] gegeben [... auf(?)] jeden deiner Opfertische.
+66711	(Ich) habe (es) dir von Jahresanfang bis Jahresende gegeben.
+66712	Du bist [...] Leben, Heil und Gesundheit für dich.
+66713	Du hast es gegeben wie [...].
+66714	(Ich) habe dir einen Nemset-Krug gegeben.
+66715	Regierungsjahr 7 (oder: 9), [Monat] (1) Achet, Tag 17 (oder: 18, oder: 19): (Ich) habe [dir] [...] gegeben [...].
+66716	Regierungsjahr 8 (oder: 9), (Monat 2) Achet, Tag [...].
+66717	Spruch vom Hinabsteigen in den Gerichtshof des Osiris
+66718	Ich bin einer von diesen Göttern, dem Gerichtshof, die Osiris an jenem Tag des Gerichtsentscheides über seine Feinde obsiegen lassen.
+66719	Ich gehöre zu deinen Leuten, Osiris!
+66720	Ich bin einer von diesen Göttern, Nuts Kindern, die die Feinde des Re abschlachten, die die Rebellen gegen ihn einsperren.
+66721	Ich gehöre zu deinen Leuten, Horus!
+66722	Ich bin für deinen Namen eingetreten.
+66723	Ich bin es, der Horus an jenem Tag des Gerichtsentscheides im Fürstenhaus des Großen, der in Heliopolis ist, über seine Feinde obsiegen läßt.
+66724	Ich bin der Busirite, Sohn des Busiriten.
+66725	In Busiris wurde ich gezeugt ("empfangen").
+66726	In Busiris wurde ich geboren.
+66727	"Gerechtfertigt ist Osiris gegenüber seinem Feind", so spricht er, Re, zu Thot.
+66728	"Gerechtfertigt ist Osiris gegen seinen Feind", so spricht der, den ich geschaffen habe, zu Thot.
+66729	Ich befand mich zusammen mit Horus am Tag des Umhüllens des "Zertrampelten", des Öffnens der Gruft, Waschens des Herzens des Herzensmüden und Verbergens der Verborgenen (Geheimnisse) in Rasetjau.
+66730	Ich befand mich zusammen mit Horus als Schützer jener Schulter des linken Arms des Osiris, der in Letopolis ist.
+66731	Ich gehe im* verzehrenden Feuer aus und ein am Tag des Vertreibens der Rebellen aus Letopolis.
+66732	Ich befand mich zusammen mit Horus am Tag, da die Feste des Osiris-Wennefer ausgeführt werden und die Opferspende für Re ausgeführt wird, am Tag des 6. Monatstags und am Monatsviertelfest in Heliopolis.
+66733	Ich bin ein Gottesdiener in Abydos am Tag, da die Erde hoch ist.
+66734	Ich bin einer, der das Geheime in Rasetjau erblickt.
+66735	Ich bin einer, der die Festordnung für den Ba, den Herrn von Mendes, verliest.
+66736	Ich bin ein Sem-Priester in seiner Pflicht.
+66737	Ich bin der "Große der Handwerksleiter" am Tag, da die Henu-Barke auf den Schlitten gesetzt wird.
+66738	Ich bin einer der am Tag des Erdhackens in Herakleopolis die Hacke* empfängt.
+66739	Oh (ihr), die (ihr) die vorzüglichen Bas in Osiris Haus nahetreten laßt, laßt den Ba des Osiris NN mit euch an Osiris Haus nahetreten!
+66740	Oh (ihr), die (ihr) den vorzüglichen Bas in Osiris Haus 〈Brot und〉 Bier gebt, möget ihr jeden Tag dem Osiris NN mit euch Brot und Bier geben!
+66741	Oh (ihr), die (ihr) für die vorzüglichen Bas in Osiris Haus den Weg öffnet und die Pfade auftut, öffnet doch für den Ba des Osiris NN mit euch den Weg und tut doch die Pfade auf!
+66742	Wandernd tritt er ein.
+66743	In Frieden geht er heraus.
+66744	Er wird nicht zurückgehalten.
+66745	Als Gelobter tritt er ein.
+66746	Geliebt geht er heraus.
+66747	Was er in Osiris Haus befahl, wird getan.
+66748	Osiris NN geht in Frieden zum "Westen".
+66749	Keine Schuld wird an ihm ermittelt.
+66750	Die Waage: Keinen gibt es, der ihn erkennt*.
+66751	Du bewertest mich mittels zahlreicher Sprüche.
+66752	Der* Ba ist gegen das Herz aufgestellt, das er gefunden hat.**
+66753	Mein Mund ist heil auf Erden.
+66754	Siehe, ich befinde mich vor dir, Herr der Götter!
+66755	Ich habe den Kanal der Beiden Maat erreicht, bin als lebendiger Gott erschienen und scheine als die Neunheit, die im Himmel ist.
+66756	(Ich) bin wie einer von {uns}〈euch〉.
+66757	Mögest du meinen Gang in Cheraha hochheben!
+66758	Er (der Verstorbene) möge den erhabenen Orion sehen!
+66759	Du (der Verstorbene) mögest ungehindert den Nun durchziehen.
+66760	Mögest du die Herren sehen!
+66761	Mögest du die Speisen der Neunheit riechen!
+66762	Mögest du dich mit ihnen (den Göttern der Neunheit) setzen!
+66763	Möge der Vorlesepriester 〈für〉 dich den Kasten (= Sarg) anrufen!
+66764	Mögest du den Opferbedarf hören!
+66765	Mögest du ungehindert die Neschmet-Barke betreten!
+66766	Dein Ba sei mit ihrem (der Neschmet-Barke) Herrn!
+66767	Sei gegrüßt Chontamenti, Osiris inmitten von Ta-wer!
+66768	Mögest du mich in Frieden zum "Westen" gelangen lassen!
+66769	Die Herren des unzugänglichen Landes sollen mich empfangen!
+66770	Sie sagen zu mir:
+66771	"Lobpreis - zweimal - ! Willkommen!"
+66772	Sie sollen mir neben den Großen im Gerichtshof einen Platz schaffen!
+66773	Möge ich in Gegenwart des Wennefer herausgehen!
+66774	Möge ich Horus in Rasetjau begleiten, Isis (sic!) in Busiris!
+66775	Möge ich mich gemäß dem verwandeln, was mein Herz (mir) eingibt an jedem Ort, wo mein Ka sein möchte!
+66776	Wer dieses Schriftstück auf Erden kennt oder wer es schriftlich auf dem Sarg anbringt, der geht an jedem Tag heraus entsprechend dem, was er gewünscht hat, und tritt ungehindert in sein "Haus" (Grab) ein.
+66777	Man gibt ihm Brot, Bier und ein großes Stück Fleisch auf dem Altar des Re und sein Ackerland im Binsengefilde.
+66778	Man gibt ihm dort Gerste und Emmer.
+66779	Dann ist er gedeihend, so wie er auf Erden war.
+66780	Ein Spruch [dieser Spruchsammlung(?)]:
+66781	[Es wurde Nun du]rch den Großen selbst [umarmt];
+66782	(dies)er sprach zu den Göttern, die [aus dem Osten des Himmels] hervorkommen:
+66783	["Gebt Lobpreis] dem ältesten Gott, aus dem ich entstanden bin!
+66784	Magie ist meine Ba-Seele,
+66785	Der Ba des Schu ist der Wind.
+66786	Der Ba des Nun ist das Wasser.
+66787	Ein Mann soll sagen, damit er durch Zauber für seinen Schutz sorgt:
+66788	"Der König [und Herr der beiden Länder 𓍹Nebmaatre Meriamun𓍺, Sohn des Re 𓍹Ramses Amunherchepeschef], Gott und Herrscher von Heliopolis𓍺 (Var.: NN) ist [jener reine] Zauberer, der im Mund und im Leib des Re ist (oder: der das Sprachrohr und die Verkörperung des Re ist).
+66789	(Ihr) Götter, Verklärte und Tote, ihr sollt fern von ihm sein!
+66790	Der Sohn des Re, der Herr der Erscheinungen 𓍹Rams[es Amunherchepeschef, Gott und Herrscher von Heliopolis]𓍺 (Var.: NN), ist Re, der Leuchtende."
+66791	"Auf dein Gesicht, (du) Gegner des Re!
+66792	(Rezitiert werde:) '(O du), dem Thot Lob[preis] gibt und [himmlische Würde], (dem) Schu seinen Arm auf ihn legt, i[ch] möge gerettet sein [durch (oder: vor) jene beiden bedeutenden,] großen[,--- Götter, die im Osten des Himmels wohnen, die den Himmel bewachen und die Er]de [bewachen, die] mit dauernd[en Geheimnissen]!'"
+66793	[Sie sollen sagen:]
+66794	"[Wie groß ist er], wenn er herauskommt, [um Nun zu schauen]!"
+66795	[dass er wahrhaftig ein] Gott [sei,]
+66796	[(und) sie sollen sagen,]
+66797	[dass er uns hier] auf [dem Weg erreicht hätte.]
+66798	[Ich kenne die Ba-Seele dieses Gottes, dessen Gesicht das des Herischef ist.]
+66799	"Re-Harachte, der im Horizont jubelt in seinem Namen Sonnenlicht, das in der Sonnenscheibe ist" (=Aton), der Leben für immer und ewig gibt, der große lebende [Aton], der im Fest ist, Herr des Himmels, Herr der Erde ...

@@ -1,0 +1,100 @@
+55200	"Ich bin die Tochter des Geb, entferne dich (doch) nicht (wieder) von mir!"
+55201	"Ich durchziehe die Wege, damit deine Liebe (wieder) zu mir kommt!"
+55202	"Ich ziehe über das Land (und) ich werde nicht ermüden bei der Suche nach dir!"
+55203	"Ach, komm (doch), (daß) ich dich (wieder)sehen kann!"
+55204	"Ich weine wegen deiner Einsamkeit!"
+55205	"Komm (doch) eilig zu mir, denn 〈mein Herz〉 sehnt sich nach deinem Anblick, nachdem ich (schon solange) dein Gesicht (wieder)sehen möchte!"
+55206	"Sieh doch, Jubel ist bei deinem Tempel!"
+55207	"Du bist behütet, behütet in Frieden!"
+55208	"Du weilst (dann) in deinem Haus, ohne (daß) du Furcht haben mußt!"
+55209	"Oh, (wie) erhaben, erhaben bist du, unser Herr!"
+55210	"So halte dich (doch) nicht (länger) fern, 'großer Gott'!"
+55211	"Komme (doch) in wahrhaftem Frieden!"
+55212	"Du trittst hevor mit Re (am Morgen), (denn) du hast Macht über die Götter!"
+55213	"Komme (doch) in deiner Gestalt des 'Jünglings'!"
+55214	"Horus ist (jetzt) Herrscher!"
+55215	"Die Götterneunheit erschaudert vor deiner Autorität!"
+55216	"Ich bin deine Frau, die (wieder) für deine Freundlichkeit sorgt!"
+55217	"Die Schwester, die wirkungsmächtig ist für ihren Bruder!"
+55218	"Himmel (und) Erde weinen um dich, doch du bist größer als (alle) Götter!"
+55219	"Es gibt kein Aufhören in der Anbetung deines Ka!"
+55220	"Komm zu deinem Tempel, (denn) du mußt dich nicht (mehr) fürchten!"
+55221	"Die gesamte Götterneunheit wird jubeln!"
+55222	"Komme (doch) zu deiner Gattin in Frieden!"
+55223	"(Doch) du hast dich entfernt von ihr zu einem geheimen Haus!"
+55224	"Sie wird 〈jedes〉 Übel beseitigen, das in deinem Leibe ist!"
+55225	"Gib (doch wieder) leben an das Haupt 〈deiner〉 Gattin!"
+55226	"Die Liebe zu Dir ist (auch) in ihrem Herzen!"
+55227	"Sie umfasst deinen Leib mit ihren Armen!"
+55228	"〈Sie〉 kommt eilends - andere Lesart: in Frieden - zu dir!"
+55229	"Sie hat dich (immer) beschützt vor dem, der gegen dich handelt (Seth)!"
+55230	"(Und) die 'Witwe' (Isis), ihr Herz kreist (nur) um dich!"
+55231	"Du bist ein Gott, der aus einem Gott hervorging!"
+55232	"Dein Harr ist aus Lapilazuli, der zu (echtem) Lapislazuli gehört!"
+55233	"Und Lapislazuli ist auch auf deinem Gesicht!"
+55234	"Deine Haut (und) dein Leib an dir sind aus oberägyptischem Erz!"
+55235	"Deine Wirbelknochen an dir sind aus Türkis!"
+55236	"Das, was auf deinem Kopf ist, (die Haare) ist aus Lapislazuli!"
+55237	"Geb bringt dir Opfergaben dar!"
+55238	"Öffne dir deine Augen, (daß) du mit ihnen sehen kannst!"
+55239	"Komm zu deinem Tempel, Osiris-Chontamenti, komm zu deinem Tempel!"
+55240	"Dein Feind ist an 〈seiner〉 Richtstätte, er existiert nicht (mehr)!"
+55241	"Dein Fleisch gehört dir, 'Herzensmüder'!"
+55242	"Osiris, wie schön ist das, was aus dir hervorgeht!"
+55243	"Man kommt zu dir in Frieden, (sobald) du in Frieden nach Busiris gereist bist!"
+55244	"(So) erhebe dich doch, Osiris!"
+55245	"Erhebe dich, erhebe dich in Frieden!"
+55246	"Sie wird dich beschützen!"
+55247	"Sie wird für dich sorgen!"
+55248	"Sie sorgte (ja auch) für Horus!"
+55249	[...]r;
+55250	jmj-tA-Brot;
+55251	[...]t, 4;
+55252	spHt-Fleischstücke der Rippe, 4;
+55253	[...]t: Portion, 2;
+55254	[...]: Portion, 2;
+55255	(Opferliste:) Bier: Portion/Napf, 2;
+55256	Bier: Portion/Napf;
+55257	sxpt-Getränk: Portion/Napf, 2;
+55258	pxA-Getränk;
+55259	ein Dwjw-Krug mit sSr-Getränk: Portion/Napf;
+55260	(Wein? aus) Unterägypten und Oberägypten;
+55261	Hbnnwt-Brot: Portion;
+55262	xnfw-Kuchen;
+55263	[...]nn[...]t(?);
+55264	Röstgut von Gerste und Weizen;
+55265	bAbAt-Körnerfrucht;
+55266	Christdorn-Frucht: Portion;
+55267	nbs-Brot: Portion, 2;
+55268	[...]t;
+55269	Ein Opfer, das Osiris gebe, (nämlich) ein Totenopfer für den Versorgten, den [...] Priester(Aufseher der Priester?,  Priester des Min?) Qar.
+55270	Es lebe mein Vater (sc. des Königs) "[Re-heqa-achti, der im Horizont jubelt in seinem Namen Re, der Vater, der als Aton gekommen ist]" (=Aton), der Leben für immer und ewig gibt.
+55271	Der König von Ober- und Unterägypten, der von der Maat lebt, Herr der Beiden Länder, Nefer-cheperu-Re-wa-en-re, dem Leben gegeben ist.
+55272	Der König von Ober- und Unterägypten, Herr der Beiden Länder, Neb-Maat-Re.
+55273	Die große königliche Gemahlin und Königsmutter Teje, sie lebe für immer und ewig.
+55274	... Der Sohn des Re, der von der Maat lebt, Echnaton, der groß in seiner Zeit ist. ...
+55275	Der Gutsvorsteher und 〈〈Vorsteher der〉〉 Totenpriester User-Jnpu.
+55276	Das Herbeiführen des Auserlesenen.
+55277	[---] dich täglich [zu] sehen [---]
+55278	[---] [sooft] ich an [---] denke [---]
+55279	[---wie --- in/mit] Honig, wie Rotwein, [der/in den ---] gegeben wurde [---]
+55280	[---] wie die Kehle zum Hals [---]
+55281	[---] alle Feste des Onnophris [---]
+55282	Osiris Neith, nimm dir das Horusauge, das Seth verborgen hat -
+55283	das er zusammengefügt hat -
+55284	$...-pḏ.t$-Geier (Amulett);
+55285	es wird sich nicht erschrecken -
+55286	Das Bringen von Ausgelöstem (=Fleischstücke) für den Ka jeden Tag.
+55287	[Sein Sohn, der Hüter des Geheimnisses] des Morgenhauses Kai-em-neferet.
+55288	Jemand ist zu seinem Ka gegangen, Mechenti-irti ist zu seinem Ka gegangen, dieser Pepi ist zu seinem Ka gegangen - zum Himmel.
+55289	Eine Leiter ist für ihn geschlagen worden, damit er auf ihr emporsteige, in ihrem Namen 'Zum Himmel Aufsteigende'.
+55290	Seine (des Himmels) Fähre ist ihm von den $ḏꜥm$-Szeptern der Nicht-Untergehenden übergesetzt worden.
+55291	Der Stier des Himmels hat sein Horn gebeugt, damit er dort passiere zu den Seen der Duat.
+55292	O Pepi, du wirst nicht zur Erde fallen.
+55293	Dieser Meri-Re wird sich die beiden Sykomoren packen, die auf jener Seite des Himmels sind.
+55294	"Setz(t) ihn über!"
+55295	Sat-Kuchen, 1;
+55296	Dsrt-Getränk: zwei Näpfe, 2;
+55297	Dsrt-Getränk und jAtt-Milch: zwei Näpfe, 2;
+55298	Bier der xnms-Bierart: zwei Näpfe, 2;
+55299	Bier und sxpt-Getränk: zwei Näpfe, 2;

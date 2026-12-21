@@ -1,0 +1,100 @@
+61400	Es gibt keinen Schlaf für den Einsamen.
+61401	Man schickt keinen Löwen mit einer Botschaft (oder: einem Auftrag) aus.
+61402	Es gibt keine Herde, die sich von der Koppel aussperrt.
+61403	Ihre (d.h. der Herde) Stimme ist wie (die Stimme des) Dürstenden (außen) am Brunnen.
+61404	So man die Überschwemmung herbeiwünscht, so befindet man es (vorteilhaft) (?).
+61405	Es gibt keinen gepflügten Acker, der von selbst [entsteht].
+61406	Groß sind die Rinder, die [unter der Obhut (?)] des Hirten (?) sind.
+61407	[... ...] das unendlich 〈zahlreiche〉 Kleinvieh {der Leute}.
+61408	Die Arbeiterschaft (wörtl.: Berufe) [... wirkungsvoll (?) für Gott.]
+61409	Schwäche (oder: Zerbrich) nicht den Arm des Feldarbeiters durch seine {Diener} 〈Steuern〉 (?)!
+61410	Wird er bereinigt (?; d.h. steuerlich entlastet; oder: kann er (das Korn) zusammenharken (?)), befindet [er (es vorteilhaft (?)) für dich im nächsten Jahr.]
+61411	[Wenn er lebt, gehören Dir seine Arme.] (?)
+61412	Pflückst du ihn kahl, [denkt] er an {den Herumirrenden} 〈ein Wanderleben (d.h. Landflucht)〉.
+61413	Wer die Abgaben [im Verhältnis zu der schmalen Gerste] festlegt, das ist [ein Gerechter] in der Meinung Gottes.
+61414	[Seine] (des Unrechttuenden) Kinder können [seinen (des Besitzes) Rest] nicht finden.
+61415	[(Wenn) der Hartherzige] das Ende seines Lebens [vorbereiten wird] (?), (dann) hat er keine Kinder, die (ihm) nahestehen (wörtl.: Nicht gibt es seine Kinder, die nahe kommen/sind, was das (gemeint: ihr) Herz angeht).
+61416	Groß ist die Beliebtheit dessen, der über sich hinausgeht (?).
+61417	[Es gibt keinen Erben für den, der das Herz abwehrt (?; oder: für einen mit abgewiesenem Herzen).]
+61418	Groß ist das Ansehen dessen, der Herr seines [...] ist (d.h. der sich beherrschen kann).
+61419	Geschwätz gilt als Unrecht.
+61420	Es ist {das Böse} 〈der Böse〉, [der seinen Tell zerhackt.]
+61421	(Nur) für den Beliebten ist eine Stadt [gegründet worden.]
+61422	Schweigen/Bescheidenheit ist wirkungsvoll, [... ist gut.]
+61423	Wer das Unheil bedenkt/voraussieht, [wird nicht (?) ...].
+61424	Wer die Befehlsgewalt hat, ist jemand, der sich (dem Gegner) stellt (wörtl.: der sich umwendet).
+61425	Der 〈schlechte〉 [Hirte] {des Bösen}, seine Herde ist winzig.
+61426	Kämpft für die Menschen [in jeder Beziehung!]
+61427	[Sie sind (wörtl.: es ist) nützliches Kleinvieh für] seinen Herrn.
+61428	Sie sind es, von denen festgestellt wird, daß man von ihnen lebt.
+61429	Sie sind (wörtl.: sie ist) überaus nützlich [für die Beerdigung.]
+61430	[Mögen wir (?) sehen ... ...
+61431	Wacht [über eure Totenpriester!] (oder: Haltet ein Auge auf eure Totenpriester!)
+61432	[Ist der Sohn (beim Totenkult) untreu, bleibt (?) der Wab-Priester (verfügbar).]
+61433	[Es ist ein Liebenswürdiger,] der "Erbe" genannt wird.
+61434	Führt die edle Mumie (?) herein!
+61435	[Das ist nützlicher für den, der (es) tut, als für den, für den (es) getan wird.]
+61436	Setz dich nicht hin in der Gegenwart von einem, der wichtiger ist als du!
+61437	Respektiere einen anderen, damit du respektiert 〈wirst〉!
+61438	Liebe die Menschen, damit die Menschen dich lieben!
+61439	Sag nichts Überflüssiges/Unerhörtes!
+61440	Geh nicht (mitten) auf der Straße, viel Platz in Anspruch nehmend (wörtl.: frei ausschreitend), nachdem dein Ruf (für gut) befunden worden ist!
+61441	Es ist an den Rand (der Straße), daß du (dich) begeben sollst!
+61442	Werde nicht unaufmerksam (wörtl.: sei nicht taub von Gesicht), bis du einen Weg für deine Füße erreicht haben wirst!
+61443	Verehre deinen Gott unaufhörlich, damit er 〈dich〉 jeden Tag begünstigt, (und) damit er deine Knochen, die in deinem Körper sind, der Erde der Nekropole anvertraut.
+61444	Opfere ihm von ganzem Herzen (wörtl.: aus liebendem Herzen), damit er dir die Nahrung gibt, die er zu geben pflegt.
+61445	{Die Menschen} 〈Ein Mensch〉 liebt den, der für ihn handelt, und dieser Gott (liebt das) ebenso.
+61446	Sei rein von ganzem Herzen (wörtl.: aus liebendem Herzen)!
+61447	Säubere dich jeden Tag!
+61448	Strecke deine Hände nicht aus nach einer Sache vor ihm (oder: in seiner Gegenwart)!
+61449	Hüte dich vor Hingerissenheit (?)!
+61450	Richte deinen Blick nicht auf eine Stelle, die du (noch) nicht kennst!
+61451	Du sollst Gott nicht (unnötig?) befragen!
+61452	Hüte dich, die Stimme in seinem Haus zu erheben!
+61453	Was Gott liebt, ist Schweigen.
+61454	Strecke deine Hände nicht nach Gerste aus/in seinem Kornspeicher aus, (oder nach) Sachen aus/in 〈seinem〉 Magazin!
+61455	Hüte dich, von irgendeiner seiner Sachen zu kosten, ⏎ solange das für ihn Wahre (?) vor ihm ist.
+61456	Sei nicht begierig nach irgendetwas von ihm!
+61457	Sein Abscheu ist, von seinem Besitz beraubt zu werden.
+61458	Verringere nicht den Dattelkuchen oder das $pzn$-Brot oder den Krug (Bier) von den täglichen Opfergaben!
+61459	Schenke den Diener〈n〉 (?) seines Hauses Aufmerksamkeit!
+61460	Er liebt dies/sie (und zwar) mehr als, daß sein Name ausgesprochen wird.
+61461	Gib Acht auf sie (?), um es denen, denen (Gottes) Ohr gehört, gut gehen zu lassen.
+61462	Was das Gedeihen-lassen dessen, der für Gott arbeitet, angeht, (es ist) wie Weinen für eine Katze. (?)
+61463	Wenn du standhaft bleibst beim Befolgen seines Beispiels (oder: vorbildlichen Verhaltens), dann wirst du mit seiner Gunst beladen (ins Jenseits) anlanden.
+61464	Der [..., Vorsteher] der königlichen Aktenschreiber, Vorsteher jeder königlichen Arbeit, [Vorsteher der zwei Seiten (des Arbeiterhauses)?], Kammerdiener des Königs, Vorsteher der großen Halle, Vorsteher der beiden Teiche, [...] Vorlesepriester, Hüter des Geheimnisses des Morgenhauses, [...], [Versor]gter bei Osiris, dem Herrn von Busiris, Versorgter bei Anubis, der auf seinem Berg ist, Prinz und Vorsteher der zwei Seiten (des Arbeiterhauses) Kaiaperu.
+61465	Regierungsjahr 2, 3. Monat der Achet-Jahreszeit, 〈Tag〉 28.
+61466	(O) vollkommener [Gott], der (du) Theben festlich stimm(s)t, der (du) Ober- und Unterägypten (oder: die beiden Länder) täglich mit deiner Nahrung versorg(s)t: Die Scheunen sind ein (einziges) Gewimmel.
+61467	Das Land ist überschwemmt.
+61468	Zahlreiche mächtige hohe Überschwemmungen (finden) in deiner Zeit (statt).
+61469	Thot hat für dich in Gegenwart des Allherrn, des Königs der Götter, die Sedfeste aufgezeichnet.
+61470	Die Zauberreiche (Uräusschlange) ist an deinem Haupt.
+61471	Baal gibt dir Stärke, o geliebter göttlicher König, der (du) die beiden Länder 〈durch〉 deine (wörtl.: seine) Kraft ergriffen hast!
+61472	Jeder Leib ist von deiner Vollkommenheit ergriffen (oder: gefüllt).
+61473	Alle Truppen sind froh.
+61474	Alle zukünftigen Jugendlichen, jeder Leib: Sie kamen, indem sie für dich jeden Tag Jubiläumsfeste erbitten.
+61475	Eine perfekte Überschwemmung ist zu deiner Zeit gekommen, weil/als du eins warst mit der Gerechtigkeit.
+61476	Thot teilte vor dem Allherrn Erfreuliches mit (wörtl.: erfreute das Herz), indem er dir das Königtum verkündete.
+61477	Das Ebenholz [---]
+61478	Osiris Pepi, [ich habe dir die beiden Horusaugen] geholt.
+61479	[Das, was das Herz des Seth ausstreckt, ist geholt worden].
+61480	[Das, was das Herz] ⸢des Seth ausstreckt⸣, ist 〈dir〉 gegeben worden.
+61481	Ich habe ⸢sie⸣ [dir] hingelegt.
+61482	⸢Vereinige⸣ sie [dir], pack sie dir.
+61483	[Hol(t) bitte dies diesem Pepi].
+61484	[... der Bote des Atum].
+61485	Dieser Pepi hat dieses $szf$-Tuch aus $jtw$-Stoff geholt, mit dem das Horusauge abgewischt wurde und das [Seths Fingern] entrissen wurde.
+61486	[Hol bitte dies] diesem Pepi.
+61487	[Die Arme dieses Pepi ...], die Knie dieses Pepi sind an seinem Herz (d.h. er sitzt in der Hocke).
+61488	Dieser Pepi wird für ihn/sich hochheben (bringen) [...] in dieser schwarzen(?) Nacht [...]
+61489	[...] Horusauge.
+61490	Es soll nicht faulen.
+61491	[...] soll nicht jubeln.
+61492	Nephthys, gib Pepi - er lebe ewig - deine Hand!
+61493	Spruch, um nicht zuzulassen, daß man einem Mann seinen Sitz im Totenreich wegnimmt ("den Sitz eines Mannes von ihm...").
+61494	Sitz und Thron, her zu mir! - Variante: auf!
+61495	Mir ist gegeben.
+61496	Mir ist gedient.
+61497	Ich bin euer Herr, Götter!
+61498	Her zu mir in mein Gefolge!
+61499	Ihr gehört mir.

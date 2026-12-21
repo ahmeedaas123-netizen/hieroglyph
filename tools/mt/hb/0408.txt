@@ -1,0 +1,100 @@
+40800	Ihre (der Stadt) Schiffe fahren ab und landen;
+40801	Es gibt täglich Nahrung und Speisen in ihr.
+40802	Freude wohnt in ihr/in ihrem Innern;
+40803	Es gibt keinen, der über (?) sie sagt: "Gäbe es doch ...!"
+40804	Den Kleinen in ihr (?) geht es wie den Großen (wörtl.: die Kleinen sind wie die Großen).
+40805	Süßes Moringa-Öl ist an ihrem Kopf, ⏎ 〈wobei sie〉 (?) eine neue Frisur haben, ⏎ und wobei sie neben ihren Türen stehen.
+40806	(Es gibt) süßer Dattelbrei (oder: süßes Dattelgetränk) von/aus (der Stadt) Groß-an-Siegen (Name von Piramesse);
+40807	zwei Beutel: grüne Augenschminke (und) schwarze Augenschminke;
+40808	eine Opferplatte; das Totenopfer geben;
+40809	die beiden Opfergaben des Königs; Opfergabe des Königs, befindlich in der breiten Halle;
+40810	Frühstück: Sns-Gebäck und ein Dwjw-Krug;
+40811	wt-Brot und rtH-Brot;
+40812	zwei HTA-Brote und zwei nHrw-Brote;
+40813	jdAt-Brot, 4;
+40814	gib hinter dich, Totenpriester!;
+40815	Festduftöl (eines der sieben heiligen Öle) ... für Henqu.
+40816	Das Hinabsteigen zum Feld, um alle Feldarbeiten zu betrachten.
+40817	[...], was du [gegessen] hast, so daß dein Bauch dadurch rund wird.
+40818	Osiris Neith, nimm dir das Horusauge, das er (Seth) weggenommen(?) hat.
+40819	$ḫnf.w$-Kuchen, 2 Portionen.
+40820	Nimm dir diesen Teti in Empfang: er gehört zu dir.
+40821	Sei froh/wisse: Was Tetis Leichenteile angeht, die sind junge.
+40822	Paß sehr auf wegen dieses Stiers.
+40823	Nimm du (es) doch richtig!
+40824	Ich werde (es) machen gemäß dem, was du loben wirst!
+40825	Ich werde (es) machen.
+40826	Ein Lehrling.
+40827	Lass dies gehen (= Bring dies) ...--Zerstörung--
+40828	Zeugstreifenpaar für den Ka des Scheschi.
+40829	Bestes Salböl - (zwei) Beutel für den Ka des Scheschi.
+40830	Bestes Salböl des Nechenem-Öls für den Ka des Neferseschemre.
+40831	Ein Opfer, das der König gibt, ein Opfer, das Anubis, gibt:
+40832	Ein Totenopfer für den Würdigen Idu.
+40833	Ein Totenopfer für den Würdigen dem königlichen Aktenschreiber, Idu.
+40834	Ein Totenopfer für den Würdigen, dem königlichen Aktenschreiber Idu.
+40835	Der Kammerdiener des Königs, Stab der Rechit-Leute und Stütze der Kenmut (Leopardenfell-Leute?) Idu.
+40836	Der Vorsteher der Aufträge der Gottesopfer in den beiden Häusern Idu.
+40837	(Überschrift) [...]
+40838	Früchte von [...]
+40839	Ein Opfer, das der König, Anubis, der auf seinem Hügel ist, Jmiut, Herr des heiligen Landes, Neper, der Gerste und Emmer macht, (sowie) die Götter und Göttinnen geben.
+40840	〈Sie mögen〉 ein Totenopfer 〈geben〉 (bestehend aus) Brot, Bier, Rindern, Geflügel und 〈dem, was der Himmel gibt〉, die Erde schafft, der Nil bringt als sein schönes Opfer für den Ka des Hatia und Vorstehers der Priester Hor-her-chuit-ef, der Gerechtfertigte, wobei er sagt:
+40841	Für den, der hungerte, habe ich Brot gegeben, Kleidung für den, der nackt war, Sandalen für den, der keine hatte.
+40842	Dem ganzen Land habe ich Getreide gegeben.
+40843	Vor dem Hunger rettete ich meine Stadt.
+40844	Kein anderer hat das getan, was ich tue.
+40845	Der Hatia und Vorsteher der Priester, Hor-her-chuit-ef.
+40846	Seine Ehefrau, die Fürstin und Königstochter, Sobek-nacht.
+40847	Sein Sohn, der Königssohn, Ib-jau.
+40848	Seine Tochter Nebu-chas.
+40849	Seine Tochter Sobekemsaf (sic!).
+40850	Seine Tochter Hori.
+40851	Ein Totenopfer für ihn am Neujahrstag (Fest), Thot-Fest, Jahresanfang (ein Fest), Wag-Fest (Totenfest), Fest des Sokar, Großen Fest (Totenfest), Brand (Fest), Heraustreten des Min (Fest), Monatsfest des Sadj, Abedu (Fest am 2. Tag nach Neumond), Semdet (Halbmonatsfest am 15. Tag des Monats) (und) jedem Fest täglich (dem) 〈〈Kai-em-senu〉〉.
+40852	Ein Opfer, das der König gibt, ein Opfer, das Anubis, der vor [der Gotteshalle ist ...], gibt:
+40853	(Listen-)Gesamtheit:
+40854	Erster Monatstag - (ohne Einträge)
+40855	Monatstag 2: Nachti - 10 (mal) Ta-Brot, 1 Krug, 10 (mal) Schenes-Gebäck.
+40856	Monatstag 4: Nachti - 10 (mal) Ta-Brot, 1 Krug; Ra-schepsesu - 20 (mal) Ta-Brot, 1 Krug, 10 (mal) Schenes-Gebäck; Inechi - 30 (mal) Ta-Brot, 1 Krug, 5 (mal) Schenes-Gebäck; Chui-wi-nefer - 10 (mal) Ta-Brot, 1 Krug, 0 (mal) Schenes-Gebäck; Kakai-anchu - 30 (mal) Ta-Brot, 1 Krug, 0 (mal) Schenes-Gebäck; Meri - 10 (mal) Ta-Brot, 1 Krug, 0 (mal) Schenes-Gebäck.
+40857	Monatstag 5: Ra-schepsesu - 20 (mal) Ta-Brot, 1 Krug, 20 (mal) Schenes-Gebäck; Inechi - 10 (mal) Ta-Brot, 1 Krug, 5 (mal) Schenes-Gebäck.
+40858	Monatstag 6 - (keine Einträge).
+40859	Monatstag 4: Nachti - 10 (mal) Ta-Brot, 5 (mal) Krug; Chui-wi-nefer - 10 (mal) Ta-Brot; Kakai-anchu - 10 (mal) Ta-Brot, 1 Krug, 10 (mal) Schenes-Gebäck; Ihebu - 4 (Einheiten ohne Objektangabe!).
+40860	Monatstag 8 - (keine Einträge).
+40861	Monatstag 9 - (keine Einträge).
+40862	Monatstag 10 - Kakai-anchu - 1 Krug,
+40863	Monatstag 11 - (keine Einträge).
+40864	Monatstag 13 - (keine Einträge).
+40865	Monatstag 14 - (keine Einträge).
+40866	Monatstag 15 - (keine Einträge).
+40867	Monatstag 16 - (keine Einträge).
+40868	Monatstag 17: Nachti - 10 (mal) Ta-Brot, 5 (mal) Krug.
+40869	Monatstag 19 - (keine Einträge).
+40870	Monatstag 20 - (keine Einträge).
+40871	Monatstag 21 - (keine Einträge).
+40872	Monatstag 22 - (keine Einträge).
+40873	Monatstag 23 - (keine Einträge).
+40874	Monatstag 24 - (keine Einträge).
+40875	Monatstag 25 - (keine Einträge).
+40876	Monatstag 26 - (keine Einträge).
+40877	Monatstag 27 - (keine Einträge).
+40878	Monatstag 28 - (keine Einträge).
+40879	Monatstag 29 - (keine Einträge).
+40880	Monatsultimo - (keine Einträge).
+40881	Ein ... Langhornrind.
+40882	[Er] sagt: O der du fortbestehst in Millionen von Jahren ... o leuchtendes Kind des Aton!
+40883	Mögest du dich für uns verjüngen...
+40884	denn du leuchtest wie der Glanz des lebenden Aton
+40885	und du siehst seine wunderschönen Strahlen.
+40886	... (um?) für dich die Zahl(?) der Jubiläumsfeste zu verdoppeln.
+40887	Möge er für dich jedes Land gedeihen lassen.
+40888	Möge er dir geben ... um nach deinem Wunsch zu handeln.
+40889	... der die Herzen belebt ... für ... Wa-en-Re, den Aton liebt.
+40890	Wende dich dein Umwenden um(?)/dein Umkreisen ist umkreist (?), Großer Stier.
+40891	[... den] er [...], der Große, den er eingekreist(?) (oder: besprochen ?) hatte, ist entkommen.
+40892	(Schlange) 'Sohn der Erde', hüte dich vor der Erde!
+40893	Die Erde ist geschlagen worden, die 〈Große〉 Treppe ist abgetrennt worden, [die Röte des Re] ist geöffnet worden, die Leiter [ist plaziert worden].
+40894	Die beiden Tore [von ...] sind für dich ⸢aufgetan worden⸣.
+40895	[Du mit ...] Schwanz, einziges Langhornrind, das den Himmel durchzieht [...] die Felder des Geb und die ⸢Opfergaben⸣(?) der Nut [...] Schöne(?), [du sollst fortgehen] und das Opfergefilde ⸢sehen⸣, du sollst fortgehen und den fangen(?), [der hinter ...] ist, [...].
+40896	Ein Gutsleiter.
+40897	Das Pflücken der Scheni-Frucht.
+40898	Das Pflücken der Wacholderbaum-Frucht.
+40899	Das Pflücken der Feige.

@@ -1,0 +1,100 @@
+67400	"(Zer)schneidet ihn mit dem Des-Messer!"
+67401	"Lasst ihn verbrennen als (wäre er aus) Wachs!"
+67402	"Seine Figuren sind zu Asche!"
+67403	"(Denn) 〈jener〉 Feind, jener Boshafte ist der 'Feind des Re'!"
+67404	"(So), Re, 〈er〉 bestrafe das, was ihm (Osiris) angetan wurde, (und) überweise ihn (Seth) an seine Richtstätte!"
+67405	"Du bist überwiesen (worden) an deine Richtstätte, (daß) sie dich (am anderen Ufer) landen lasse (sterben lasse)!"
+67406	"Es triumphiert Re über Apophis - vier Mal -!"
+67407	"Es triumphiert Osiris Chontamenti über jenen Seth, den Elenden, Sohn der Nut und (über) seine Komplizen - vier Mal -!"
+67408	(Handlungsanweisung:) (Zu) rezitieren über einer Figur von Seth, gefertigt aus rotem Wachs (und zu) werfen ins Feuer in Gegenwart dieses Gottes!
+67409	Ende (des Textes)!
+67410	Die [leibliche] Königstochter, die er liebt, Meritaton ... sie lebe [für immer] und ewig.
+67411	Die leibliche Königstochter, die er liebt, Meketaton, die die [große] königliche Gemahlin ... [Nofretete] ... geboren hat, sie lebe ...
+67412	"[Re-Harachte, der im] Horizont [jubelt] in seinem Namen Sonnenlicht, das in der Sonne ist" (=Aton), der Leben für immer und ewig gibt, der große lebende Aton, der im Fest ist, Herr des Himmels, Herr der Erde, der inmitten des Atontempels in Achetaton ist.
+67413	Der König von Ober- und Unterägypten, der von der Maat lebt, Herr der Beiden Länder, Nefer-cheperu-re-wa-en-Re, dem Leben gegeben ist, der Herr der Kronen, Echnaton, der groß in seiner Zeit ist.
+67414	Das Auszeichen des [Schreibers des Königs], Kammerdieners des Königs, ersten Dieners des Aton im Atontempel in Achetaton ...
+67415	Zahlreich sind die Dinge, die Aton geben kann ... wenn(?) Aton aufgeht.
+67416	der "Gottessiegler" ..Rest zerstört..
+67417	O Unas, du bist nicht tot weggegangen.
+67418	Lebend bist du weggegangen.
+67419	Setz dich auf den Thron des Osiris, dein $ꜥbꜣ$-Zepter in deiner (einen) Hand, damit du den Lebenden Befehle erteilst, dein Lotosknospen-Zepter in deiner (anderen) Hand, damit 〈du〉 Denen mit geheimen Stätten (den Toten) Befehle erteilst.
+67420	Deine Arme sind Atum, deine Schultern sind Atum, dein Leib ist Atum, dein Rücken ist Atum, dein Hinterteil ist Atum, deine Beine sind Atum, dein Gesicht ist Anubis.
+67421	Die Stätten des Horus werden dir dienen, die Stätten des Seth werden dir dienen.
+67422	Das Fesseln.
+67423	Das Auslösen des Schenkels.
+67424	--zerstörte_Beischrift--
+67425	Der Verwalter des Königsvermögens Rudj-kai.
+67426	Langhornrind.
+67427	Ein Opfer, [das der König gibt]: Ein Totenopfer für ihn [an] ... (verschiedenen Festen) und dem Thot-Fest (dem) Versorgten ...
+67428	Auf der (Richter)-Matte macht man ein Ende mit der Beliebtheit. (?)
+67429	[Eher als das Verabscheute] greift der Vater die Süßigkeit.
+67430	Wenn du zu jemandem wirst, [an den] man Bitten richtet, und du zwei Männer wegen eines Streits richtest, dann höre sie an!
+67431	Komme nicht zu einem [...] anderer ... parteiisch!
+67432	Die Zeit zieht sich hin (wörtl.: ist ausgedehnt) (?), wenn die Großen gründen (?) und die Menge steht [...] (???)
+67433	Wer Lügen spricht, bri[cht ihn]. (???)
+67434	Es ist ein Deich/Damm 〈für〉 den, der sich bittend an ihn wendet.
+67435	...] [Fre]vel ist entstanden [...] jedermann (?) [...
+67436	Man holt nicht  ... [...
+67437	...] er kommt [...
+67438	Es ist der Mann (von Rang), der überweist (oder: gedeihen läßt) (???) ...
+67439	[Er] antwortet [...
+67440	...] Rede/reden [...] Bericht/berichten [...
+67441	Löse dein Herz nicht wegen der Länge deines Schweigens (oder: weil/wenn dein Schweigen lang ist)!
+67442	...] antworten [...
+67443	(Lücke von 2 bis 3 Versen) ⏎ ... ... ...] gemäß ihm.
+67444	[... ... ...] nicht!
+67445	...] aufhören (?) mit [... ⏎ (Lücke unbekannter Länge) ⏎ ...] er [...] den Tod.
+67446	Ein Kasten von Sefetj-Öl.
+67447	Ein Kasten von Festduftöl (eines der sieben heiligen Öle).
+67448	Du bist nicht zum Gebiet (?) der Schasu gegangen, indem du einer Heerestruppe abhanden gekommen bist (?).
+67449	- 〈Die〉 Koniferen, sie haben den fernen Himmel erreicht -
+67450	Der General des Pharaos, l.h.g. an den Schreiber Tjary.
+67451	Das betreffend, was du geschickt hast mit dem Wortlaut: Ich habe jeden Auftrag und jeden Befehl meines Herrn  ausgeführt, welche mir zugewiesen wurde (und) ich bin nicht müde geworden - so sagtest du.
+67452	Was Du getan hast, ist vorzüglich.
+67453	Du must ebenso weiterhin tun.
+67454	Wenn der Brief dich erreicht, dann sollst du jeden Auftrag und jeden Befehl von mir ausführen, welcher dir aufgetragen wurde und du sollst sie ausführen ohne daß ich einen Fehlverhalten bei dir entdecke.
+67455	Oh - nimm es zur Kenntnis.
+67456	?Gebracht?
+67457	Ein Opfer, das der König gibt, 〈〈ein Opfer〉〉, das Anubis, der vor der Gotteshalle ist, 〈〈gibt〉〉 und Osiris, der an der Spitze von Busiris ist, gibt ein Opfer.
+67458	Der ... beim Verwirklichen der Wahrheit und beim Richten [einer Sache (o.ä.)], die sein Gott wünscht, Kai-em-neferet.
+67459	Aktenschreiber des Königs in (dessen) [Angesich].
+67460	Das Herbeibringen der Langhornrinder als Gabe für das Totenopfer.
+67461	Der Handwerker und Totenpriester Schedef.
+67462	He Osiris, dein Sohn 〈---〉!
+67463	Es zittern die Großen.
+67464	(Denn) sie sehen das Messer, das du in der Hand hälst,
+67465	(während) du aus der Unterwelt hervorgehst.
+67466	Sei gegrüßt, Verständiger!
+67467	Geb hat dich geschaffen.
+67468	Nut hat dich geboren.
+67469	Die Neunheit ist zufrieden.
+67470	Horus ist mit seinem Auge zufrieden.
+67471	Atum ist mit seinen Jahren zufrieden.
+67472	Möge ich dort sehen, schauen und existieren!
+67473	Möge ich mich auf die Seite erheben!
+67474	Mein Brot ist in Pe bereitet.
+67475	Möge ich meinen Schrein in Heliopolis entgegennehmen!
+67476	Er hat befohlen für den Vater der Wolke zu handeln, Orion gleich.
+67477	Seth, erhebe dich!
+67478	Erhebe Atum!
+67479	Meine Rede ist bedeutend.
+67480	Von Sachmet und von Schesemtet bin ich empfangen.
+67481	Möge ich (so) täglich den Bedarf des Himmels zu Re bringen!
+67482	Ich bin an der Spitze der Beiden Herrinnen zu meinem Platz gelangt.
+67483	Möge ich (nun) als Stern aufgehen!
+67484	Ich bin diese Lotusblume, die aus der Erde leuchtet.
+67485	Von dem Schaffer meines Platzes bin ich gereinigt und an die Nase des Großmächtigen gehalten ("genommen").
+67486	Aus der Flammeninsel bin ich gekommen.
+67487	Ich habe Recht an die Stelle von Unrecht gesetzt.
+67488	Ich bin der Verantwortliche für des Leinenzeug, das zur Uräusschlange gehört, (in) dieser Nacht der Großen Flut.
+67489	Möge ich als Nefertem erscheinen, der Lotusblume an Res Nase!
+67490	Möge er täglich aus dem Horizont hervorgehen!
+67491	Osiris NN, gerechtfertigt, ist der Oberste der Kas, der sich mit den Herzen vereint, der große Oberste der Weisheit, der die Gottesschriftrolle trägt, Sia, der zur Rechten ("Steuerbordseite") des Re ist.
+67492	Ich bin auf meinen Platz gelangt, ein Oberster der Kas beim Versammeln der Herzen, ein Oberster großer Weisheit.
+67493	Als Sia bin ich entstanden, der die Gottesschriftrolle trägt, der zur Rechten Res ist.
+67494	Möge ich stechen(?)!
+67495	Sag, was im Herzen des Großen ist, am Fest des roten Stoffes!
+67496	Der Senior-Schreiber Menchaischetef(?)
+67497	Jeder Gott, der zwischen ihnen ist, reinigt diesen Pepi, damit dieser Pepi den Gott preise.
+67498	Lege doch(?) Zeugnis ab für diesen Pepi bei jenen beiden großen und mächtigen Göttern, denn Pepi ist ja Weneg, der Sohn des Re, der den Himmel stützt, der die Erde leitet und die Götter 〈trennt〉.
+67499	Dieser Pepi wird unter euch sitzen, (ihr) Unterweltlichen.

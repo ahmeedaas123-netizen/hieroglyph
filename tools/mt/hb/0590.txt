@@ -1,0 +1,100 @@
+59000	Rede durch Duamutef
+59001	Rede durch Qebehsenuef
+59002	Horus-Schützer-seines-Vaters
+59003	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, den Gefolgsmann des Großen Gottes, Herrn des Schönen Westens.
+59004	Die Klagefrauen des Re
+59005	Sie lassen die Beiden Länder zu Osiris NN kommen wie das Gefolge des Re, wenn er untergeht.
+59006	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, den Gefolgsmann des Horus, Herrn der Felsklippe.
+59007	Sie lassen Osiris NN den Unterweltsbewohnern gleich sein.
+59008	Er tritt ewiglich gemeinsam mit Re hinaus und hinein.
+59009	Die "Müden"
+59010	Sie lassen Osiris NN die Halle der Beiden Maat durchfahren.
+59011	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN als einem Herrn der Opferspende im Westen.
+59012	Die Schlangen
+59013	Sie lassen Osiris NN Re in seiner Barke folgen.
+59014	Frei schreitet er mit den Göttern der Unterwelt.
+59015	Sie geben dem Osiris NN im Totenreich Opferspeisen und Nahrung.
+59016	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN als einem von ihnen, indem er als(?) Ba der Pforte* aufrecht steht.
+59017	Die Götter, die in ihren Schreinen sind, die über dem Nun sind.
+59018	Er läßt Osiris NN trinken.
+59019	Es sei im Totenreich sein Ba lebendig und sein Leichnam unversehrt.
+59020	Die Götter, die hinter Osiris sind
+59021	Sie lassen Osiris NN gemeinsam mit seiner Mumie ruhen.
+59022	Der Aufrechte
+59023	Er läßt Osiris NN Re bei seinem Aufgang anbeten.
+59024	Er wird der Oberste der Feuerbecken sein.
+59025	Er läßt Osiris NN in Gebs Halle stark sein.
+59026	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, gerechtfertigt, der alle Geheimnisse der Unterwelt kennt.
+59027	Er verleiht dem Osiris NN Festigkeit, so daß er auf Erden und im Totenreich unversehrt sei.
+59028	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, Besitzer von (freiem) Gang im Totenreich, in Rasetjau.
+59029	Er gibt dem Osiris NN mit Euch Brot und Bier in Osiris Haus.
+59030	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, gerechtfertigt, der bei allen Geheimnissen der Unterwelt Zutritt hat.
+59031	Er läßt Osiris NN einen Herrn des Schreitens am unzugänglichen Platz sein.
+59032	Er werde Herr eines Platzes im Totenreich.
+59033	Er läßt kein Übel im Totenreich zu ("auf") Osiris NN emporsteigen.
+59034	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, den Ba, der die Reden der Götter hört.
+59035	Der Ziehende
+59036	Er läßt Osiris NN, gerechtfertigt, Re bei seinem Auf- und Untergang schauen.
+59037	Ewiglich sollen seine Glieder leben und sein Körper gesund sein.
+59038	Er läßt Osiris NN auf Erden "verklärt" und im Westen stark sein.
+59039	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, den mit mächtigen Füßen als Herr eines Platzes im Westen.
+59040	Mechentiirti
+59041	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, der zu dem Aufrechten gehört, der unendlich in der Unterwelt ist.
+59042	Sie lassen Osiris NN neben dem Großen Gott, dem Herrn des Westens sein.
+59043	Er werde ein Herr (seiner) Arme, der (seines) Verstandes mächtig ist im Totenreich.
+59044	Sie lassen Osiris NN im Totenreich unendlich mit ihnen zusammen sein.
+59045	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, der {meinen} Platz des Osiris erreicht hat.
+59046	Sie lassen Osiris NN unversehrt sein und seine Opferspeisen dauerhaft vor ihm stehen.
+59047	Ich bin in den Beiden Ufern als einer, der der Götter Reden vernimmt.
+59048	Er gibt dem Osiris NN Maat bei Re, der in seiner Neunheit ist.
+59049	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN als Herrn des Phallus, der für alle Zeit Frauen nimmt.
+59050	Die Bas, die herausgegangen sind
+59051	Sie öffnen dem Osiris NN einen Eingang unter den Göttern, die sie begleiten.
+59052	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, (der) unendlich, unendlich unter allen Lebendigen (ist).
+59053	Die zum Klagen(?)* Gehörigen
+59054	Sie lassen Osiris NN mächtig sein und seine Opferspeisen allen Göttern gleich auf Erden sein.
+59055	Nützlich ist mir die Nahrung im Totenreich.
+59056	Sie gewähren Osiris NN Zutritt zu allen Geheimnissen der Unterwelt.
+59057	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, der der Speisen auf Erden mächtig ist, ein Herr der "Verklärten".
+59058	Sie läßt Osiris NN als einen Herrn des Phallus beim Großen Gott sein.
+59059	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, der Dem in der Schetit im Innern der Finsternis befiehlt.
+59060	Osiris-Anubis
+59061	Er läßt Osiris NN Herrn über einen Platz im unnahbaren Land sein.
+59062	Ich will die Pforte des(?)* Osiris aufschließen und öffnen.
+59063	Möge mir "Willkommen" gesagt werden durch die Großen von Abydos.
+59064	Mögen mir die beiden Arme in der Neschmet-Barke gegeben werden bei den Festen der Nekropole.
+59065	Möge 〈ich〉 das reine Opfer empfangen, das vor dem großen Gott herausgekommen ist, nachdem sein Ka damit zufrieden ist auf seinen schönen und reinen Wegen, die im Tadjeser sind.
+59066	Möge ich den Jubel im Munde von Tawer (in) der schönen Nacht des Haker-Festes hören.
+59067	Der Vorsteher des Hauses der Getreidezählung, Inhernacht, der Gerechtfertigte.
+59068	Das hohe Alter ist eingetreten.
+59069	Meine beiden Ohren 〈sind taub〉.
+59070	Es schläft das Herz in Tränen (?) [jeden Tag].
+59071	[Das Herz] ist herabgestiegen, nachdem er/es es nicht gewußt hat (?).
+59072	Mein Körper ist verstopft, ohne milde zu sein (?). [Aufzustehen und] sich hinzusetzen (?) [sind schwierig].
+59073	Das Gute ist [zum Schlechten] geworden.
+59074	(5) Worte zu sprechen durch Osiris, den Großen Gott, (6) den Herrn von Abydos, damit er ein Totenopfer gebe an Bier und Brot (7) für die Würdige bei Osiris, (8) Tny, die Gerechtfertigte, die Herrin von Würdigkeit.
+59075	Sein Sohn, sein Geliebter, einziger Freund (des Königs) Chui.
+59076	Sein Sohn, sein Geliebter, einziger Freund (des Königs) Ibi.
+59077	Der Vorlesepriester Ibi.
+59078	Amun-Re-König-der-Götter, Chonsu
+59079	〈〈Ein Opfer, das der König gibt, ein Opfer, das Anubis, der Herr der Nekropole, gibt: Ein Totenopfer für ihn als Speisenbedarf (und) Opferausstattung〉〉 täglich für den Vorsteher der Schatzhausverwalter und Hüter des Geheimnisses des Gesiegelten des Königs Kai-em-anch.
+59080	Spruch zum Öffnen des Westens am Tage des Öffnens der Imehet-Unterwelt.
+59081	Oh Ba mit großem Ansehen, siehe, ich bin gekommen!
+59082	Möge ich dich schauen!
+59083	Möge ich {dich} die Unterwelt öffnen!
+59084	Ich habe von meinem Vater Osiris die Finsternis entfernt.
+59085	Ich bin einer, den er liebt.
+59086	Ich bin gekommen, um meinen Vater Osiris zu schauen.
+59087	Ich zerhacke das Herz des Seth.
+59088	Ich will für meinen Vater Osiris die Riten vollziehen.
+59089	Ich habe jeden Weg erschlossen, der im Himmel und in der Erde (verläuft).
+59090	Ich bin ein Sohn, den sein Vater liebt.
+59091	Als "verklärter" und ausgerüsteter Würdenträger bin ich gekommen.
+59092	Oh jeder Gott und jede Göttin, gebt mir den Weg frei!
+59093	Horus Netjerihau.
+59094	Regierungsjahr 14, Monat 1 der Achet-Zeit, Tag 23.
+59095	Vollkommener Gott Amun, Sohn ... Köper in ..., (den) [Re?] entstehen ließ, [den aufgezogen hat die Hathor und den gebohren die Mut.]
+59096	Herrscher, der jedes Land erobert .. [im Haus des Amun] in Karnak ... im Ei - [als seine Majestät noch ein königliches Kind war.]
+59097	Es ist der vollkommenen Gott, der groß an Kraft ist wie der Sohn der [Nut] ..., und Seth an seiner östlichen Seite und Re an westlichen Seite ...
+59098	Er kam, um seine Grenze auszudehnen, energischen Gesichts mit seine zwei kräftigen Armen.
+59099	Kein Fremdland stand gegen ihn auf, fürchtend seine Macht und sein Kriegsgebrüll, und als es (das Gebrüll) die Fremdländer durchdrungen hatte war sein Ruhm im Herzen der Neunbogenvölker.

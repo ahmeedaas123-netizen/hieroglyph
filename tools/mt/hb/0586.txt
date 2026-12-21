@@ -1,0 +1,100 @@
+58600	"Perfekt ist dein Haupt, das deine 'Große Krone' trägt, dein Haar ist von echtem Lapislazuli, Osiris Chontamenti 〈(und) Osiris Imhotep hier selig〉!"
+58601	"Perfekt sind deine 〈beiden〉 Augen, mit denen du siehst, (und) die beiden Meret (Göttinnen) beschützen dich, Osiris Chontamenti (und) Osiris Imhotep hier selig!"
+58602	"Perfekt ist dein Mund, 〈mit dem〉 du sprichst, (denn) Horus hat dir deinen Mund eingefügt, Osiris Chontamenti (und) Osiris Imhotep hier selig!"
+58603	"Perfekt sind deine beiden Unterkiefer (und) dein Gesicht ist gefestigt, Osiris Chontamenti (und) Osiris Imhotep hier selig!"
+58604	"Perfekt ist deine Brust durch die Natronreinigung (und) deine Kehle (Luftröhre), sie soll nicht mehr eng sein, Osiris Chontamenti (und) Osiris Imhotep hier selig!"
+58605	"Perfekt ist dein Nacken, der deinen (Hals)schmuck trägt, (und) Amulette beschützen deinen Hals, Osiris Chontamenti (und) Osiris Imhotep hier selig!"
+58606	"Perfekt sind deine Seiten (des Oberkörpers) (und) deine Wirbel sind fest gefügt, Osiris Chontamenti (und) Osiris Imhotep hier selig!"
+58607	"Perfekt sind deine beiden Rippenseiten, die fest an deine Wirbel gefügt sind, Osiris Chontamenti (und) Osiris Imhotep 〈hier〉 selig!"
+58608	"Perfekt sind dein Penis (und) deine Hoden an deinem Unterleib, Osiris Chontamenti (und) Osiris Imhotep hier selig!"
+58609	"Perfekt ist dein Rücken und dein Hinterteil, (um) bequem auf dem Thron zu sitzen jeden Tag, Osiris Chontamenti (und) Osiris Imhotep hier selig!"
+58610	"Perfekt sind deine beiden Fußsohlen auf Erden, unter 〈denen〉 das Wasser hervorkommt, Osiris Chontamenti (und) Osiris Imhotep hier selig!"
+58611	"He, Osiris Chontamenti (und) Osiris Imhotep hier selig, du bist gesund an deinem Leibe, vertrieben ist deine Krankheit, geheilt ist dein Leiden, jener Jammer, er soll nicht (wieder)kommen ewiglich!"
+58612	"Komm zu uns, 〈mein Bruder, komm zu uns〉, (denn) die Herzen leben (nur) dann, wenn Du kommst (in der Zeit deines Kommens)!"
+58613	"Die Männer rufen 〈nach〉 dir, die Frauen weinen (um) dich, solange bis du zu ihnen kommst (in der Länge der Zeit (bis) zu deinem Kommen zu ihnen)!"
+58614	"He, Osiris Chontamenti (und) Osiris Imhotep hier selig, erhebe dich" - zwei Mal -, "du sollst nicht (mehr) müde sein!"
+58615	"Steige du auf 〈zum〉 Himmel (und) vereinige du dich mit Re!"
+58616	"Ich habe gemacht, (daß) 〈du〉 in das Udjat-Auge eintrittst, (denn) das ist das Entstehen der Macht des Osiris!"
+58617	"Die Nilschwemme kommt auf den Befehl deines Wortes hin, um Götter (und) Menschen leben zu lassen von dem Nass, das aus deinem Leibe herauskommt!"
+58618	Tefnut, sie sagt: "He, Osiris Chontamenti (und) Osiris Imhotep hier selig, ich bin 〈deine〉 Mutter, die ihr Vater schwängerte am Tage des Unheils, (doch) sie gebar in Freude!"
+58619	"Ich nahm die Erscheinungsform der "Verzehrenden (Flamme)" an, um alle seine Feinde niederzuwerfen; gleichermaßen alles, was (alle 'Fälle'/Aktionen) ich tat für meinen Vater Re in der Urzeit, werde 〈ich〉 (auch) für Osiris Chontamenti (und) Osiris Imhotep hier selig tun ('ich werde sie tun für . . .'), um seine Gestalt von Neuem entstehen zu lassen, (denn) ich bin die Mutter deiner Mutter (und) ich bin 〈deine〉 älteste Tochter!"
+58620	"He, Osiris Chontamenti (und) Osiris, (Priester des) Horus-heiligend-die-Glieder, Imhotep hier selig, komm zu mir, (denn) ich bin deine Schwester Isis!"
+58621	"Ich habe deinen Namen in alle Gaue (und) alle (heiligen) Stätten gegeben, die (nun) beständig in ("unter der") (Ehr)furcht sind vor dir!"
+58622	"Abydos ist deine Stadt in Oberägypten, du bist (auch) dort jeden Tag 〈als〉 Osiris Chontamenti (und) Osiris Imhotep hier selig, großer Gott, Herr von Abydos!"
+58623	"Dein Name ist der Name dieses Gaues (und) man (sie) bringt dir dort (in ihm) Lobpreis aus wie (für) Re, den Vater deiner Väter, (denn) der Platz deines Herzens ist hier (in ihm) jeden Tag!"
+58624	"Wadjit ist hoch an deinem Haupte (als Uräusschlange), sie weiht dir Seneb-Pflanzen in Chemmis (und) sie wirft alle deine Feinde nieder!"
+58625	"Es erhebt sich Osiris Chontamenti auf seine Füße (und) es erhebt sich (auch) Osiris Imhotep hier selig auf seine Füße!"
+58626	"He, Osiris Chontamenti (und) Osiris Imhotep hier selig, Re ist in Herzenfreude, Atum ist im Frohlocken aus Liebe zu dir (und) Thot, der Sohn des Re, sein Herz ist erfreut!"
+58627	"Die Götter jauchzen (und) die Göttinnen sind im Jubel bei deinem Kommen in deiner Gestalt von vordem!"
+58628	"Osiris Chontamenti 〈(und) Osiris Imhotep hier selig〉 kommt in Frieden als Verjügter (und als) 'Der erhabener ist als jeglicher Gott!"
+58629	"Sein Sohn Horus versorgt die Tempel für seinen Ka 〈mit〉 Ofergaben (und) Speisen für immer (und) ewig!"
+58630	"Er hat kein Unrecht gegen die Menschen begangen!"
+58631	"Mögest du gewähren, (daß) er einer in deinem Gefolge sei!"
+58632	"Mögest du gewähren, (daß) er ein- und ausgeht am Tage zu jedem Ort, der ihm beliebt!"
+58633	"(Und) er soll nicht ferngehalten werden von deiner Seite!"
+58634	Priestervorsteher Meri, der der Barke? Chenu.
+58635	Anenu-Früchte der Ipi, Tochter des Sebekhotep
+58636	Spruch, um die Abschlachtung eines Mannes im Totenreich abzuwenden.
+58637	Osiris-Wennefer, gerechtfertigt, Atum, er ist "verklärter" als das Löwenpaar.
+58638	Die Tore des Horizontes stehen ihm offen.
+58639	Er schnuppert, was hervorquillt.
+58640	Oh jener Pförtner des Westens - er ißt und lebt von Luft -, Lotse des Gottes von Chepris Barke, der zur Neunheit spricht, die in Ischeru ist, möge ich eintreten, herausgehen, sehen und mich erheben!
+58641	Ich habe die Rede des Engkehligen übermittelt ("gesagt").
+58642	Ich lebe und bin gerettet, nachdem ich gestorben bin.
+58643	{Erde} 〈(Schlange) 'Sohn der Erde'〉, hüte dich vor der Erde!
+58644	Hüte dich vor deinem Vater, der Osiris zeugte!
+58645	[Weihrauch] (ins) Feuer.
+58646	An die Nase heben.
+58647	Ein Opfer, das der König gebe und Anubis [...], der Vorlesepriester und Priester/Gefolgsmann des Min [...].
+58648	Nimm (oder: sieh?) das Horusauge, das herumhüpft(?).
+58649	Der Priester des Chefren und Aufseher der Wab-Priester, ein von seinem Herrn Geliebter, In-kaef.
+58650	[...] [...] jeden Tag.
+58651	Gemacht von seinem Sohn, der seinen Namen leben lässt, der Bürgermeister.
+58652	[Betrachten des Erhebens o.ä.] der Viehsteuer an Stieren [und ...] durch den Hatia Tjeti-iqer, [...], den Priestervorsteher und Vorlesepriester Tjeti.
+58653	Seine Mutter, die Hausherrin Tuy, die Gerechtfertigte.
+58654	Horus hat dich in [der Sokar-Barke] transportiert, indem er dich als Sokar trägt.
+58655	Das ist ein Sohn, der seinen Vater Osiris Neferkare [trägt] in deinem Namen 'Sokar'.
+58656	[Du] ⸢hast Macht⸣ über Oberägypten durch diesen Horus, [durch den] du Macht hast.
+58657	"Wie schön ist doch der Anblick, wie befriedigend ist es doch zu sehen", sagt Isis, "wie dieser Gott zum Himmel emporsteigt, sein Ba auf ihm, sein Schrecken neben ihm, seine Zauberkraft vor ihm."
+58658	Es wird für ihn durch Atum getan werden wie das, was für ihn getan wurde.
+58659	Er wird dir die zum Himmel gehörigen Götter bringen, nachdem er dir die zur Erde gehörigen Götter versammelt hat, damit sie ihre Hände unter dich legen und dir eine Leiter machen, damit du zum Himmel hinaufsteigst.
+58660	Die Türflügel des Sternenzelts werden sich für dich öffnen.
+58661	Atum wird dir die Gaue vereinen und er wird dir die Städte des Geb geben, der dafür sprach/eintrat, die Hügel - die Hügel des Horus und die Hügel des Seth - und das Binsengefilde.
+58662	Du bist Dedwen, der an der Spitze von Nubien ist.
+58663	Du bist Sopdu, der unter seinen $ksb.t$-Bäumen ist.
+58664	Haben sie dich getötet (oder) haben sie gesagt, daß du ihretwegen sterben sollst?
+58665	Du bist gegen sie zum Überdauernden der Wildstiere geworden.
+58666	Du wirst an ihrer Spitze sein, ewig lebend und dauernd.
+58667	[Osiris Neith], dir ist das Horusauge überwiesen worden.
+58668	Dattelsaft.
+58669	Seine Öffnung (d.h. die Nasenlöcher?) werde damit gefüllt.
+58670	Werde mit Datteln zerrieben.
+58671	Werde an die Nase gegeben.
+58672	Milch einer (Frau), die einen Knaben geboren hat, duftendes Gummiharz.
+58673	Komme heraus auf den Boden!
+58674	Verwese, verwese vier Mal!“
+58675	(Diese) Worte (sind) zu sprechen über der Milch einer (Frau), die einen Knaben geboren hat, und dem duftenden Gummiharz.
+58676	Werde in die Nase gegeben.
+58677	Der Gutvorsteher, Phylenschreiber, [...], ein von seinem Herrn Geliebter, der Versorgte durch den Großen Gott, Djati.
+58678	Djati.
+58679	Behedeti, der große Gott.
+58680	[...] [Nebti:] "Der-die-Denkmäler-wiederholt-in-[...]" [...]
+58681	[...] der [die Beiden Ufer (?)] niedergebeugt hat [...]
+58682	[...] ihre westlichen ... (?) [...]
+58683	[...] wegen diesen [...]
+58684	[...] er ist ... (?) [...]
+58685	[...] Re auf / bei [...]
+58686	[...] genommen (?) zu [...]
+58687	[...] [Nubi]er [...]
+58688	[...] Theben (?) [...]
+58689	[...] hin zu [...]
+58690	[...] groß (?) [...]
+58691	[...] ... [...]
+58692	[...] für / zu ... [...]
+58693	[...] ihr [...], Nubier [...]
+58694	[...] sein (?) [...] ... (?) [...]
+58695	[...] Göttin (?), welche [...] gemacht hat (?) [...]
+58696	[...] [Asia]ten (?) [...]
+58697	[...] Nubier [...]
+58698	[...] Land (?), nicht ... (?) [...]
+58699	[...] ihr [...] in (?) [...]

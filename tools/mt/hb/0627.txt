@@ -1,0 +1,100 @@
+62700	Der ... und Stütze der Kenmut Izi.
+62701	Der ..., einer der zum vordersten Sitz gehört, Hem-Re.
+62702	Der ... Izi.
+62703	Der ... Versorgter beim großen Gott ... [Anch-Schepseskaf].
+62704	Der Aufseher der Nagelpfleger des Palastes, Verwalter des Königsvermögens und Vertrauter des Königs, der Herr der Ehrwürdigkeit vor dem großen Gott, Ni-anch-Chnum.
+62705	Oberägyptische Pecha-Frucht.
+62706	Unterägyptische Pecha-Frucht.
+62707	Weizen.
+62708	Bescha-Frucht.
+62709	Jungtier vom [...].
+62710	[Mögest du dich mit dem Horusauge, das in Tait ist, bekleiden] und es wird [Achtung] vor dir bei den Göttern bewirken, [es wird deine Anerkennung bei den Göttern bewirken].
+62711	[Du wirst] ⸢durch es⸣ [die $wrr.t$-Krone ergreifen] bei den Göttern;
+62712	... einziger Freund (des Königs) ...
+62713	Mögest du (fem.) in Frieden erwachen!
+62714	〈Möge〉 das Horusauge, das in Dep ist, in Frieden 〈erwachen〉!
+62715	〈Möge〉 das Horusauge, das in den Häusern der Roten Krone ist, in Frieden 〈erwachen〉!
+62716	Mögest du veranlassen, daß die Beiden Länder sich vor Unas verneigen, wie sie sich vor Horus verneigen.
+62717	Mögest du veranlassen, daß die Beiden Länder Unas fürchten, wie sie Seth fürchten.
+62718	Mögest du Unas gegenübersitzen als sein Gott.
+62719	Mögest du seinen Weg an der Spitze der Achu bahnen, damit er an der Spitze der Achu stehe wie Anubis, der an der Spitze der Westlichen ist.
+62720	Re anbeten, wenn er im lebendigen Westen untergeht.
+62721	Sei gegrüßt, da du als Atum gekommen bist, entstanden als Schöpfer der Neunheit!
+62722	Sei gegrüßt, da du als Ba der Bas gekommen bist, "heilig" im Westen!
+62723	Sei gegrüßt, Oberster der Götter, der die Unterwelt mit seiner Schönheit erhellt!
+62724	Sei gegrüßt, Hinübergleiter, Glänzender, der in seiner Sonnenscheibe dahinfährt!
+62725	Sei gegrüßt, der größer ist als alle Götter, der am Himmel erscheint und in der Unterwelt herrscht!
+62726	Mögest du dem Osiris NN den süßen Hauch des Nordwindes spenden!
+62727	Sei gegrüßt, Öffner der Unterwelt, Leiter aller Eingänge!
+62728	Sei gegrüßt, der in der Verborgenheit seines Nestes ist, der die Unterwelt mit seiner Ach-Macht geschaffen hat!
+62729	Sei gegrüßt, da du groß und gewaltig bist, so daß deine Feinde in ihre Schlachtbank gestürzt sind!
+62730	Sei gegrüßt, da für dich die Frevler zerstückelt und Apophis für dich vernichtet ist!
+62731	Mögest du dem Osiris NN, gerechtfertigt, den süßen Hauch des Nordwindes spenden!
+62732	Geöffnet ist für den großen Älteren Horus, den großen Erdöffner, der im Berg des Verborgenen Raumes untergeht, der die Unterwelt mit seinem Lichtglanz erhellt.
+62733	Der Feind ist für dich vernichet.
+62734	... Mereri.
+62735	Der ... der Schreiber ... Anch-haf.
+62736	Der Vorsteher der Ackerschreiber ...reru
+62737	Der Vornehme des Königs ...nek.
+62738	Der Vornehme des Königs und Schreiber Hepi.
+62739	Der Senior-Schreibergehilfe Isesi.
+62740	Die Verwalterin des Königsvermögens und ... Meret-ities.
+62741	Die Verwalterin des Königsvermögens Hemi.
+62742	Der Vornehme des Königs Ima.
+62743	Der Vornehme des Königs ...
+62744	Die Verwalterin des Königsvermögens Bebi.
+62745	Der Vornehme des Königs Tjetu.
+62746	Unas sitzt vor ihm;
+62747	Unas öffnet seine Kästen;
+62748	Unas erbricht seine Erlasse;
+62749	Unas siegelt seine Schriftrollen;
+62750	Unas sendet seine Boten aus, die nicht ermüden:
+62751	Unas tut, was er zu Unas sagt.
+62752	[Osiris Pepi, nimm dir das] Horus[auge, das er] herbeigebracht [hat].
+62753	[$zꜣ.t$-Ente, 1 Portion.]
+62754	[Das Herbeibringen jeder Sache als (o.ä.)] Totenopfer für ihn dort am Neujahrstag, Thothfest, Wag-Fest und an [jedem] Fest, täglich, ewiglich für den Königssiegler und Einzigen Freund ... die Gabe, jedes frische Gemüse, das ihm gebracht wird aus seinen Dörfern [Unter- und Oberägyptens].
+62755	Arbeite (= mache) ordentlich!
+62756	Zieh du doch!
+62757	über den ... man jubelte, ..., [§10] ...
+62758	[§13] ... [§14] [kü]hn in der Stunde des [Kam]pfes wie ein Feuer im ... [§15] ...;
+62759	[§16] - 1.000 Mann ... vor ihm standhalten,
+62760	[§19] ... im Herzen der Ausländer ... wie ein ... Löwe ...;
+62761	[§21] ... in seiner ersten Antwort ...;
+62762	[§22] ..., [§23] ... (und) sein ⸢Heer⸣ ..., wobei sein Herz wie ein Berg aus Erz war, [§24] ...
+62763	[§25] ..., [§26] (und) die [Schar]danu aus der Beute Seiner Majestät (= Ramses II.) ..., [§27] ...
+62764	[§28] ... wobei sein Heer und seine Wagenkämpfer bei ihm waren.
+62765	[§29] Er begann ...
+62766	[§30] ... seinem Auszug.
+62767	[§31] Alle Fremdländer zitterten vor ihm.
+62768	[§33] ... Engpässe, wobei sie sich verhielten wie der, der auf ...
+62769	[§34] ... [§35] ... Zeder ...
+62770	Nach[dem] ... [§37] ...
+62771	[§41] ... [§42] ... [all]e ... bis hin zu den Enden des Meeres ...
+62772	[§48] Er (= Muwatalli) ließ kein Fremdland zurück, 〈um〉 es nicht 〈zu〉 holen ...
+62773	[§51] ... Berge und Täler, wobei sie ... wie ein Wanderheuschreckenschwarm ...
+62774	[§57] ... marschierte hinter ihm.
+62775	[§67] ... viele ... und Pferde kommen - so sehr zahlreich wie ... -, [§68-69] ...
+62776	[§70] ... [hi]⸢nter⸣ der Stadt Qadesch ...
+62777	[§71] Dann brachen sie (= Armee von Muwatalli) (plötzlich) hervor (aus ihrem Versteck) an ...
+62778	[§72] ... [§73] ... und unvorbereitet zum Kampf ...
+62779	[§74] ... daraufhin ...
+62780	[§75] ... [Orontes].
+62781	[§76] Da war man (= Bote) gekommen, um es (= Angriff der Hethiter) Seiner Majestät (= Ramses II.) zu berichten.
+62782	[§78] ... seiner ...
+62783	[§79] Das berühmte Pferd, das Seine Majestät trug, ...
+62784	[§81] ... Feinde von Chatti, [§82] wobei er ganz allein und niemand ... war.
+62785	[§90] ... vor ihnen.
+62786	[§91] Kein einziger von ihnen blieb stehen, um ... zu kämpfen.
+62787	[§94] ... [Taten] ohne dein Wissen?
+62788	[§95] Zog ich nicht los und stehe (nun hier) ...?
+62789	[§97] ... die Asiaten, (o) Amun, die(se) Elenden, die nicht ... kennen?
+62790	[§100] .... (nicht) [meinen] Millionenjahr[tempel],
+62791	übertrug ich dir (nicht) all meinen Besitz als/in der Imit-per (= juristische Urkunde),
+62792	[§103] ... Gutes hinter meiner Hand, um es nicht in deinem ... zu stiften.
+62793	[§106] ... Steine ⸢herbei⸣bringt.
+62794	[§107] Ich führte dir menesch-Schiffe ... zu ...
+62795	[§109] ... dich erkennt!
+62796	[§112] ... b[e]i mir ...
+62797	[§113] (Überdies) verließ mich mein ... Heer.
+62798	[§116] ... als ich rief.
+62799	[§117] Ich stellte fest, dass ... mir nützlicher war ... [§118] ...

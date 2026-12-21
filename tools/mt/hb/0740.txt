@@ -1,0 +1,100 @@
+74000	[XY]: 2 (Einheiten)...
+74001	Chentischi (Pächter ?): 10 (Einheiten), 5 (Einheiten), 5 (Einheiten)...
+74002	[Das Betrachten (aller-?) Arbeiten (o.ä.),] die gemacht werden in den Sümpfen, Vogelteichen und Marschen.
+74003	So sollst du es (d.h. das Haus) mit einer Natronlösung (wörtl.: Wasser von/aus Natron) besprengen, bis/so dass (sie) sich entfernen.
+74004	Sie kann nicht daraus herauskommen.
+74005	Natron, an die Öffnung des Loches gelegt.
+74006	Katerfett.
+74007	Werde an alle Dinge gegeben.
+74008	Werde aufgerichtet (wörtl.: werde veranlasst, dass er steht).
+74009	So soll der Mann sagen:
+74010	Er möge kochen (d.h. sich die Nahrung zubereiten)!
+74011	Er möge fressen!“
+74012	Gazellenkot.
+74013	Werde im Speicher aufs Feuer gelegt.
+74014	Das (dient) dem Verhindern, dass Gerste (oder allgemeiner: Getreide) gefressen wird.
+74015	Werde aufs Feuer gelegt, bis/so dass sie sterben.
+74016	Werde aufs Feuer gelegt, bis/so dass sie stirbt.
+74017	Werde (etwas) davon aufs Feuer gelegt.
+74018	Ein anderes (Mittel), das Frauen dazu machen:
+74019	werde vermischt;
+74020	So sollen sie mit ihnen räuchern.
+74021	Sie machen ferner „Mundgeschmack“ (d.h. Pillen?) aus ihnen, um den Duft ihrer Münder angenehm zu machen.
+74022	Ihr Sohn, ihr Geliebter.
+74023	Osiris Neith, (ich) habe dir dein Auge mit Salbe gefüllt/hiermit fülle ich dir dein Auge mit Salbe.
+74024	Der Vorsteher des Heeres Nes-Month.
+74025	[Nimm] dir die Flüssigkeit, die aus Osiris kommt.
+74026	Tag 5.
+74027	[Osiris Pepi, nimm(?) dein Auge, nimm es dir.]
+74028	[$jm.j-tꜣ$-Brot, 4.]
+74029	$[Mitte des Bildfeldes: thronende menschengestaltige Figur des Amun-Re, nach rechts gewandt]$: ⏎ [Worte sprechen dur]ch Amun-Re, Herrn der Throne Beider Länder, Vorderen von Ipet-[sut] (= Karnak), [befindlich im] Heiligen Berg (= Gebel Barkal):
+74030	"(Ich) gebe dir hiermit das Land? ...  wie dein Vater [Re]  ..."
+74031	Anfang der Heilmittel für Verbrennung(en):
+74032	Was dagegen zu tun ist am ersten Tag:
+74033	Was zu tun ist am zweiten Tag:
+74034	Schaf-/Ziegenkot.
+74035	werde fein zermahlen in gegorenem (?) Datteltrester.
+74036	Was zu tun ist am dritten Tag:
+74037	Was zu tun ist am vierten Tag:
+74038	Wachs, Rinderfett;
+74039	Was zu tun ist am fünften Tag:
+74040	Johannisbrot: 1, Roter Ocker: 1, $ḫsꜣ.w$-Teil vom $jꜣm$-Laubbaum: 1.
+74041	(Die Wunde) werde verbunden.
+74042	Heilmittel für eine Verbrennung:
+74043	Erdmandeln: 1, Gerste: 1, $gw$-Gras vom Acker: 1, oberägyptisches Salz: 1, $db.yt$-Pflanzen: 1, leeres Papyrusblatt: 1, Leder, gekocht: 1, Rinderfett: 1, Öl/Fett: 1, Wachs: 1.
+74044	Ein anderes (Heilmittel) für eine Verbrennung:
+74045	„Haarfrüchte“: 1, $jḥ.w$-Pflanzen: 1.
+74046	Werde mit wässriger Gummiharzlösung vermischt.
+74047	Gummiharz: 1, Haar eines Katers: 1.
+74048	Ein anderes (Heilmittel) zum Behandeln einer Brandwunde an irgendwelchen Körperteilen eines Mannes:
+74049	werde in wässrige Gummilösung gegeben.
+74050	(Die Anwendungsweise) ist die Gleiche (wie beim vorigen Rezept).
+74051	Ein anderes (Heilmittel) für eine Brand(wunde), wenn sie faulig wird:
+74052	Späne (?) vom Kupfer: 1, Malachit: 1, $ṯr.w$-Ocker: 1, frischer Weihrauch: 1, Kreuzkümmel: 1, $qsn.tj$-Mineral (?): 1, $gsfn$-Droge: 1, Wachs: 1, Kampfer: 1, $ẖsꜣ.yt$-Balsam: 1, süße Myrrhe: 1, $sfṯ$-Öl: 1, Honig: 1.
+74053	Ein anderes (Heilmittel), etwas, das anzufertigen ist gegen eine Verbrennung am ersten Tage:
+74054	Ein anderes (Heilmittel) zum Behandeln einer Brandwunde an irgendwelchen Körperstellen eines Mannes:
+74055	Werde mit Öl/Fett gekocht;
+74056	Süßwassermuschel, gekocht.
+74057	Ein anderes (Heilmittel) für eine Verbrennung am ersten Tag;
+74058	Wachs werde mit dem Fett (des Rindes?) gekocht;
+74059	Eine andere Beschwörung des Feuers beim ersten Mal:
+74060	(Ritualist:) „Dein Sohn Horus ist auf dem Bergland verbrannt.“
+74061	(Isis:) „Ist dort Wasser?“
+74062	(Ritualist:) „Dort ist kein Wasser.“
+74063	(Isis:) „Wasser ist in meinem Mund.
+74064	Hapi (d.h. der Gott der Nilflut) ist zwischen meinen Schenkeln.
+74065	Um das Feuer zu löschen, bin ich gekommen!“
+74066	(Die beschworenen Ingredienzien) werden auf die Verbrennung gegeben.
+74067	Dort ist kein Wasser.
+74068	Ich bin nicht dort.“
+74069	(Diese) Worte sind (zu) sprechen über Milch einer (Frau), die einen Knaben geboren hat.
+74070	Ein anderes Heilmittel zum Einschwärzen einer Verbrennung:
+74071	Unterägyptischer Sellerie: 1.
+74072	Roter Ocker, Bleiglanz.
+74073	werde mit Milch(saft) einer Sykomore vermischt.
+74074	(Die Verbrennung) werde damit über viele Tage hinweg gesalbt.
+74075	Mehl vom Johannisbrot: 1.
+74076	Fasern (?) feiner Kleidung.
+74077	Werde zerkleinert und in Öl/Fett (gegeben).
+74078	Weihrauch: 1, Honig: 1.
+74079	Brot aus Gerste und Fett, Salz (oder: $ḥmꜣ,yt$-Pflanzen).
+74080	(Die Verbrennung) werde darüber sehr oft verbunden, so dass er sofort gesund wird.
+74081	(Dieses Rezept ist) wirklich vortrefflich.
+74082	Ich habe (die Wirksamkeit) gesehen.
+74083	(Es) ist durch mich oft geschehen.
+74084	(Die Striemen) werden darüber verbunden.
+74085	(Die Striemen) werden damit gesalbt.
+74086	Gerstenmehl, Kuhmilch.
+74087	(Die Striemen) werden damit sehr oft gesalbt.
+74088	(Die Striemen) werden damit handwarm (wörtl.: in Wärme des Fingers) gesalbt.
+74089	Kern (?) der $ḥmꜣ.jt$-Frucht, getrocknet.
+74090	werde in einen $fqꜣ$-Kuchen gegeben
+74091	(und) einen anderen (Kuchen) auf ihn;
+74092	werde in Honig getaucht.
+74093	(Der Kuchen) werde vom Mann geschluckt.
+74094	Bringt diese Fähre diesem Pepi!
+74095	$Ḥqrr$ ist es, der sie für Pepi übersetzt zusammen mit  'Hinter-sich-Schauer', damit er zu jener Seite ziehen kann, auf der die Nicht-Untergehenden sind, und unter ihnen sei.
+74096	Spruch um neben Thot zu öffnen (sic! für wnn "sein") und einen "Verklärten" ins Totenreich zu setzen.
+74097	Ich in Der inmitten seines Auges.
+74098	Ich bin gekommen und habe Re die Maat gebracht.
+74099	Dann ist / wird sein Blut in Gebs Rückgrat.

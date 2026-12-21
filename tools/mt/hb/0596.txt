@@ -1,0 +1,100 @@
+59600	Ein Opfer, das der König gebe und Osiris, (nämlich) ein Totenopfer für den Aufseher der Priester [...(Titel?, PN?)], sein Kosename (ist) [...]y(einer der Namen des Grabherren).
+59601	Wasser der Wasserspende, 1];
+59602	das Totenopfer [geben], 1;
+59603	Opfergabe des Königs [...(befindlich in der breiten Halle?)], 2;
+59604	. . . er führe sie/es in/zu . . ..
+59605	. . . (damit) sein Körper rein sei . . ..
+59606	. . . den Sed-Schurz [anziehen] (und) rezitieren: "Der Sed-Schurz . . .!"
+59607	". . . Sobek der Herr von Beten (Tebtynis) . . . !"
+59608	. . . die beiden weißen Sandalen.
+59609	. . . Tempel.
+59610	". . . gehen in den Palast(?) des Gottes (und) (die Haare?) abschneiden (?) . . ., er . . . meine Reinigung!"
+59611	. . . sein(e) . . ..
+59612	. . . ich/mich zum Himmel, um zu verehren . . .
+59613	[Spruch für] das Eintreten zu seinem Vater: "Ich werde zufriedenstellen . . . den Basilisken(?), (denn) ich bin der, der [ihn] zufriedenstellt!"
+59614	"[Ein Hetep-di-nisut-Opfer; (denn) ich bin] rein"!
+59615	"[Ein Hetep-di-nisut-Opfer; (denn) ich] bin [rein]!"
+59616	"Treibe [du?] (auch) zurück (die) . . . !"
+59617	"[Ich bin rein] (und) meine Reinheit ist die Reinheit der Götter!"
+59618	"Ein Hetep-di-nisut-Opfer; (denn) ich [bin] rein!"
+59619	" . . . [- zwei Mal -] mit/von Männern [wie (auch)] Frauen, [deren Kopf abgetrennt (und) deren Herz? herausgeschnitten ist]!"
+59620	"Ein Hetep-[di-nisut-Opfer]; (denn) ich bin rein!"
+59621	["Ihr möget (aber) jeden männlichen Totengeist (und) jeden weiblichen Totengeist, jeden Feind (und) jede Feindin, 〈jeden Widersacher〉 (und) jede Widersacherin vertreiben von Sobek, dem Herrn von Beten (Tebtynis), (denn) er lebt von der Maat!"]
+59622	[Worte zu sprechen als Ehrerbietung], um zu verhindern, (daß) man an dieser Tür abgewiesen wird: "[O Sobek mit deiner Götterneunheit?, ich habe euch eure Köpfe (wieder) angefügt, (damit) ihr lebt]!"
+59623	["Sobek, der Herr von Beten (Tebtynis), triumphiert wegen seiner Gerechtigkeit . . . !"]
+59624	["O Sobek, Herr von Beten (Tebtynis), das Horusauge ist gekommen in seiner (eigenen?) Erscheinungsform!"]
+59625	[Spruch für das Anzünden] eines Feuers; Rezitation: "O wirkungsmächtiges Horusauge, O erquickendes Horussauge, [O Horusauge willkommen, (wenn) es (das Horusauge) wie Re am Horizont leuchtet, verbirgt sich die Macht des Seth vor dem Horusauge]!"
+59626	"Sobek, Herr von Beten (Tebtynis), [nimm dir] das Horusauge, rund sei dir dein Bauch davon, (denn) wirkungsvoll (nützlich) ist [es für dich]!"
+59627	["Ein Hetep-di-nisut-Opfer . . . (wobei) es dauerhaft (und) behütet ist, (weil) du es begünstigst!"]
+59628	"[⸮I (Thot)? ist gekommen (und) er hat] dazu seine Krallen [herausgestreckt]!"
+59629	"(Auch) ich habe dazu meine Krallen herausgestreckt!"
+59630	"Ein [Hetep-di]-nisut-Opfer; [(denn) ich bin rein]!"
+59631	[Spruch für das . . .; Rezitation: "Heil dir, verehrungswürdiges Libationsgefäß, Überschwemmungsflut des] Nun (und) der Naunet, die Herzen der Götter erfreuen sich an seinem Anblick!"
+59632	"[Meine] Arme [sind auf dir als (seien es die des) Horus, meine Hände sind auf dir als (seien es die des) "I" (Thot), meine Finger sind an dir als (seien es die des) Anubis, 'der der Gotteshalle vorsteht']!"
+59633	[Ich bin der Reine (Wab-Priester) (für) Reinigung (und) Wasserspende (am) Tage des Öffnens der Quellöcher (des Nils)!"]
+59634	"Ein Hetep-[di-nisut]-Opfer; (denn) ich bin rein!"
+59635	"Sie [empfangen] die Libation von dir (und) sie sind rein (und) kühl, ihr Herz ist . . . [auf meinen Händen]!"
+59636	["Es (das Libationsopfer) wird nicht vergehen (und) ich werde nicht vergehen]" - (und) in umgekehrter Reihenfolge zu rezitieren! -]
+59637	"[Das Auge? des Gottes, es kommt in Frieden, (wie auch) ich damit] wahrhaftig in Frieden [gekommen bin]!"
+59638	"Rein, (ja) rein ist das Libationsgefäß für Sobek, [den Herrn von Beten (Tebtynis), und seine Götterneunheit]!"
+59639	[Spruch für das Herantreten an den Kanal; Rezitation: "Ich bin zu dir gekommen], Nun, ich bin zu dir gekommen, Wasserflut!"
+59640	" . . . [dort(?) für Sobek, den Herrn von Beten (Tebtynis) und seine Götterneunheit] . . . !"
+59641	Spruch für das [⸮Waschen des Libationsgefäßes im? Wasser (des Nils); Rezitation: "Sei gegrüßt Wasserflut, großer Nun [ohne] Makel, der hervorquillt aus der Erde unter mir, ich bin ⸮zu dir?] von dort [gekommen], um das Libationsgefäß für Sobek, den Herrn von Beten (Tebtynis), zu waschen!"
+59642	[Spruch für das Darbringen einer Libation; Rezitation: "Sei gegrüßt Nun in deinem Namen Nun!"]
+59643	"Sei gegrüßt Wasserflut in deinem Namen Wasserflut!"
+59644	"Du brachtest die Reinheit (?) hervor . . . !"
+59645	["Ich gab das Gesicht dem Horus (zurück) und die Hoden dem Seth!"]
+59646	"[Ich beseitige das Schlechte], das über dem Wasser ist, (und) ich beseitige das Schlechte, das unter [dem Wasser ist]!"
+59647	["Der König ist erquickt (davon), (denn) es (das Wasser) ist rein!"]
+59648	["Jeder Gott ist in Jubel!"]
+59649	["Die gesamte Götterneunheit ist gekommen, um eine Libation darzubringen (und) sie haben Leben, Wohlergehen (und) die Opfergaben, die sie gewähren, gebracht!"]
+59650	Spruch des Eintretens in den Tempel mit dem Libationsgefäß; [Rezitation: "Sei gegrüßt Nil, sei gegrüßt Osiris]!"
+59651	["Ich bin zu dir gekommen Nil, ich bin zu dir gekommen Osiris!"]
+59652	"Zufrieden sind die Götter darüber, zufrieden sind Sobek, [der Herr von Beten (Tebtynis), und seine Götterneunheit damit]!"
+59653	"[Du] reinigst [als Horusauge, um das Kultopfer mit dir zu vollziehen für Sobek, den Herrn von Beten (Tebtynis), und seine Götterneunheit]!"
+59654	[Spruch des Entfachens eines Feuers]; Rezitation: "Willkommen, willkommen, [wirkungsmächtiges, unversehrtes, junges Horusauge, willkommen]!"
+59655	["(Wenn) es (das Horusauge) wie Re am Horizont leuchtet, verbirgt sich die Macht des Seth vor dem Horusauge!"]
+59656	"[Er (Thot?) hatte es genommen (und) er hatte es (zurück?)gebracht, um (es) an seinen Platz] zu geben, [(nämlich) dem Horus]!"
+59657	["Das Horusauge vertreibt den Feind des Sobek, des Herrn von Beten (Tebtynis), und seiner Götterneunheit!"]
+59658	"[Ein Hetep-di-nisut-Opfer; (denn) ich bin rein]!"
+59659	["Meine Arme sind auf dir als (seien es die des) Horus, meine Hände sind auf dir als (seien es die des) I (Thot), meine Finger sind an dir als (seien es die des) Anubis, 'der der Gotteshalle vorsteht'!"]
+59660	["Ich bin der Reine (Wab-Priester), (denn) ich bin gereinigt (und) meine Reinheit ist die Reinheit der Götter!"]
+59661	Spruch für das [⸮Aufsetzen der weißen Krone? auf seinen Kopf; Rezitation: "(Es) kommt Wadjit, (es) kommt Unut, (es) kommt Isis, (es) kommt Nephthys, (es) kommt Amset, (es) kommt Hapi, (es) kommt Duamutef, (es) kommt Qebehsenuef] . . . !"
+59662	"Sie reinigen (die zuvor genannten Götter) [mich (und) sie schmücken mich]!"
+59663	["Ihr Duft kommt zu mir (und) ich bin erhaben] . . . !"
+59664	[Spruch für das Räuchern] mit Weihrauch; Rezitation: "[Horus ist rein, er hat sich mit seinem eigenen Auge (zur Reinigung) beräuchert]!"
+59665	["Ich bin rein, (denn) ich habe mich mit dem Horusauge von seinem eigenen Leibe (zur Reinigung) beräuchert!"]
+59666	["Ich bin rein] . . . !"
+59667	["Ich habe mich damit (zur Reinigung) beräuchert in jenem seinem Namen Weihrauch!"]
+59668	["Ich habe mich damit gereinigt wie Re sich damit reinigt (und) wie er? sich? damit (zur Reinigung) beräuchert!"]
+59669	Spruch für [das Reinigen der Opferspende; Rezitation: "Rein, (ja) rein ist die Opferspende für Sobek, den Herrn von Beten (Tebtynis), und seine Götterneunheit]!"
+59670	". . . [durch?] reinen [Weihrauch], angenehm [an Duft, (gemäß dem,) was in der (entsprechenden) Schriftrolle des I (Thot) im Gottesarchiv (geschrieben) ist]!"
+59671	["Meine Hände, sie geben die Überschwemmung (und) sie reinigen das Opfer jeder guten Sache für Sobek, den Herrn von Beten (Tebtynis), und seine Götterneunheit!"]
+59672	"[Sie sind rein (die Opfer) in seinem Tempel? von] Oberägypten [(und) in seinem Palast von Unterägypten, (zusammen) mit der herrlichen Opferspende, die im Himmel ist, die auf Erden ist, die in Beten (Tebtynis) ist, die im Seeland (Faijum) ist] . . . !"
+59673	Begrüßung(srede) [des Geb mit (folgender) Rede an die Götter, die auf ihrem Thron sind: "Geöffnet sind die Türflügel des Himmels (und) erleuchtet ist die Götterneunheit]!"
+59674	"[Erhaben ist Sobek, der Herr von Beten (Tebtynis), auf seinem großen Thron, erhaben ist die Große Götterneunheit auf] ihrem Thron!"
+59675	"Deine Vollkommenheit gehört dir Sobek, [Herr von Beten (Tebtynis), was entblößt war ist verhüllt, was zu bekleiden war ist bekleidet]!"
+59676	[Spruch für das . . .]; Rezitation: "Sobek, der Herr von Beten (Tebtynis) [und seine Götterneunheit . . .]!"
+59677	"Das Horusauge ist vollständig ("abgezählt"), gesund ("kräftig") (und) wurde [an seinen Platz?] gegeben!"
+59678	. . . vier Mal.
+59679	Spruch des . . .; [Rezitation]: " . . . !"
+59680	" . . . zu diesem Hause!"
+59681	" . . . kommt(en) . . . !"
+59682	" . . . ["I" (Thot), 'der] das Horusauge [(wieder)erstehen ließ] nach seiner Schwäche'!"
+59683	Spruch für [das Ausführen] des Huldigens ("Erdküssens") (vor dem Gott); Rezitation: [Ich huldige (dir) (und) ich umarme Geb(?)]!"
+59684	" . . . Sobek, der Herr von Beten (Tebtynis)!"
+59685	" . . . das Krokodil(?) ist schnell . . . !"
+59686	" . . . Neith(?) (und) Sobek, der Herr von Beten (Tebtynis)!"
+59687	" . . . erleuchten . . . !"
+59688	" . . . die Lebenden an der Seite von . . . mit meinen . . ., Sobek, Herr von Beten (Tebtynis)!"
+59689	Man soll nicht(?) das Tonsiegel aufbrechen . . . !
+59690	" . . . die Feldflur ist überflutet von deinen Herrlichkeiten . . . Nahrung!"
+59691	Spruch für das Sehen des Gottes; Rezitation: "Mein Gesicht, hüte [dich vor dem Gott!" - (und) in umgekehrter Reihenfolge zu lesen ("Gott, hüte dich vor meinem Gesicht!")]!"
+59692	"[(Wächter-)Götter, macht mir den Weg frei, (daß) ich vorbeigehen kann]!"
+59693	"[Es ist der König], der mich gesandt hat, den Gott zu sehen!"
+59694	"Ein Hetep-di-nisut-Opfer; (denn) [ich bin rein]!"
+59695	[Spruch für das . . .]; Rezitation: "Mögest du schön erwachen, mögest du [fröhlich] erwachen [Sobek, Herr von Beten (Tebtynis)] . . . !"
+59696	"Sobek, Herr von Beten (Tebtynis), mögest du [schön] erwachen . . . !"
+59697	[Spruch für das . . . ; Rezitation: "Mögest du] schön [erwachen](?), Sobek, [Herr von Beten (Tebtynis)] . . . !"
+59698	Schlimm ist die Erfahrung für ihn.
+59699	〈Mit〉 seinen Fingern, die er (nur) zu einer Zeit wäscht, ißt er Brot.

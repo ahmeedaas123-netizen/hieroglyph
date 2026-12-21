@@ -1,0 +1,100 @@
+65400	Ich habe die Sonnenbahn freigemacht.
+65401	Ich habe ihre Ach-Kraft gestärkt.
+65402	Ich habe den Treidelstrick festgebunden.
+65403	Ich habe seinen Gang abgelenkt.
+65404	Re möge mir seine Hände reichen!
+65405	Wer NN abhalten sollte, der wird zusammen mit dem Nilhecht vom Ei abgehalten.
+65406	Über diesem gemalten Bild zu sprechen, das mit Pulver von grünem Glasfluß und gemischt mit der Flüssigkeit von Myrrhenharz auf einen leeren, reinen Papyrus gemalt ist, und auf den "Verklärten" gelegt ist, auf seine Brust,
+65407	ohne ("Es gibt kein") zuzulassen, daß es (das Bild) seinem Körper nahekommt.
+65408	Er steigt (stets) in die Barke des Re.
+65409	Thot zählt in beim Aus- und Einsteigen.
+65410	Iqeret-Früchte (aus) seinem Privathaushalt
+65411	Was beim Erreichen der Halle der Beiden Maat zu sagen ist; ihn von den Sünden trennen, die er begangen hat; die Gesichter der Götter erblicken
+65412	Zu dir bin ich gekommen, mein Herr, bin gebracht worden.
+65413	Ich kenne deinen Namen, kenne den Namen dieser 42 Götter, die mit dir in dieser Halle der Beiden Maat sind, die von ihrer Bewachung leben, die ihr (Pl.) Blut verschlucken an jenem Tage der Berechnung der Angelegenheiten vor Wennefer.
+65414	Siehe, "Sohn seiner Augen, Herr der Beiden Maat" ist dein Name.
+65415	Siehe, ich bn zu dir gekommen.
+65416	Ich habe dir Gerechtigkeit gebracht.
+65417	Ich habe dir Unrecht vertrieben.
+65418	Ich habe keinen Menschen Unrecht angetan.
+65419	Ich habe kein Rind getötet.
+65420	Ich habe keine Minderung anstelle der Gerechtigkeit getan.
+65421	Mein Name gelangte nicht zur Gottesbarke.
+65422	Ich habe keinen Armen geschädigt.
+65423	Ich habe nicht ge〈tö〉tet.
+65424	Ich habe die Mahlzeit in den Heiligtümern nicht vermindert.
+65425	Ich war nicht nachlässig.
+65426	Ich habe die Speisen für das Gottesopfer nicht vermindert.
+65427	Ich habe kein Essen vermindert.
+65428	Ich habe (bei) Essen und Elle nicht betrogen.
+65429	Ich habe keine Opferkuchen von den "Verklärten" genommen.
+65430	Ich habe keine Vögel vom Röhricht der Götter gefangen.
+65431	Ich habe keine Fische aus ihren Sümpfen gefangen.
+65432	Denn ich bin ja jene Nase des Herrn der Winde, die alles Volk belebt an jenem Tage des Füllens des Udjat-Auges in Heliopolis, am letzten Tag des zweiten Wintermonats, vor dem Herrn dieses Landes.
+65433	Oh Ruti, der aus dem Himmel stammt, ich habe keine Speise beschädigt.
+65434	Oh, Dessen Augen Messer sind, der aus Letopolis stammt, ich habe keine Verminderung getätigt.
+65435	Oh, Der der Flamme befiehlt, der aus Memphis stammt, ich habe nichts Essbares weggenommen.
+65436	Oh, Blutfresser, der aus der Schlachtbank stammt, ich habe kein Rind eines Gottes geschlachtet.
+65437	Oh, Herr der Maat, der aus dem (Ort der) Beiden Maat stammt, ich habe keine Ration geraubt.
+65438	Oh, Schubsender Großer, der aus Heliopolis stammt, ich war nicht geschwätzig.
+65439	Oh, Uamemti, der aus der Richtstätte hervorgegangen ist, ich habe mit keiner verheirateten Frau geschlafen.
+65440	Oh, Der sieht, was er holen wird, der aus dem Min-Tempel stammt, ich habe keine Unzucht getrieben.
+65441	Oh, Umstürzler, der aus dem Allerheiligsten hervorgegangen ist, ich habe nicht gefrevelt.
+65442	Oh, Kind, das aus dem (13. uäg.) Gau von Heliopolis stammt, ich habe mich nicht ggegen Maat-gerechte Rede taub gestellt ("mein Gesicht/Anschein war nicht taub").
+65443	ich habe mich nicht zum Gott erhoben.
+65444	Oh, Nefertem, der aus Memphis stammt, keine Sünde gibt es von mir;
+65445	ich habe nichts Böses getan.
+65446	Oh, Restvernichter, der aus Busiris stammt, ich habe keine Majestätsbeleidigung ("König-Zanken") begangen.
+65447	Oh, Sänger/Ihy, der aus dem Nun stammt, ich war nicht laut mit meiner Stimme.
+65448	Oh, der dem Volk befiehlt, der aus seinem Sanktuar stammt, ich habe den Gott nicht geschmäht.
+65449	Oh, "Schöner Nacken", der aus - leer vorgefunden - stammt, ich habe mich nicht aufgeplustert.
+65450	Oh, Trennkopf, der aus der Stadt stammt, mein Ansprüche waren nicht groß außer bei meinem Besitz.
+65451	Oh, Hol-Arm, der aus der Stadt stammt, ich habe keinen Gott in meiner Stadt gelästert.
+65452	Ich werdet vor dem Allherrn keine Lüge über mich erzählen.
+65453	Ich ernähre mich ("schlucke") von Maat.
+65454	"Du kennst uns."
+65455	"Ich werde dich nicht anmelden", sagt der Pförtner dieser Halle.
+65456	"es sei denn, du nennst meinen Namen."
+65457	"Der das Herz erkennt und die Herzen untersucht" ist dein Name.
+65458	"wem soll ich dich anmelden, jedem Gott, der dort ist?"
+65459	Der "Dolmetscher der Beden Länder", das ist Thot.
+65460	"Komm!", sagt Thot.
+65461	Ich bin für die Anmeldung gekommen.
+65462	"Was ist denn der Bedarf für dich?"
+65463	Ich war nicht mit ihnen zusammen.
+65464	"Wem soll ich dich also anmelden?"
+65465	Dem (mit) der Decke aus Feuer, deren Wände aus lebenden Uräen bestehen.
+65466	Sein Fußboden besteht aus Überschwemmungswasser.
+65467	"Gehe also!
+65468	Da, du bist angemeldet.
+65469	Dein Brot ist aus dem Horusauge.
+65470	Mein Bier ist aus dem Horusauge.
+65471	Man opfert für dich (das Totenopfer) auf Erden aus dem Horusauge", so sagt er bezüglich meiner.
+65472	Handlung gemäß dem Geschehen in der Halle der Beiden Maat, von NN, gerechtfertigt, zu sprechen,
+65473	indem er sich reinigt,
+65474	nachdem er die Sohlen mit weißen Sandalen umhüllt hat, gesalbt mit besten Myrrhen,
+65475	nachdem er ein Rind geopfert hat, da Vögel dargebracht sind, und Weihrauch, Brot, Bier und Gemüse.
+65476	So hast du dieses Bild, das geschrieben steht, auf dem Fußboden ausgeführt, "gereinigt" (grundiert?) mit reinem Ocker und mit Erde bestrichen, auf die kein Schwein oder Löwe getreten ist.
+65477	Über den dieses Buch ausgeführt wird, der ist gedeihend.
+65478	Seine Kindeskinder sind gedeihend.
+65479	Er ist Vertrauter des Königs und seines Hofstaates.
+65480	Ihm wird Opferbrot und ein Bierkrug gegeben und Kuchen und ein großen Stück Fleisch auf dem Altar des Großen Gottes.
+65481	Er wird mit den Königen von Ober- und Unterägypten bestattet ("gezogen").
+65482	Er ist im Gefolge des Osiris.
+65483	Etwas wirklich Wirksames, millionenfach, sehr nützlich für den, der es ausführt.
+65484	Datteln des "einzigen Königsfreundes", Vorstehers der Schreiber der zab-Verwaltung Saben
+65485	Der Verwalter des Königsvermögens, Aufseher der Schatzhausverwalter (und) Hüter des Geheimnisses des Siegels des Königs Kai-em-anch.
+65486	Ich(?) wurde im Nun geboren/(Wasser) die im Nun geboren wurden, bevor der Himmel entstand, bevor die Erde entstand, bevor das Festsetzen (?)/zwei festgesetzte (Dinge) (?) entstand(en), bevor Aufruhr entstand, bevor jene Furcht entstand, die wegen des Horusauges entstand.
+65487	Pepi Neferkare ist einer dieser großen Körperschaft, die vormals in Heliopolis geboren wurde, die nicht vor den König geführt werden oder vor die Beamten gebracht werden, die nicht bestraft werden und die (im Gericht) nicht unterliegen werden.
+65488	So ist doch Pepi Neferkare: Pepi Neferkare wird nicht bestraft werden, Pepi Neferkare wird nicht vor den König geführt werden, Pepi Neferkare wird nicht vor die Beamten gebracht werden und sein Feind wird nicht gegen ihn gerechtfertigt werden.
+65489	Pepi Neferkare wird nicht arm sein, seine Nägel werden nicht lang sein, kein Knochen in ihm wird gebrochen werden.
+65490	Steigt Pepi Neferkare ins Wasser hinab, wird Osiris ihn tragen, werden die beiden Neunheiten ihn stützen, wird Re seinen Arm dem Pepi Neferkare reichen zu dem Ort, an dem der Gott ist.
+65491	Steigt Pepi Neferkare in die Erde hinab, wird Geb ihn tragen, werden die beiden Neunheiten ihn stützen, wird Re seinen Arm dem Pepi Neferkare reichen zu dem Ort, an dem der Gott ist.
+65492	[Mögest du] die Gestalt der Kinder der (bedeutenden) Menschen [annehmen], in deren Fußstapfen du gehst.
+65493	Am Zuhören erkennt man einen (guten) Schreiber, indem/weil Zuhören zu {Heldenhaftigkeit} 〈Zufriedenheit〉 führt.
+65494	Steh auf (oder: erhebe dich) bei einem Wort des [Willkommens] (?)!
+65495	[Die Renenet des Schreibers befindet sich auf] seiner Schulter am Tag [seiner] Geburt.
+65496	Der Würdige [Seche]m-anch-P[tah].
+65497	Der Gutsvorsteher ...
+65498	Er möge bestattet werden in der Nekropole in der westlichen Wüste, indem er sehr schön alt ist und seine Versorgung durch Teti sehr friedlich existiert (und auch) durch den Goßen Gott als Ehrwürdiger (nämlich der) Chenti[schi] an der Teti-Pyramide und ... [M]ereri.
+65499	Ein Totenopfer für ihn am Neujahrstag, Thot-Fest, Jahresanfang, Wag-Fest (Totenfest), Fest des Sokar (und) an jedem täglichen Fest ewiglich (und) dass seine Versorgung durch seine Kinder existiert 〈〈(nämlich für) den Chentischi an der Teti-Pyramide ... Mereri〉〉.

@@ -1,0 +1,100 @@
+72200	(und) werde dem Sonnenlicht ausgesetzt.
+72201	Werde zu einer homogenen Masse vereint.
+72202	(Die Versteifungen) werden darüber verbunden.
+72203	„Stechholz“: 1, Fett: 1, Milz vom Rind: 1, Weihrauch: 1, Langbohnen: 1.
+72204	Zwiebeln/Knoblauch: 1, Flaschenkürbis: 1, unterägyptisches Salz: 1, Honig: 1, Steinbockfett: 1, $sskꜣ$-Droge 1, Fleisch vom Rind: 1, nubischer Hämatit: 1, Johannisbrot: 1.
+72205	Ein anderes (Heilmittel) gegen (?) Weichheit des Gefäßes:
+72206	Milz: 1, $ḫsꜣ.yt$-Pflanzen: 1, $ꜥmꜥꜥ$-Körner des Emmers: 1, Früchte/Samen der $tḥwꜣ$-Pflanze: 1, unterägyptisches Salz: 1.
+72207	Ein anderes (Heilmittel) 〈zum〉 Erweichen von Steifheiten in allen (möglichen) Körperteilen:
+72208	Weißes Öl: 1, Gänsefett: 1, Steinbockfett: 1, $ẖpꜣ$-Teil des Wacholders: 1, $sfṯ$-Öl: 1, süße Myrrhe: 1, $šꜣšꜣ$-Früchte: 1, Zwiebeln/Knoblauch: 1, Wachs: 1.
+72209	$šnf.t$-Früchte: 1, unterägyptisches Salz: 1, Honig: 1, Dattelsaft: 1, Natron: 1, $sskꜣ$-Droge: 1, Rinderfett: 1, Bodensatz (von ...): 1.
+72210	werde erwärmt.
+72211	Erdmandeln: 1.
+72212	Werde in den After gegeben.
+72213	Ein anderes (Heilmittel) zum Stärken der Gefäße:
+72214	Rinderfett: 1, Weihrauch: 1, Wachs: 1, Wacholderbeeren: 1, Früchte/Samen der $ḫꜣs.yt$-Pflanze: 1, Kampferholz: 1, Kreuzkümmel: 1.
+72215	Eine andere Salbe zum Beruhigen der Gefäße:
+72216	Bleiglanz: 1, Wachs: 1, Weihrauch: 1, Kampferöl/-holz: 1, getrocknete Myrrhe: 1, Rinderfett: 1, süßes Olivenöl: 1.
+72217	Dattelsaft: 1, unterägyptisches Salz: 1, $šfšf.t$-Droge: 1, Öl/Fett: 1, Natron: 1, $ḏꜣs$-Pflanzen: 1.
+72218	Ein anderes (Heilmittel) zum Erweichen:
+72219	Ein anderes (Heilmittel) zum Kühlen der Gefäße:
+72220	Rinderfett: 1, Eselsfett: 1, Widderfett: 1, $psḏ$-Schoten: 1, $tḥwꜣ$-Pflanzen: 1, $ḫꜣs.yt$-Pflanzen: 1, unterägyptisches Salz: 1.
+72221	Etwas, was zu tun ist gegen ein Gefäß, wenn es steif ist:
+72222	Werde zerschlagen.
+72223	Pflanzenbrei von Gerste.
+72224	Werde geknetet (?);
+72225	[Der Prinz, Hatia, Großwesir, Vorsteher] jeder Arbeit des Königs, [Vorsteher der Aktenschreiber des Königs, Hüter des Geheimnisses über jeden Befehl des] Königs, Vorsteher des Waffenhauses, [...] (und) Bau[meister des Königs] in den zwei Häusern, Senedjem-ib ist sein Name, Inti ist sein Kosename.
+72226	(Dem) Gutsvorsteher und Vorsteher der Totenpriester Habi, dem Versorgten bei seinem Herrn Habi.
+72227	Seitens seines Sohnes, Schreiber Rau-nefer ist sein Name, für ihn gemacht, als er im Totenreich war.
+72228	Das Zerlegen (des Opfertieres).
+72229	Beeil dich, welcher bei mir ist, mache!
+72230	Mach doch, lass (es) werden, eile!
+72231	[for the ka of ...], whose spirit is [equipped] for the necropolis and who departed in peace to his ka to the western desert:
+72232	I was one who reported (or: to whom was reported) [... ... ...]
+72233	[I was] an excellent [noble] upon earth, and I shall be a spirit in the necro[polis].
+72234	Tausend Brote, tausend (Krüge) Bier, tausend Rinder, tausend (Stück) Geflügel, tausend Alabaster(gefäße), tausend Leinen(stücke) für den Ehrwürdigen Antef.
+72235	Der Vorsteher des Platzes der Chentuschi des Palastes Hezi.
+72236	... für das Totenopfer (dem), der zum Palast gehört, dem Verwalter des Königsvermögens, Vorsteher des Platzes der Chentuschi des Palastes und --Zerstörung-- Kai-pi.
+72237	[Osiris Pepi, nimm dir das Horusauge und begib dich zu ihm.]
+72238	Der Verwalter des Königsvermögens und Aufseher der Totenpriester Anchtief.
+72239	Kühles Wasser und Natron der 'Kehle von Unter- und Oberägypten' ist gegeben worden.
+72240	Der Schrein wird für dich aufstehen, das Neumondfest wird für dich gefeiert werden, das Erster-des-Monats-Fest wird für dich gefeiert werden, das Mittmonatsfest wird für dich stattfinden, das Sechster-Tag-Fest wird für dich gefeiert werden/das Sechser-Opferbrot wird dir bereitet werden und die Festopfer werden für dich geschehen wie (für) den Großen, der an der Spitze von Heliopolis ist.
+72241	Die Türflügel des Himmels öffnen sich für ihn; er soll die Türflügel [des Wassergebiets (des Himmels)] aufmachen.
+72242	[Die Erde wird für dich aufgehackt werden, ein Opfer wird für dich dargebracht werden.]
+72243	Der große Landepflock wird zu dir sprechen wie Isis, der Westen wird dir zurufen wie Nephthys, wie (zu) Horus, der seinen Vater Osiris geschützt hat.
+72244	Die 'Schmuck des Königs' (Titel) Chenut.
+72245	Ein Jungtier des Langhornrindes für den Ka des Vorsteher der Arbeitsverwaltung Mehu.
+72246	Erhebe doch den Arm, schlag du doch!
+72247	Der Aufseher derer, die zum Palast gehören, Chuy.
+72248	Ich veranlasse (ja), daß er zu/nach --Zerstörung-- geht!
+72249	[(Name?)].
+72250	[(Titel)].
+72251	Regierungsjahr 6 Monat 4 der Achet-Zeit Tag 1 unter der  Majestät des Horus: Ka-nacht-cha-em-waset-seanch-tawi,  ⏎ die Beiden Herrinnen: ... , der Goldhorus: Wehem-chau-user-pedjut-em-tau-nebu, der König von OÄ und UÄ und Herr der beiden Länder: Men-maat-Re, der Sohn des Re und Herr der Kronen: ...
+72252	... Ägypten durch seine Pläne, der es(=Ägypten) beschenkt durch vollkommene Eigenschaften.
+72253	Die Sonnenscheibe, die herauskommt, der Windhauch ..[der erfrischt?].. das Herz Dessen-der-in Heliopolis ist.
+72254	Einer den Month auf seinen Thron gesetzt hat, einer der  seine Königsherrschaft zugunsten Ägyptens ausübt.
+72255	Göttliches Wasser ..., die Ba-Seelen von Heliopolis [erschufen?] seine Schönheit.
+72256	An diesem Tag (war) seine Majestät, l.h.g., in Theben und handelte, so daß ihn sein Vater Amun, der König der Götter lobt, indem er die Nacht wach damit verbrachte die Macht der Götter Ägyptens anzurufen.
+72257	Seine Majestät, l.h.g. gab Zuätzliches 〈für〉 die Truppe, realisiert als Öl, Fleisch vom Rind, Brot, ?;  und viel Gemüse ohne Begrenzung.
+72258	Jeder Mann von ihnen hatte 20 Deben Brot tagtäglich und Gemüse und Fleisch als Gegrilltes und 2 Sack Getreide pro Monat.
+72259	Sie arbeiteten von Herzen (nach) dem Wunsch seiner Majestät, l.h.g.
+72260	Süß waren seine Wohltaten im Munde Aller, die zum Königsboten seiner Majestät, l.h.g. gehörten, wei es bei ihm (dem Boten) Brote gab und Fleisch vom Rind, Wein, süßes Moringa-Baum-Öl, Olivenöl, Schedeh-Getränk, Honig, Feigen, Weintrauben, Fische und Gemüse tagtäglich.
+72261	König von OÄg. u. UÄg. und Herr der Beiden Länder Men-Maat-Re, Sohn des Re und Herr der Kronen: Sethos-mer-en-Ptah, dem Leben gegeben ist ewig und ewiglich.
+72262	Es ist sein Vater Re ..[der gegegen hat?].. alle Länder  und jedes Fremdland unter seine Sohle.
+72263	[Ritual des] Heraus[bringens] von Sokar aus dem Schetait-Sanktuar, zu rezitieren:
+72264	"[Oh 'bekrönt] aus dem Leib (seiner Mutter) Hervorgetretener'!"
+72265	"[Oh 'Ältester Sohn] des ersten Urzeitlichen'!"
+72266	"[Oh 'Herr der Gesichter', 'zahlreich] an Erscheinungsformen'!"
+72267	"[Oh 'Der umgeben ist von Gold in den Tempeln']!"
+72268	"[Oh 'Herr der Lebenszeit', 'der die Jahre gewährt']!"
+72269	"[Oh, 'Herr des Lebens bis zur Ewigkeit']!"
+72270	"[Oh 'Herr von Millionen', zahlreich an Hunderttausenden']!"
+72271	"[Oh 'Erglänzender beim] Aufgehen (und) Untergehen'!"
+72272	"[Oh, 'Der, dem die Kehle erquickt wurde']!"
+72273	"[Oh 'Herr der Furcht', 'groß] im (die Gegner) Zitternlassen'!"
+72274	"[Oh 'Herr der Gesichter', 'zahlreich] an Uräen'!"
+72275	"[Oh 'mit der Weißen Krone Erscheinender' (und) 'Herr der Wereret-Krone']!"
+72276	"[Oh der 'Herrliche Sprössling von Horus]-Hekenu'!"
+72277	"Oh 'lebender Ba des Osiris, (wenn) er als Mond erscheint'!"
+72278	"(Es) spricht zu dir deine Mutter Isis: "Ein Jubelschrei ist am Fluß!"
+72279	"Willkommen ist (gekommen in Frieden) Tait in jenem ihrem Namen der 'Herrin von Hetpet', die nach vorn gekommen ist, um die Frevler niederzuwerfen in jenem ihrem Namen der 'Hathor, Herrin von Hut-Nini-Nisut (Herakleopolis)'!"
+72280	"[Du hast dich niedergelassen an der Seite des] Allherrn in jenem deinem Namen der 'Hathor, Herrin vom Roten See' (Ort bei Memphis)!"
+72281	"[(Dann) erglänzt die 'Goldene' an der Seite ihres Vaters] in jenem ihrem Namen Bastet!"
+72282	"['Die mit den Himmlischen neben dem Per-wer-Schrein (des Gottes) wandelt'] in jenem ihrem Namen Schemit!"
+72283	"['Die die beiden Länder gedeihen lässt' (und) 'die die Götter führt' in] jenem ihrem Namen Wadjit!"
+72284	"[Macht hat Hathor über] die Frevler an ihrem Vater in jenem ihrem Namen Sachmet!"
+72285	"[Macht hat 'die Schöne' über] die Schönheit in jenem ihrem Namen der 'Herrin von Imau' (Kom el-Hisn)!"
+72286	"[Myrrhe ist auf dem Scheitel] ihres 〈Haares〉 in jenem ihrem Namen der Neith!"
+72287	"[Sei gegrüßt Hathor], '[Herrin] von Waset' (Theben), die Götter beschützen ihn (Sokar)!"
+72288	"[Sei gegrüßt Hathor, 'Herrin] von Hut-Nini-Nisut' (Herakleopolis), die Götter beschützen ihn (Sokar)!"
+72289	"[Sei gegrüßt Hathor, 'Herrin] des Sykomore(nortes)' (Ort/Heiligtum bei Memphis), die Götter beschützen ihn (Sokar)!"
+72290	"Oh 'angenehm Duftender ("der angenehm ist an Duft") im oberen (himmlischen?) Djedet'!"
+72291	Der Wesir und Vorsteher der beiden Scheunen Hemi.
+72292	Der wirklich Versorgte beim König Achet-hetepu.
+72293	Der Vorsteher der beiden Schatzhäuser Hemi.
+72294	Der einzige Freund (des Königs) und  Vorsteher des Wirtschaftsbetriebs Achet-hetepu.
+72295	... tausend (Einheiten) ... tausend (Einheiten) ... tausend (Einheiten) ...
+72296	... [Seseschem-nefer], (gen.)Tjeti.
+72297	... sein Geliebter ... Priester des Cheops...(Priester des ...) an all seinen Plätzen ... Chaief-Chufu.
+72298	Der Kammerdiener des Königs im Palast (und) Versorgte durch Ptah-Sokar Tjetu.
+72299	'Veranlasse, dass es [...] nach links/nach Osten(?), setze es nicht über!'

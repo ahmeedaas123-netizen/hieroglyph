@@ -1,0 +1,100 @@
+78700	"Deine Beisetzung wird [nicht] durch die Fremdländischen geschehen ([Nicht] wird es dein Beisetzen durch die Fremdländischen geben)!"
+78701	"Du handelst . . .."
+78702	"Man [hörte (auch) nicht] deinen Namen bei einer Anklage, (so daß) Du deine Bestrafung fürchten mußt!"
+78703	"Du bist (doch) nicht unwissend vor [⸮mir?]!"
+78704	"Es ist (doch) nicht 〈mein〉 Gesicht (ich), sondern die Hand eines Gottes ist es!"
+78705	"Ein Schrecken ist es, der in meinem Leibe ist, wie . . .!"
+78706	"Ich bin (jetzt) vor [Dir]!"
+78707	"Möge [deine] Majestät [L.H.G.] nun [gemäß seinem Willen] handeln!"
+78708	. . . sämtliche Königskinder.
+78709	Und seine Majestät L.H.G. sagte [zur] Königsgemahlin: "[Schau], Sinuhe ist zurückgekommen . . . der Asiaten!"
+78710	Daraufhin stieß sie einen sehr großen [Schrei] aus!
+78711	(Und) die Königskinder waren in [einem] Kreischen!
+78712	[Da sagten sie vor] seiner Majestät L.H.G.: "Ist er es wirklich, O Herrscher L.H.G., unser Herr?"
+78713	Und seine Majestät L.H.G. sagte: "Er ist es [wirklich]!"
+78714	(Und) ihre Bogen-Sistra waren in ihrer Hand, 〈um〉 sie seiner Majestät L.H.G darzubieten.
+78715	"Möge Dir die 'Goldene' (Hathor) das Leben 〈an〉 deine Nase geben!"
+78716	"Möge sie (Hathor?) (auch) die Wadjet (Uräusschlange) an deinen Scheitel geben!"
+78717	. . . ⸮Rinder? (und) Kurzhornrinder.
+78718	"(Und) lege (auch) deine Pfeile beiseite!"
+78719	"Beschenke uns mit dem Sohn des Nordwindes, der geboren wurde [in Ägypten]!"
+78720	"(Nur) 〈wegen〉 des Erschreckens vor Dir hat er ja diese Flucht unternommen!"
+78721	"(Nur) [wegen der Furcht vor Dir] har er sich entfernt aus diesem Lande (Ägypten)!"
+78722	"Nicht soll das Gesicht dessen, [der] deine [Majestät] L.H.G. [sieht] ⸮Bedenken haben?!"
+78723	"Nicht soll das Auge, das Dich erblickt, in Furcht sein!"
+78724	Da sagte seine Majestät [L.]H.G.: "Du sollst nicht in Furcht sein!"
+78725	"Du sollst nicht ⸮geben/zulassen? . . .!"
+78726	[Der Versor]gte b[ei] ...; das Speeren der Fische ...
+78727	Der ... [-]-chay vom Tempel des Harachte grüßt den [Bürgermeister Montju-hor-(_)] von Elephantine (?): In Leben-Heil-und-Gesundheit, in der Gunst des Amun-Re, des Königs der Götter.
+78728	Ferner folgendes: ich bete zu Amun-Re und Harachte, wenn er aufgeht und wenn er untergeht, zu Harachte und seiner Neunheit: Gebt, daß du gesund und in der Gunst des Harachte, deines Herrn, sein mögest, der dich erblickt.
+78729	So versiegelte ich es wiederrum und ließ es nach Süden bringen.
+78730	Wenn es ein Anderer war, der es dir gab, so veranlasse, daß er es ansieht.
+78731	Und sieh du, wenn du einen richtigen (gemeint: Topf mit Honig) findest, dann laß ihn mir bringen.
+78732	Dann wird Re dich gesund sein lassen.
+78733	Und wenn nichts da ist, laß (stattdessen) einen Menet-Krug mit Weihrauch bringen durch den Wab-Priester Netjer-mesu, bis du Honig findest und laß mir außerdem Holz von trockener Sykomore bringen.
+78734	Dann wird Amun dich gesund sein lassen und Harachte wird dich eine lange Lebenszeit erleben lassen.
+78735	Möge deine Gesundheit vollkommen sein vor Harachte.
+78736	Adresse: Der ... [_]-chay vom Tempel des Harachte an den Bürgermeister Montju-hor-[_] [von [Elephantine(?)].
+78737	Sezef-Gewebe - 10 (Einheiten)
+78738	Nefer-Gewebe - 20 Einheiten
+78739	Ist-Bestand 30 Stück, (dabei) 4 (Stück) Dreifaden-Qualität.
+78740	Garn - 5 Fäden
+78741	Natron - [x] Portionen
+78742	Scheffel ... (Zerstörung)
+78743	Türrollos - 1 (Stück)
+78744	Kordel - 5 (Stück)
+78745	Schirme - 10 Stück
+78746	1 (mal) Libation, 1 (mal) Weihrauch-Feuer, 1 (mal) Festduftöl, 1 (mal) ḥknw-Öl, 1 (mal) sfṯ-Öl, 1 (mal) nẖnm-Öl, 1 (mal) twꜣwt-Salböl, 1 (mal) aS-Öl erster Klasse, 2 (mal) ṯḥnw-Öl erster Klasse, 1 Beutel grüne Augenschminke, 1 〈〈Beutel〉〉 schwarze Augenschminke, 1 Paar Zeugstreifen
+78747	1 (mal) Weihrauch-Feuer, 2 (mal) Wasserspende (mit) beiden (Duft)kugeln, eine Opferplatte, 2 (mal) Königsopfer, 2 (mal) Königsopfer im Hof, 'Hinsetzen!' 1 (mal), 2 (mal) Gebäck und Krug (zum) Frühstück, 2 (mal) tʾ-wt-Brot, 1 (mal) tʾ-rtḫ-Brot, 1 nms.t-Krug ḏsr.t-Bier, 1 (mal) Chenemes-Bier, 2 (mal) zum Tragen Šns-Gebäck
+78748	4 (mal) tʾ-jmj-tꜣ-Brot, 4 (mal) ḫnfw-Kuchen, 4 (mal) ḥbnnw.t-Brot, 4 (mal) Backwaren, 4 (mal) jdꜣt-Brot 'hinter Dich!', 4 mal pꜣ.t-Gebäck, 4 mal tʾ-ꜣšr-Brot, 4 Zwiebelportionen, 1 Stück Vorderschenkel, 1 (mal) jwꜥ-Fleischknochen, 1 (mal) zḫn-Fleisch, 1 (mal) sw.t-Fleisch
+78749	4 (mal) Rippenfleisch, 4 (mal) Bratenstück, 1 (mal) Leber, 1 (mal) Milz, 1 (mal) ḥꜥ-Fleisch, 1 (mal) Bestes vom jwf-Fleisch, 1 (mal) sr-Gans, 1 (mal) ṯrp-Geflügel, 1 (mal) z.t-Geflügel, 1 (mal) s-Gans, 1 (mal) Taube, 1 (mal) tʾ-zjf-Brot
+78750	2 (mal) ꜥbš-Krug-Wein, 2 (mal) Wein, 2 (mal) Wein, 2 (mal) Wein, 2 Portionen Hbnnwt-Brot, 2 Portionen ḫnfw-Kuchen, 2 jšd-Früchte,  2 Portionen weiße (=gemahlen) Gerste,  2 Protionen grüne (=frisch) Gerste, 2 (mal) Weizen-Röstgut, 2 (mal) Gersten-Röstgut, 2 (mal) bꜣbꜣ.wt-Körner
+78751	2 (mal) Christusdorn-Früchte, 2 (mal) Christusdorn-Brot, 2 (mal) Erdmandeln, 2 (mal) jede süße Sache, 2 (mal) jedes frische Gemüse, 1 (mal) ḥnk.t-Opfer, gsw-Gebäck, Opferspeise ("Ausgebreites"), pẖr-Opfer, Bestes des Opferständers,  Auserwähltes, jede schöne Sache.
+78752	[Ein Totenopfer täg]lich am Monatsfest, Halbmonatsfest und an jedem Fest.
+78753	Gazellenjungtier.
+78754	Der ... Versorgter beim großen Gott Anch-em-zaef.
+78755	Ein Opfer, das der König gibt, ein Opfer, das Anubis, der auf seinem Berge ist, gibt: Das Totenopfer des Würdigen und Totenpriesters Ptah-hetepu.
+78756	Das Betrachten des reichlichen Fischens von Fischen, der Feldarbeit und der (Verteilungs)berechnung der Fische für die Truppe der Totenstiftung.
+78757	Richte dich auf, Merire, empfange dir dein Wasser.
+78758	Richte dich auf zu diesem deinem Brot, das nicht [schimmeln] kann und deinem Bier, das nicht sauer werden kann, damit du dadurch ba-mächtig seist, damit du dadurch scharf/wirkungsvoll seist, damit du dadurch mächtig seist, und gib davon dem, der vor dir ist.
+78759	O du Pepi, du bist Ach und dein Hinterbliebener ist Ach.
+78760	"[Re-Harachte, der im Horizont jubelt in seinem Namen Sonnenlicht], das in der Sonne ist" (=Aton), der Leben für immer und ewig gibt; der König von Ober- und Unterägypten [Nefer-cheperu-Re-Wa-en-Re] ...
+78761	["Re-Harachte, der im] Horizont [jubelt]" ... (=Aton), der Leben für immer und ewig gibt; die Fürstin, die groß an Gunst ist, Herrin von ..., für [die] alles Gesprochene und alle Dinge getan werden, ..., die Herrin der Beiden Länder ...
+78762	{Ich} Dieser Pepi reinigt sich und nimmt für sich seinen reinen Platz ein, der im Himmel ist.
+78763	Dieser Pepi wird dauern und [seine schönen] Plätze werden dauern [...]
+78764	[...], [sie sind es, die] diesen Pepi [rudern werden].
+78765	Und die Mannschaft, die Re um den Horizont herumführt, sie sind es, die diesen Pepi um den Horizont herumführen werden.
+78766	Diesem Pepi ist sein Mund aufgetrennt worden, diesem Pepi ist seine Nase geöffnet worden, diesem Pepi sind seine Ohren aufgesperrt worden.
+78767	Dieser Pepi wird richten, Pepi wird die Zwei (Kontrahenten, Horus und Seth) richten, Pepi wird denen, die größer/älter sind als er, Befehle erteilen.
+78768	Re wird diesen Pepi reinigen, Re wird diesen Pepi schützen vor dem, was diesem Pepi übel angetan werden könnte.
+78769	Menmaatre
+78770	Schlagen (der Opfergaben) vier Mal
+78771	[rechts] Behedeti (= Horus von Edfu), der Große Gott, der Herr des Himmels. ⏎  ⏎ [links] Behedeti (= Horus von Edfu), der Große Gott, <<der Herr des Himmels>>.
+78772	Der Einzige Freund Anch.
+78773	Wasser, Weihrauch-Feuer, Festduftöl, Chekenu-Öl, Sefetj-Öl, Nechenem-Öl, Tewaut-Öl, Bestes Koniferenöl, Bestes libysches Öl, grüne und schwarze Augenschminke, Stoffstreifen-Paar, Weihrauch-Feuer, 2 Kügelchen und Wasserspende, Opferplatte, Königsopfer, Königsopfer im Hof;
+78774	Hinsetzen!, Frühstück: 1 Brot und 1 Bier, 1 Wet-Brot, 1 Retech-Brot, Nemeset-Krug Djeseret-Bier, Chenemes-Bier, 1 Schenes-Gebäck zum Tragen, Hauptmahlzeit: 1 Brot und 1 Bier, 1 Sut-Fleischstück, 2 Portionen Wasser, 2 Portionen Natron, Frühstück: 1 Brot und 1 Bier;
+78775	1 Wet-Brot und 1 Retech-Brot, 3 (mal) Chetj-Brot, 2 (mal) Necheru-Brot, 4 (mal) Depet-Gebäck, 4 (mal) Pezen-Brot, 4 (mal) Schenes-Gebäck, 4 (mal) Imi-ta-Brot, 4 Portionen Chenefu-Kuchen, 4 Portionen Chebenenut-Brot, 4 Portionen Qemehu-qema-Brot, 4 (mal) Idat-Brot hinter dir, 4 Portionen Paut-Kuchen, 4 Portionen Ascher-Brot, , 4 Portionen Zwiebeln, 1 Schenkel, Iwa-Fleischstück;
+78776	1 (mal) Zechen-Fleisch, Sut-Fleisch, 4 (mal) Rippenstück, 4 (mal) Grillklein, 1 (mal) Leber, 1 (mal) Milz, 1 (mal) Cha-Fleisch, 1(mal) Bestes des Iuf-Fleisches, Graugans, Bläßgans, 1 (mal) Spießente, 1 (mal) Es-Gans, Taube, 1 Portion Zif-Brot, 2 (mal) Schat-Brot, 2 (mal) Nepat-Kuchen;
+78777	2 Portionen Mesut-Speise, 2 Portionen Djeseret-Bier, 2 Portionen Ferment des Djeseret-Biers, 2 Portionen Chenemes-Bier, 2 Portionen Bier, 2 Portionen Sechepet-Bier, 2 Portionen Pecha-Frucht, 2 (mal) Djuju-Krug Sescher-Gabe, 2 Portionen Feigen, 2 Portionen Wein, 2 Stück Abesch-Krug Wein, 2 Portionen Wein, 2 Portionen Wein, 2 Portionen Wein, 2 Stück Chebenenut-Brot, 2 (mal) Chenefu-Kuchen;
+78778	2 Portionen Isched-Frucht, weiße (gemahlenes) Getreide, 2 Portionen frisches Getreide, 2 (mal) Röstgut von Emmer, 2 Portionen Röstgut von Gerste, 2 Portionen Babat-Körner, 2 Portionen Christusdornfrucht, 2 Protionen Christusdornfrucht-Brot, 2 Portionen Erdmandel, jede süße Sache, jedes Frischzeug, Opfergabe, Brothälften, Bestes des Opferaltars und auserwählte Dinge.
+78779	Der Hausvorsteher ...
+78780	Der ... Kai-Hepi.
+78781	Der Älteste der Werft Tj[⸮_?].
+78782	Vögel opfern für den Ka des Hatia, [...].
+78783	[O Pepi], mögest du [seinen] ⸢Geschmack⸣ [vor der Gotteshalle] kosten.
+78784	[Was Horus ausspeit:] ⸢$zmjn$⸣.
+78785	[Oberägyptisches Natron], ⸮5? [Kügelchen, (aus) Elkab].
+78786	[...] er/sein [...] in(?) [...], was Horus [...] hat, [...] (Herz) (dort(?)) [...] Götter [...]
+78787	Der Diener der Stiftung Neni ist es, der spricht
+78788	[Eine Mitteilung ist es für den Herrn, l.h.g. wie folgt:] Die [ganze] Umgebung des [Herrn, l.]h.g. ist wohlbehalten und un]versehrt an allen ihren Plätzen [durch die Gunst] des Sopdu, den Herrn des Ostens (und durch) alle Götter [wie] der Diener da wünscht.
+78789	Eine [Mit]teilung ist es für den Herrn, l.h.g. darüber daß [ich] mich bittend gewendet habe  ... wegen deiner Schwester ...
+78790	... das Hören (?) ...
+78791	Und für dein Vertrauen sei gesagt: Sie gehört zu Memphis (d.h. ist dort gelistet)
+78792	Es war der Wächter, der sie von mir fortnahm.
+78793	...?... und was diesen Wab-Priester meiner (Dienst?)Zeit angeht (?), ...
+78794	Ich möchte für dich eine (Papyrusrolle mit einer) Lebenslehre vor dir ausbreiten.
+78795	[Ich möchte dich über] den Weg des Lebens unterrichten.
+78796	Befolge es, damit dein Name (für gut) befunden wird, damit du den Westen erreichst.
+78797	Hüte dich, zu sagen: "Jeder Mann ist seiner Natur/Veranlagung entsprechend.
+78798	Unwissende und Weise sind sich da gleich (wörtl.: sind von einem Fall).
+78799	Schai und Renenet sind in der Natur (des Menschen) eingraviert, in der Schrift von Gott persönlich.

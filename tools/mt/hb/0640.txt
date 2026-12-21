@@ -1,0 +1,100 @@
+64000	der Bruder, mit dem man sich zusammenzutun pflegte, ist zum Gegner geworden.
+64001	Man erinnert sich nicht an die Vergangenheit (wörtl.: Man hat sich den gestrigen Tag nicht ins Gedächtnis gerufen).
+64002	Man handelt in diesem Augenblick (, an dem ich spreche,) nicht mehr (?) für den, der gehandelt hat.
+64003	Die Brüder sind (sich) (jetzt) böse.
+64004	Die Gesichter sind (jetzt) ausdruckslos (?).
+64005	Die Herzen sind (jetzt) habgierig.
+64006	Es gibt keine Gerechten.
+64007	Der Tod steht mir heute vor Augen, ⏎  ⏎ wie das Aufklären des Himmels, ⏎  ⏎ wie ein Mann, der dabei (einiges) einfängt/erwirbt von (?) dem, was ihm (vorher) unbekannt war. (?)
+64008	Was 〈mein〉 Ba zu mir gesagt hat:
+64009	(und) du sollst dich (fest) an das Leben klammern (wörtl.: dich schmiegen an), wie du gesagt hast.
+64010	Ich werde mich (erst?) niederlassen, nachdem du matt geworden bist.
+64011	Dies(er Satz) bedeutet, daß er (d.h. der Text) fertig (wörtl.: angekommen) ist, (von) seinem Anfang bis zu seinem Ende, entsprechend dem, was schriftlich vorgefunden wurde.
+64012	Er füge meine Knochen an!
+64013	Er festige meine Glieder!
+64014	Bringt mir den Ihy, den Herrn des Herzens!
+64015	Er soll meine Knochen zusammenfügen!
+64016	Er soll die Ureret-Krone des Atum befestigen!
+64017	Man soll den Kopf des Nehebkau befestigen!
+64018	Osiris NN, gerechtfertigt, füllt die Waage.
+64019	Ich lebe 〈in/von〉 Rechtfertigung - Variante: Opferplatte.
+64020	Deine Tempel sind mit/als Göttern.
+64021	Min ist es, der die Ka-Kraft des Osiris NN, gerechtfertigt, begründete, seines 〈Sohnes〉*.
+64022	Oh (du) mit großem Anteil in jenem Binsengefilde, dessen Mauern aus "Erz" sind
+64023	Die Halme messen 2 Ellen.
+64024	Ihre Halme messen 3 Ellen.
+64025	Es sind 7 〈Ellen〉 große "Verklärte", die es an Harachtes Seite ernten.
+64026	Ich kenne das Tor des Binsengefildes, aus dem Re im Osten des Himmels hervorgeht.
+64027	Ich bin einer, der im Gottesschiff angemeldet ist.
+64028	Ich kenne jene Sykomore aus Türkis, zwischen der Re hervorgeht, wenn er auf der Hochhebung des Schu läuft, weg von dem Tor des Ostens des Himmels, aus dem Re hervorgeht.
+64029	Sein Emmer ist 7 Ellen hoch.
+64030	Die Ähren messen 3 Ellen.
+64031	Seine Halme messen 3 Ellen.
+64032	Es ist ein (sic, Sg.) "Verklärter" von 7 Ellen, der es zur Seite der Bas des Ostens erntet.
+64033	Oh jene Stätte der "Verklärten", über die nicht gefahren werden kann!
+64034	Sie bringt die "Verklärten" zur Ruhe.
+64035	Sie besteht aus nsr.t-Feuer und aus dem ḫ.t-Feuer der Flamme.
+64036	Oh jene Stätte der "Verklärten" (und ihr) mit eurem Gesicht nach unten, reinigt die Stätte!
+64037	Seht, das ist was ihr mir überwiesen habt und für mich getan habt!
+64038	Es ist Osiris 〈NN〉, gerechtfertigt, es ist Osiris, der sagt*:
+64039	"Ich bin es, der die Rote Krone aufsetzt, die auf den Scheitel des "Glänzenden" gehört, der die Menschheit durch den Gluthauch seines Mundes belebt, (ich) der Re vor dem Apophis rettet, so daß er unendlich lebendig ist".
+64040	Oh Oberhaupt jener geheimen Stätte!
+64041	Oh jener sehr hohe Berg im Totenreich, auf dem der Himmel ruht ("sich niederläßt")!
+64042	Seine Länge beträgt 300 Hundert-Ellen, seine Breite 30 Hundert-Ellen.
+64043	"Werfer der beiden Messer" ist ihr Name.
+64044	Bei schneller Bewegung mißt sie 70 Ellen.
+64045	Meine Fahrt in der Barke entspricht der Maat.
+64046	Variante: Der Eine blickt gegen dich.
+64047	Ich bin der Begatter.
+64048	Bist du unversehrt, bin ich unversehrt - und umgekehrt.
+64049	Ich bin Der mit großem "Zauber".
+64050	Re hat mir meine Augen gegeben.
+64051	Durch ihn bin ich Ach-mächtig.
+64052	Siehe, ich bin also gegangen, indem deine Kraft mit mir war!
+64053	Ich bin es, der die Kraft erhebt.
+64054	Nun komme ich, da veranlaßt ist, daß Aker fern sei.
+64055	Am Abend gehe ich unter.
+64056	Ich durchziehe den Himmel, während du im Tal bist.
+64057	Deine Schenkungen sind auf Erden vor dem Großen Gott in Heliopolis - Variante: im Totenreich - zugewiesen.
+64058	Oh jene unpassierbare Stätte der "Verklärten"!
+64059	Die "Verklärten" in ihr messen 7 Ellen an(?) ihren Hinterteilen, die ("die Verklärten") von den Schatten der "Schlaffen" leben.
+64060	Oh jene Stätte der "Verklärten", oh "Verklärte" in ihr, öffnet eure Wege!
+64061	Ich will an euch vorbeigehen, dahingehen zum Schönen Westen!
+64062	Das ist es, was mir anbefohlen ist von Osiris, dem "Verklärten", dem Lebensherrn, Osiris in seiner "Verklärung".
+64063	Ich bin es, der das Monatsfest durchführt, der Zeuge des Halbmonatsfestes.
+64064	Im Gefolge des Thot bin ich umhergegangen, mit dem dem Horusauge "unter meinem Arm".
+64065	Seinen Gott gibt es nicht, der gegen mich vorgehen ("auf mich werfen") würde - Variante: sein Gesicht gegen mich wenden würde.
+64066	Jeder Toter und jede Tote, der sich seinen Mund nach mir leckt, Feind und Feindin, die mich angreifen ("gegen mich kommen") an diesem Tag, der wird der Schlachtbank anheimfallen!
+64067	[...] [der Imiut], der Herr der Nekropole, [...].
+64068	[...] die beiden Augen.
+64069	(Personenbeischrift:) Der Leiter des Speisezeltes Tjenti.
+64070	(Personenbeischrift:) Der Aufwärter Nit-anch-Hathor.
+64071	(Personenbeischrift:) Der Aufwärter Seneb.
+64072	(Personenbeischrift:) Medu.
+64073	(Personenbeischrift:) Bebi.
+64074	(Personenbeischrift:) Der Totenpriester Meri-netjeru-Chufu.
+64075	(Personenbeischrift:) Der Siegler Peri-sen.
+64076	[Ein Opfer, das der König und ... geben. Mögen sie geben ... alle schönen und reinen Sachen,] von denen ein Gott lebt, für den Ka des Befehlshabers [von Edfu, Jrer (?), den der Offizier] der Garde des Herrschers Hori [gezeugt hat] (?), wobei er sagt:
+64077	Ich bin [einer, der ... ... ..., mit klugem] Rat, beherrscht, der seinen Ausspruch findet, wenn es nötig ist (?), [... ...]
+64078	[...], indem sie steht (?), der seine Stimme erhebt, sodass die Menge ihn respektiert,
+64079	[...] ...?... [... ... ...] die die Herrscher lieben [... ... ...] ich/mein auf dem Wasser (d.h. ergeben?), kühl/gepriesen (?) [... ... ...] auf dem Wasser (?) [... ... ...
+64080	Der Befehlshaber von 〈Edfu〉 (?), Irer.
+64081	Der Sohn seines Bruders (?) [... ...]
+64082	Er sagt: Ich bin einer, der nützlich ist für [seine] Geschwister [...]
+64083	[...], der gelobt ist am Tage des Sterbens [... ... ...]
+64084	Ich kenne deinen Namen, ich bin nicht in Unkenntnis deines Namens.
+64085	So wie die Geburt von 'Der-keine-Grenze-hat' im Horizont nicht verhindert werden darf, so darfst auch du diesen Pepi nicht hindern, wenn er dorthin kommt, wo du bist.
+64086	So wie die Geburt der Selkis nicht verhindert werden darf, so darfst auch du diesen Meri-Re nicht hindern, wenn er dorthin kommt, wo du bist.
+64087	So wie die Beiden Ufer dem Horus nicht verwehrt werden dürfen, so darfst auch du diesen Pepi nicht hindern, wenn er dorthin kommt, wo du bist.
+64088	So wie die Geburt des Orion nicht verhindert werden darf, so darfst auch du diesen Meri-Re nicht hindern, wenn er dorthin kommt, wo du bist.
+64089	So wie die Geburt der Sothis nicht verhindert werden darf, so darfst auch du diesen Pepi nicht hindern, wenn er dorthin kommt, wo du bist.
+64090	So wie die beiden Paviane nicht von Re ferngehalten  werden dürfen - seine beiden Söhne, die er liebt -, so darfst auch du diesen Meri-Re nicht hindern, wenn er dorthin kommt, wo du bist.
+64091	So wie die Menschen nicht vom König, dem Sohn des Gottes, ferngehalten werden dürfen, so darfst auch du diesen Meri-Re nicht hindern, wenn er dorthin kommt, wo du bist.
+64092	So wie deine Mannschaft der Nicht-Untergehenden nicht gehindert werden darf, dich zu fahren, so darfst auch du sie nicht hindern, zu veranlassen, daß Pepi in diese deine Barke einsteigt.
+64093	So wie die Menschen nicht von den Toten ferngehalten werden dürfen, so darfst auch du nicht verhindern, daß dieser Pepi in diese deine Barke einsteigt.
+64094	So wie die Menschen nicht gehindert werden dürfen, Brot zu essen, so darfst auch du nicht verhindern, daß dieser Meri-Re in diese deine Barke einsteigt.
+64095	Dieser Pepi wird nicht vom Himmel ferngehalten werden.
+64096	Meri-Re wird nicht abgewiesen werden.
+64097	Meri-Re ist einer von euch, Götter.
+64098	Dieser Pepi liebt dich in seinem Leib, dieser Pepi liebt dich in seinem Herzen.
+64099	[...] dein [...], dein Gesicht ist das eines Schakals, dein Ba ist in der Gotteshalle.

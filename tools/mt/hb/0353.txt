@@ -1,0 +1,100 @@
+35300	Eine weitere gute Gelegenheit, daß du in das Aktenstück einsteigst (d.h. die Bedeutung erfaßt):
+35301	Gib einen Zuwachs bei der Herstellung von 15 Matten (d.h. Stelle mehr als 15 Matten her?)! ⏎ (Und) [tue ... ...] zur/gemäß der Zeitdauer/Lebenszeit! ⏎ (Und) beschäftige dich völlig mit dem (oder: mache dich voll ans) Rezitieren/Lesen von Briefen.
+35302	Du 〈wirst〉 Berechnungen formulieren, indem du still bist (d.h. lautloses Kopfrechnen).
+35303	Laß nicht zu, daß ein Laut gehört wird!
+35304	Sei ver[schlossen](?) mit deinem Mund!
+35305	{Schriftstücke} 〈Schreibe〉 mit deiner Hand!
+35306	Rezitiere/lese mit deinem Mund!
+35307	Berate dich! Du sollst (dessen) nicht müde werden.
+35308	(Und) du sollst keinen Tag im Faulsein verbringen.
+35309	(Sonst:) Mangel sei deinem Körper!
+35310	Dringe ein in die Anweisungen deines Lehrers (oder: Mache dich vertraut mit den Plänen deines Lehrers)!
+35311	Gehorche/Höre auf seinen Unterweisungen!
+35312	Werde [Schreiber]!
+35313	[Regierungsjahr X] der Zählung [aller] Rinder und Kleintiere ...
+35314	[König NN], er feiert Millionen von Sedfesten (kgl. Jubiläumsfest)...
+35315	Rein ist der Mund des Unas, (da?) die beiden Neunheiten Unas beweihräuchern.
+35316	Unas' Abscheu ist Kot; Unas hält sich fern von Urin.
+35317	Unas verabscheut seinen Abscheu.
+35318	Unas' Abscheu ist dies(?), er ißt (es) nicht.
+35319	Unas' Abscheu ist dies(?), so wie Seth den Tod abweist.
+35320	Nehmt doch Unas mit euch mit, damit er von dem esse, wovon ihr eßt, damit er von dem trinke, wovon ihr trinkt, damit er von dem lebe, wovon ihr lebt, damit er dort sitze, wo ihr sitzt, damit er stark sei in dem, worin ihr stark seid, damit er damit fahre, womit ihr fahrt.
+35321	Das Zelt des Unas ist aus Binsen geflochten.
+35322	Die (Wasser-)Fülle des Unas ist im Opfergefilde.
+35323	Seine Spende ist unter euch, (ihr) Götter.
+35324	Das Wasser des Unas ist Wein wie (das des) Re.
+35325	Unas umrundet den Himmel wie Re.
+35326	Unas durchzieht den Himmel wie Thot.
+35327	Der Vornehme des Königs Chuen-Uch.
+35328	Pepi, nimm dir das [Horus]auge, [das für dich gerettet wurde].
+35329	[Es kann sich nicht von dir entfernen.]
+35330	(Bildbeischrift:) --zerstört--
+35331	... kleines Rind.
+35332	Osiris Unas, (ich) habe dir dein Auge mit Salbe gefüllt/hiermit fülle ich dir dein Auge mit Salbe.
+35333	[...] ist/sind für dich abgeschnitten worden [...]
+35334	$hpn$-Schlange, gleite davon!
+35335	Du, der in seinem $nꜣw.t$-Busch ist, gleite davon auf dem Nun!
+35336	Er möge bestattet werden in der Nekropole in der westlichen Wüste, (nämlich der) Aufseher der Priester von (der Pyramidenanlage) 'Die Plätze des Teti dauern', Kammerdiener des Königs, Stab der Rechit-Leute, Stütze der Kenmut (Leopardenfell-Leute?), Vorsteher der Aufträge und Vorsteher aller Verhöre {{Hesi}}.
+35337	Osiris Neith, nimm dir das Horusauge, das du suchst.
+35338	[$zḫn$-Fleisch, 1.]
+35339	Ihr Götter, die (ihr) auf dem Flügel des Thot zu jener Seite des 'Messer-Kanals' übersetzt, zu der östlichen Seite des Himmels, damit Pepi Neferkare mit Seth wegen dieses Horusauges streite!
+35340	Möge Pepi Neferkare mit euch auf dem Flügel des Thot zu jener Seite des 'Messer-Kanals' ziehen, zu der östlichen Seite des Himmels.
+35341	(Denn) Pepi Neferkare streitet mit Seth wegen dieses Horusauges.
+35342	Mögest du in Frieden erwachen, du der in Nut ist, in Frieden, Fährmann des 'Messer-Kanals'!
+35343	Sage den Namen des Pepi Neferkare dem Re, melde Pepi Neferkare dem Re!
+35344	(Denn) Pepi Neferkare ist zu jenem {Horus} 〈fernen〉 Palast der Herren der Kas (unterwegs), wo {Pepi Neferkare} Re gepriesen wird(?)/früh erscheint(?) in den horischen Hügeln und in den sethischen Hügeln, der Gott derer, die zu ihren Kas gegangen sind.
+35345	Re, weise Pepi Neferkare dem 'Hinter-sich-Schauer' zu, dem Fährmann des 'Messer-Kanals', damit er Pepi Neferkare jene Fähre des 'Messer-Kanals' bringe, in der er die Götter zu jener Seite des 'Messer-Kanals' übersetzt, zu der östlichen Seite des Himmels, damit er  Pepi Neferkare zu jener Seite des 'Messer-Kanals' übersetze, zu der östlichen Seite des Himmels.
+35346	(Denn) Pepi Neferkare ist auf der Suche nach dem Horusauge, das beschädigt ist (?).
+35347	(Denn) Pepi Neferkare ist unterwegs zum Fingerzählen.
+35348	Pepi Neferkare ist von seinem Sitz geprüft/erkannt worden, sein Paddel hat sich an ihn erinnert.
+35349	Sein ältester Sohn, der Verwalter des Königsvermögens Wet-ka.
+35350	An den Wächter Chay:
+35351	Folgendes: Wenn mein Brief dich erreicht, so sollst du das Silbergeld geben und du sollst die (Sachen) der Meresger bringen.
+35352	Wahrlich - du sollst nicht den Stier(?) erblicken und du sollst nicht die Ziege, den Hund, das Schwein oder Vieh  erblicken.
+35353	Was den Topf mit Fett betrifft, er gehört ihr (=der Göttin).
+35354	Du hast den einen (Krug?) von mir (auf)gegessen, dem großen Inspektor von ...
+35355	Wenn du wieder schlecht redest, so werde ich aussenden, dich auszuspähen und ich werfe dich aus ...
+35356	Was willst du denn in dem heiligen Ort machen - (du) Mann der ....
+35357	Ich bin, um dich zu erreichen, bis zu deiner Siedlung gegangen.
+35358	Dies ist zum Anschauen, mein Geliebter.
+35359	Der Vorsteher des Rinderstalls.
+35360	"Königsschmuck" Hep-i
+35361	Der Schreiber Djehuti-mesu von der großen und erhabenenen Königsnekropole (namens) 'Millionen an Jahren' des Pharao, l.h.g. an den Schreiber Bu-teh-Imen von der Königsnekropole: In Leben-Heil-und-Gesundheit, und in der Gunst des Amun-Re, des Königs der Götter.
+35362	Was das Aussenden anbetrifft, das du gemacht hast mit den Worten: 'Ermüde nicht bei allen meinen Angelegenheiten und bei allen Aufträgen, welche das Feld betreffen und das Korn, um (es) zu bestellen und ebenso um das Gemüse zu pflanzen', so sagtest du - (entsprechend) veranlaßte ich ...
+35363	Das Grünzeug - es ist gepflanzt, und das Korn - ich habe meine Füße nicht wegbewegt (von) dort.
+35364	'Und weiter sollst du deine Aufmerksamkeit der Sängerin des Amun (namens) Sched-em-duat sowie ihren kleinen Jungen schenken, sowie der Hemet-scheri und ihrem kleinen Mädchen', so sagtest Du.
+35365	Ich will es tun - (ja) ich will tun, was immer ich für sie zu tun imstande bin.
+35366	Wahrlich, am heutigen Tag leben sie, aber der morgige Tag liegt in Gottes Händen.
+35367	Du bist der, den sie zu sehen wünschen.
+35368	Aber ich, ich werde (wirklich) alles tun, was du sagst.
+35369	Betreffs des Aussendens, das du an mich getan hast (in) der Angelegenheit der Roten Krone: 'Ist sie (die Krone) noch bei dir ist oder ist sie verloren gegangen?' so sagtest du.
+35370	Sie ist nicht verloren gegangen.
+35371	Sie ist bei mir.
+35372	Was deine Aufforderung anbetrifft (wörtlich): 'Versäumt nicht, über euer Befinden zu schreiben', - was gibt es (denn) schon, das uns geschehen kann, wenn du (im Leben) stehst.
+35373	Ja - du bist es, der uns über dein Befinden schreiben soll.
+35374	Wahrlich die Botschafter ... bei dir täglich, indem sie kommen und gehen.
+35375	Und die Boten, die 〈auf〉 die Seite von Theben kommen, während ich (auf) dieser anderen (Seite) bin, sind (auch) die, die Briefe (auf) dieser Seite entgegennehmen  sollen und dann senden sie sie zu mir.
+35376	Und versäume (wirklich) nicht, mir von deinem Befinden zu schreiben.
+35377	Ich bete täglich zu Amun-Re, dem König der Götter, zu Mut, Chons, allen Göttern von Theben: gegeben sei Euch Leben-Heil-und-Gesundheit, sehr zahlreiche Lobpreisungen vor Göttern und Menschen, gegeben [sei euch], indem ihr lebt-heil-und-gesund seid und ich euch in meine Umarmung schließen kann.
+35378	Oh wahrlich, am heutigen Tage lebe ich, aber der morgige Tag liegt in Gottes Händen.
+35379	Ihr seid mir eine Herzensache (wörtlich: eine Sache, die in meinem Herzens ist).
+35380	Ich schicke aus, um euch wissen zu lassen, daß eure Leute lebend-heil-und-gesund sind.
+35381	Sorgt euch nicht um sie.
+35382	Werdet nicht müde beim .... dem Schreiber Tjary.
+35383	Wir wissen, daß ein Mann krank ist, wenn er nicht ...[eine Reise?]... machen kann.
+35384	Der Schreiber Djehuti-mesu von der großen und prächtigen Königsnekropole (namens) 'Millionen an Jahren' des Pharao, l.h-g. an den Schreiber Bu-teh-Imen von der Königsnekropole.
+35385	Spruch, um ein- und auszugehen
+35386	Ach du, Re!
+35387	Siehe, die "Geheimnisse" sind auf den Toren, auf jenem Useret-Pfahl des Geb und auf jener Waage des Re, mit der er täglich die Gerechtigkeit abwägt.
+35388	Siehe, ich hacke die Erde.
+35389	Stets veranlasse ich, daß ich kommen kann, wenn ich gealtert bin.
+35390	Der Oberarzt Seschem-nefer.
+35391	Der Totenpriester --Zeichenreste-- Beb-ib.
+35392	Der Aufseher der Totenpriester und Palastschreiber Nefer-chenet.
+35393	Der Aufseher der Totenpriester Tjetetu.
+35394	Aufseher der Chentuschi des Palastes Anchi.
+35395	Der Totenpriester Seschem-nefer.
+35396	Tausend an Brot, tausend an Bier, tausend an Pezen-Brot, tausend an Rind, tausend an Geflügel, tausend an weißer Säbelantilope.
+35397	Ein Opfer, das der König gibt - ein Totenopfer für ihn an jedem Fest, täglich und ewiglich, dem Verwalter des Königsvermögens Kai.
+35398	Rudere gut, welcher bei mir ist!
+35399	Ich packe sie hervorragend!

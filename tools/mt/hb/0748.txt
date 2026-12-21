@@ -1,0 +1,100 @@
+74800	Ich will dir Kanäle bauen.
+74801	Ich habe dir aus denen, die sich gegen dich aufgelehnt haben, die Schlachtung bereitet.
+74802	Ich habe dir das Schlachtopfer aus Kleinvieh als deine Schlachtung bereitet.
+74803	Ich habe deine [Altäre] auf Erden mit Nahrung versehen.
+74804	Ich habe dir [...] gebracht.
+74805	[Ich habe dir ...] geschlachtet.
+74806	Ich habe dir deine Feinde mit ihren Seilen eingefangen.
+74807	Hiermit bringe ich dir eine Libation aus Elephantine, damit dein Sinn dadurch erfrischt sei.
+74808	Hiermit bringe ich dir alle (erdenklichen) frischen Pflanzen.
+74809	Ich habe dir auf Erden deine Opferkuchen wie (für) Re festgesetzt.
+74810	Ich habe dir in Pe dein Brot aus rotem Emmer zubereitet.
+74811	Ich habe für dich im Binsengefilde Gerste und Emmer angebaut ("gepflügt").
+74812	Ich habe dir es dort geerntet.
+74813	Ich will dich "verklären".
+74814	Ich will (dir) deine Bas geben.
+74815	Ich will dich stark sein lassen.
+74816	Ich will für dein Ansehen sorgen.
+74817	Ich will Schrecken vor dir verbreiten.
+74818	Ich will deine Augen, dein Federpaar, auf deinen Kopf setzen.
+74819	Ich will Isis und Nephthys dich festigen lassen.
+74820	Ich habe dir das Horusauge mit Salbe gefüllt.
+74821	Ich habe dir das Horusauge gebracht.
+74822	Möge dein Gesicht mit ihm versehen sein!
+74823	Pepi wurde im Nun geboren, bevor der Himmel entstand, bevor die Erde entstand, bevor das Festsetzen (?)/zwei festgesetzte (Dinge) (?) entstand(en), bevor Aufruhr entstand, bevor jene Furcht entstand, die wegen des Horusauges entstand.
+74824	Pepi ist [einer] dieser großen Körperschaft, die vormals in Heliopolis geboren wurde, die nicht vor den König geführt werden oder vor die Beamten gebracht werden, die nicht bestraft werden und die (im Gericht) nicht unterliegen werden.
+74825	So ist doch Pepi: Er wird nicht bestraft werden, er wird nicht vor den König geführt werden, er wird nicht vor die Beamten gebracht werden und die Feinde dieses Pepi werden nicht triumphieren.
+74826	Dieser Pepi wird nicht arm sein, seine Nägel werden nicht lang sein, kein Knochen an ihm wird gebrochen werden.
+74827	Steigt dieser Pepi ins Wasser hinab, wird Osiris ihn tragen, werden die beiden Neunheiten ihn stützen, wird Re seinen Arm dem Pepi reichen zu dem Ort, an dem der Gott ist.
+74828	Steigt er 〈in die Erde〉 hinab, wird Geb ihn tragen, werden die beiden Neunheiten diesen Pepi stützen, wird er seinen Arm reichen zu dem Ort, an dem der Gott ist.
+74829	Spruch, um im Totenreich Luft zu Atmen im(sic!) Wasser
+74830	Oh, Atum, mögest du mir die angenehme Luft geben, die in deiner Nase ist!
+74831	Ich bin es, der jenen Ort, der in Hermupolis liegt, umfängt.
+74832	Der Vornehme des Königs Nefer-sefech-Chnum.
+74833	Der Hatia (Rangtitel), oberste Vorlesepriester, Siegler des Königs von Unterägypten, Vorsteher der Arbeitsverwaltung, einziger Freund (des Königs), der Versorgte durch Anubis Meryre-anchu.
+74834	--Zerstörung-- Chuy.
+74835	Osiris Unas, nimm dir das Horusauge!
+74836	Sitz also auf jenem deinem ehernen Thron und befiehl denen mit verborgenen Plätzen.
+74837	Du sollst den Lauf beginnen zum Binsengefilde, (denn) für dich ist Gerste angebaut worden, für dich ist Emmer geerntet und dein Jahresopfer davon gemacht worden, wie Horus, Sohn des Atum.
+74838	... Speeren der Fische in sehr hohem Maße.
+74839	[---] ich/mich [---] sehen.
+74840	Meine Künstler [---]
+74841	[---], [wä]hrend ich eile, um den [---] zu formen.
+74842	Die Tür (?) [---]
+74843	Mein Herr [---] ihn, (mit) dem Auge sehend (?).
+74844	[---] auf mich.
+74845	Man liebt es, zum Lotos zu gehen (?) [---].
+74846	Sie (?) umkreisen ihr [---]
+74847	[---] $[-]rst$-Pflanzen; ??? [---] die beiden Arme [---]
+74848	[---] [Vö]gel auf den {$Nbḥ$-Vögeln} 〈$Nbḥḥ$-Pflanzen〉 [---]
+74849	Das Fest [---]
+74850	[---] sie [---] (mein?) Herz.
+74851	[---] vom Amuntempel.
+74852	[---] [---] ihre [---]
+74853	Unas, nimm dir das Horusauge, das {du} 〈er〉 suchte.
+74854	Man lebt und ist gesund, wenn man dich sieht.
+74855	Wenn man erwacht, [preist] man dein vollkommenes Angesicht.
+74856	Möge er täglich eine schöne Lebenszeit im Gefolge des König, Fröhlichkeit und Freude gewähren, sowie das Erreichen (all) dessen in der Art eines schönen Begräbnisses in der Gunst des [vollkommenen] Gottes, Ein- und [Austreten] aus dem Königspalast, während der Körper mit der Gunst seiner Gnade versehen ist.
+74857	Mögest du deinem Sohn, den du liebst, dem Herrn der Beiden Länder, [Nefer-cheperu]-Re-[wa]-en-[Re], deine Lebenszeit gewähren.
+74858	Mögest du ihn mit ... [und mit] Jubiläumsfesten beschenken, während deine Strahlen, bestehend aus Leben und Wohlergehen, [seinen] Leib täglich verjüngen ... für immer in Achetaton, um deinen Ka täglich zufriedenzustellen.
+74859	Mögest du mir ein vollkommenes Alter in der Gunst des Königs und täglich (im) Gefolge seines Kas, eine schöne Lebenszeit beim Anblick des Herrn der Beiden Länder in seiner Schönheit ohne Unterlass gewähren.
+74860	Das Bringen der Gaben, jedes frischen Gemüses und jeder schönen Sache, die für ihn aus seinen Gütern und seinen Dörfern Unter- und Oberägyptens gebracht werden, für den Königssiegler und Einzigen Freund Nikauisesi.
+74861	[Merire wird also an der Nase] der Barke der beiden Neunheiten [sitzen].
+74862	[...] und er wird den Sitz des Merire [an der Spitze der Besitzer von Kas] etablieren.
+74863	[...] und die metallenen Türflügel im Sternenzelt [öffnen sich für] Merire [...]
+74864	[...] und Merire wird dort [...] zusammen mit seinem Namen [...]
+74865	[...] und [er wird] ⸢das Böse⸣ hinter [Merire vertreiben ...] das ⸢Böse⸣ ⸮hinter? [ihm].
+74866	Merire hat gesehen [...] immer und [ewig].
+74867	Ein Opfer, das der König gebe und Anubis, 'Der auf seinem Berge', 'Der in wt Befindliche', der Herr der Nekropole, (nämlich) ein Totenopfer [für] den Versorgten bei dem großen Gott [...(PN/m?)].
+74868	Gut des ...: Ptah wünscht, dass ... lebt.
+74869	Gut des ...: Schwalbe(?).
+74870	Re wünscht, dass ... lebt.
+74871	Seine Schwester, seine Geliebte, Tjetut.
+74872	Seine Schwester, seine Geliebte, Bendjyt.
+74873	... für sein Fransentuch ...
+74874	Die Genossin des Horus, Freundin des Horus, Priesterin des Tjaizepef, die Königstochter Hetep-heres.
+74875	Der Schreiber der Königsnekropole 〈an den〉 Inspektor Hor-en-imen-penaef von der Königsnekropole: In Leben-Heil-und-Gesundheit und in der Gunst des Amun-Re, des Königs der Götter.
+74876	Ich bete zu Amun-Re, dem König der Götter [und zu Amun-Re, dem König der Götter (sic)] und zu Mut und Chons und allen Göttern von Theben: Gebt, daß Du lebst, gebt, daß Du wohlbehalten bist und ggeben sei Dir Gunst vor dem General und gebt, daß du lebendig und wohlbehalten und gesund heimkehrst und möge ich dich  täglich in meine Umarmung schließen.
+74877	Und sorge dich nicht um alle Leute [von Dir?]
+74878	Sie sind in gutem Zustand.
+74879	Und schreibe mir über dein Befinden.
+74880	Der Schreiber Tjary von der Königsnekropole 〈an〉 den Inspektor Hor-en-Imen-penaef.
+74881	Spiegel - Gesamtmenge (= Soll): 7; vollständig (vorhanden).
+74882	Pedjes-Kasten- Gesamtmenge (= Soll): 7; 1 (fehlt).
+74883	[Objekt x]- Gesamtheit (= Soll): 3; 2 (vorhanden) vollständig.
+74884	[Objekt x]- Gesamtheit (= Soll): 225; 200 (vorhanden), 25 (fehlen).
+74885	[⸮Sein ältester Sohn?], der Aufseher der Totenpriester und Aufseher der Schreiber [⸮-?]-Ptah.
+74886	Der Unteraufseher der Totenpriester und Senior-Schreibergehilfe Iri.
+74887	Regierungsjahr 34 unter der Majestät des Horus Kanacht-merimaat-neb-hebusedmiitiefptahtatenen, der-beiden-Herrinnen Mekikemet-wafchasut-〈Ra-mesnetjeru-geregtaui〉, [des Königs von OÄ] und UÄ Usermaatre-setepenre, des Sohnes des Re Ra[mses]-meriamun, [dem] Leben [gegeben ist], {Re-mesnetjeru-geregtaui}, des Goldhorus Userrenput-aa[nech]tu, der alle Länder mit Gewalt und Kraft ergreift, an dessen Siege sich die fern(st)en Fremdländer erinnern,
+74888	dessen Schrecken(swirkung) bis zur Ewigkeit in jedermann fortlebt (wörtl.: in jedem Herz ist), des Königs von OÄ und UÄ Usermaatre-setepenre, des Sohnes des Re Ramses-meriamun, dem Leben gegeben ist;
+74889	dem kein Gott vergleichbar ist (wörtl.: Kein Gott ist seines Gleichen), mit gewählter Rede und ausgezeichnetem Ratschlag, dem Verständigen (wörtl.: der das Herz zählt), der das Land (= Ägypten) durch seine Pläne verknüpft, dem König von OÄ und UÄ Usermaatre-setepenre, dem Sohn des Re, dem Herrn der Kronen Ramses-meriamun, dem Leben gegeben ist.
+74890	Beginn dieses trefflichen Denkmal(texte)s zum Zweck des Vergrößerns (= Rühmens) der Kraft des Herrn der Stärke (= Ramses II.), (zum Zweck) des (Üb)erhöhens der Stärke und Siege und (zum Zweck) des Verherrlichens der großen, geheimnisvollen Wundertaten, die durch den Herrn der Beiden Länder (= Ramses II.) geschehen sind,
+74891	in dessen Gliedern Re mehr als jeder (andere) Gott innewohnt (wörtl.: ist), der herauskam aus dem Leib dessen, der ihm Kraft zugewiesen hat (= Re), den König von OÄ und UÄ Usermaatre-setepenre, den Sohn des Re, Herrn der Kronen Ramses-meriamun, dem Leben gegeben ist,
+74892	dessen Nahrung die Beiden Ufer (= Ägypten) und dessen Kostbarkeiten Ober- und Unterägypten überflutet haben, wobei ihm Bodenerträge und Fangerträge (an Fischen und Vögeln) unterstellt sind (wörtl.: unter seinen Füssen ist), wobei Speisen unter seinen Sohlen ruhen,
+74893	mit vollkommenem Namen im Herzen der Götter, Liebling im Leib der Menschen, so dass sie jubeln, wenn sie ihn erblicken wie Re, der im Horizont leuchtet, der König von OÄ und UÄ Usermaatre-setepenre, der Sohn des Re Ramses-meriamun, dem Leben gegeben ist;
+74894	mit eindrucksvollem Thron und herrlichem heqa-Zepter, dessen Königtum mit Freude erfüllt ist, mit weit tragendem Namen, der den Himmel erreicht wie Re, ⏎ der (= Ramses II.) in der Urzeit (wörtl.: erstes Mal) erschaffen wurde, mit vollkommenen Plänen und trefflichen Lehren, der durch Lufthauch erschafft, der erfolgreich im Beleben ist, der König von OÄ und UÄ Usermaatre-setepenre, der Sohn des Re Ramses-meriamun, dem Leben gegeben ist.
+74895	Seine Majestät LHG ist also der Herrscher der Neunbogenvölker und der große Herr aller Länder.
+74896	Der Himmel zitterte und die Erde bebte, als er das Königtum des Re antrat.
+74897	Er empfing die (ober- und unterägyptischen) Kronen des Atum,
+74898	Er (= Ramses II.) eroberte den Süden und Norden, während der Westen und Osten den Kopf (in Unterwerfung) niederbeugten,
+74899	göttlicher Same eines jeden Gottes, den jede Göttin geboren hat, den sein Vater, der Widder von Mendes, im großen Palast von Heliopolis aufgezogen hat, König von OÄ und UÄ Usermaatre-stepenre, Sohn des Re Ramses-meriamun, dem Leben gegeben ist.

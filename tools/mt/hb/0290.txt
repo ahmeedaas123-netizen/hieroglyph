@@ -1,0 +1,100 @@
+29000	Meine Mutter ist Nut.
+29001	Der Hatia (Rangtitel), Wesir, Vorsteher der Arbeitsverwaltung und Kammerdiener des Königs Mehu.
+29002	[Ich will ihm Jubel bereiten jeden Tag].
+29003	Komm!
+29004	Der Vorsteher jeder Arbeit des Königs und Kammerdiener des Königs Neferseschemre.
+29005	Erdmandel, 2 Portionen.
+29006	Die beiden Türflügel des Himmels öffnen sich, die beiden Türflügel des Wassergebietes (des Himmels) gehen auf für Horus von Schezemet, damit er emporsteige und sich im Binsengefilde reinige.
+29007	Die beiden Türflügel des Himmels öffnen sich, die beiden Türflügel des Wassergebietes (des Himmels) gehen auf für den Östlichen Horus, damit er emporsteige und sich im Binsengefilde reinige.
+29008	Die beiden Türflügel des Himmels öffnen sich, die beiden Türflügel des Wassergebietes (des Himmels) gehen auf für Harachte, damit er emporsteige und sich im Binsengefilde reinige.
+29009	Empfange dir dieses dein Brot, das ich dir gegeben habe/hiermit gebe.
+29010	Ich bin dein Sohn, dein Erbe.
+29011	Tausend an Langhornrind-Jungtieren.
+29012	Christusdornfrucht-Brot, 2 Portionen.
+29013	O [Neith]!
+29014	Dein Wasser gehört dir, deine (Wasser-)Fülle gehört dir, dein $bzn$-Natron gehört dir, was (alles) dir von deinem Bruder Langlebiger gebracht wurde.
+29015	Gerstenmehl des "einzigen Königsfreundes", Vorlesepriesters Sebekhotep, des Sohnes der Ipi, gemacht in seinem Privathaushalt
+29016	Spruch, um am Tage herauszugehen
+29017	Re, lache!
+29018	Mache mir deine Wege angenehm!
+29019	Weite mir deine Pfade!
+29020	Ich bin Überfluß.
+29021	"Großer Dunkler (See)" ist mein Name.
+29022	Gib mir, was darin ist, Großer der Beiden Großen!
+29023	Ich werde an den Damm in Abydos fahren.
+29024	Anubis ist zu ihrem Ende gelangt (?).
+29025	Niemand anders als der Königssohn Hordjedjef entdeckte ihn dort, als er unterwegs war, um die Revision in den Kultstätten durchzuführen.
+29026	Deshalb befand sich ein starker (Mann) bei ihm.
+29027	Er erbat ihn (Spruch oder Ziegel?) flehentlich.
+29028	Er brachte ihn wie ein Wunder zum König, als er feststellte ("sah"), daß es ein großes Geheimnis war, ungesehen und ungeschaut.
+29029	(so) wird {er} 〈sie〉 nicht sterben.
+29030	Idy.
+29031	Das, was für ihn (Aton) dargebracht wird als ...
+29032	Höre nicht auf, nach deinem Herzen zu handeln, bis der Tag des Landens (d.h. des Sterbens) kommt.
+29033	Das Auslösen der Fleischstücke, die gebracht werden aus der Totenstiftung für das Begräbnis.
+29034	Beutel mit grüner Augenschminke, 1, (und Beutel mit) schwarzer Augenschminke, 1;
+29035	die beiden Opfergaben des Königs, 1;
+29036	Der Vorsteher der Scheune, Stiftungsbruder und  Gutsvorsteher Kai-Hepi.
+29037	"Es kommt einer, der seinen Platz kennt", sagt die Neunheit.
+29038	Du wirst zu einem Ach-Geist, der in der Duat ist, werden.
+29039	Du wirst in diesem angenehmen Leben leben, in dem der Herr des Horizonts lebt, (das göttliche Wesen) Große Flut, das in Nut ist.
+29040	"Wer ist es, der dies für dich getan hat?", sagen die Götter, die Atum folgen.
+29041	Er hat sein Rufen gehört und getan, was er gesagt hat.
+29042	keine Übersetzung möglich
+29043	Eine Müllerin.
+29044	Die leibliche Königstochter, seine Geliebte Hemet-Re.
+29045	Ka-hep.
+29046	Vorderschenkel;
+29047	zxn-Fleisch;
+29048	spHt-Fleischstücke (an Rippen);
+29049	ASrt-Grillklein;
+29050	Ha-Fleischstücke;
+29051	Trp-Gans oder -Ente;
+29052	zt-Gans oder -Ente;
+29053	sr-Gans;
+29054	Bier der xnms-Bierart;
+29055	jSd-Frucht;
+29056	jedes Jahresfest;
+29057	Der Verwalter des Königsvermögens, Wab-Priester des Königs und Vorsteher der Aufträge des Palastes Ni-anch-Chnum.
+29058	Ein Opfer, das der König gibt, ein Opfer, das Anubis, der auf seinem Berg und vor der Götterhalle ist, der Balsamierer und Herr der Nekropole, 〈〈gibt〉〉:
+29059	Nut, du bist wirkungsmächtig und mächtig geworden im Leib deiner Mutter Tefnut, bevor du geboren wurdest.
+29060	(so) wird er nicht sterben.
+29061	Ich bin einer, an den er sich erinnert.
+29062	Hehi.
+29063	Osiris Pepi, [...]
+29064	Das Worfeln seitens der Worflerin.
+29065	Der Würdige Ihi.
+29066	"Der Himmel öffnet sich, die Erde öffnet sich, die Höhlen der (Himmelsgegend die) beiden 'Blickenden' öffnen sich, die Schritte des Nun öffnen sich, die Schritte des Lichtglanzes lösen sich."
+29067	Ein Opfer, das der König gibt, 〈〈ein Opfer〉〉, das Anubis, der vor der Götterhalle ist, 〈〈gibt〉〉:
+29068	Vorsteher des Leinenzeugs
+29069	Sie möge gehen auf den schönen Wegen des Westens.
+29070	Sie möge geführt werden durch ihre Ka's, indem sie sehr schön alt ist, die Verwalterin des Königsvermögens, Priesterin der Hathor, Herrin des Sykomorenheiligtums, Priesterin der Neith, die nördlich ihrer Mauer ist, die Wegeöffnerin, die Versorgte durch Anubis Nedjet-em-pet, ihr Kosename ist Tit.
+29071	Der Vorsteher der Scheune Kai-em-senu.
+29072	O Nemti-em-za-ef Merenre!
+29073	Spruch, um am Tage herauszugehen.
+29074	Ich verfüge über mein Herz;
+29075	ich verfüge über mein Herz.
+29076	Ich verfüge über meinen Mund;
+29077	ich verfüge über den Fluß;
+29078	ich verfüge über die Ufer.
+29079	Ich lebe von Brot aus hellem Emmer.
+29080	Heraus mit Dir zu ihr!
+29081	Ein Kornabmesser.
+29082	Spruch, um bei Tag herauszugehen.
+29083	Ich bin Horus, der aus dem Horusauge hervorgegangen ist.
+29084	Sich-Windender (Schlange), lieg ruhig/leg dich hin!
+29085	[Objekt] - 1 (Stück)
+29086	Der Vorsteher der Jünglinge der Residenz und Aufseher der Totenpriester Mersu-anch.
+29087	Unter der Majestät des Königs von Ober- und Unterägypten.
+29088	Er ist erschöpfter als jemand, der den Deltasümpfen zugewiesen (?) ist.
+29089	Ich lebe von ihr.
+29090	Er möge bestattet werden in der Nekropole, indem er sehr schön alt ist, bei dem großen Gott, (nämlich) der Palastschreiber Ni-seanch-achti.
+29091	Der Verwalter des Königsvermögens, Gutsvorsteher und Ältester der Eingangshalle, der Würdige Kai-dewau.
+29092	Ein Opfer, das der König gibt, 〈〈ein Opfer〉〉, das Osiris 〈〈gibt〉〉:
+29093	[§37] Er ist es, der uns schickt, um den (Ort), an dem Seine Majestät (= Ramses II.) sich aufhält, auszukundschaften."
+29094	[§56] Sie standen jeden Tag Bericht erstattend vor Pharao LHG.
+29095	[§86] Er ergriff die Kampfausrüstung und kleidete sich in sein Schuppenpanzerhemd.
+29096	werde in Pflanzenbrei geschlagen/untergerührt (?).
+29097	The one of Behdet.
+29098	Gut sei deine Gesundheit! (d.h. Auf wiedersehen / Lebe wohl!)
+29099	Geh doch zu Nun, lauf zur Flut!

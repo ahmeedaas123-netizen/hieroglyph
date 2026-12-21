@@ -1,0 +1,100 @@
+55800	Mögest du hoch sein!
+55801	Mögest du neu sein!
+55802	Mögest du verjüngt sein!
+55803	Mögest du klar sein!
+55804	Mögest du dich freuen!
+55805	Mögest du den Kreislauf vollziehen!
+55806	Mögest du überfahren!
+55807	Mögest du laufen!
+55808	Mögest du fahren!
+55809	Möge dein Schreiten groß sein!
+55810	Es werde getan, was du möchtest!
+55811	Dein Verlangen werde gestillt!
+55812	Der Apophis ist zum Feuer dahingegangen.
+55813	Sein Gemetzel ist veranstaltet.
+55814	Das Feuer des Horusauges vernichtet ihn.
+55815	Das Flammende, es zehrt von ihm.
+55816	Wie sieht [die Tätigkeit] meiner [Gelieb]ten (d.h. der Feldgöttin) aus?
+55817	Etwas Großes hat in ihr angefangen.
+55818	...], was für mich aufgeheizt/angezündet (?) wurde und herauskam [...
+55819	[...] unser Papyrusboot.
+55820	Ein schöner Tag, an dem wir jedermann (etwas) geben.
+55821	Unsere Feldgöttin ist zufrieden.
+55822	Wir werden Beute machen (wörtl.: herbeibringen).
+55823	Wir werden [...].
+55824	Wir werden unter den Tausenden von Vögeln (mit dem Klappnetz) (Beute) einfangen.
+55825	Wir werden ein Feuerbecken für Sobek anfertigen, breiter und länger gemacht [als vorher (?)].
+55826	$sr$-Gänse liegen im Feuer,
+55827	Es gibt keinen, der an Essen denken würde, nachdem [man zum Sumpfland] hinunter[gegangen ist].
+55828	Von Eiern und Honig lebe ich.
+55829	[Nach gelungener Jagd werde ich essen (o.ä.)] Fisch von meinem (Harpun)schaft und Vögel [aus] meinem Netz.
+55830	[Lücke von 8 oder 9 Zeilen] ⏎ ...] mein Stock/Stab wird [...
+55831	...] weiße/helle Felder (?) [...
+55832	...] als ihre Stadtbewohner (oder: mit ihren Stadtbewohnern) [...
+55833	...] beim Werfen des Sei[les (?) ...
+55834	... der/die ...] von: (es) ist zu schwierig für mich in/als [...
+55835	...] meine [Schulter (?)] trägt sie [...
+55836	...] schwer [...
+55837	...] eine (?) Elle [...
+55838	...] die Feldgöttin ... herbeibringen [...
+55839	...] die Nacht (?) [... ... ... ...]-Hölzer (?).
+55840	Wir verbingen die Nacht mit Fischen [...
+55841	[Wir (?)] empfangen [...
+55842	... ... le]ben in den Ecken (d.h. etwa: Schlupfwinkeln oder Flußbiegungen?).
+55843	Dort leben wir im Zyperngras. ⏎ (oder: ... le]ben in den Ecken, wo wir im Zyperngras leben.)
+55844	Wenn du stromabwärts fährst, dann ist dein Herz erfreut.
+55845	Deine Besatzung ist erschienen/herangetreten (?) [...
+55846	...] das Papyrusboot, in dem wir stromabwärts zu [meinem] "Turmhaus" fahren.
+55847	...]-Pflanzen. Es gibt keinen Eingang (?).
+55848	Die sich versteckt haben (?), verbringen die Nacht [...
+55849	... ...]-Leute, die tapfer sind [...
+55850	...]; wir verbringen unseren Sommer dort;
+55851	[wir] trinken (?) [... ... ⏎ ... ...] Fischschuppen.
+55852	Aus Wacholderholz (?) bereite [ich] für [mich] meine Hütte vor.
+55853	Mit Koniferenholz überdache ich sie.
+55854	(Währenddessen) schätzt jede Frau ihr Geflügel nach dem Anblick (?) ein, noch bevor es niedergeflattert ist.
+55855	Ich bin in der Kühle (oder: Ich gehöre der Kühle an);
+55856	(und) meine Fische sind in der Sonne (oder: (und) meine Fische gehören dem Sonnenlicht).
+55857	(Denn/aber) das Ausnehmen (der Fische) erfreut mich nicht.
+55858	Mein Herr, mein Herr, verbringe die Nacht unter dem Schutzdach!
+55859	(Denn) Erfolg (wörtl.: Gedeihen) ist dem beschieden (wörtl.: angeordnet) worden, der (das Netz) bei Tagesanbruch (wörtl.: wenn das Land hell wird) einholt [auf der Insel] in der Mitte (?).
+55860	Jedes Sumpfgebiet ist grün, (so daß) die Felder dich ernähren können.
+55861	(Als) [wir an] den Inseln angelandet waren, war es dort schwer für dich.
+55862	"Ach, wäre ich doch bei ihm, diesem fähigen Jäger-Landmann!"
+55863	[Ich (?)] sitze [auf] Balken (?) in der Mitte des Wassers.
+55864	[Meine] Oberseite [ist aus ... -Pflanzen] (?);
+55865	meine Unterseite ist bedeckt (?) [... ... ... ...]
+55866	Die Vogelschar zieht vorbei; ⏎ (und) es kommt kein Ende daran.
+55867	... ...] seine Spießenten. Die einzige des Vogelsumpfes, die im Kanal ist [... ... ...
+55868	Ich bezeuge für mich ihre Stimme.
+55869	Der zugehörige Vogel- und Fischfänger [... ... ⏎ ... ...] für seine Vögel/von seinen Vögeln.
+55870	Wer Gummiharz (?) dem mit zahlreichen Vögeln geben wird [... ...
+55871	... ... ...] Seil.
+55872	...] erfahren im Feld/Marschland ebenso (?). Mein eigenes Herz hat geblinzelt (?) [...] entfernt [...
+55873	[...] läßt herannahen/beeinträchtigt (?), (während) ich fern bin (?).
+55874	Das Sonnenlicht ist am [...
+55875	Der Abend beeinträchtigt mich (in meiner Arbeit).
+55876	Ich verbringe die Zeit dort mit Rufen zu dem, der im Sumpfgebiet ist.
+55877	[...] zögern [...
+55878	Ich bin gekommen, indem [...] nicht trotzt [...
+55879	...] Graugänse am Eingang (?) des [...]-Hügels.
+55880	Hast du gesehen [...]? ⏎ ... ...] Gaben/Produkte.
+55881	Größer ist der, der Gaben/Produkte wiederholt, als [...] des Feldes (?).
+55882	Er kennt nicht die Zahl, die [er] gebracht [hat (?) ... ... ... ...] und Blaßgänse.
+55883	Ein schöner Tag und mein Seil ist auf der Straße.
+55884	Die Schutzhütte [... ... ⏎ ... ... B]eute.
+55885	[...] kann nicht entstehen [...
+55886	...]. Wir [durchqueren (?)] den Vogelsumpf [... ⏎ [7 oder 8 Zeilen zerstört]
+55887	Was den Vogel- und Fischfänger angeht, der nicht in die Stadt umzieht (wörtl.: zur Stadt hinausgeht), er lebt im Überfluß (wörtl.: von Fett).
+55888	Ach, wäre ich doch [noch auf dem Lande!]
+55889	(Denn) [ich kann] nicht [entfernt bleiben (o.ä.) von] den Menschen, nach denen mein Herz verlangt, (von) meinen Freunden.
+55890	Wenn das Land hell wird, möchte ich (etwas) essen, weit weg sein und bloß zu meinem Lieblingsort gehen.
+55891	(Und) ich werde zum Seegebiet hinuntergehen.
+55892	(und) zwei Ellen und fünf Handbreiten (Seil?) sind in meiner Achsel.
+55893	Meine Aufmerksamkeit gilt dem Ziehen der fünf Ellen der (Zug)schnur unter meiner Verantwortung.
+55894	(Noch) steht das Wasser (wörtl.: wird (von der Strömung) vernachlässigt?).
+55895	Nachdem wir das laute Geschrei seiner (des Teiches) Vogelschar gehört haben, fangen wir sie (die Vogelschar) im Netz.
+55896	Wir haben (oder: für uns) [...] sechs Stunden.
+55897	Wer sitzt in [...
+55898	Siehe, [... ... ...].
+55899	Er ißt vom/im großen Sumpf [... ...

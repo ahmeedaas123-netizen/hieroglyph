@@ -1,0 +1,100 @@
+41300	für die Hausgötter,
+41301	für die südlichen Wege,
+41302	für die nördlichen Wege,
+41303	für die östlichen Wege,
+41304	für die westlichen Wege,
+41305	für die Tore der Unterwelt,
+41306	für die Zugänge der Unterwelt,
+41307	für die verborgenen Türen,
+41308	für die verborgenen Tore,
+41309	für die Pförtner der Tore der Unterwelt,
+41310	für die mit verborgenen Gesichtern, die die Wege bewachen,
+41311	für die Hüter der Wüste, die Geschrei ausstoßen,
+41312	für die Hüter des Ödlandes, die eine freundliche Miene aufsetzen,
+41313	für Wennefer,
+41314	für Osiris, den Lebensherrn,
+41315	für Osiris, den Allherrn,
+41316	für Osiris, den Orion,
+41317	für Osiris, der stets bewacht ist,
+41318	für Osiris, Vorsteher der "Häuser" (Tempel oder Gräber?),
+41319	für Osiris in der Resnet,
+41320	für Osiris in der Mehnet,
+41321	für Osiris, der Millionen bildet,
+41322	für Osiris-Ptah, den Lebensherrn,
+41323	für Osiris, Vorsteher von Rasetjau,
+41324	für Osiris, der im Wüstenland residiert,
+41325	für Osiris im Süden,
+41326	für Osiris in Pe,
+41327	für Osiris im unteren Sais,
+41328	für Osiris, Vorsteher seiner Stadt,
+41329	für Osiris an seinen Plätzen in Unterägypten,
+41330	für Osiris im Himmel,
+41331	für Osiris an seinen Plätzen in Rasetjau,
+41332	für Osiris, den großen Säger,
+41333	für Osiris-Sokar,
+41334	für Osiris, Herrscher der Ewigkeit,
+41335	für Osiris, den Erzeuger,
+41336	für Osiris im Mattenbelag(?)*.
+41337	für Osiris im Kampfgetümmel(?),
+41338	für Osiris, Herr der Ewigkeit,
+41339	für Osiris, den Fürsten,
+41340	für Osiris in Rasetjau,
+41341	für Osiris, Vorsteher der Kuh-Halle,
+41342	für Osiris in Tanenet,
+41343	für Osiris in Dep,
+41344	für Osiris im oberen Sais,
+41345	für Osiris beim(?) Erheben des Horus,
+41346	für Osiris im Maati-See,
+41347	Bringt dem Nemti-m-za-ef Merenre diese Fähre!
+41348	$Ḥqrr$ ist es, der sie für Nemti-m-za-ef Merenre übersetzt zusammen mit  'Hinter-sich-Schauer', damit Nemti-m-za-ef Merenre zu jener Seite ziehen kann, auf der die Nicht-Untergehenden sind, und Nemti-m-za-ef Merenre unter ihnen sei.
+41349	Die Verwalterin des Königsvermögens, Priesterin der Neith (und) Priesterin der Hathor Meret-ities.
+41350	Spruch, nach Heliopolis zu kommen und dort einen Sitz zu empfangen.
+41351	Ich bin aus dem Bereich der Erde hervorgekommen.
+41352	Ich habe verweilt in den Reinigungshäusern, worin der Sarg(?) ist.
+41353	Ich bin in die unnahbaren Geheimnisse eingedrungen.
+41354	Wie müde ist dieser wahre Beamte!
+41355	Das gute Schicksal ist eingetroffen.
+41356	Die Generationen (wörtl.: Leiber) schwinden (dahin) seit der Zeit Gottes.
+41357	die Frauen empfangen.
+41358	Feiere einen schönen Tag, o Gottesvater!
+41359	Deine Geliebte, die in deinem Herzen ist, sitzt an deiner Seite.
+41360	Setze einen Sänger und einen (Harfen-)spieler vor dich.
+41361	[---] das Herz des Sohnes, den er liebt, ist [müde].
+41362	Feiere einen schönen Tag, Neferhotep, Gerechtfertigter, o Gottesvater, Vortrefflicher mit reinen Armen!
+41363	Ihre Häuser sind zerstört.
+41364	Ihr Platz existiert nicht mehr.
+41365	Die Herren [---]
+41366	[---] am Ufer deines Kanals.
+41367	Dein Ba möge unter ihnen sitzen
+41368	und er möge ihr Wasser trinken.
+41369	Folge sehr deinem Herzen [---] (?) die Sache [---] für deinen (?) Leib (oder: deines Leibes (?)) [---]
+41370	Gib Brot dem, der keinen Acker hat, damit dir ein guter Name für die Zukunft und die Ewigkeit entsteht.
+41371	Blicke für dich auf den Sem-Priester (?) [---]
+41372	[---in ein] Panther[fell].
+41373	Sie gießen (Libationen) auf den Boden.
+41374	Die Sängerinnen sind in Tr[änen ---]
+41375	Nicht ⸢sieht⸣ (?) [---]
+41376	[---] kommt zu ihrer Zeit.
+41377	Du (?) wecktest/wachtest auf [---]
+41378	Mach dir einen schönen Tag, o (du) mit reinen Händen, Gottesvater Neferhotep, [Gerechtfertigter (?) ---]
+41379	Nicht wurde zurückgelassen ein kurzer Moment von [---]
+41380	[---] Wüste.
+41381	[---] gleichfalls.
+41382	[--- (bis) der kommt, der sieht, aber nicht gesehen wird, der keinen] Termin [hat] (am) Tag, der die Herzen zerstört, der veranlasst, dass das Haus [zugrunde geht, wenn er ankommt ---]
+41383	[---] sehr.
+41384	Nicht gibt es ein Kommen und Wiederkehren.
+41385	Nützlich für [dich ---]
+41386	Du bist richtig und gerecht,
+41387	(einer,) dessen Abscheu die Lüge ist.
+41388	Nicht zögert der, der in/als [---ist---]
+41389	[---] Maat, Min und Isis.
+41390	Die Nahrung, die [---] gab [---]
+41391	[---] dich/dein [---].
+41392	[Jener Einzige, der täglich dauert, ist es, der dies zu ihm] ⸢vor⸣ Pepi Neferkare sagt, wenn er zum Himmel emporsteigt.
+41393	Ist Month(?) hoch, [ist Pepi Neferkare zusammen mit ihm hoch].
+41394	[...] Merire.
+41395	Der Große kommt.
+41396	Wer sehen wird (?) [...]
+41397	Er wird die Uräusschlange befestigen [...]
+41398	[...], das sind der, der den Arm beugt, und [...]
+41399	Merire [...] den Gott von dem, was er verbirgt [...]

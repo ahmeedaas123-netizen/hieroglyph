@@ -1,0 +1,100 @@
+33100	Die Opferplatte ist wie ein vollkommenes Fest an diesem Tag für den Ka des versorgten Mehu.
+33101	Greif du doch zu, eile!
+33102	Nimm das Brustfleisch!
+33103	Da werd ich mal gehen!
+33104	Regierungsjahr 6, dritter Monat der Schemu-Zeit.
+33105	Auftrag, den ausgeführt hat der Expeditionsvorsteher ....
+33106	Der Prinz (und) Bürgermeister, Diensttuender im Büro und Hüter von Nechen Neferseschemre.
+33107	Der Vorsteher eines Arbeitstrupps.
+33108	[...] Hesi-Min.
+33109	Der zur Vorhalle gehörige Priester.
+33110	Der Aufseher der Chentuschi des Palastes, Herr der Ehrwürdigkeit bei seinem Herrn Imby(-sche).
+33111	Einziger Freund, Hüter des Diadems und Vorlesepriester, der Würdige Ibi.
+33112	Du lässt Generationen über Generationen entstehen, o Herrscher Aton, denn du bist unendlich.
+33113	Gerste des Sebekhotep, des Sohnes der Idut, der Tochter der Idut
+33114	Nut, die beiden Augen sind aus deinem Kopf herausgegangen.
+33115	Nut, du hast deine Kinder gezählt in deinem Namen 'Dame(?)/Sänfte(?) von Heliopolis'.
+33116	Mögest du (auch) Pepi dem Leben zuweisen, damit er nicht zugrunde gehe.
+33117	Er setzt durch, daß die Großen von Syrien jede Prahlerei mit ihren Mündern beenden und sein Arm ist stark an Tapferkeit und seine Kraft (ist) wie (von) dem Sohn der Mut.
+33118	König von OÄg. und UÄg.: Men-Maat-Re, Herr der Erscheinungen: Sety-mer-en-Ptah.
+33119	[...] die Botschaften des Re [kommen] zu dir:
+33120	Geh ⸢hinter⸣ deiner [Sonne] her und reinige dich [doch].
+33121	Jeder, der schlecht über Pepis Namen reden wird, wenn er hervorkommt, Geb hat ihn als einen Armen [in seiner Stadt bestimmt ...].
+33122	[Steige doch empor zu] dem Ort, wo dein Vater ist, zu dem Ort, wo Geb ist.
+33123	Möge er dir das geben, was an [Horus'] ⸢Stirn⸣ ist [...].
+33124	Der Herr der Beiden Länder, Nefer-cheperu-Re-Wa-en-Re, der Herr der Kronen, Echnaton, dem Leben gegeben ist, der groß in seiner Zeit ist; die große königliche Gemahlin, Nofretete, sie lebe für immer und ewig.
+33125	[Osiris Pepi, nimm das Horusauge], dessen in [ihm (dem Auge)] befindliche Wasser [er hat leiden(?) lassen].
+33126	Worte zu sprechen: (Ich) habe dir alles Leben und (alles) Herrscherglück gegeben.
+33127	(Rezeptüberschrift)
+33128	Der wirkliche Königsbekannte (und) [sein Favorit (sein Geliebter)].
+33129	"[Ich war] ein Gefolgsmann, der seinem Herrn folgte, ein Diener des königlichen Harims bei der Prinzessin, der Gnadenreichen, der Königsgemahlin des ⸢Sesostris⸣ . . ., [ein Königssohn? des] ⸢Amenemhet⸣ in Qa-nefr-nefru, der Ehrwürdigen."
+33130	. . . [er war] zum Himmel [aufgestiegen] (und) hatte sich mit der Sonne vereinigt
+33131	Nun waren die Gottesglieder verschmolzen mit dem der ihn geschaffen hatte.
+33132	Da war die Residenz [in Schweigen].
+33133	[Das große Doppeltor] war verschlossen.
+33134	Die Adligen [waren in . . .]
+33135	. . . (der) Timehu-Libyer.
+33136	--Zerstörung-- diese(n) [Fisch(e)].
+33137	Er möge bestattet werden in der westlichen Begräbnisstätte, indem er sehr schön alt ist, der Ehrwürdige.
+33138	Ein Totenopfer für ihn am Neujahrstag, Thot-Fest, Jahresanfang, Wag-Fest (Totenfest) und jedem Fest dem Aufseher der Chentuschi des Palastes und Versorgten beim großen Gott Se-nefer.
+33139	Osiris NN, (ich) habe dir dein Fleisch gegeben.
+33140	(Ich) 〈habe〉 dir deine Knochen zusammengesetzt.
+33141	Ich habe dir deine Glieder zusammengefügt.
+33142	Die Erde wölbt(?) sich deinetwegen.
+33143	Dein Fleisch ist bewacht.
+33144	Du bist Horus im Innern des Eies.
+33145	Mögest du die Götter sehen!
+33146	Mögest du dich zum Horizont begeben, zu dem reinen Ort, an dem du sein möchtest!
+33147	Möge man dort für dich tätig sein!
+33148	Möge man für dich Jubel und Freudengeschrei durchführen, gemeinsam mit den (Gaben) auf der Opferplatte.
+33149	Es erhebe dich Horus bei seinem Aufgang, gleich dem, was er für Den in der Balsamierungsstätte tat!
+33150	He, Osiris NN, gerechtfertigt, die "Flammende"(?) hat dich geboren!
+33151	Anubis-auf-seinem-Berg erhebe dich!
+33152	Er festige dich, (genauer) dein (Mumien-)Gewand, du NN!
+33153	Ptah-Sokar ist es, der dir einen Teil seines Schmuckes vom Tempel gegeben hat.
+33154	NN, möge Thot selbst mit der Schriftrolle der Gottesworte zu dir kommen!
+33155	Möge er deinen Arm zum Horizont des Himmels richten, zu dem Platz, den dein Ka wünscht!
+33156	Das ist der, den er für Osiris schuf, in jener Nacht des Dahingehens vom Leben.
+33157	Die Weiße Krone bleibe fest auf deinem Scheitel!
+33158	Schesmu ist mit dir.
+33159	Er gebe dir vom besten Geflügel!
+33160	He, Osiris NN, gerechtfertigt, erhebe dich auf deiner Bahre!
+33161	Mögest du herausgehen!
+33162	Möge dich Re im Horizont der Maat erheben, die in seiner Barke ist!
+33163	He, Osiris NN, gerechtfertigt, Atum, der Vater der Götter erhebe dich!
+33164	Er sorge ewiglich für dein Fortdauern!
+33165	He, Osiris NN, gerechtfertigt, es erhebe dich Min von Koptos!
+33166	Es mögen dich die Götter des Schreines preisen!
+33167	He Osiris NN, gerechtfertigt, mögest du dich in Frieden zu deinem Haus der Ewigkeit begeben, zu deinem Grab der Unendlichkeit!
+33168	Es werde dir in Pe und Dep gehuldigt, in dem Schrein, den dein Ka begehrt!
+33169	Deine Stellung ist vorn.
+33170	Deine Ba-Macht ist groß.
+33171	Es erhebe ich die Bahre, die größer ist als der Wildstier und die die Götter zusammensetzt.
+33172	Du bist der Gott, der die Gestalten erzeugt hat.
+33173	Dein Wesen ist wirksamer als (das der) Götter.
+33174	Deine Urzeit ist älter als die (der) "Verklärten".
+33175	Deine Ba-Macht ist größer als die (der) "Dortigen" (Toten).
+33176	He, Osiris NN, Ptah-südlich-seiner-Mauer erhebe dich!
+33177	Er hat deinen Platz vor dem der Götter sein lassen.
+33178	He, Osiris NN, du bist Horus, Osiris Sohn, Gezeugter des Ptah, Geschöpf der Nut.
+33179	wenn er (gerade) die Beiden Länder mit seiner "Schönheit" erhellt hat!
+33180	Die Götter, sie sagen zu dir:
+33181	Gehe doch dahin!
+33182	Mögest du sehen, was dir zusteht in deinem Haus der Ewigkeit!
+33183	Renenutet, die mit(?) Horus von(?) Atum schwanger war, erhebe dich in Gegenwart der Neunheit!
+33184	Nut, ich bin der Zweite, der Erbe des Himmels, der Dritte des Erschaffer seines Lichtes.
+33185	Ich bin, hinsichtlich meines Vaters, verwaist aus dem (Mutter)leib hervorgekommen.
+33186	Auf einen Vorwurf gegen mich zu antworten, wäre nicht klug von mir.
+33187	[Das Anschauen] des Rindes, der weißen Säbelantilope und des Kleinviehs, das gebracht wird aus [ihren] Gütern [...].
+33188	Mögest du Schrecken vor diese{m}〈r〉 Neith bewirken wie den Schrecken vor dir.
+33189	Mögest du Furcht vor dies{m}〈r〉 Neith bewirken wie die Furcht vor dir.
+33190	Mögest du Liebe zu dies{m}〈r〉 Neith bewirken wie die Liebe zu dir.
+33191	Der Versorgte beim großen Gott Meri-jb.
+33192	Das Kopf(ende).
+33193	Sie hat ihn empfangen, sie hat ihn geboren, sie wird ihn sich(?) unter ihren Fittich legen.
+33194	Sie wird den See mit dir überqueren, sie wird das $sjw$-Gewässer mit dir durchfahren.
+33195	Dein Fransentuch, (du) vor dem Haus Befindlicher, ist an deinem Hinterteil.
+33196	Du gehörst zu denen, die Re umgeben, die um den Morgendlichen Gott sind.
+33197	Es gibt nichts Übles für dich, es gibt nichts Übles für deinen Namen, der auf Erden ist.
+33198	Ein Totenopfer für den Hatia und unteräg. Siegler Schepes-pu-Min.
+33199	Gerstengrieß (?) des Sebekhotep, des Sohnes der Ipi, gebracht aus seinem Haushalt

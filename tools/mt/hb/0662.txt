@@ -1,0 +1,100 @@
+66200	Die Frevler sollen keine Macht über mich haben!
+66201	Keinen gibt es, der mich von euren Toren vertreibt!
+66202	Keinen gibt es, der eure Türen vor mir verschließt!
+66203	Mein Brot ist in Pe.
+66204	Mein Bier ist in Dep.
+66205	Variante: Was meine Arme im Tempel erfassen: Atum gibt (es) mir.
+66206	Er etabliert für mich ein Haus im Himmel oben und der Erde.
+66207	Gerste und Emmer sind in ihm, deren Zahl unbekannt ist, da sie mir anläßlich der Feste des Kultbildes(?) durch meinen leiblichen Sohn bereitet sind, da sie mir anläßlich der Feste des Atum durch meinen leiblichen Sohn bereitet sind.
+66208	Möget ihr mir Totenopfer spenden: Brot, Bier, Rinder, Vögel, Stoff, Kleidung, Weihrauch, Öl und alles Schöne, Reine, wovon der Gott lebt!
+66209	Möge ich in jeder Gestalt, die ich gewünscht habe ewig dauerhaft sein!
+66210	Möge ich stromauf und -ab zum Binsengefilde reisen!
+66211	Möge ich stromauf im Opfergefilde reisen!
+66212	Möge ich mich zu den Wahrhaftigen gesellen!
+66213	Wer diese Buchrolle auf Erden kennt, indem sie als Schriftstück oder auf seinem Sarg ausgeführt ist, der geht am Tag in jeder Gestalt heraus, die er wünscht und tritt in sein Gebäude ein, ohne abgewiesen zu werden.
+66214	Man gibt ihm Brot, Bier und ein großes Stück Fleisch auf dem Altar des Osiris.
+66215	Er steigt zum Binsengefilde hinab.
+66216	In ihm (mask.! aber offenbar auf Binsengefilde bezogen) gibt man ihm Gerste und Emmer.
+66217	Dann ist er gedeihend, als wäre er auf Erden.
+66218	Er tut alles, was er möchte wie diese Götter, die dort sind - millionenfach wirksam erwiesen.
+66219	Der Kammerdiener des Königs, Senior-Verwalter der Provinz, Stütze der Kenmut (Leopardenfell-Leute?), Stab der Rechit-Leute und Priester der Maat Sechem-kai.
+66220	Das Betrachten der Feldbestellung, der Ernte des Flachses, des Sichelns und Darbringens zu jedem schönen Fest ... für den Ka des Vorlesepriesters, Oberhaupt, Leiter jedes Schurzes, Siegler des Königs von Unterägypten, einziger Freund (des Königs) ... Vorsteher der beiden Scheunen ... Vorsteher der beiden Teiche ... Sprecher aller Bewohner von Buto ... Ibi (und) [seine Frau, die] ... Einziger Schmuck des Königs, Vornehme des Königs ... Hem-Re, ihr Kosename ist Hemi.
+66221	Osiris Nemti-em-za-ef Merenre, du bist der Ka aller Götter.
+66222	Oh (ihr) für das Backwerk Zuständigen und für die (Wasser-)Fülle Verantwortlichen!
+66223	Re selbst hat ihn ihm zugewiesen.
+66224	Fassen sie, (so) geben sie ihm, ergreifen sie, (so) geben sie ihm Gerste und Emmer, Brot und Bier.
+66225	Denn dem Unas - sein Vater ist es, der ihm gegeben hat, Re ist es, der ihm Gerste und Emmer, Brot und Bier gegeben hat.
+66226	Drei sind am Himmel bei Re.
+66227	Zwei sind auf der Erde bei den beiden Neunheiten.
+66228	O Re, es geht ihm heute besser als gestern.
+66229	Unas hat mit $Mw.t$ geschlafen.
+66230	Unas hat mit der Schönen geschlafen.
+66231	Das Betrachten des Fütterns.
+66232	Ein Ausrufer (Ackerbeamter).
+66233	Wach auf, wach auf, (mein) Vater Osiris!
+66234	Ich bin dein Sohn, der dich liebt.
+66235	Ich bin 〈dein〉 Sohn Horus, der dich liebt.
+66236	Denn siehe, ich bin gekommen, nachdem ich dir geholt habe, was er (= Seth) von dir genommen hat.
+66237	Hat er (in Blut) von dir gebadet(?) / (Blut) von dir geschlürft(?) / deinetwegen geschäumt(?)?
+66238	Hat Seth (in Blut) von dir gebadet(?) / (Blut) von dir geschlürft(?) / deinetwegen geschäumt(?) neben deinen zwei Schwestern, die dich lieben, Isis und Nephthys?
+66239	Sie werden dich stützen, damit du nicht dahingehst;
+66240	Dein Vorderteil ist das eines Schakals, dein Hinterteil ist das der 'Wasserspenderin', deine Wirbelsäule ist der Türriegel des Gottes.
+66241	Ich habe Gerste gepflügt und Emmer gesichelt, was ich für deine Jahresopfer getan habe.
+66242	Wach auf, wach auf, Vater, zu diesem deinem Brot.
+66243	Er möge bestattet werden in der westlichen Begräbnisstätte, indem er sehr schön alt beim Gott ist.
+66244	Das Singen (und) das Tanzen.
+66245	[Empfan]ge den ganzen Wind ...
+66246	Der Wind ist gut hinter deinem Rücken.
+66247	Ein Gewächs –
+66248	Es soll herbeigeholt werden und es soll auf der Leistengegend verrieben 〈werden〉.
+66249	Dann beginnt es (d.h. das Sekret), sofort abzugehen.
+66250	„Ein an Sekret in seinem Nacken (Leidender) (ist er).“
+66251	So sollst du (folglich) veranlassen, dass er sich einreibt (und) dass er sich schminkt, so dass er sich sofort wohlfühlt.
+66252	(Und weil) es folglich keinen Weg gibt, dass es aus ihm herauskommen kann (?),
+66253	verfault es in seinem Bauch.
+66254	Es kommt nicht heraus,
+66255	(weil?) es zu Gewürm (?) geworden ist.
+66256	Dann scheidet er es aus,
+66257	(und) dann fühlt er sich sofort wohl.
+66258	Wenn er es (aber) nicht in Form von Gewürm (?) ausscheidet, sollst du ihm Mittel des Ausscheidens machen, so dass er sich sofort wohlfühlt.
+66259	Ein anderes (Heilmittel) zum Beseitigen von Sekret im Bauch:
+66260	Ein anderes (Heilmittel), etwas, das hergestellt werden soll für einen Mann, (wenn) er an $ḫnt$-Katarrh (?) in/an seinem Kopf leidet, (und der) Sekret in seinem Nacken hat:
+66261	Ein anderes Heilmittel zum Beseitigen von Sekret im Bauch eines Mannes oder einer Frau:
+66262	Feigen: 1/8 (Dja), Wüstendatteln (?): 1/8 (Dja), Weinbeeren/Rosinen: 1/16 (Dja), Weihrauch: 1/64 (Dja), Kreuzkümmel: 1/64 (Dja), „Erdhaar“-Früchte: 1/8 (Dja), Honig: 1/8 (Dja), süßes Bier: 1/16+1/64 (Oipe = 5 Dja).
+66263	Gemaischter Pflanzenbrei.
+66264	Werde fein zermahlen
+66265	werde mit gegorenem Pflanzenbrei vermengt.
+66266	Werde mit Bier getrunken.
+66267	Werde ausgeglüht mit Öl/Fett.
+66268	Werde dem Mann an sein Fleisch (?) gegeben.
+66269	Übergeben des ⸢Fel⸣des [an seinen Vater, damit er handelt (fr ihn), dem Leben gegeben wurde].
+66270	Der Große der Zehn von Oberägypten, einer der zum vordersten Sitz gehört und Senior-Vorsteher der Schreiber, der Würdige Itisen.
+66271	Der Versorgte beim großen Gott Chenu.
+66272	Der Verwalter des Königsvermögens ...
+66273	... tausend an Alabastergefäßen und [jede] schöne [Sache].
+66274	Oh, Verschlinger-seines-Arms/Dessen-Arm-verschlingt, der seinem Weg fernbleibt, ich bin Re!
+66275	Ich bin aus dem Horizont gegen meinen Feind vorgegangen.
+66276	Ich habe als Herr der Ureret-Krone meinen Arm ausgestreckt.
+66277	Ich werde nicht zulassen, daß aus meiner Hand dieser mein Feind fällt.
+66278	Er wird mir übergeben.
+66279	Ich habe mich in den Himmel gesetzt.
+66280	Als Thot bin ich mächtig.
+66281	Als Atum bin ich stark.
+66282	Ich laufe mit meinen Füßen.
+66283	Ich spreche mit meinem Mund, mit dem (ich) suche.
+66284	Mir ist 〈mein Feind〉 übergeben.
+66285	Ich bin Ach-mächtig, erschienen, Ba-haft, angesehen, mächtig, mein Arm ist ausgestreckt und mein Schritt weit.
+66286	Ich werde meinen Platz hell machen an der Schulter des Himmels, ich werde an der Schulter des Himmels rudern, ich werde mein Steuerruder an der Schulter des Himmels anlanden.
+66287	Ich bin Ach-mächtig, erschienen, ba-haft, angesehen, mächtig.
+66288	Ich werde meinen Platz hell machen unter der Neunheit, ich werde unter der Neunheit rudern, ich werde mein Steuerruder unter der Neunheit anlanden.
+66289	... die in der westlichen Begräbnisstätte durch Anubis versorgte Nedjet-em-pet, ihr Kosename ist ...
+66290	Die Wasser des Lebens, die im Himmel sind, kommen, die Wasser des Lebens, die auf der Erde sind, kommen.
+66291	Der Himmel brennt deinetwegen, die Erde zittert deinetwegen, vor der Geburt des Gottes.
+66292	Siehe, {ich} dieser Pepi Neferkare, seine Füße werden von den reinen Wassern geküsst, die bei Atum existieren, die Schus Penis erschuf und Tefnuts Vulva entstehen ließ.
+66293	Sie sind gekommen, nachdem sie dir die reinen Wasser von ihrem Vater geholt haben, damit sie dich reinigen und damit sie dich beweihräuchern, Pepi Neferkare.
+66294	Du wirst den Himmel mit deiner Hand hochheben und die Erde mit deiner Fußsohle unten halten.
+66295	Eine Wasserspende werde am Tor dieses Pepi Neferkare ausgegossen.
+66296	Das Gesicht jedes Gottes wird gewaschen werden.
+66297	Du wirst deine Arme waschen, Osiris; du wirst deine Arme waschen, Pepi Neferkare.
+66298	Du wirst jung werden, Gott.
+66299	Der (Rinder)schenkel ist im/kommt aus dem Haus des Anubis.

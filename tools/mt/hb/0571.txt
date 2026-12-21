@@ -1,0 +1,100 @@
+57100	"Der Gott ist [an] seinem [Platz]; schön ist der Gott [an] seinem Platz, [nachdem ihn Satet mit ihren vier] ⸢Waschkrügen⸣ [in Elephantine] ⸢gereinigt hat⸣."
+57101	["Oh, wohin bist du gekommen, mein Sohn?"]
+57102	"[(O) {mein} 〈sein〉 Vater, er ist zu der Neunheit gekommen, die zum Himmel gehört, damit er sie mit] ihrem ⸢$pꜣq$-Gebäck⸣ [zufriedenstelle]."
+57103	"(O) {mein} 〈sein〉 Vater, [dieser Pepi] ist [zu] der Neunheit gekommen, die zur Erdel gehört, damit {ich} [dieser] Pepi sie mit ihrem $pꜣq$-Gebäck zufriedenstelle."
+57104	"Oh, [wohin bist du gekommen], mein [Sohn]?"
+57105	"[Oh, wohin bist] du [gekommen, mein Sohn]?"
+57106	[Sie] werden [ihre Brust auf] den Mund dieses Pepi führen und sie werden ihn ⸢niemals⸣ entwöhnen.
+57107	O Schlächter, greif du doch ordentlich zu!
+57108	Eine Mitteilung ist es um meinen Herrn in Kenntnis zu setzen:
+57109	Weitere Mitteilung an meinen Herrn wie folgt: Der Platz des Pharao, l.h.g., meines Herrn, l.h.g., bedarf ... sehr ordentlich ...
+57110	[..., möge] Pepi Neferkare das Himmelsgewässer [durchziehen], möge Pepi Neferkare [...] durchfahren [...]
+57111	[...] die Sterne und die Nicht-Untergehenden.
+57112	[Pepi Neferkares/Seine] Schwester [...]
+57113	Möge Pepi Neferkare also an jenem leeren Platz stehen, der zwischen [den beiden großen Göttern ist], [...].
+57114	"Das ist [der Beamte] jedes Beamten", werden sie über Pepi Neferkare sagen, [nachdem sie ihn] ⸢eingesetzt⸣ haben [...].
+57115	Der Aufseher derer, die zum Palast gehören, und Verwalter des Königsvermögens Iteti.
+57116	Der Aufseher Iteti.
+57117	Der Schreiber Hetepi.
+57118	... Paut-Kuchen ...
+57119	1 Es-Gans, eine Taube, 2 mal Zif-Brot, 2 mal Schaut-Kuchen, 2 Portionen Nepat-Kuchen, 2 Portionen Mesut-Speise, 2 Portionen Djeseret-Bier, 2 Portionen Ferment-Djeseret-Bier, ...
+57120	2 Portionen Wein, 2 Portionen Wein, 2 Portionen Hebenenut-Brot, 2 Portionen Chenfu-Kuchen, 2 Portionen Isched-Frucht, 2 Portionen weiße (gemahlene) Sechet-Körner, 2 Portionen grüne (frische) Sechet-Körner, 2 Portionen Emmer-Röstlinge, [2 Portionen  Weizen-Röstlinge] ...
+57121	... Auserlesenes und tausend an jeder Sache.
+57122	[Seine Tochter], seine Geliebte, die Meret-ities.
+57123	⸢Möget⸣ [ihr] ⸢veranlassen⸣, [daß Pepi Neferkare Getreide ißt, und er wird] ⸢wie⸣ Osiris auf der Großen Flut.
+57124	Die für die Darreichungen [der älteren Götter] Zuständigen [führen Pepi Neferkare ein beim Überfluß], (bei) der Nahrung und dem, was an der Spitze der Opfergaben des Binsengefildes ist.
+57125	Pepi [Neferkare wird mit seinem Hinterteil ausscheiden wie Selqet].
+57126	Neferkares Nase hat Luft, [Pepi Neferkares Penis hat Samen, wie 'Der mit unkenntlicher Gestalt'], der inmitten des Lichtglanzes ist.
+57127	Lobpreis wird Pepi Neferkare gegeben werden, [er ist groß wegen seiner Ba-Macht].
+57128	[Ihm gehört das Senut-Festopfer in 'Kampfplatz'.]
+57129	Der Kammerdiener des Königs und Senior-Verwalter der Provinz Hetep.
+57130	Jene Höhle - zweimal -, "Verklärte" fallen ins Innere der Dunkelheit.
+57131	Man schirmt für mich das Horusauge ab.
+57132	Upuaut nährt mich.
+57133	Möge ich mich unter euch verbergen, Unvergängliche Sterne!
+57134	Ihre(sic) Nacken sind (die des) Re.
+57135	Mein Gesicht ist offen.
+57136	Mein Herz sitzt an seinem Platz.
+57137	Mein Spruch ist, was ich kenne.
+57138	Ich bin Re, der sich selbst geschützt hat.
+57139	Ich bin weder attackiert, noch geraubt worden.
+57140	Lebe doch, mein Vater, Sohn der Nut!
+57141	Ich bin dein ältester Sohn, der dein "Geheimnis" erblicken darf.
+57142	Als König der Götter bin ich erschienen.
+57143	Ich werde nicht nochmals sterben.
+57144	Deine Arme sind [Atum, ...].
+57145	Mögest du über ihm stehen, diesem Land, [das aus Atum hervorging, dem Speichel], der aus Chepri hervorging.
+57146	Mögest du auf ihm Gestalt annehmen, mögest du auf ihm hoch sein, damit dein Vater dich sehe, damit [Re] dich sehe.
+57147	Zu dir, (du) sein Vater, ist er gekommen, zu dir, Re, ist er gekommen.
+57148	Zu dir, (du) sein Vater, ist er gekommen, zu dir, Großer Wildstier, ist er gekommen.
+57149	Zu dir, (du) sein Vater, ist er gekommen, zu dir, Zechen-wer, ist er gekommen.
+57150	Zu dir, (du) sein Vater, ist er gekommen, zu dir, Sopdu, ist er gekommen.
+57151	Mögest du gewähren, daß dieser Unas das Wassergebiet (des Himmels) packe und den Horizont in Besitz nehme.
+57152	Mögest du das Hirtenstab-Szepter in die Hand dieses Unas geben, das das Haupt Unterägyptens und Oberägyptens beugt.
+57153	Du hast dich als Zauberreichen ausgestattet, (als) Seth, der in Ombos ist, Herr von Oberägypten, ohne daß dir etwas verloren ist, ohne daß dir etwas ausgelassen ist.
+57154	Siehe, du bist doch ba-mächtiger und sechem-mächtiger als die Götter Oberägyptens und ihre Achu.
+57155	Wie gedeihend ist der, den Isis gelobt hat:
+57156	Siehe, du bist doch ba-mächtiger und sechem-mächtiger als die nördlchen Götter und ihre Achu.
+57157	Mögest du deine Unreinheit für Atum in [Heliopolis] von dir ablösen und zusammen mit ihm [hinabsteigen].
+57158	Mögest du zusammen mit deinem Vater Atum Gestalt annehmen.
+57159	Mögest du zusammen mit [deinem] ⸢Vater⸣ [Atum] hoch sein.
+57160	Mögest du zusammen mit deinem Vater Atum aufgehen.
+57161	Mögest du emporsteigen und deinen Weg in den Knochen des Schu bahnen.
+57162	Mögest du deine Unreinheit in den Seen des Schu ablösen.
+57163	Du wirst emporsteigen und hinabsteigen, zusammen mit Re wirst du emporsteigen, zusammen mit Zechenwer wirst du aufgehen.
+57164	Du wirst emporsteigen und hinabsteigen, zusammen mit Isis wirst du emporsteigen, zusammen mit der Morgenbarke wirst du aufgehen.
+57165	Wegen Horus wurdest du geboren, wegen Seth wurdest du empfangen.
+57166	Du hast dich im Westen (3. uäg. Gau) gereinigt und du hast deine Reinigung in 'Der Herrscher ist heil' (13. u.äg. Gau) empfangen bei deinem Vater, bei Atum.
+57167	Du hast Gestalt angenommen und du bist hoch geworden, du bist verklärt geworden und du hast dich erfrischt in den Armen deines Vaters, in den Armen Atums.
+57168	Atum, laß diesen Unas zu dir emporsteigen, schließe ihn in deine Arme ein.
+57169	Pepi, du bist ein Großer, Sohn eines Großen.
+57170	Regierungsjahr 18, Monat 3 der Schemu-Jahreszeit, Tag 27.
+57171	Der König v. OÄ u. UÄ Merire, der ewig lebt.
+57172	Das Herz Seiner Majestät war nu⸢n⸣ zufrieden, für sie täglich Nützliches zu tun.
+57173	Dieses Land war überflu⸢tet⸣ zu seiner (= Taharqas) Zeit so wie es (früher überflutet) war in der Zeit des Allherrn.
+57174	Jedermann schlief (sicher) bis zum Morgengrauen ohne zu sagen:
+57175	„Ach hätte ich doch“.
+57176	Maat (= Recht) war etabliert ⸢i⸣n den Ufern (= Ägypten).
+57177	Omen geschahen in der Zeit Seiner Majestät (= Taharqa) im 6. Jahr seines Erscheinens (als König).
+57178	Alles also, was Seiner Majestät über die Lippen kam, sein Vater Amun-Re ließ es sofort geschehen.
+57179	Als die Zeit des Ansteigens des Nilwassers kam, stieg es täglich sehr stark an.
+57180	Es (= Nilwasser) stieg auf (unglaubliche) 21 Ellen, 1 Handbreit, 2,5 Finger am Anleger von Theben an.
+57181	Seine Majestät ließ sich die Annalen der Vorfahren herbeibringen, um (die Höhe) des Nilwassers zu betrachten, die zu deren Zeiten geschehen (= gemessen worden) war.
+57182	Man fand nichts [Sei]nesgleichen darin (= Annalen).
+57183	Ägypten war ein (einziges) gutes Fest.
+57184	Sie (= die Menschen Nubiens und Ägyptens) priesen Seine Majestät (= Taharqa).
+57185	Das Herz Seiner Majestät (= Taharqa) war vollkommen ⸢bezüglich⸣ allem, was [sein] ⸢Vater⸣ Amun [für ihn] tat, (und) stiftete Gottesopfer für alle Götter.
+57186	Sein (= Taharqa) Herz war weit wegen dem, was sein Vater für ihn getan hatte.
+57187	Mein Vater Amun-Re, Herr der Throne-Beider-Länder, vollbrachte für mich diese vollkommenen vier Wunder innerhalb eines (einzigen) Jahres im 6. Jahr meines Erscheinens als König.
+57188	[Niemals wurde] Gleiches [gesehen] seit der Zeit der Vorfahren.
+57189	Das Nilwasser kam als Räuber / RETTER ??????????????? der Rinder.
+57190	Es (= Nilwasser) überflutete dieses Land in seiner Gesamtheit.
+57191	Niemand sagte: "Ich hörte (davon) durch meinen Vater“.
+57192	Es (= Nilwasser) übergab (= ließ zurück) Felder, die gänzlich vollkommen (für die folgende Bestellung) waren.
+57193	Ich brachte eine (so große) Ernte in die Beiden Scheunen (= staatliche Scheunenverwaltung) ein,
+57194	Ich war bei ihm (= Schabaka).
+57195	Er (= Schabaka) liebte mich mehr als alle seine Brüder (und) als alle seine (eigenen) Kinder.
+57196	Ich wurde ⸢vor ih⸣nen ⸢durch⸣ Seine Majestät (= Schabaka) ausgezeichnet.
+57197	Ich war bei jedermann beliebt.
+57198	Ich empfing (sodann) die Krone in Memphis, nachdem der Falke (= Schabaka) zum Himmel ging (= starb).
+57199	Nun kam sie (= Königsmutter Ibar) nach Norden, um mich (= Taharqa) nach vielen Jahren wiederzusehen

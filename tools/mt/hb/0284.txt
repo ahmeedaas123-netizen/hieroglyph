@@ -1,0 +1,100 @@
+28400	"Komm!" sagt Thot.
+28401	Ich bin wegen der Anmeldung hierher gekommen.
+28402	"Was ist deine Beschaffenheit?"
+28403	"Welchem diensttuenden Gott soll ich dich also anmelden?"
+28404	Beschenke dich damit.
+28405	Feigen, 2 Portionen.
+28406	Spruch, um zu verhindern, daß der Leichnam vergeht
+28407	Komm doch!
+28408	Sein Leichnam kann nicht vergehen.
+28409	Der Vorsteher des Leinenzeugs Chnum-hetepu.
+28410	Der Vorsteher der Sänger des Palastes Ni-maat-Re.
+28411	eine Wasserspende und zwei Kügelchen (Natron), 1;
+28412	Das Schlagen des ...
+28413	Der Verwalter des Königsvermögens Nefer.
+28414	Der Totenpriester Ii-eni.
+28415	Trete mir nicht im Gerichtshof entgegen!
+28416	Mögest du zu dem schönen Ort herausgehen, der uns dort zugewiesen ist.
+28417	Das Melken der Kuh.
+28418	Werde gekocht, werde ausgepresst.
+28419	Werde vom Mann gegessen an einem Tag.
+28420	Werde von einem Mann gegessen.
+28421	werde in Honig gegeben.
+28422	Ein anderes (Heilmittel) zum Töten des Bandwurmes:
+28423	Werde $sdb$-eingenommen über 4 Tage hinweg.
+28424	Ein anderes (Heimittel):
+28425	Werde ausgepresst;
+28426	(Die krankhafte Stelle) werde damit gesalbt.
+28427	Es findet keinen Weg des Herauskommens.
+28428	Das Herbeiführen eines Jungtieres des Langhornrindes.
+28429	[$nḥr.w$-Brot, 2.]
+28430	Tausend an Geweberohstoff der -??-Qualität und der -??-Qualität.
+28431	Ich bin zu dir gekommen an diesem deinem Tag seit die Nacht (anbrach) und habe dir dein $nw.t-nw$ gegeben.
+28432	Ich habe dir dein Herz geholt, damit ich es dir in deinen Leib lege, wie Horus das Herz seiner Mutter Isis geholt hat, wie 〈Isis〉 das Herz ihres Sohnes Horus geholt hat.
+28433	Ein anderes (Heilmittel) zum Geschmeidigmachen des Knies:
+28434	Feige(n), 2 Portionen.
+28435	"Deren Beliebtheit groß ist, mit rotem Fell"
+28436	Stier, Gatte der Kühe.
+28437	Möget ihr ihm Himmel, Erde, Horizont, Heliopolis und Unterwelt übergeben!
+28438	(Denn) er kennt das alles.
+28439	Und zwar von einem Mann vor Re zu rezitieren.
+28440	Er lege sich auf diese Götter, die mit grüner Farbe auf eine Schreibtafel gemalt sind!
+28441	Ein Totenopfer sei für sie ausgeführt!
+28442	Das bedeutet die Ernährung eines "Verklärten" im Totenreich.
+28443	Das bedeutet die Rettung eines Mannes vor allem Schlimmen.
+28444	Du sollst (es) über niemandem ausführen außer deinem eigen Fleisch (und Blut), diese Schriftrolle des Wennefer!
+28445	...(?) der/den, der Horus wegen seines Auges anlanden(?) wird.
+28446	Abtransportieren des Getreides.
+28447	[Ihr] ältester [Sohn], ihr Geliebter, Meri-Teti, sein Kosename ist Meri.
+28448	Der Sem-Priester, Leiter des Schurzes und Landrat von Dep-Buto Ra-wer.
+28449	Werde zu einer Masse verkocht;
+28450	... des Himmels ..
+28451	Dies ist für deinen Ka.
+28452	Die Großen im Norden des Himmels sind es, die für ihn Feuer an die Kessel legen, in denen sie sind, mit den Schenkeln der Ältesten unter ihnen.
+28453	Er hat die beiden Ufer durchzogen.
+28454	He, geht!
+28455	Fügt euch doch dem Menschen!
+28456	$ḫnf.w$-Gebäck, 2 Portionen.
+28457	Ich schärfe das Messer des Schlächters.
+28458	Die im Nun Befindlichen werden dich fürchten und du wirst den Ach-Geistern befehlen.
+28459	Isis wird deinetwegen aufschreien/um dich klagen, Nephthys wird dir zurufen, der Große Landepflock wird für dich Schaden abwehren, wie (für) Osiris in seiner Tätigkeit.
+28460	Die Türflügel des Himmels öffnen sich für dich, die Türflügel des Wassergebiets (des Himmels) gehen für dich auf.
+28461	Der Opferbedarf möge für ihn gemacht werden an jedem Fest, täglich, (und am) Abedu (Fest am 2. Tag nach Neumond), Semdet (Halbmonatsfest am 15. Tag des Monats), (und) jede  schöne reine Sache in der Dauer der Ewigkeit für  den einzigen Freund (des Königs), Hüter des Diadems und Leiter der Friseure des Palastes Tjy.
+28462	Die beiden Neunheiten kommen zu dir in Verneigung.
+28463	Der Wesir und Vorsteher der Aktenschreiber des Königs Scha-enef.
+28464	Der Einzige Freund (des Königs), Vorlesepriester und Liebling des Königs Ii-neferet.
+28465	Du bist erhoben.
+28466	Ptah hat deine Feinde zu Fall gebracht.
+28467	Soll - 3 (Zehner-Heqat) Weizen, 3 (Zehner-Heqat) Pecha-Körner.
+28468	Sie leben, wenn sie dich sehen.
+28469	Möge er beim Anblick deiner Schönheit jubeln.
+28470	Behedeti (= geflügelte Sonnenscheibe), der große Gott.
+28471	Geb hat dein Wesen/deine Art gesehen und dich an deinen Platz gesetzt.
+28472	Deine Mutter Nut hat sich über dich gebreitet in ihrem Namen '$Štp.t$'.
+28473	Einziger Freund (des Königs), der Palastleiter --Zerstörung--
+28474	His beloved son Imsu.
+28475	His daughter Hepu.
+28476	His daughter Mereret.
+28477	Stell dich also auf deine Füße, indem du veklärt bist an der Spitze der Verklärten.
+28478	Tausend an Bier, tausend an Brot, tausend an Alabastergefäßen, tausend an Kleidung.
+28479	1 mal Wasser zum Ausgießen
+28480	1 mal Festduftöl
+28481	1 mal Chekenu-Öl
+28482	1 mal Sefetj-Öl
+28483	1 mal Nechenem-Öl
+28484	1 mal Tewaut-Salböl
+28485	1 mal Bestes von Zedern-Öl
+28486	1 mal 〈〈Bestes〉〉 von libyschem Öl
+28487	1 mal grüne Augenschminke
+28488	1 mal schwarze Augenschminke
+28489	1 mal Zeugstreifen
+28490	1 mal Wasserspende mit 2 (Duft)kügelchen
+28491	1 Opferplatte
+28492	2 Königsopfer
+28493	2 Hof-〈〈Königsopfer〉〉
+28494	1 mal hinsetzen
+28495	1 Frühstücksgebäck
+28496	1 Frühstücks(getränke)krug
+28497	1 Wet-Brot
+28498	1 Djeseret-Getränk
+28499	1 mal Djuju-Getränkekrug für die Hauptmahlzeit

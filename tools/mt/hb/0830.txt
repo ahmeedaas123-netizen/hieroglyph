@@ -1,0 +1,100 @@
+83000	"Los doch, merke auf, {dieser} 〈o〉 tapferer Soldat!
+83001	Hol dir einen guten Ruf!"
+83002	Er wird ganz ohnmächtig.
+83003	Sein Körper ist schwach
+83004	(und) sein Knie ist elend deswegen.
+83005	Der Sieg ist eingetreten und an seine Majestät - LHG - überwiesen.
+83006	Der Kriegsgefangene steigt nach Ägypten hinab.
+83007	und sie ist dem Soldaten aufgehalst.
+83008	Sein Kornmaß fällt
+83009	Seine Frau{en} und seine Kinder sind in ihrer Stadt.
+83010	Er (aber) ist gestorben
+83011	(und) hat sie (die Stadt) nicht (mehr) erreicht.
+83012	Er ist unter der Aufsicht (?).
+83013	Er ist in Fessel(n).
+83014	Der Soldat ist verärgert.
+83015	Er springt auf
+83016	Ist er (dann) tot auf den Wüstenrandgebieten, gibt es keinen, um sein Andenken entstehen zu lassen.
+83017	Sterben und Leben sind mühselig für ihn.
+83018	Sei Schreiber,
+83019	(so) bewahrst du dich vor dem Soldaten(leben)!
+83020	Rufst du,
+83021	sagt man:
+83022	"Hier, ich!"
+83023	Jedermann wünscht (doch), dass er aufsteigt.
+83024	Monat 1 der $šmw$-Jahreszeit, Tag 2 (?).
+83025	Ich will dir bringen lassen den großen Ausfluss mit den Flachspflanzen (?).
+83026	Wenn du sie mir gebündelt bringst, ⏎  ⏎ so ist das Böse allein, ohne die / das $ktn$ (?) / ohne andere (?).
+83027	Du sollst nicht überqueren die Südseite meines Herzens (?) ein zweites Mal (?)!
+83028	Der Hausvorsteher, Vorsteher des Leinenzeugs und Vorsteher des ..., der Liebling seines Herrn.
+83029	Osiris Unas, nimm dir das weiße Horusauge und verhindere, daß er es als Stirnband trägt.
+83030	"Re-heqa-achti, der im Horizont jubelt [in seinem Namen Re, der Vater, der als Aton gekommen ist]" (=Aton), der Leben für immer und ewig gibt, der [große lebende] Aton, [Herr] des Jubiläumsfestes, [Herr von allem, was] die Sonne [umkreist], Herr des Himmels, Herr der Erde im Atontempel von Achetaton.
+83031	Der König von Ober- und Unterägypten, Nefer-cheperu-Re-[wa-en-Re], dem Leben gegeben ist.
+83032	Der Sohn des Re, [Echn]aton, der groß in [seiner] Zeit ist.
+83033	Die große königliche Gemahlin, [Nof]retete, sie lebe für immer und ewig.
+83034	(Zerstörter Tabellenteil:)... 10 (Einheiten), Beset-Brot 1 (Einheit) ...
+83035	[Ein Opfer, das der König gibt, ein Opfer, das Gott NN gibt: Ein Totenopfer für ihn] ... (am) Großen Fest, am Feuer-Fest (und) an jedem Fest für den Königssiegler und Einzigen Freund Nikauisesi.
+83036	Der Hatia, unteräg. Siegler, [...], Einzige Freund, [...].
+83037	Der Ka der Neith schützt den Großen Gott und er läßt Neith zum Großen Gott emporsteigen, denn er ist einer von ihnen.
+83038	Neith wird nicht wegen eines Königs sterben, Neith wird nicht wegen Menschen sterben.
+83039	Der vollkommene Gott, Neb-Maat-Re, [dem Leben gegeben ist] wie [Re]; die Königstochter und Königsgemahlin Neb-Maat-Re (sic!), die die Königsgemahlin Teje, sie lebe, geboren hat ...
+83040	[Der vollkommene Gott, Neb-Maat-Re, ... ; die Königstochter] und [Königs]gemahlin [Neb-Maat-Re (sic!)], die die Königsgemahlin Teje, sie lebe, geboren hat ...
+83041	[Der vollkommene Gott, Neb-Maat-Re, ... ; die Königstochter und Königsgemahlin] Neb-[Maat-Re (sic!), die die Königsgemahlin] Teje, sie [lebe, geboren hat] ...
+83042	[O Pepi, nimm dir] das $šjk$ [des Osiris].
+83043	Versorgter bei Osiris, Einziger Freund (des Königs) und Hüter des Diadems Ibi.
+83044	Ausgelöste Fleischstücke bringen, das Erste/Beste vom Opferständer und alle schönen Dinge jeden Tag für den Ka.
+83045	Im Totenreich einem Mann seine Erinnerung geben ("die Erinnerung eines Mannes ihm geben").
+83046	Möge ich mich an den großen Ort des Himmels setzen!
+83047	Jeder Gott, wenn er Osiris NN, gerechtfertigt, nicht hinterherkommen sollte, so soll sein Name danach genannt sein!
+83048	Die leibliche Tochter des Königs Iabtet.
+83049	Isis, die Große, die Herrin des Himmels, indem sie <alles> Leben, alles Wohlergehen und [jede Gesundheit] gibt.
+83050	Osiris Neith, oh, möge (es, das Horusauge) für dich fortdauern bei dir, bei dir.
+83051	[---] wir eilten/mögen eilen [---]
+83052	[---] zu meinem [---]
+83053	[---], wobei der Mund/Ausspruch [---]
+83054	Er/Es ist wie was?
+83055	[---] er/sein/ihn [---]
+83056	[---], Bitten, die [---, sind ---]
+83057	[---] 7 Tage [---]
+83058	[--- 𓍹]Mencheper[re]𓍺 - LHG - [---]
+83059	[---] ihre [---]
+83060	[---] eure Herz(en), mein [---]
+83061	[---] kam zu mir.
+83062	Nun hörte er den [---]
+83063	[---] als das, was sie zu mir sagten.
+83064	Schön ist [---]
+83065	[---] antwortete [---].
+83066	[---] auf ihn.
+83067	Ich will mich [---] tun lassen [---].
+83068	[--- Heu] für das Maul meines Gespanns [---]
+83069	[---] ergriff die Waffen.
+83070	[---] du schlägst (oder: dich schlagen) mit 1630 (?) [---].
+83071	"Erlaube mir zu sagen:
+83072	Siehe, dein vollkommener Vater Amunrasonther ist zu dir gekommen!
+83073	Er wird für dich alle Dinge, die du wünschst, ausführen.'"
+83074	Mein Herz war erfreut.
+83075	Alles, was (ich) tat, gelang, 〈wobei ich〉 wie Month war - ihre (der ägyptischen Soldaten?) Gespanne waren (dagegen) zu Seth, dem Kraftvollen, (und zu) Baal in seinem Zenit geworden.
+83076	Ich gab einen Wink nach Süden, zu Amunrasonther:
+83077	[--- 𓍹Men]cheper[re]𓍺 - LHG - fällte [---] der Eselstute des Fürsten von Syrien, der (wörtl.: indem er) geschlagen ist [---]
+83078	[--- der] große [---] von Syrien [---]
+83079	[---] Armee.
+83080	Dann [---] sie [---]
+83081	[---] König 𓍹[Mencheperre𓍺 ---] der (?) Armee [---]
+83082	[---] Frauen [---] (macht) zusammen an aufständischen (?) Fremdländern: [---]
+83083	[Scha]u, [---] das ich gemacht habe (oder: das für mich gemacht wurde) [---]
+83084	[---] Amun, der [---], den du gegeben/veranlasst hast [---]
+83085	[---] machen (?) [--- Amun]rasonther, der Vezir, der [---] richtet [---]
+83086	[--- Amunrason]ther:
+83087	"Gib/Lass [---]!
+83088	[---] König 𓍹Men[cheper]re[𓍺 ---]
+83089	[--- Tag] (?) deines Eides [---]
+83090	[---] mein[e] Lebenszeit, indem [---]
+83091	[---] ist hinausgegangen [---]
+83092	Ich (?) sagte [---]
+83093	[---] Lebenszeit (?) [---]
+83094	[---] König 𓍹Mencheperre𓍺 [---]
+83095	[---] und ebenso der [---]
+83096	Ein Jungtiert der Mendes-Antilope.
+83097	Seine Versorgung/Würde existiert bei Anubis, dem Vordersten des Westens, dem Herrn der Nekropole, nach dem Totenopfer für ihn auf dem Qereret-Opferplatz, nach dem Überqueren des Sees, nach seinem Verklärt werden seitens des Vorlesepriesters und wegen seiner sehr großen Würde beim Großen Gott.
+83098	Er möge begraben sein in der Nekropole in der westlichen Wüste, indem er schön alt ist, (nämlich) der leibliche Königssohn Kai-wabu.
+83099	[Es kommt] die 'Seeschwalbe', [...]

@@ -1,0 +1,100 @@
+50000	Ich suche mein Augen(licht), aber es ist nicht (mehr) da.
+50001	Der Hatia, Einzige Freund, Stolist des Min, Priestervorsteher, Vater des Min, Priester/Gefolgsmann des Min Cheni.
+50002	Der Einzige Freund, Diener des Königs und Vorsteher der Aufträge Memi.
+50003	(Datum:) Tag 21:
+50004	Zefet-Flüssigkeit - 4 (Einheiten)
+50005	(Gebracht wurde aus/zu) Ra-schi des Neferirkare-Kakai (Wirtschaftsanlage seines Totentempels):
+50006	Des-Krug - 3 (Einheiten).
+50007	Pezen-Brot - 2 (Einheiten).
+50008	Beset-Brot - 1 (Einheit).
+50009	(Gezeichnet:) Chentischi Kakai-anchu.
+50010	Horus[kinder], begebt euch unter Pepi Neferkare und [tragt] ihn.
+50011	Es sei keiner unter euch, der weicht, wenn ihr Osiris [Pepi Neferkare] ⸢tragt⸣.
+50012	["Re-Harachte, der im Horizont jubelt in seinem Namen Sonnenlicht, das in der] Sonne ist" (=Aton)
+50013	Der große lebende Aton, der im Fest ist, Herr von [allem], was die Sonne umkreist, Herr des Himmels, Herr der Erde, im Atontempel in Achetaton.
+50014	Niederschmettern der Mentju-Leute aller Fremdländer.
+50015	Eine (Stele), die der Schreiber an der Stätte der Wahrheit, Ramose, gerechtfertigt, anfertigte.
+50016	Das Preisen der Hathor, der Herrscherin des Westens.
+50017	〈Man〉 gewährt ihnen Invokationsopfer auf dem Altar des großen Gottes (Osiris) im täglichen Zyklus.
+50018	〈Man〉 gewährt ihnen Wassespende (und) Weihrauch wie den vortrefflichen ober- (und) unterägyptischen Königen, die im Totenreich sind.
+50019	〈Man〉 gewährt ihnen, herauszugehen (und) herabzusteigen (aus dem/in das Totenreich) in der Gunst von Osiris-Chontamenti.
+50020	〈Man〉 gewährt ihnen, (daß) der Sonnenschein täglich auf ihren Leichnam (Mumie) fällt.
+50021	Ein Vorsteher der Fänger von Fischen.
+50022	Was ist (mit) euch - ihr seid groß(artig)!
+50023	Ich werde vortrefflich handeln.
+50024	Er möge bestattet sein, indem er sehr schön alt ist, der Herr der Ehrwürdigkeit beim großen Gott Sehetepu.
+50025	Seitens seiner beiden Söhne gemacht für ihn, der Bedienstete der Scheune Kai-em-senu und der Senior-Aufseher der Schreiber Wasch-Ptah, als er in der Nekropole bestattet war, (nämlich der ) 〈〈Sehetepu〉〉.
+50026	Ein Opfer, das der König gibt, ein Opfer, das Anubis, der vor der Götterhalle ist, gibt, ein Opfer, das Anubis, der auf seinem Berg ist, der Imiut und Herr der Nekropole, gibt:
+50027	Er möge in seinem Grab in der Nekropole in der westlichen Wüste bestattet werden, indem er sehr schön alt ist.
+50028	Ein Totenopfer für ihn als tägliches Opfer des Königs zum Neujahrstag, zum Jahresanfang, zum Thot-Fest, zum Wag-Fest, zum Sokar-Fest, zum Großen Fest, zum Brand-Fest, zu Jahresanfängen, dem Monatsanfang und Halbmonatsanfang.
+50029	Ein Opfer, das der König gibt, ein Opfer, das Chontamenti, der Herr von Tawer, gibt:
+50030	Er möge anlanden, er möge das eherne Himmelsgewässer überqueren und er möge aufsteigen zum Großen Gott in der westlichen Wüste.
+50031	Ein Opfer, das der König gibt, ein Opfer das der auf seinem Berg befindliche Anubis, der vor der Gotteshalle ist, gibt:
+50032	Das für ihn Vollziehen der Kunstfertigkeit des Vorlesepriesters, der Arbeit des Balsamierers, der Verklärung durch den Vorlesepriester mittels der verklärten Schrift der Gottes-Worte und das Versorgen des Geliebten durch die Menschen.
+50033	Als ich groß und alt war, ging ich aus meiner Stadt und verließ ich meinen Gau.
+50034	Ich tat/vollzog die Wahrheit, die der Gott liebt.
+50035	Ich erfreute den Gott mit dem, was er alles liebt.
+50036	Ich opferte meinen Toten.
+50037	Ich war ehrfürtig zu meinem Vater.
+50038	Ich war freundlich zu meiner Mutter.
+50039	Ich bestatte den, welcher ohne seinen Sohn war.
+50040	Ich vereinte das Land mit dem, welcher nicht seine Fähre hatte.
+50041	Ich rettete den Bedrängten vor den Mächtigen.
+50042	Ich gab den Anteil des Vaters zu seinem Sohn.
+50043	Vorbeigehend an ihnen war dieses Sagen seitens der Menschen:
+50044	Siehe, der Würdige ist ein Gottesliebling, sagen sie.
+50045	Ich bin ein trefflicher und ausgestatteter Verklärter.
+50046	Der Versorgte und Vorsteher der Wirtschaftsverwaltung, der Diener des Königs Mehu.
+50047	Ein Totenopfer für ihn an jedem Fest täglich (dem) Königsdiener, Senior-Verwalter der Provinz, öffentlicher königlicher Aktenschreiber und Geheimrat {{Hesi}}.
+50048	Ein Opfer, das der König  gibt, 〈〈ein Opfer〉〉, das Anubis, der auf seinem Berge ist (Anubis), der Imiut (Anubis), der Herr der Nekropole (Anubis u.a.), der vor der Gotteshalle ist (Anubis, Osiris) 〈〈gibt〉〉:
+50049	Er möge in diesem seinem Grab des schönen Westens bestattet werden, nachdem er Jahre groß an Lebenszeit verbracht hatte, indem er alt geworden ist, der Versorgte beim großen Gott, Siegler des Königs von Unterägypten, Vorsteher der Arbeitsverwaltung und einziger Freund (des Königs) Meryre-anchu.
+50050	... Aufseher der Wab-Priester der (Pyramidenanlage) 'Horizont des Cheops' ... Vorsteher der neuen Siedlungen der (Pyramidenanlage) 'Vollkommen ist Isesi' ... Senior-Vorsteher der Schreiber ...
+50051	Aufseher der Barke und Seniorschreiber Ichi.
+50052	[jedes] Hnkt-Opfer, [...];
+50053	pDw-Opferspeisen, [...];
+50054	das Erste/Beste [vom Opferständer], [...].
+50055	Mein Herr, der mich entstehen lässt, der, der gedeihen lässt ... in der Gunst ...
+50056	Für den Ka des Vorstehers der Privatgemächer des Königs, Vorstehers des Schatzhauses, Hausvorstehers im Haus der Königsmutter und großen königlichen Gemahlin Teje, Huya.
+50057	Mein Herr ... bis zur Ewigkeit, jedes Land ... seine Schönheit, dir täglich folgend.
+50058	Dein Ka ist willkommen, o [großer] Nil [des gesamten Landes] ...
+50059	Das Betrachten der Gaben und aller schönen Frischwaren, die gebracht ...
+50060	Der Versorgte durch Osiris, der an der Spitze von Busiris ist, dem Herrn des (schönen) Begräbnisses in der Nekropole.
+50061	Der Versorgte durch Anubis, der auf seinem Berge ist, der Balsamierer, der Herr der Nekropole, der Vorlesepriester Mereri.
+50062	Der Versorgte durch den Großen Gott, der Einzige Freund, der Geheimrat, der Versorgte Mereri.
+50063	[§7] ... seines[glei]chen,
+50064	[§8] dessen Arme stark waren,
+50065	dessen Herz entschlossen war,
+50066	...; [§9] ...; [§10] ... alle ...,
+50067	den man nicht zum Kampf [anne]hmen kann,
+50068	... [zusam]men,
+50069	[§19] ... [Tal] des Kleinviehs;
+50070	[§20] der in Stärke auszieht und (erst) zurückkommt, ...;
+50071	[§21] ... ersten [An]twort ...;
+50072	[§22] der sein Heer rettete ... [§23] ... sein [He]er ..., wobei sein Herz wie ein Berg aus Erz war, [§24] ...
+50073	[§28] ... zog ...
+50074	[§29] ... [Sche]mu-Jahreszeit, Tag ⸢9⸣.
+50075	[§30] Seine Majestät passierte die (Grenz)[festung] ...
+50076	Und Ihre Großen (= fremdländische Fürsten) brach[ten] ihre Tribute.
+50077	[§33] ..., ... [ei]ner, der auf den Weg[e]n von Ägypten (dahinzieht).
+50078	[§34] ... [§35] ... , ... [Ta]l der Zeder ...
+50079	[§36] (Sodann) zog Seine [Majestät] weiter nach [Norden].
+50080	... [§37] ... [Herr von Theben].
+50081	[§38] Er [über]querte die [Fu]rt des ... [§39] ...
+50082	[§41] Denn der elende Feind [von] Chatti (= Muwatalli) war (dorthin) gekommen, [§42] ...
+50083	[§48] ... jedem weit entfernten [Land].
+50084	[§49] Ihre ...
+50085	[§51] ... Täler, wobei sie ... wie ein Wanderheuschreckenschwarm waren.
+50086	[§53] ... sie mit sich ... zum Kampf.
+50087	[§54] Der Feind (= Muwatalli) ... [§55] ...
+50088	[§56] Seine ... war ... ganz allein mit seinem (persönlichen) Gefolge.
+50089	[§58] ... [§59] ... südlich der Stadt Schabtuna [§60] ...
+50090	[§62] [Die] ⸢Heeresabteilung⸣ Seth marschierte (noch) auf ... (= war erst im Anmarsch).
+50091	[§64]  ... Amurru ...
+50092	[§65] Zwar ...
+50093	[§67] ... vie[le Männer] und Pferde ... - so sehr ... -, [§68] ... [§69] ...
+50094	[§70] Siehe, man (= Muwatalli) ließ sie [verbo]rg[en] stehen hinter ...
+50095	[§72] ... [in] ihrer [Mi]tte, [§73] während sie (noch) unwissend ... marschierte.
+50096	[§75] Seine Majestät (= Ramses II.) stand [hin]gegen auf der Nordseite der Stadt Qadesch ...
+50097	[§77] Er nahm die Kriegsausrüstung (und) kleidete sich ...
+50098	[§79] ... '[Nach]tuemwaset' aus dem berühmten Gestüt Usermaatre-setepenre-[meri]amun.
+50099	[§81] ... [§82] [wobei er] ganz allein und niemand [b]ei ihm war.

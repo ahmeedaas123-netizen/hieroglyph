@@ -1,0 +1,100 @@
+52300	Geliebt trete er hinaus!
+52301	Er soll gerechtfertigt werden!
+52302	Seinen Befehl soll man ausführen in Osiris Haus!
+52303	Wenn er geht, sei seine Rede mit euch!
+52304	Osiris NN, gerechtfertigt, gehe in Frieden gen Westen!
+52305	Es gibt kein Veranlassen - Variante: Wissen.
+52306	Ich bin durch viele Münder geprüft.
+52307	Dein Ba ist gegenüber 〈deinem Herzen〉 erhoben.
+52308	Auf Erden wurde er heilen Mundes befunden.
+52309	Siehe, ich bin vor dich (getreten), Herr der Götter.
+52310	Ich habe den Bezirk der Beiden Maat erreicht.
+52311	Ich erscheine als lebendiger Gott.
+52312	Ich leuchte als Neunheit.
+52313	Mein Gang sei hoch in Cheraha!
+52314	Ich werde die Fahrt des erhabenen Orion sehen, der den Nun überquert.
+52315	Niemanden gibt es, der mich davon abhält, die Herren der Unterwelt - Variante: die Neunheit - zu schauen.
+52316	(Möge ich) die Nahrung der Neunheit riechen!
+52317	(Möge ich) mich mit ihnen hinsetzen!
+52318	Der Vorlesepriester rufe für mich den Sarg an!
+52319	Ich habe die Opferliste (vorlesen) gehört.
+52320	Ich habe die Neschmet-Barke betreten.
+52321	Mein Ba soll nicht mit seinem Herrn abgewiesen werden!
+52322	Sei gegrüßt, Vorsteher des Westens, Osiris inmitten von Ta-wer!
+52323	Mögest du mich in Frieden zum Westen herabsteigen lassen!
+52324	Die Herren den "Heiligen Landes" mögen mich empfangen!
+52325	Sie mögen zu mir sagen: "Lobpreis, Lobpreis in Frieden"!
+52326	Sie sollen mir einen Platz neben dem Großen im Gerichtshof bereiten!
+52327	In Gegenwart des gerechtfertigten Wennefer will ich hinausgehen!
+52328	Möge ich Horus in Rasetjau geleiten und Osiris in Busiris!
+52329	Möge ich mich entsprechend der Eingebung meines Herzens verwandeln, an jedem Ort, wo mein Ka (sein) möchte!
+52330	Wer diese Buchrolle auf Erden kennt und sie als Schriftstück oder auf dem Sarg ausführt, der geht an jedem Tag heraus, wenn er will und tritt in sein Haus ein, ohne abgewiesen zu werden.
+52331	Man wird ihm Brot und Bier geben und ein großes Stück Fleisch auf dem Altar des Re.
+52332	Sein Feld liegt im Fruchtland des Binsengefildes.
+52333	Man wird ihm dort Gerste und Emmer geben.
+52334	Und so wird er gedeihend sein, als wenn er auf Erden wäre.
+52335	Tausend (an) Alabaster, [tausend] (an) Bier [...].
+52336	Der einzige Freund (des Königs) und Oberhaupt von El-Kab Ra-wer.
+52337	Der Einzige Freund und Vorlesepriester, Chui, er sagt:
+52338	Einer, den der Königs liebt und einer, den Anubis, der auf seinem Berg ist, liebt ist jeder Vorlesepriester, der kommen wird, um mir die Verklärungen und den Opferbedarf zu machen gemäß jener geheimen Schrift der Kunst des Vorlesepriesters.
+52339	Ich kenne jeden trefflichen Zauber, den jeder trefflich und in einem Nekropolengrab in der westlichen Wüste begrabene Verklärte kennt.
+52340	Der Kammerdiener des Königs im Palast Hem-iunu.
+52341	Der Iri-pat (Rangtitel), Hatia (Rangtitel), einziger Freund, Vorsteher der beiden Goldhäuser, Vorlesepriester, Oberhaupt, einziger Freund, Vorsteher der beiden Schmuckwerkstätten, Sem-Priester und Leiter jedes Schurzes, Leiter der Verwaltungen der Roten Krone, Siegler des Königs von Unterägypten, einziger Freund, Vorsteher von Oberägypten, Wesir, Vorsteher der Aktenschreiber des Königs, Vorsteher der sechs großen Hallen, Vorsteher der beiden Wirtschaftsbetriebe (von O.Äg. und U.Äg.), Versorgter beim König und 〈〈Versorgter〉〉 bei Osiris Mehu.
+52342	... der Leben für immer und ewig gibt ... der Leben gibt ...
+52343	... dem [Leben] gegeben ist ...
+52344	... die Herrin von ...die ... auf(?) ... die er liebt ... [Nofretete], sie lebe für immer und ewig.
+52345	Die leibliche Königstochter, die er liebt, Meritaton, die geboren ... hat.
+52346	Ein Opfer, das der König gibt, (ein Opfer, das Anubis,) der vor der Gotteshalle ist, (gibt):
+52347	"[Re-Harachte, der im Horizont jubelt in seinem Namen Sonnenlicht, das in der Sonnenscheibe ist]" (=Aton), der Leben [für immer] und ewig gibt ... Aton ...
+52348	Die leibliche Königstochter, die er liebt, Meritaton, die die [große] königliche [Gemahlin, Nofretete, sie lebe] für immer und ewig, geboren hat.
+52349	[Die leibliche] Königs[tochter, die er liebt], Anchesenpaaton, die [die große königliche Gemahlin, Nofrete]te, sie lebe für immer und ewig, geboren hat.
+52350	Das Große Oberhaupt ...
+52351	Geh zu Osiris! - Das ist Merire.
+52352	Osiris Pepi, ich habe dir den gebracht, der dich tötete.
+52353	Laß ihn dir nicht entkommen.
+52354	Osiris Merire, ich habe dir den gebracht, der dich tötete, nachdem das Messer gegen ihn benutzt wurde (lit. sein Messer gemacht wurde).
+52355	Osiris Pepi, ich habe dir den gebracht, der dich tötete, dreimal geschnitten (d.h. gevierteilt).
+52356	Ein Opfer, das der König gibt, ein Opfer, das Anubis, der vor der Götterhalle ist, der Balsamierer, gibt:
+52357	Osiris Unas, ich will dir das heile Horusauge auf dein Gesicht schminken.
+52358	...] er/ihm zu sagen diese Angelegenheit, nachdem (?) sie eine (schlimme) Sache gegen ihn getan hatten.
+52359	Er belud (?) ihn/sich, um ... [..]
+52360	Er erreichte das Haus des Hay und er fand [... ...
+52361	...] für/durch/der Menschen [...
+52362	Siehe, ich bin nicht [...
+52363	...] mein Bestrafen (?) [...
+52364	...] ohne es zu melden.
+52365	...] Herr von Kraft [...
+52366	...] sehen [...
+52367	Nun tötete er [... ...] ... [... ...] wie das Gefieder [von] Vögeln.
+52368	Nun stellte er ihn/es hinter/auf (?) die Pyramide (?) des (Königs) 𓍹Neferkare𓍺, des Gerechtfertigten, indem er sagte:
+52369	Der Wächter/Hirte (?) wird sein in einigen (?) [... ...] er/sein, man (?) geht zusammen mit dir.
+52370	Dies(er Satz) bedeutet, daß er (d.h. der Text) (ans Ende) kommt.
+52371	(Opferstelle) abfegen, Wasser-Libation, bekleidet, reinigt und wascht (euch); 2 Napf Weihrauch, Festduftöl, 1 (mal) Hekenu-Öl, 1 (mal) bestes Salböl, grüne Schminke, schwarze Augenschminke (Bleiglanz), Feuer-Weihrauch, Königsopfer, Königsopfer im Hof;
+52372	1 (Früh)stücksbrot, 1 Bier, Wet-Brot, Retech-Brot, Djeseret-Bier, eine Sache zum Tragen der Hauptmahlzeit, Sut-Fleisch, 2 Napf  Wasserspende, 1 Hetj(a)-Brot, 1 Bier, 2 Portionen Wein;
+52373	4 (mal) Depet-Brot, 4 (mal) Neheru-Brot, 4 (mal) Pezen-Brot, 4 (mal) Schenes-Gebäck, 4 (mal) Imi-ta-Brot, 4 Portionen Chenfu-Kuchen, 4 Portionen Hebenenut-Brot, 4 (mal) Paut-Brot, 1 (mal) Qemehu-qema-Brot, 4 (mal) Ascher-Brot, 4 Portionen Zwiebeln, 1 Schenkel, Iwa-Fleischknochen, Zechen-Fleisch;
+52374	4 Rippenstück, Leber, 1 Milz, 1 Iuf-Fleisch, 1 (mal) Brustfleisch, 1 Graugans, 1 Bläßgans, 1 Nilgans, 1 Spießente, 1 Es-Gans, 〈〈1〉〉 Taube, 1 Zif-Brot;
+52375	2 Portionen Feigen, 2 Abesch-Krüge Wein, 2 Portionen Wein Unterägyptens, 2 Portionen Pecha-Getränk, [2 (?)] Portionen Isched-Frucht, [2 Portionen helle] Sechet-Körner, [2 Portionen frische] 〈〈Sechet-Körner〉〉;
+52376	2 Portionen Röstgut vom Emmer, 2 Portionen Röstgut von Gerste, [2 Portionen] Babat-Körner --Zerstörung--;
+52377	... Herr der Nekropole (Anubis u.a.) ...
+52378	Das Kommen des einzigen Freundes, Hüter des Diadems, Oberhaupt von El-Kab, zum Herzen seines Herrn Gehöriger und Hüter des Geheimnisses des Morgenhauses, Tjy, aus dem Delta und aus den Dörfern der Totenstiftung nach ihrem Betrachten.
+52379	Sei gegrüßt, Türhüter des Horus und Torhüter {der Neith} des Osiris!
+52380	Sag bitte den Namen der Neith in dieser (Weise) dem Horus:
+52381	{Er} 〈sie〉 ist gekommen 〈...〉.
+52382	Er ist zu dir [gekommen], [Rote Krone], er ist zu dir gekommen, Nezret, [er ist zu dir] gekommen, Große (Krone), [er ist zu] dir ⸢gekommen⸣, Zauberreiche (Krone), [für dich rein] und dich fürchtend.
+52383	Mögest du mit [seiner] ⸢Reinigung⸣ zufrieden sein.
+52384	"[Wie schön ist dein Gesicht], wenn du zufrieden, neu und verjüngt bist, da der Gott, der Vater der Götter, dich geschaffen hat."
+52385	Der Versorgte bei Min, dem Herrn von Achmim, der Diener des Königs Seni.
+52386	Wasser-Libation [1], Weihrauchfeuer [1], Festduftöl [1], Chekenu-Öl [1], Sefetj-Öl [1], Nechenem-Öl [1], Tewaut-Öl [1], [Bestes des] Koniferenöls 1, [Bestes des] libyschen Öls 1, grüne Schminke 2 Beutel, schwarze Augenschminke 1 Beutel, Stoffstreifen-Paar 2, Weihrauchfeuer 2, Wasserspende (mit) Kügelchen 2, Opferplatte [1], Königsopfer 1, Königsopfer im Hof 1, hinsetzen! 1, Brot 1 und Krug 1 (zum) Frühstück, Wet-Brot 1, Retech-Brot 1, 1 Nemeset-Krug Djeseret-Bier, 1 Nemeset-Krug Bier, Napfkuchen zum Tragen 1, 1 Kuchen und 1 Krug (zur) Hauptmahlzeit, 1 Sut-Fleisch, Wasser - 2 Portionen, 1 Napf [Natron], 1 Kuchen ..., 1 Krug ..., 1 ..., 1 ...;
+52387	2 Portionen Djeseret-Bier, 2 Portionen Fermentiertes Djeseret-Bier, 2 Portionen Bier und Djeseret-Bier, 2 Portionen Chenemes-Bier, 2 Portionen Sechepet-Bier, 2 Djuju-Krüge Gemolkenes, 2 (mal) Feigen, 2 Portionen Wein, 2 Abesch-Krüge Wein, 2 Portionen Ha(mw)-Wein, 2 Portionen Buto-Wein, 2 Portionen Pelusium-Wein,  2 Portionen Hamw-Wein, 2 mal Hebenenut-Brot, 2 mal Chenfu-Kuchen, 2 mal Isched-Frucht, 2 mal weiße (gemahlen) Sechet-Körner, 2 mal frische Sechet-Körner, 2 Portionen Emmer-Röstling, 2 Portionen Gersten-Röstling, 2 Portionen Babat-Körner, 2 Portionen Christusdorn-Frucht, 2 Portionen Christusdorn-Fruchtbrot, ... Erdmandeln, 1 mal jede süße Sache, 1 mal jedes Frischzeug, ... Henket-Opfer, 1 mal Brothälften, ... Opferumlauf, ... auserwählte Dinge;
+52388	für 'Einziger Schmuck des Königs' Hemi.
+52389	Der Totenpriester,der tut, was gelobt wird, Snofru.
+52390	der "einzige Königsfreund", Vorlesepriester Henbaba
+52391	Gib das Mahl.
+52392	[...], öffne(t) für Pepi Neferkare den Weg des Pepi Neferkare!
+52393	Bereite(t) den Weg für Pepi Neferkare!
+52394	[Pepi Neferkare ist ...] an der Spitze der Beiden Länder.
+52395	Pepi Neferkare ist Thot an der Spitze des Himmels.
+52396	Pepi Neferkare ist Anubis an der Spitze des Hauses.
+52397	Bote, öffne [...]!
+52398	[...] für Pepi Neferkare vor Pepi Neferkare.
+52399	Du [...](?) in einem der vier Randgebirge, halte dich von Pepi Neferkare fern!

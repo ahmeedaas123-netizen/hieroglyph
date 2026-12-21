@@ -1,0 +1,100 @@
+49400	Gebracht wurde aus/ins Grab der Königsmutter Chentit-kaues [x Einheiten] Hetja-Brot und [x Einheiten] Bier.
+49401	〈〈Gebracht wurde aus/ins Grab des〉〉 Königssohns Iren-Re ... (Zerstörung)
+49402	(Datum:) Tag 8
+49403	Gebracht wurde aus/in Verwaltung des Ra-schi des Neferirkare-Kakai (Wirtschaftsanlage seines Totentempels): [x Einheiten] Pez-Brot und [x Einheiten] Beset-Brot.
+49404	Gebracht wurde aus/ins Grab der Königsmutter Chentit-kaues ... (Zerstörung).
+49405	(Datum:) Tag 10
+49406	Gebracht wurde [aus/ins Grab des] Iren-Re ... (Zerstörung)
+49407	Der Vorsteher des Leinenzeugs und Totenpriester Hem-achti.
+49408	Der Vorsteher des Leinenzeugs und Totenpriester Mereri.
+49409	Osiris Neith, nimm dir die, die gegen dich rebellieren.
+49410	Der Iri-pat (Rangtitel) und Assistent (?) des Duau Chnum-baef.
+49411	[Dein ehernes $ꜥbꜣ$-Szepter] ist in deiner Hand und du sollst das Horusgefolge zählen, [die Neun Bogen leiten und den Arm der Nicht]-Untergehenden [ergreifen].
+49412	Großer [Duft] hin zu dir!
+49413	Deine [Knochen sind dir zusammengefügt worden], deine Glieder sind dir vereinigt worden, [deine] Zähne sind dir zugewiesen worden.
+49414	[Schüttele dir] diese [Erde ab], die an deinem Fleisch ist.
+49415	[Komm auch, damit ich dir] dieses [dein Gehen berichte, damit du dadurch Ach wirst, damit du dadurch groß wirst, damit du dadurch geehrt wirst], damit du dadurch ba-haft wirst, damit du dadurch mächtig wirst.
+49416	Du hast deine Verklärtheit in dir, [du hast deinen] Ba [um dich herum, ...].
+49417	Wer dich ausschließen/beeinträchtigen wird, der wird nicht leben; ⸢wer⸣ [dich "Der hinter mir zurückweicht (?)"] ⸢rufen wird⸣ - [das ist nicht dein Name].
+49418	[Möge das Horusauge dauern, (wenn) deine Hand auf] deinem [Brot (liegt) (?)/ (leg) deine Hand auf] dein [Brot (?)].
+49419	Versorg dich mit diesem deinem Brot, wie [sich Horus mit seinem Auge] versorgt/versorgt hat.
+49420	[Dies hier ist der ausgezeichnete Name]: ⸢$wꜣg$-Opfer⸣. (?)
+49421	[Erhebe dich also] zum Himmel zusammen mit den Sternen, die am Himmel sind.
+49422	Steh an der Spitze der Nicht-[Untergehenden und setz dich auf deinen] ⸢ehernen⸣ [Thron], von [dem] sich die Toten entfernen, indem deine Fingernägel diejenigen sind, die das Haus deines $nw.t-nw$ aufhacken (?).
+49423	Die Türflügel des Himmels öffnen sich für dich, die Türflügel [des Wassergebiets (des Himmels)] gehen auf für dich, damit du aus ihnen als Wepiu heraustrittst, [...].
+49424	[Thot wird für dich] das Unheil [beseitigen] mit dem, was er für dich tut.
+49425	⸢Mögest du⸣ auf ⸢der Großen Treppe erscheinen⸣ [und die] horischen [Hügel umrunden] und die sethischen Hügel umrunden wie Min, der an der Spitze der Körperschaft der Neunheit ist, nachdem dir das Tor des Chentimenutef geöffnet worden ist.
+49426	Siehe dies, was Horus für dich getan hat: [...].
+49427	Dein Brot, sein Duft ist bei (dir,) diesem Pepi jeden Tag.
+49428	Du sollst zum/über den Sagenden sagen ... (?), Osiris.
+49429	Gold des Jubels(?), $Ḫꜥ.y-tꜣ.w$ - dies ist dein Stier, der angesehene, gegen den dies getan wird.
+49430	Ein Opfer, das der König gibt, 〈〈ein Opfer〉〉, das Anubis, der Herr der Nekropole, 〈〈gibt〉〉:
+49431	Sei gegrüßt, Re, in Leben, in deiner Vollendetheit, an deinen Plätzen, in [deinem] ...(?).
+49432	Ein Totenopfer für ihn in seinem Nekropolengrab, dem Vorsteher von Oberägypten, dem Würdigen Djau.
+49433	Ich bin ein Hackender!
+49434	Runter (= Hacke)!
+49435	[Osiris Pepi, nimm dir die abgetrennten(?)] Köpfe [derer, die im Gefolge des] Seth [sind].
+49436	[$rʾ$-Gans, 1.]
+49437	$npꜣ.t$-Kuchen, [2 Portionen].
+49438	[§1] [Regierungsjahr 5, dritter Monat der Schemu-Jahreszeit, Tag 9 unter der Majestät des Horus Kanacht-merimaat [§2], des Königs von OÄ und UÄ] Usermaatre-setepenre, des Sohnes des Re [Ramses]-meriamun, [dem ewig Leben gegeben ist].
+49439	[§3] Seine [Majestät] beand sich [also] in Djahi (= Region des heutigen Nordsyrien) auf seinem zweiten siegreichen Feldzug.
+49440	[§4] Gutes Erwachen in Leben-Heil-Gesundheit im Zelt Seiner Majestät im südlichen [Hügelland] von Qadesch.
+49441	[§9] "Unsere Brüder, die die (Funktion von) Großen des Stammes bei dem Feind von Chatti (= Fürst) haben, waren es, [§10] die uns zu Seiner Majestät (= Ramses II.) schickten, um zu sagen:
+49442	[§11] '[Wir] wollen Untertan[en] des Pharao LHG werden und uns entfernen von Dem (= Fürst) von Chatti!'"
+49443	[§15] "Denn der Feind (= Fürst) von Chatti hält sich im Land Aleppo im Norden von Tunip auf.
+49444	[§16] Er fürchtet sich vor Pharao LHG und kommt nicht nach Sü[d]en." [§17]
+49445	[§18] Diese Schasu sprachen aber diese Worte, die sie zu Seiner Majestät (= Ramses II.) sagten, als Unwahrheit, [§19] denn es war (in Wahrheit) der Feind von Chatti (= Fürst), der sie aussandte, um [den (Ort)] auszukundschaften, [an] dem Seine Majestät sich aufhielt, [§20] mit [der Ab]sicht zu verhindern, dass sich das Heer Seiner Majestät (= Ramses II.) zum Kampf mit dem Feind von Chatti ⸢bereit macht⸣.
+49446	[§21] Der Feind von Chatti [§22] war hingegen (bereits) [§23] mit den Großen (= Fürsten) eines jeden Fremdlandes (an)gekommen.
+49447	[§24] Ihr Heer und ihre Wagenkämpfer, [§25] die er (= Fürst von Chatti) als Krieger mit sich ge[bracht] hatte, [§26] standen aufgestellt, formiert und (kampf)bereit hinter Qadesch-ta-Iset, [§27] ohne dass Seine Majestät wusste, dass sie dort standen. [§28]
+49448	[§29] (Weiter)ziehen Seiner Majestät nach Norden.
+49449	[§30] Dort [Feldlager] für das Heer Seiner Majestät (= Ramses II.) [aufschlagen].
+49450	[§31] Sitzen Seiner Majestät auf dem Thron aus Elektron. [§32]
+49451	[§33] Da kam ein Kundschafter aus dem Gefolge Seiner Majestät, [§34] der ihm zwei Kundschafter [des Feindes von Chatti] herbeibrachte, die vor (Seine Majestät) geschleift wurden.
+49452	[§35] Seine Majestät sprach zu ihnen:
+49453	[§36] Da antwo〈rtet〉en sie:
+49454	[§37] ⸢Er⸣ ist es, der uns schickt, um den (Ort) auszukundschaften, an dem Seine Majestät (= Ramses II.) sich aufhält."
+49455	[§38] Sprechen zu ihn〈en〉 [durch Seine Majestät]:
+49456	"Wo ist er  - er, der Feind von Chatti?
+49457	[§39] Siehe, ich [hör]te, dass er im Land Aleppo sei!"
+49458	[§40] Sie antworteten:
+49459	"Siehe, der Feind von Chatti ist (bereits an)gekommen [§41] zusammen mit [vielen] Fremdländern [bei ihm], nachdem er sie 〈als〉 Krieger [§42] aus allen Fremdländern, die im (Herrschafts)bereich des Landes Chatti sind, mit sich ge⸢bracht⸣ hatte, [§43] (nämlich) dem Land Naha[rina], [§44-47] [§48] (und) dem ge[sam]ten Qadi.
+49460	[§49] Sie sind ausgerüstet mit ihren Heeren, ihren Wagenkämpfern und mit ihren Waffen.
+49461	[§50] Zahlreicher sind sie als die Sandkörner des Ufers.
+49462	[§52] Da ließ Seine Majestät die Würdenträger vor (sich) rufen, [§53] [um s]ie alle Worte [hören zu lassen], die die zwei Kundschafter [des] Feindes von Chatti, die vor (Seiner Majestät) waren, gesprochen hatten.
+49463	"Betrachtet doch den Zustand/die Situation, [§55] in dem/der sich die Vorsteher der Garnisonstruppen 〈u〉n〈d〉 [die Großen d]er Länder des Pharao LHG befinden!
+49464	[§56] Sie [sta]nden jeden Tag Bericht erstattend vor Pharao LHG.
+49465	[§58] Er ist geflohen vor Seiner Majestät, [seit er hörte]:
+49466	'Siehe doch, man (= Ramses II.) ist (an)gekommen!''",
+49467	[§60] Seh〈t〉 aber, [ich] hörte in dieser Stunde [§61] durch zwei Kundschafter des Feindes von Cha[tti] (= Fürst) [folgen]des:
+49468	'[§62] Der Feind (= Fürst) von Chatti ist (bereits) mit zahlreichen Fremdländern, [die mi]t ihm sind, (an)gekommen, [§63] bestehend aus Menschen und Pferden (so zahlriech) wie die Menge der Sandkörner.
+49469	[§64] Sie stehen hinter Qadesch-ta-Iset.', so sagte man, [§65] 'während die Vorsteher der Fremdländer [§66] und die Großen, denen die Länder des Pharao LHG unterstehen, [§67] nichts wußten und uns nicht sagten:
+49470	'Sie sind (bereits) (an)gekommen.'"
+49471	[§68] Die Würdenträger, die vor (Seiner Majestät) waren, spr[ac]hen folgendermaßen:
+49472	[§70] (nämlich) das Unterlassen, dass der Feind von Chatti an jedem (möglichen Ort), an dem er ist, für sie gesucht wird und [§71] es Seiner Majestät täglich berichtet wird!"
+49473	[§72] Danach wurde der Wezir beauftragt, zum Heer Seiner Majestät zu eilen, [§73] welches noch südlich von Schabtuna marschierte, [§74] um es zu dem (Ort) zu bringen, an dem sich Seine ⸢Majestät⸣ aufhielt.
+49474	[§75] Seine Majestät saß noch im Gespräch mit den Würdenträgern, [§76] als der Feind von Chatti (bereits) mit [§77] den zahlreichen Fremdländern, die mit ihm waren, (heran) gekommen war.
+49475	[§79] Sie waren (bereits) eingedrungen in das Heer Seiner Majestät, als e[s] noch marschierte und unwissend war.
+49476	[§83] Die Truppen der Feinde von [Chatti] schlossen derweil das Gefolge Seiner Majestät, das bei ihm war, ein.
+49477	[§85] Da war er wütend [gegen s]ie wie sein Vater Month.
+49478	[§86] Er ergriff die Kampfausrüstung und kleidete ... [Schuppen]panzerhemd.
+49479	[§89] und preschte eilends (voran), wobei er ganz [allein] war
+49480	[§94] Da ⸢drang⸣ er ein ⸢in die⸣ [Truppe] ⸢der⸣ Feinde von Chatti [§95], [§96] wobei Seine Majestät wie (der Gott) Seth-Aapechti war [§97-100] [§101] beim Abschlachten und Töten unter ihnen,
+49481	[§104] und ich ließ si〈e〉 [§105] in (der Art) eines (ungeordneten) Haufens - einen auf den anderen - in das Wasser des Orontes (= Fluß bei Qadesch) sich stürzen.
+49482	[§106] Ich trat allen Fremdländern entgegen, wobei ich allein war, [§107] weil mich mein Heer und meine Wagenkämpfer im Stich gelassen hatten.
+49483	[§108] Kein einziger unter ihnen blieb umgewandt stehen.
+49484	[§110] betreffs aller (Helden)Taten, über die Meine Majestät berichtete, ich vollbrachte ⸢sie⸣ wahrhaftig vor (den Augen) meines Heeres und meiner Wagenkämpfer.
+49485	Pepi, die, die Horus führt, ist es, die dich führt.
+49486	Du bist angezogen fortgegangen und wirst bekleidet wiederkommen.
+49487	[Ich grüße dich, Pepi: "Willkommen in Frieden!"]
+49488	Das Bringen eines Langhornrindes.
+49489	Das Bringen eines Jungtiers der weißen Säbelantilope.
+49490	Sei ge[prie]sen, der (du) 〈zu〉 uns 〈nach〉 Theben gekommen bist, um [von] ihm für sich Tapferkeit und [Stärke(?)] zu erbitten.
+49491	Die Dämme sind 〈in〉 Freude und Jubel.
+49492	Sein Sohn (?) frohlockt.
+49493	Die bedeutenden {Stelen} 〈(Krönungs?)dekrete〉, die bis zum Himmel reichen, beziehen sich auf (wörtl.: sind für) die Kronen, die auf deinem Haupt sind.
+49494	〈Man〉 möge, dich zu erneuern, ins Innere treten, um dich vortrefflich einzuführen.
+49495	Man möge zu dir im Tempel sagen: "Sei gepriesen!"
+49496	O wie schön ist das Gedeihen deines Namens!
+49497	Die ganzen Länder sind mit deinem Hals verknotet.
+49498	Die Neunbogenvölker (liegen) unter deinen Füßen.
+49499	Man sagt (zu dir/über dich):

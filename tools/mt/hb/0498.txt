@@ -1,0 +1,100 @@
+49800	Sei/werde Schreiber!
+49801	Nimm es dir zu Herzen, damit dein Name/Ruf in gleicher Weise entstehen wird.
+49802	Man hat diese (Grab)häuser und Pyramiden errichtet, mit der Absicht, daß ihre Namen ausgesprochen werden.
+49803	(Und) sicherlich etwas Nützliches in der Nekropole, ist der Name im Munde der Menschen!
+49804	Ein Mann ist vergangen/umgekommen;
+49805	Sein Leichnam ist im Erdboden (oder: Sein Leichnam ist (nur noch) Erde/Staub);
+49806	(Aber) es ist das Schriftstück, das dafür sorgt, daß ihm erinnert wird im Munde dessen, der einen Spruch abgibt.
+49807	Nützlicher ist eine Buchrolle als {das Haus eines Maurers} 〈ein gemauertes Haus〉, als ein (Grab)haus im Westen.
+49808	Besser ist sie/es als ein wohlgegründetes/eingerichtetes Turmhaus/Landschloß, als ein Denkstein im Tempel.
+49809	Ist hier/heute jemand wie Hordjedef (wörtl.: ist ein hier Seiender wie Hordjedef)?
+49810	Ist ein anderer wie Imhotep?
+49811	(Es) ist unter unseren Zeitgenossen keiner entstanden wie Neferti oder (wie) Cheti, den Wichtigsten von ihnen (wörtl.: ihr Oberhaupt).
+49812	Ich möchte dich die Namen von Ptahemdjehuti und Chacheperreseneb wissen lassen.
+49813	Die Weisen, die {das Unheil} 〈die Zukunft〉 vorhersagten/ankündigten - und das, was aus ihrem Munde kam, ist geschehen -, man schätzt (sie) dank den Sprüchen/Formulierungen, die in {seinen} 〈ihren〉 Buchrollen aufgeschrieben sind.
+49814	Die Nachkommen von anderen sind ihnen zu Erben gegeben worden, wie (als wären es) ihre (eigenen) Kinder.
+49815	Sie sind verborgen worden (?), (aber) ihre magische Wirkung ist für die ganze Menschheit bestimmt, (vor)gelesen als (oder: aus/in den) Weisheitslehren.
+49816	Sie sind gegangen;
+49817	(Und) ihr Name ist vergessen worden;
+49818	(Aber) es ist die Schrift, die (oder: das Schriftstück, das) dafür sorgt, daß man sich ihrer erinnert.
+49819	Das Bringen der Vorsteher der Truppen wegen der großen Abrechnung.
+49820	〈Viermal rezitieren:〉
+49821	{Viermal rezitieren:} Weihrauch, Feuer.
+49822	... er möge sehr schön alt sein beim Großen Gott.
+49823	Er möge bestattet sein in der Nekropole.
+49824	Ein Totenopfer für ihn täglich ...
+49825	Das Oberhaupt von El-Kab ... [Ra-wer].
+49826	Die Schreiber des Hauses des Gottesbuches des Palastes, die dieses Grab bemalten.
+49827	Teti ist es, der übrig bleiben wird.
+49828	Der Aufseher der Priester von (der Pyramidenanlage) Das Leben des Neferkare dauert, Hatia (Rangtitel), Wesir, Vertrauter seines Herrn, Siegler des Königs von Unterägypten, Vorsteher der Arbeitsverwaltung, einziger Freund (des Königs) und Kammerdiener des Königs im Palast, der Versorgte Hetep-kai.
+49829	Der Verwalter des Königsvermögens, Gutsvorsteher und Versorgte beim großen Gott Anch-Schepseskaf.
+49830	... Gutsvorsteher und einziger Freund (des Königs) Djau.
+49831	⸢Jemand reinigt⸣ sich im Binsensee.
+49832	Reinigt Re sich im [Binsen]see, (so) reinigt sich Pepi Neferkare selbst im Binsensee.
+49833	Reinigt Schu sich im Binsensee, (so) [reinigt sich] Pepi Neferkare selbst im Binsensee.
+49834	Schu, Schu, hebe Pepi Neferkare zum Himmel!
+49835	Nut, reiche deine Arme zu Pepi Neferkare!
+49836	Oh, er ist aufgeflogen, oh, er ist aufgeflogen! Juble, juble juble! Oh, er ist aufgeflogen, oh, er ist aufgeflogen! (?)
+49837	... Vorlesepriester in der [Nekropole] ...
+49838	Der Senior-Schreiber Achet-hetepu.
+49839	Der Hatia (Rangtitel), einziger Freund (des Königs), Vorsteher der Arbeitsverwaltung, Kammerdiener des Königs und Vorsteher der Priester Pepy-anchu, der Mittlere.
+49840	Die Verwalterin des Königsvermögens und die Versorgte bei dem großen Gott ...
+49841	Jungtier vom Iwa-Rind: 2012.
+49842	$pḫꜣ$-Getränk, 2 Portionen.
+49843	Ausgewählte Dinge: Tausend an Geflügel, tausend an Geflügel, tausend an Rind, tausend an Rind, tausend an Brot, tausend an Fladen, tausend an Bier.
+49844	[(Schlange) 'Den seine Mutter abgewendet hat'], (Schlange) 'Den seine Mutter abgewendet hat'!
+49845	Natron: 8 Kügelchen, Wasserspende, Weihrauch aufs Feuer: 8 (Kügelchen);
+49846	Frühstück: Hetja-Brot 2 (Einheiten), Frucht des Christusdornes 2 (Einheiten), Christusdornfrucht-Brot 2 (Einheiten), Wein 2 (Einheiten);
+49847	Tausend an Rinder-Jungtier, tausend an Jungtier der weißen Säbelantilope, jede süße Sache und Frischgemüse.
+49848	Tausend an Bier, tausend an Brot;
+49849	tausend an Kleidung, tausend an Alabastergefäß, tausend an Geflügel.
+49850	[...] der Priester, Vater des Min und Gefolgsmann des Min Tjeti-iqer.
+49851	Einziger Freund, Vorlesepriester und Geheimrat des Morgenhauses Chui.
+49852	Der Kammerdiener des Königs im Palast und einzige Freund (des Königs) Hepi, der Rote.
+49853	Ein Opfer, das der König gebe und Osiris, der Herr von Busiris, (nämlich) ein Totenopfer für die Einzige Schmückerin des Königs Anchnes-Pepi.
+49854	Isched-Früchte der Meri-es, Tochter der Ipi
+49855	Ein Totenopfer für den Hatia und Leiter der beiden Throne, Chenti-ka
+49856	Seine Frau, die er liebt, die Einzige Schmückerin des Königs, die Priesterin der Hathor, der Herrin der Sykomore, die Wächterin des Min, die Ehrwürdige Meretites.
+49857	"Meine Mutter!", sagt Pepi Neferkare.
+49858	"Gib mir deine Brust, damit ich sie sauge!", sagt Pepi Neferkare.
+49859	"Mein Sohn!", sagt sie zu Pepi Neferkare.
+49860	"Nimm dir meine Brust und sauge sie!", sagt sie.
+49861	"Mögest du leben, mögest du (wieder) klein sein", sagt sie.
+49862	"Wie Falken steigst du zum Himmel empor, wobei deine Federn (wie die der) Vögel sind", sagt sie zu Pepi Neferkare.
+49863	"$Hḏhḏ$, bring dies (sc. die Fähre) dem Pepi Neferkare.
+49864	Ich, Pepi Neferkare, bin der Große Wildstier.
+49865	Laß diesen Pepi Neferkare passieren!", sagt Pepi Neferkare.
+49866	"Wohin gehst du?"
+49867	"Pepi Neferkare geht zum Himmel, damit Pepi Neferkare seinen Vater sehe, damit Pepi Neferkare Re sehe", sagt Pepi Neferkare.
+49868	Pepi Neferkare reinigt sich im Binsengefilde;
+49869	Pepi Nefekare kleidet sich im Gefilde des Chepri;
+49870	Pepi Neferkare findet Re dort.
+49871	Kommt Re im Osten hervor, findet er Pepi Neferkare dort.
+49872	Kommt Re zum Westen, findet er Pepi Neferkare dort.
+49873	Die beiden schönen Orte, zu denen Re geht, er findet Pepi Neferkare dort.
+49874	[Der Versorgte durch Osiris, Herr von Busiris, ]der Versorgte [durch Anubis, Herr des Begräbnisses, der Aufseher der] Priester der Teti-Pyramide, Pächter, Großwesir, Vorsteher aller Arbeiten des Königs, Kammerdiener des Königs, Stab [=Leiter] des Volkes, Pfeiler der Leopardenhaut (?), Vorsteher beider Schatzhäuser, [sein schöner Name ist Scheschi.]
+49875	Mögest du erwachen am Anfang des Morgens, während die vollständige Neunheit für dich spricht.
+49876	Re lebt und der Feind stirbt
+49877	Du bleibst bestehen, während dein Widersacher fällt.
+49878	Du überfährst den Himmel als Lebender und Mächtiger.
+49879	Neheb-Ka ist in der Morgenbarke und so freut sich deine Barke und dein Herz ist süß.
+49880	Die beiden Wahrheiten sind erschienen an deiner Spitze.
+49881	Vater Pepi Neferkare!
+49882	Dein Fleisch ist dir zusammengefügt worden [...].
+49883	Wasch dich mit/in [...] und werde rein damit/dort wie ein Gott.
+49884	Du bist mit Res Boten hervorgekommen, dein Arm ist von den Nicht-Untergehenden ergriffen worden.
+49885	[Du] ⸢wirst⸣ nicht ⸢untergehen⸣ [...].
+49886	Du wirst mit Brot verproviantiert werden, wie Horus 〈mit〉 seinem Auge verproviantiert wird in diesem Namen 'Wag-Fest(opfer)'.
+49887	Du wirst [mit Brot] beschenkt werden [wie Horus mit seinem Auge beschenkt wird in] diesem [Namen] 'Opfergabe'.
+49888	[...] (vernichten) deine Feinde.
+49889	Die $ḥnmm.t$-Leute kommen zu dir [...].
+49890	Vater Pepi [Neferkare, ...].
+49891	Das Zer[legen des Jungtieres des Langhornrindes].
+49892	--Textanfang_zerstört-- seine Frau Sesch-seschet.
+49893	... das Kleinvieh (?) ...
+49894	... das ...die ...
+49895	... das Kleinvieh des ...
+49896	... ... Rede/reden (?) auf ihm (?) sein Verhalten.
+49897	[Für den Ka des] fähigen Einzelnen, [wahrhaft] aufrichtig [...
+49898	...] Chonsu ist dein [...
+49899	twAwt-Öl.

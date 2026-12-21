@@ -1,0 +1,100 @@
+68600	Dadurch bist du geschützt.
+68601	Bringe schnell* - zweimal - zu ihrem Haus (?).
+68602	Dein Auge ist auf sein Haus gerichtet(?).
+68603	Bringe herbei [...]!
+68604	Kein böses Unheil entprang deinem Mund gegen mich.
+68605	Ich bin Seth, der Aufruhr und Unwetter aus dem des Horizontes des Himmels entfernt entsprechend diesem Bösartigen.
+68606	Sprechen von Atum:
+68607	Erhebt euer Gesicht, Soldaten Res!
+68608	Es spricht Geb:
+68609	Ich lasse euch fest sein, ihr in/mit euren [Thronen], als Insassen der Barke Chepris.
+68610	Nehmt euren Marsch in Angriff ("ergreift eure Route")!
+68611	Hathor:
+68612	Nut:
+68613	Kommt!
+68614	Wir wollen jenen Stürmischen abwehren!
+68615	(So) kann Der in seinem Schrein kommen.
+68616	Er möge sich in Einsamkeit übersetzen, der Allherr, dessen Abwehr es nicht gibt.
+68617	Oh ihr Götter, die in ihrer Urzeit sind, umkreist den Türkis-See!
+68618	Kommt hierher!
+68619	Laßt uns den Großen, Der in seinem Schrein ist, anbeten und retten, aus dem die Neunheit hervorgegangen ist, für den Nützliches getan wird, dem Lobpreis gespendet wird!
+68620	"Kündigt ihn mit mir an!" sagt Nut bezüglich des "Angenehmen".
+68621	Er möge herausgehen!
+68622	Er möge den Weg finden!
+68623	Er möge sich vorne an Nut in Bewegung setzen!
+68624	Geb steh auf (und sagt:)
+68625	"Oh (du), der ist!
+68626	Die Neunheit ist in Eile.
+68627	Hathor ist in Gebrochenheit(?)*.
+68628	Re triumphiert über den Apophis.
+68629	Beutel grüner Farbe und schwarzer Augenschminke.
+68630	Regierungsjahr 23, Monat 4 der Achet-Zeit, Tag 1, Tag des Festes des Erscheinens des Königs (Krönungsfest).
+68631	Kopie des Erlasses, den seine Majestät mit seinen eigenen zwei Händen gemacht hat ... [des Pharao], l.h.g., indem er dasaß und trinkend den Tag verbrachte ...
+68632	... stark ...  der tapfer mit seinem Arm war, der niederwarf ... an allen ihren Plätzen, so daß es keinen Wiedersacher in irgendeinem Land gibt.
+68633	Eine weitere Mitteilung an den Königssohn: Sei nicht mitleidig (mit) dem Nubier, hüte dich vor ihren Menschen und ihren Zauberern.
+68634	Höre nicht auf ihre Rede und kümmere dich nicht um ihre Angelegenheit.
+68635	1 Retech-Brot, 2 mal Hetja-Brot, 4 mal Neheru-Brot, 4 mal Depet-Brot, 4 mal Pezen-Brot, 4 mal Schenes-Gebäck, --Zerstörung-- 1 Schenkel;
+68636	1 mal Iwa-Fleisch, Zechen-Fleisch, 1 mal Sut-Fleisch, 4 mal Rippchen, 1 mal Grillklein --Zerstörung-- 1 Portion, Milz, --Zerstörung-- Se-Gans, Taube --Zerstörung--;
+68637	1 mal Zif-Brot, 2 mal Schaut-Kuchen, 2 mal Nepat-Kuchen, 2 Portionen Mezut-Speise, 2 Portionen Djeseret-Bier, 2 Portionen fermentiertes Djeseret-Bier, 2 Portionen Chenemes-Bier, 2 Portionen Bier, 2 mal Sechepet-Bier, 2 Portionen Pecha-Körner, 2 mal Djuju-Krug (mit) Sescher, 2 Portionen Feigen, 2 Portionen Wein;
+68638	Butischer Wein --Zerstörung--, 2 Portionen Wein, Wein --Zerstörung--, 2 Portionen Wein, 2 Portionen Hebenenut-Brot, 2 Portionen Chenefu-Kuchen, 2 Portionen Isched-Baum-Frucht, 2 Portionen gemahlene Sechet-Körner, 2 Portionen frische Sechet-Körner, 2 Portionen Emmer-Röster, 2 Portionen Gersten-Röster, 2 Portionen Babat-Körner;
+68639	2 Portionen Christusdorn-Frucht, 2 Portionen Christusdorn-Fruchtbrot, 1 Portion Erdmandeln, 1 Portion jeder Frischware, 3 Brothälften;
+68640	Warum denn dieses Fortnehmen der Dienerin, die sich bei mir befand, und die jetzt einem Anderen gegeben worden ist?
+68641	Bin ich denn nicht dein Diener, der deinen Auftrag erhört bei Nacht und bei Tag?
+68642	Veranlasse, daß man ihren Lohn über mich empfängt, weil sie noch ein Mädchen ist, das nicht zu arbeiten versteht.
+68643	Oder laß meinen Herrn befehlen, daß man mich ihre Arbeitsleistung übernehmen läßt, wie das einer Dienerin meines Herrn, weil nämlich ihre Mutter mir wörtlich schrieb: Du bist es, der mein Mädchen wegnehmen ließ, obwohl sie hier bei dir war.
+68644	Und weiter: Ich klage meinen Herrn nicht an, weil sie ja als (kleines) Mädchen unter deiner Obhut ist - so sagte sie zu mir als eine Klage.
+68645	1000 (an) [...], 1000 (an) Brot, 1000 (an) Bier, [...].
+68646	Regierungsjahr 14; Zählung aller Rinder und Kleintiere.
+68647	... [Königsname] ...
+68648	Meret-ities, seine Ehefrau, die er liebt.
+68649	Möge Harsaphes tätig sein für dich!
+68650	Möge Ptah, der südlich von seiner Mauer ist, dein Herz erquicken durch Leben!
+68651	[Der Diener dort sagt: Lasse deinen Schreiber, l.h.g., wissen,] daß ich, der Diener dort, veranlaßt hat, daß dieses Schreiben gesandt wird, um [jedes] gute Verhalten deines Schreibers, l.h.g.[sic], kennenzulernen.
+68652	Siehe ferner, was diesen Men-Stoff anbetrifft - so ist er bereitgelegt.
+68653	Siehe ferner, was diesen Leinenstoff anbetrifft - so ist er gewebt.
+68654	Siehe, ich habe dir diesen Leinenstoff gesandt.
+68655	Siehe ferner, was dein Haus anbetrifft - so ist es verkauft an dendiesen Wab-Priester Nechet, seine Türen und alle seine Dinge.
+68656	Siehe ferner, ich habe dir diese Tinte gesandt, geholt gegen Gebäck(?) - denn wie an einem schönen Tag bringst du dein Herz (in Einklang).
+68657	Der Arzt am Palast und Oberarzt Ni-anch-Chnum.
+68658	Wasser zum Ausgießen, Flammen[weihrauch], Festtagsöl, Ḥekenu-Öl, Sefetsch-Öl, Nechenem-Öl, Tewaut-Salböl, Bestes Öl des Zedernöls, 〈〈Bestes Öl des〉〉 Libyeröls, Beutel grüner Schminke, 〈〈Beutel〉〉 schwarzer Augenschminke, Zeugstreifenpaar, Weihrauchfeuer, Wasserspenden-Kügelchen, Opferplatte, Opfergabe des [Königs], [Opfergabe, im Hof] befindlich, Hinsetzen!, [Frühstücks]-Schenes-Gebäck, [Frühstücks]-Getränkekrug, Wet-Brot, Retech-Brot, Schenes-a-Trage-Gebäck, Djeseret-Getränkekrug (der Marke) Nemeset, Getränkekrug (der Marke) Nemeset: [Chene]mes-Bier, Schenes-Gebäck zur Hauptmahlzeit, [Hauptmahlzeit]-Getränkekrug, dieses fungiert als  Hauptmahlzeit: Sut-Fleischstück, 2 Näpfe Wasser, [2] Näpfe [Natron], Schenes-[Frühstücks]gebäck, 〈〈Frühstücks〉〉-Getränkekrug, Wet-Brot, [Retech]-Brot, Hetja-B
+68659	[Für Zezi,] für seinen Ka: Ascheret-Bratenstück, Leber, Milz, Cha-Fleischstück, 2 Stück Brustfleisch, 1 Ra-Gans, 1 Tscherep-Ente, 1 Set-Gans, 1 Ser-Gans, 1 Taube, 1 Zif-Brot, 2 Schat-Brote, 2 Nepat-Kuchen, 2 Weizenspeisen, 2 Djeseret-Getränke, 2 fermentierte Djeseret-Getränke, 2 Biere, 2 Chenemes-Biere, 2 Sechepet-Getränke, 2 Pecha-Getränke, Opfer-Krug, 2 mal Feigen, 2 mal Wein, 2 Abeschkrüge Wein, 2 mal Butischer Wein, 1 mal Pelusischer Wein, 2 mal Chami-Wein, 2 Portionen Chenfu-Kuchen, 2 Portionen Chebenenut-Brot, 2 Portionen Isched-Frucht, 2 Portionen weiße Gerste, 2 Portionen grüne Gerste, 2 mal Weizen-Röstgut, 2 mal Gersten-Röstgut, 2 mal Babat-Körner, 2 mal Christusdorn-Frucht, 2 mal  Christdorn-Fruchtbrote, 2 Portionen Erdmandeln, jede süße Sache, jedes frische Gemüse, Chenket-Opfer
+68660	Bring herbei, schnell!
+68661	...: 9 1/2 (Einheiten)
+68662	$nḥḥ$-Öl (Sesam- oder Olivenöl): 2 $mn$-Krüge/Hin-Maß
+68663	große Brotlaibe, weiß: 37 (Stück)
+68664	Brot des Opfertisches: 44 (Stück)
+68665	geflochtene Kränze: 6 (Stück)
+68666	Bier: 22 $ds$-Krüge
+68667	... ...: 3 (Stück)
+68668	... ...: 1 (Stück)
+68669	...: 5 (Behälter); 1 $mḥ.t$-Schale
+68670	$ḥn.t$-Krüge für den Opfertisch: 2 $m_k$-Einheiten
+68671	Opferkrüge/Libationsgefäße aus Alabaster: 1 (Stück)
+68672	$šꜣb$-Metallgerät: 1 (Stück); $ṯꜣb$-Becher: 1 (Stück)
+68673	Chontamenti, der Herr von Abydos, er möge alles Leben, Stabilität und Macht geben.
+68674	Chontamenti, der Herr von Abydos, er möge Leben, Stabilität und Macht geben.
+68675	Horus, Göttlich an Gestalten, der vollkommene Gott, der Herr der beiden Länder, der Herr, der die Rituale ausführt 𓍹Cha-kau-Re𓍺 - möge er ewig leben. (= Sesostris III.)
+68676	Ich habe die Funktion des $zꜣ-mri̯=f$-Priesters wahrgenommen bei der Leitung des Goldhauses (und) im Mysterium des Herrn von Abydos.
+68677	Ich habe die Arbeit an der Neschemet-Barke beaufsichtigt, ⏎ (und) ich habe ihre Seile angefertigt (wörtl.: geboren).
+68678	Ich habe das Haker-Fest für seinen Herrn (d.h. für den Herrn des Haker-Festes) veranstaltet (sowie) die (feierlichen) Auszüge des Upuaut, (und zwar indem) jedes Festritual für ihn ausgeführt wurde, von den Propheten rezitiert.
+68679	In meinem Amt als Vorsteher der Mysterien und meiner Aufgabe als Stolist/Bekleidungspriester habe ich den Gott mit seinen Kronen geschmückt.
+68680	Ich bin einer mit geschickten (?) Armen beim Schmücken des Gottes, ein Sem-Priester mit reinen Fingern.
+68681	Ich möchte im Gefolge des Gottes sein um der Verklärtheit und Mächtigkeit an der Treppe des Herrn von Abydos willen.
+68682	Anfang der Lehre, die er verfaßt hat für seine Kinder:
+68683	ich werde euch wissen lassen einen ewig währenden Ratschlag (wörtl.: einen Ratschlag, der zur Ewigkeit gehört), eine Methode, aufrichtig zu leben (wörtl.: eine Methode, zu leben, die zur Richtigkeit gehört), die Lebenzeit in Frieden zu verbringen.
+68684	Bringt seine Majestät in euren Herzen unter! (oder: Verbindet (euch) mit seiner Majestät in euren Herzen!)
+68685	Es ist (ein) Sia (d.h. der Gott der Erkenntnis), der in den Herzen ist.
+68686	Es ist (ein) Re, dank dessen Strahlen man sehen kann.
+68687	Er erleuchtet die beiden Länder mehr als die Sonnenscheibe.
+68688	Er läßt mehr grünen als eine große Überschwemmung, (indem/nachdem) er die beiden Länder mit Siegeskraft und Leben (oder: Lebenskraft) erfüllt hat.
+68689	Die Nasen erstarren (vor Angst; wörtl.: werden kühl), (und zwar dann, wenn) er in Zorn gerät (wörtl. vielleicht: wenn er fern vom Zorn ist).
+68690	Kaum beruhigt er sich, kann man (wieder) Luft einatmen (wörtl: daß er ruhig ist, ist zum Einatmen (lassen) von Luft).
+68691	(So wie) er denen Nahrung gibt, die in seinem Gefolge sind, (so) versorgt er den (mit Essen), der seinen Weg befolgt.
+68692	Der König ist die Ka-Lebenskraft.
+68693	Sein Mund bedeutet (wörtl.: ist) Überfluß.
+68694	(Nur) der, den er entstehen läßt (oder: aufzieht), ist einer, der es zu etwas bringen wird.
+68695	Wer ihn verehrt, wird zu einem, den sein Arm behütet.
+68696	Es ist (eine) Sachmet gegen den, der seinen Befehl übertritt.
+68697	Kämpft für seinen (guten) Ruf (oder: Kämpft in seinem Namen)!
+68698	Dann werdetihr frei sein (oder: ..., (so daß) ihr frei seid) von einem Fall der Illoyalität (?; oder: von einer aufrührerischen (?) Tat).
+68699	Die Anhänger (?) des Königs werden zu Ehrwürdigen/Versorgten werden.

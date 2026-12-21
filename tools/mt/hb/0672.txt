@@ -1,0 +1,100 @@
+67200	Wenn es kein Kalb gibt, so laß das Bett und den Sarg zurückholen.
+67201	[Osiris Pepi, ich will dir deinen Mund öffnen.]
+67202	⸢Osiris⸣ [Pepi, ich habe dir deinen Mund geöffnet].
+67203	Oberägyptisches ⸢Gottes⸣metall; unterägyptisches ⸢Gottes⸣〈〈metall〉〉.
+67204	Der [--Titel--] und [Kammerdiener des Königs], der Versorgte Neferseschemrau
+67205	1000 (an) Brot, 1000 (an) Bier, 1000 (an) Rind, 1000 (an) Geflügel, 1000 (an) Alabaster und (an) Gewand.
+67206	Ein Opfer, das der König ffür den Ka des Heri-meru gibt:
+67207	Tausend an Totenopfern, tausend an Rind und Geflügel, tausend an Antilope, tausend an Alabastergefäß und tausend an Kleidung.
+67208	Libation, Weihrauchfeuer, 1 (mal) Festduftöl, 1 (mal) Chekenu-Öl, 1 (mal) Sefetj-Öl, 1 (mal) Nechenem-Öl, 1 (mal) Tewaut-Öl, 1 (mal) Bestes des Koniferen-Öls, 1 (mal) Bestes des libyschen Öls, 1 Beutel grüne Schminke, 1 Beutel schwarze Augenschminke, 1 Stoffstreifen-Paar, Weihrauchfeuer, Wasserspende und Kügelchen, 1 Opferplatte, 2 Königsopfer, Königsopfer des Hofes, hinsetzen!, Frühstück (mit) 2 (mal) Brot und Bier, 1 Wet-Brot, 1 Retech-Brot, 2 (mal) Hetja-Brot, 2 (mal) Necheru-Brot, 4 (mal) Depet-Brot, 4 (mal) Pezen-Brot, 4 (mal) Schenes-Gebäck, 4 (mal) Imi-ta-Brot, 4 (mal) Chenfu-Kuchen, 4 Portionen Chebenenut-Brot, 4 (mal) Qemechu-Qema-Brot, 4 (mal) Idat-Brot hinter dir, 4 (mal) Paut-Brot, 4 mal Ascher-Brot, 4 Portionen Zwiebeln, 1 Schenkel, 1 Iwa-Fleischknochen, 1 Zechen-Fleischteil, 
+67209	Osiris Unas, nimm dir das Horusauge und weise es dir zu.
+67210	Jedes frische Gemüse, {{2}} Portion(en).
+67211	Der Sturm ist dir vorhergesagt/angekündigt worden, als er noch (gar) nicht aufgekommen war, ⏎ o mein Schiffer, dem es (jetzt) beim Anlanden schlimm ergeht (wörtl.: der elend [von ...?] ist, beim...).
+67212	Ich habe dir Worte in jeglicher Zahl (allen möglichen Worten) vorgelegt.
+67213	(Aber) siehe, du hast nicht zugehört.
+67214	Ich habe unterrichtet/informiert über jeden Weg, ⏎ wo (das Krokodil) Grimmig-Gesicht im Gebüsch/Unterholz [lauert?], ⏎ mit den Worten: "Gehst du etwa ohne Sandalen los, in der Erwartung, daß (wörtl.: damit) kein einziger Dorn dich zurückbringt?!"
+67215	Ich habe deinen Bedarf befriedigt mit allem, ⏎ was die Leute (zu besitzen) versuchen.
+67216	du hast dich unter die Asiaten gemischt, ⏎ wobei/nachdem du Brot mit deinem Blut gegessen hast.
+67217	Dein Herz/Verstand ist nicht (mehr) in deinem Leib, ⏎ du Verdrehter, Herumtreiber (?) des Meeres!
+67218	Ich möchte von dir berichten, daß ich 〈dich〉 gerettet habe (, mit den Worten):
+67219	"Du bist (zurück)gekommen und hast dein Dorf betreten;
+67220	du hast Wasser für deinen Stein geholt."
+67221	Ich habe in meinem Herzen gesagt, daß er keine Kenntnis (mehr) hat von den Worten, ⏎ die ich ihm früher gesagt habe.
+67222	Ich werde (sie) dir nochmals wiederholen:
+67223	[...] so mit einer Redewendung (?), ⏎ in Wort und Tat (?) im Verlauf der Fahrt, die du vor dir hast, ⏎ 〈um〉 in gleicher Weise zu verfahren. (?)
+67224	"Wenn ein Sohn auf den Vater hört, ...: ⏎ (das ist) eine wichtige Lehre mit Ewigkeitswert", sagt man.
+67225	Und siehe, du hast keine einzige Unterweisung gehört/befolgt, ⏎ die ich dir früher gesagt habe.
+67226	Du hast dich abgewendet und du hast das Schiff ohne mein Wissen ablegen lassen;
+67227	Du bist ungehemmt darauf losgezogen, um die Meerestiefe zu berauben/bewältigen;
+67228	(Und nun) bist du im Wasser (d.h. Wellengang, Strudel?) deiner Fahrt.
+67229	"Geh los (auf) das Wasser und die Wellen (oder: das Wasser der Wellen)!"?
+67230	Siehe, du bist in den Abgrund (die Unterwelt) der Tiefe versunken;
+67231	〈Ich〉 kenne keine Methode, dich zu retten.
+67232	Es gibt keine Methode, ihm (den Dorn) (ein)zuschlagen (?).
+67233	"Du mögest/sollst/kannst 〈mich〉 töten: meine Esel sind gestohlen worden und die Klage ist aus meinem Mund fortgenommen worden."
+67234	Siehe, du sollst umkehren (wörtl.: dich umwenden), um meine Worte zu überprüfen:
+67235	du wirst meine Ratschläge vorzüglich finden.
+67236	Richte dein Augenmerk auf das Anhören/Gehorchen meiner Lehre, ⏎ und auf das Ausführen/Befolgen jeder meiner Ratschläge (oder: um alle meine Ratschläge auszuführen).
+67237	Ich werde dafür sorgen, daß du sie alle/das alles (die Sorgen?) vergißt:
+67238	Ist der, der meinen Charakter hat (wörtl.: so wie meine Art ist), nicht großartig (wörtl.: sehr groß), ⏎ wenn/da es (so wie ich zu sein) dich mit einem Haus(halt) ausstattet?
+67239	Nun also, man wird einen Mann deiner Art zu finden wissen (oder: (für gut/geeignet) befinden), ⏎ um [ihn] die unbekann[ten Sachen] (?) machen zu lassen; ⏎ und du wirst werden wie einer, der auf einem Pferd sitzt, ⏎ wobei/während [dein] Her[z] (?) bei meinem ist; ⏎ und du wirst/sollst meinen Brief aufbewahren (wörtl.: hüten), damit er als Beweis dient/ein Zeugnis sei.
+67240	Der Versorgte beim großen Gott Anch-haf.
+67241	Sein ältester Sohn, der Aufseher der Schatzhausschreiber, Schmuck des Königs und Hüter des Geheimnisses Ni-seanch-achti.
+67242	Tausend an Spießente, tausend an Graugans, tausend an  Rind, tausend an weiße Säbelantilope, tausend an Brot, tausend an Pezen-Brot, tausend an Bier.
+67243	Tag 22 (leer) Harsiesis
+67244	〈Tag ...〉 (leer) Anchef
+67245	Der, der Horus auf dem Thron seines Vaters initiiert/einführt
+67246	Tag 26
+67247	Der, der für ihn den herrlichen Schrein wachsam umgibt (?)
+67248	Letzer Tag (d.h. Tag 30) (leer) Psenmouthis.
+67249	... sein [Sohn] ...
+67250	Dieses Falkenweibchen saß ....
+67251	(Bemerkung zum) hochgehobenen und (aus)laufenden Schiff inmitten der (anderen) Schiffe (= Stapellauf ?):
+67252	... inmitten der Schiffe ... an/in ihm.
+67253	Spruch, um zum Großen des Gerichtshofes zu werden
+67254	Seid gegrüßt, reine Opferherren mit verborgenen Sitzen!
+67255	Seid gegrüßt, Herren der Ewigkeit mit verborgenen Gestalten und geheimen Kultstätten, von denen der Ort unbekannt ist, an dem sie sich aufhalten!
+67256	Seid gegrüßt, Götter in der Nayt!
+67257	Seid gegrüßt, Götter rings um den Wasserbereich!
+67258	Seid gegrüßt, Götter im Westen!
+67259	Seid gegrüßt, Neunheit im Innern des Gegenhimmels!
+67260	Seht ich bin zu euch gekommen, rein, göttlich, "verklärt", stark, Ba-haft.
+67261	Hiermit bringe ich euch Weihrauch und Natronkorn.
+67262	Hiermit komme ich, damit ich das Böse vertreibe, das in euren Herzen ist.
+67263	Hiermit löse ich das Unrecht, das euch anhaftet.
+67264	Hiermit bringe ich euch Gutes.
+67265	Hiermit bringe ich euch Gerechtigkeit dar.
+67266	Ich kenne euch, kenne eure Namen und kenne eure Gestalten, die unbekannt sind.
+67267	Ich bin zu (einem) von euch geworden.
+67268	Ich [...] als jener Gott, der Menschen ißt und von Göttern lebt.
+67269	Als euer Zwillingspaar erschienen bin ich zu euch gekommen.
+67270	Ich besetze meinen Thron im Horizont.
+67271	Ich empfange meine Opferspeisen auf meinen Opferplatten.
+67272	Die in Jubel mögen zu mir kommen!
+67273	Man möge mir Lobpreis spenden, (nämlich) die Horizontbewohner, in dieser meiner Würde des Herrn über alle!, da ich erhöht bin als jener vornehme Gott im Palast, bei dem die Götter jubeln, wenn sie ihn bei seinen schönen Auszügen zum Leib des Unterhimmels sehen, nachdem ihn seine Mutter Nut geboren hat.
+67274	Osiris Pepi, nimm [dir das Horusauge und führe es zu deinem Mund].
+67275	[Frühstück, $šns$-Brot, $ḏwj.w$-Krug, 2].
+67276	stpt-Fleischstücke, [...(ob Zahl?)];
+67277	das Erste/Beste vom Opferständer(?);
+67278	[...(Anzahl der Kolumnen nicht sicher)];
+67279	... spricht zu dem Gutsvorsteher Hor-em-zaf mit den Worten:
+67280	Ich will dich informieren über dieses(Pl.), was dir (zur) Aufsicht dort mit den Worten übergeben war: Du sollst [geben ...] ...
+67281	Monat 1 der Schemu-Zeit, Tag 10 + x ...
+67282	Aufstellen(?) dieser Lieferungen ...
+67283	.. und es schickt zu mir der [Gefolgsmann] ...
+67284	Möge gründen ... und du bist es ...
+67285	... [wegen] der [Überschüsse(?)] ...
+67286	Sie [...] zu ihnen.
+67287	(Empfänger): [der Gutslvorsteher] Hor-em-zaf
+67288	[Gebracht von] Sat-gebu (?)'s Sohn [...]
+67289	Phylenobmann: User's Sohn Senwoseret
+67290	Jungbulle.
+67291	Ein Opfer, das der König gibt: Ein Totenopfer täglich und (am) Abedu (Fest am 2. Tag nach Neumond), Semdet (Halbmonatsfest am 15. Tag des Monats) und an jedem Fest.
+67292	Das Niederlegen der Ausschüttung (von Opferspeisen) mit jeder schönen Sache täglich.
+67293	Das Bringen eines Jungtieres der weißen Säbelantilope als Gabe der Totenstiftung.
+67294	Hetep.
+67295	Der Leiter des Speisezeltes Nit-anch-Hathor.
+67296	Das Herbeibringen des Weihrauchs für das Opfer des Königs für den Fürsten, Gottessiegler und Einzigen Freund Nikauisesi.
+67297	Zum Auge [emporheben].
+67298	Spruch, zum Himmel herauszugehen und die Unterwelt zu öffnen
+67299	Die Bas von Heliopolis zu kennen

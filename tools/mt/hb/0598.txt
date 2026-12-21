@@ -1,0 +1,100 @@
+59800	O du Osiris Teti, steh doch auf!
+59801	Horus kommt, damit er dich von den Göttern fordere(?).
+59802	Horus hat dich geliebt und er hat dich ausgestattet.
+59803	Möge dein Gesicht seinetwegen zufrieden sein.
+59804	Beeil dich und empfange dir die Rede des Horus und sei damit zufrieden!
+59805	Höre auf Horus: (es) wird dir nicht schaden, (denn) er hat veranlaßt, daß die Götter dir folgen.
+59806	Osiris Teti, wach doch auf!
+59807	[Geb] hat dir Horus geholt, damit er dich erkenne.
+59808	Horus hat dich gefunden und es geht ihm gut durch dich (?).
+59809	Horus hat sich dir angeschlossen, er kann sich nicht von dir trennen.
+59810	Horus hat dir sein festes Auge [gegeben]:
+59811	Horus hat dich vollständig gefüllt mit seinem Auge in diesem seinem (des Auges) Namen 'Gottesspende'.
+59812	Horus hat für dich die Götter gefasst, sie können sich nicht von dir entfernen von dem Ort, zu dem du gegangen bist.
+59813	Horus hat dir die Götter zugewiesen, sie können sich nicht von dir entfernen von dem Ort, an dem du [im Wasser bist].
+59814	Nephthys hat dir alle deine Glieder zusammengefügt in diesem ihrem Namen 'Seschat, Herrin der Bauleute' und hat sie dir heil gemacht.
+59815	Sie hat dich zusammengefügt in ihrem Namen 'Sarg'/'Grabkammer'(?).
+59816	Du bist zu ihr emporgebracht (worden) in ihrem Namen 'Grab'.
+59817	Horus hat deine Glieder für dich eingesammelt; er läßt nicht zu, daß du leidest.
+59818	Erhebe dein Herz zu ihm, dein Herz sei groß, öffne deinen Mund!
+59819	Horus hat dich geschützt; es kann nicht (lange) dauern(?)/ohne dass es sich verzögert(?), dass er dich schützt.
+59820	Du bist der Gott, der Macht hat, es gibt keinen Gott deinesgleichen.
+59821	Horus hat dir seine Kinder gegeben, damit sie dich tragen/hochheben.
+59822	Er hat dir alle Götter gegeben, damit sie dir dienen und du Macht über sie hast.
+59823	Horus hat dich in seinem Namen 'Sokar-Barke' hochgehoben.
+59824	Er wird dich in deinem Namen 'Sokar' tragen/hochheben.
+59825	Mögest du leben und dich hin- und herbewegen jeden Tag, verklärt in deinem Namen 'Horizont, aus dem Re hervorkommt', angesehen, scharf, ba-mächtig, mächtig in Ewigkeit.
+59826	Das Betrachten der Urkunde (Abrechnung).
+59827	Der ... Leiter der Höfe des Mu-Stoffes, Güterverwalter von (der Anlage) Stern des Horus, Erster des Himmels ... [Ra-wer].
+59828	--Zerstörung-- [sein leiblicher Sohn] der Chentischi des Palastes --Zerstörung--.
+59829	Ein Totenopfer gehörig zum Würdigen ... (Anschluß linker Außenpfeiler).
+59830	... gewähre ihm ...
+59831	... Nofretete, [sie lebe] für immer und ewig ... für immer und ewig.
+59832	(Regierungsjahr X) unter der Majestät des Königs von Ober- und Unterägypten 𓍹User-Maat-Ra Setep-en-Ra𓍺 L.H.G., ⏎ des Sohnes des Re, des Herrn der Kronen wie Atum, Herr der Beiden Länder und von Heliopolis, 𓍹Ramses Meriamun, Gott und Herrscher (oder: des Herrschers) von Heliopolis𓍺 L.H.G., ⏎ geliebt von Ptah-Tatenen, Vater aller Götter und Göttinnen, ⏎ beschenkt mit Leben für ewig und immer wie sein Vater Re-Harachte, der täglich im Himmel aufgeht.
+59833	Siehe, Seine Majestät L.H.G. geht auf wie Re und geht unter wie 〈Der-in〉-seinem-Doppelhorizont〈-ist〉, beim Feiern der sehr zahlreichen Jubiläumsfeste seines Vaters Re (, der ist) in Heliopolis.
+59834	Oh, große Klage !
+59835	Und er gab meiner Tochter Nichts, die jedes Totenopfer gemacht hat, damit der Ach-Erleuchteten eintritt für die Erdenbewohner.
+59836	(Darum) mache dir dein Urteil, über den, der tat, woran ich litt, denn ich will gerechtfertigt sein gegenüber dem Toten und der Toten, die dieses gegen meine Tochter tun.
+59837	Oh jene Imehet, unzugänglicher als die verborgenen Götter zugunsten der "Verklärten", schlimm (für) die Toten!
+59838	Der Gott in ihr heißt "Der die Fische niederwirft".
+59839	Sei gegrüßt, jene unzugängliche Imehet!
+59840	Ich bin gekommen, um die Götter in ihr zu sehen!
+59841	Möget ihr eure Gesichter öffnen!
+59842	Möget ihr für mich eure Kopftücher in Entgegenkommen und in Frieden abnehmen!
+59843	Seht, ich bin gekommen, daß ich eure qꜣj-Gestalt erblicke!
+59844	Ich bin gekommen, um eure pꜣg-Opfer zuzubereiten.
+59845	"Der die Fische niederwirft" soll keine Macht über mich erlangen!
+59846	Die Krankheitsdämonen(?)* sollen mir nicht nachkommen - zweimal!
+59847	Möge ich in Frieden unter euch leben!
+59848	Oh jene Is〈es〉-Stätte, die den Blick entfernt!
+59849	Ein Hauch von Feuer ist ihre Ach-Macht - Variante: "Verklärter".
+59850	Dort gibt es eine Schlange.
+59851	"Du sollst geben" ist ihr Name.
+59852	Sie mißt 7 Ellen in ihrer Länge (über) ihrem Rücken.
+59853	(die Schlange...) die von den "Verklärten" lebt, die ihre Ach-Macht vernichtet.
+59854	Zurück, "Du sollst geben" von Ises, der mit 〈seinem〉 Maul beißt, der seine Fische niederwirft, der mit seinen Augen blendet - Variante: Wasser (ist in seinen Augen?*)!
+59855	Deine Zähne sind zerbrochen und dein Gift ist unwirksam!
+59856	Du sollst nicht "in" mich kommen!
+59857	Dein Gift soll nicht in mich dringen!
+59858	Falle und liege auf deinem "Getrockneten"*!
+59859	Deine Hitze ist in diesem Land.
+59860	Dein Gau - Variante: Lippen - sind an dem Ort (sic).
+59861	Der auf seinen Berg - Variante: (in) seine Kammer - fällt, ist der, der Unendlichkeit zuweist - Variante: den Ankömmling zerschmettert - und umgekehrt.
+59862	Daß sein Kopf abgeschlagen wird, wird durch den Löwen verhütet.
+59863	Oh jene sehr große "Zufrieden Herabgestiegene(?)"*, Flut, über deren Wasser ("das Wasser in ihr") es keine Macht gibt wegen der Größe ihrer Furchtbarkeit, wegen der Großartigkeit ihres Ansehens und wegen der Lautstärke ihres Gebrülls!
+59864	Oh hoher Gott, der in ihr ist!
+59865	Sein Name ist "Zufrieden Herabgestiegener(?)".
+59866	Er ist der Wächter, damit keine Annäherung an ihn stattfinde.
+59867	Ich bin jener Reih(er), der über dem Gewässer "Sie schweigt" ist.
+59868	Ich habe Atum die Dinge der Erde gebracht.
+59869	Ihr ("diese") Kopfüberstehenden, die Mannschaft, die über dem Heiligtum Befindlichen erschrecken vor 〈mir〉*!
+59870	Ich habe den Herren des Bedarfs Ehrfurcht eingeflößt.
+59871	Es gibt keinen, der mich zur Schlachtbank verschleppt.
+59872	Mein Ba wird nicht vernichtet werden wegen ihrer Liebe zu ("in") mir.
+59873	Ich kenne den Großen Gott, der in ihm ist.
+59874	Oh verborgene Ikenet der Götter, vor der die "Verklärten" sich hinsichtlich der Kenntnis ihres Namens fürchten, aus der es weder Entkommen noch Eintreten gibt!
+59875	Jener große Gott ist in ihr, vor dem sich die Götter - Variante: "Verklärten" - wegen seiner Schrecklichkeit fürchten und vor dem sich die "Verklärten" - Variante: Tote - wegen seines Gebrülls fürchten.
+59876	Ihre Luft zersetzt die Nase.
+59877	Er hat sie gegen eure Nachfolger geschaffen, um der "Verklärten" willen, die in ihr sind, ohne zuzulassen, daß sie (= "man"?) Luft in ihr atmen können, mit Ausnahme jenes großen, erhabenen Gottes, der in seinem Ei ist.
+59878	Er hat es/ihn/sich(?) geschaffen gemäß der Existenz in ihm.
+59879	Es ist unerwünscht ("es gibt nicht den Wunsch") sich ihm zu nähern mit Ausnahme des großen Rituals.
+59880	Nun komme ich zu dir.
+59881	Ich bin in deinem Gefolge.
+59882	Ich habe ihre Türflügel geöffnet.
+59883	Ich atme Luft in ihr.
+59884	Ich lebe von ihren Opferspeisen.
+59885	Ich bin in ihr "verklärt".
+59886	Oh jene Stätte der Weihung(?), die die "Verklärten" räuberisch verschleppt, die über den Schatten Macht hat!
+59887	Zu Boden, Bewohner ihrer Stätte!
+59888	Legt euch auf euren Bauch!
+59889	Angenehm sei euer Leichengestank, damit ich euch passieren kann!
+59890	Man wird nichts von meinem Ach wegnehmen!
+59891	Man wird sich nicht meines Schattens bemächtigen!
+59892	Ich bin ein göttlicher Falke.
+59893	Man bringt mir Myrrhen dar.
+59894	Man räuchert für mich Weihrauch über dem Feuer.
+59895	Opfer werden mir geweiht.
+59896	Ich werde zur Erde bestattet.
+59897	Isis und Nephthys sind hinter mir.
+59898	Möget ihr mir den Weg jener Nau-Schlange freiräumen!
+59899	Ich bin der Stier der Nut, Nehebkau.

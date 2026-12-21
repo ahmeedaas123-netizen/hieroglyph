@@ -1,0 +1,100 @@
+45400	Das Gießen des Gartens auf dem Gelände der Totenstiftung durch den Gärtner.
+45401	Das Gießen des Gartens.
+45402	Das Hacken durch den Gärtner.
+45403	Sitz also auf jenem deinem ehernen Thron und ⸢befiehl⸣ denen mit verborgenen Plätzen.
+45404	Du sollst den Lauf beginnen zum Binsengefilde und (dort) Gerste anbauen und Emmer ernten und [dein] Jahresopfer [davon machen, wie Horus, Sohn des Atum].
+45405	[Natron], 1 Kügelchen.
+45406	[O Pepi, mögest du seinen Geschmack vor der] Gottes[halle kosten].
+45407	[...] Götter.
+45408	Oberägyptisches [Natron], ⸮5? Kügelchen, (aus) Elkab.
+45409	[Anfang der Opferliste zerstört] ...Babaut-Körner, Christusdorn-Früchte, Cristusdorn-Brot, Erdmandeln, [jede] süße Sache, jede frische Frucht, Henket-Opfer, Gesu-Gebäck, Pecher-Opfer, Auserwähltes, Bestes des Opferständers, 'wasch dich!' (und) '(sitz) zum Speiseopfer!', das Entfernen der Fußspur.
+45410	Willkommen in Frieden, nachdem du deine Belohnung empfangen hast, o Größter der Sehende des Aton im Atontempel von Achetaton, Merire, Gerechtfertigter!
+45411	Diener ... des/für Aton ... des/für Aton ... Himmel ...
+45412	Die Götter der 10. Höhle in der Unterwelt, der Brüllenden mit unzugänglichen Geheimnissen
+45413	Die zu Herrlichkeiten gehören
+45414	Sie spenden dem Osiris NN Licht im Innern der Finsternis.
+45415	Täglich will ich den Großen Gott an seinem Platz anbeten.
+45416	Sie läßt Osiris NN in Jubel sein.
+45417	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN am Tage der Abwehr des höchst streitbaren Frevlers.
+45418	Götterneunheit, die Wächter in der Erde
+45419	Wir(sic) spenden dem Osiris NN auf Erden und im Totenreich Lebensatem.
+45420	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, der kämpft und den (feindlichen) Ankömmling abwehrt.
+45421	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, unversehrt auf Erden und im Totenreich, gerechtfertig(?).
+45422	Die Geheime
+45423	Sie läßt den Ba des Osiris NN fest und (seinen) Leichnam unversehrt sein, gleich den Göttern, die die Unterwelt bewohnen.
+45424	Sein Ba ruhe an dem Platz, den er sich gewünscht hat.
+45425	Die Bas der Götter, die aus einem Glied des Osiris entstanden sind
+45426	Sie lassen Osiris NN zufrieden sein.
+45427	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, der im Land des Totenreiches seinen Platz erhalten hat.
+45428	Es gibt keine Abweisung des Osiris NN von allen Toren der Unterwelt.
+45429	Möge er bei Tag herausgehen.
+45430	Kühl sei er am Platz der Kühle.
+45431	Die mit kämpferischem Gesicht
+45432	Sie lassen Osiris NN am Platz der Hitze kühl sein.
+45433	Er soll vorne, neben dem Großen Gott Platz nehmen.
+45434	Die Verschlingerin
+45435	Sie läßt Osiris NN wegen des Großen Gottes, der in der Unterwelt ist, unversehrt sein.
+45436	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, der im Westen Gestalten annimmt.
+45437	Ba des "Westens"
+45438	Er gewährt dem Osiris NN ein Totenopfer auf Erden und mi Totenreich.
+45439	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, der auf dem Berg des Totenreichs einen Ruheplatz besitzt.
+45440	die Bas der Erde
+45441	Sie gewähren dem Osiris NN Rechtfertigung gegen seine Feinde im Himmel und auf Erden.
+45442	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, der den Leib vor jedem verhüllt, der zu ihm hin blickt.
+45443	Sie lassen Osiris NN der Mannschaft gleich sein, die im Himmel ist.
+45444	Er tritt ein bei der geheimen Pforte.
+45445	Neunheit, die den Westen beherrscht
+45446	Sie lassen Osiris NN bei dem verborgenen Tor von Osiris Haus eintreten.
+45447	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, der gegenüber den Herren der Unterwelt freimütig ("mit frei schreitendem Herzen") sein darf.
+45448	Neunheit, Gefolge des Osiris
+45449	Sie lassen Osiris NN sich seiner Feinde bemächtigen.
+45450	Er werde zu einem trefflichen Ba bei Re.
+45451	Jqh
+45452	Er läßt Osiris NN neben Re sein und den Himmel oben durchfahren, unendlich.
+45453	Er ist ein Gefolgsmann des Imiut, Herr des unnahbaren Landes.
+45454	Er(!) läßt den Ba des Osiris NN leben und ihn unendlich nicht nochmals sterben.
+45455	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, dem durch seinen Gott Klage zugewiesen wurde.
+45456	die wachsame Neunheit
+45457	Ewig wird er nicht vergehen.
+45458	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, gerechtfertigt bei Osiris, dem Herrn des geheimen Landes.
+45459	die Neunheit der Trauernden
+45460	Sie spenden dem Osiris NN Trauer, gleich dem, was für Osiris getan wird.
+45461	Sein Ba gehe heraus mit den "Verklärten".
+45462	der Begrüßer des Re
+45463	Er begrüßt Osiris NN bei Re und bei dessen Neunheit.
+45464	Der Ba, er komme aus(?)* dem Geheimen, indem er aus der Erde hervorgegangen ist.
+45465	jqn(?)
+45466	Er entfernt für immer alles Übel von Osiris NN.
+45467	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, der in Frieden kommt, da er gerechtfertigt ist.
+45468	Sie (sic: Sg.) gewährt dem Osiris NN Herein- und Heraustreten und daß er gleich den Herren der Unterwelt frei umhergehen kann.
+45469	Er geht ein und aus an der Pforte der Nacht.
+45470	Sie (sic: Pl.) lassen Osiris NN in der Urflut stehen.
+45471	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, dem mit unversehrtem Gang hin zur großen Treppe.
+45472	"Ringelsschlange"
+45473	Sie läßt Osiris NN in der Unterwelt für immer unnahbar sein.
+45474	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, den trefflichen Ba, der in seiner Höhle ist.
+45475	Sie (sic: Sg.) läßt Osiris NN am unnahbaren Platz frei umhergehen.
+45476	Er befindet sich zur Seite des Horusgeleits.
+45477	Die Neunheit, die Osiris verbirgt
+45478	Sie lassen Osiris NN an dem Platz gemütlich sitzen, den er sich gewünscht hat.
+45479	Er befindet sich unter den Herren der Maat.
+45480	Der das Gesicht versieht
+45481	Mögest du das Gesicht des Osiris NN öffnen!
+45482	Er soll Res Glanz erblicken!
+45483	Die Götter der 12. Höhle in der Unterwelt, die die Götter versammelt und die Bilder 〈umf〉aßt.
+45484	Er läßt Osiris NN Herrn der Insel der Gerechten sein.
+45485	Die Götter, die am Ufer der Unterwelt wohnen
+45486	Er soll im Opfergefilde pflügen.
+45487	Die Götter, die im "Umringler" sind
+45488	Sie lassen Osiris NN an jedem Ort sein, wo sein Ka zu sein wünscht.
+45489	Er entsteht auf die Rede des Herrn des Westens hin.
+45490	Die Götter, die zum Ufer gehören
+45491	Sie geben dem Osiris NN eine Insel im Binsengefilde.
+45492	Er sitze gemütlich an dem Platz, wo er es sich wünschte.
+45493	Der Oberste des Ufers
+45494	Er gibt dem Osiris NN ein Stück Ackerland im Opfergefilde.
+45495	Sein Schutz ist dein Schutz, gleich den Herren der Unterwelt.
+45496	Die Götter, Bewohner des Ufers
+45497	Sie geben dem Osiris NN im Totenreich Speisen, Nahrung und eine große Portion Fleisch.
+45498	Eine Schale ist ihnen auf Erden geopfert durch Osiris NN, der Re im Westgebirge zufriedenstellt.
+45499	Die über den Geheimnissen sind, die auf dem Ufer wohnen

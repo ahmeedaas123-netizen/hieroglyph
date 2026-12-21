@@ -1,0 +1,100 @@
+83600	[... ... ...]; $sꜣ-wr$-Harz; grüne Augenschminke (Malachit):
+83601	(Strophenende/Pause)
+83602	Vertreiben eines (Un)toten im (oder: aus dem) Leib [... ... …] eines Mannes.
+83603	Zurück, du (Un)toter, (Un)tote, der/die in den Kopf eingetreten ist!
+83604	{{Tag [...].}}
+83605	[Dienerin]: [Für?] dein Ka und mache (dir) eine schönen Tag.
+83606	Der Gutsvorsteher Nedjem-ib.
+83607	"O 'Göttlicher, der verborgen ist: Osiris - (und) Osiris Gottesvater, Hepet-Udjat(-Priester), Henek-(Nu)(-Priester), Djed-hor selig, geboren von Ta-Wagesch selig - in der Nekropole'!"
+83608	"Myrrhe ist auf dem Scheitel ihres 〈Haares〉 in diesem ihrem Namen der Neith!"
+83609	"Sei gegrüßt Hathor, 'Herrin von Mefkat' (Terenouthis/Kom Abu Billu), die Götter [beschützen] ihn (Sokar)!"
+83610	"Sei gegrüßt Hathor, 'Herrin von Ineb' (Memphis), [die Götter] ⸢beschützen⸣ ihn (Sokar)!"
+83611	"Oh, siehe, ich, (der) Osiris Gottesvater, Hepet-Udjat(-Priester), Henek-(Nu)(-Priester), Djed-hor selig, geboren von Ta-Wagesch selig, tue das, was du liebst!"
+83612	"Oh, siehe, ich, (der) Osiris Gottesvater, Hepet-Udjat(-Priester), Henek-(Nu)(-Priester), Djed-hor selig, geboren von Ta-Wagesch selig, tue das, was du lobst!"
+83613	"Oh, (der) Verschwörer, den der Tempel verabscheut (Seth), [man] trieb einen Pflock in seinen Hals!"
+83614	Der Aufseher der Totenpriester, der Herr der Ehrwürdigkeit --Zerstörung--
+83615	Osiris Pepi, ⸢du bist⸣ [...].
+83616	[...] sie, [...] dessen(?) Arbeit nicht wiederholt wird.
+83617	Du bist der Ka jeden Gottes.
+83618	[...] ist herausgekommen auf deinen Kopf als(?) [...].
+83619	[...], (denn) er liebt dich.
+83620	[...] über die Götter [und auch] ihre Kas.
+83621	[Der Totenpriester] --Name_zerstört--.
+83622	[Der Totenpriester Rahotep].
+83623	[Der Totenpriester Ptah-wer].
+83624	Der Totenpriester Jj-neferet.
+83625	Die Verwalterin des Königsvermögens Tjetetu.
+83626	Der mit (einst) wenig Land, ist (jetzt) Herr von {Jubel} 〈Hausgenossen/Anhängern〉.
+83627	Er pflegt dafür zu sorgen, daß der, der ohne (eine Möglichkeit zu) seinem Anlanden ist, anlanden kann (oder: daß der (einst) Erfolglose, (jetzt) Erfolg hat).
+83628	Meschenet wird {dich (?)} nicht dagegen (wörtl.: gegen sie, d.h. gegen all dies) festlegen, bis auf das Festlegen der Atemluft an seine Nase.
+83629	Der ?Vorsteher Weri.?
+83630	"Wie schön ist es doch zu sehen", sagt Isis, "wie befriedigend ist es doch zu schauen", sagt Nephthys, "auf Vater Pepi Neferkare, wie er aber zum Himmel emporsteigt unter den Sternen, ⸢den Nicht⸣-[Untergehenden], wobei Pepi Neferkare's Kraft auf ihm, der Schrecken vor Pepi Neferkare neben ihm und Pepi Neferkare's Zauber zu seinen Füßen ist."
+83631	Pepi Neferkare geht damit zu seiner Mutter Nut, Pepi Neferkare steigt auf ihr hinauf in diesem ihrem Namen 'Leiter'.
+83632	Die Götter, die zum Himmel gehören, werden sich zu dir bringen (?) und sie werden dir die Götter vereinigen, die zur Erde gehören, damit du mit ihnen zusammen bist und [auf] ihren ⸢Armen⸣ gehst.
+83633	Die Bas von Pi werden dir gebracht werden und die Bas von Hierakonpolis werden für dich vereinigt werden.
+83634	Du bist es, der [ihn] töten wird.
+83635	Du bist etabliert gegen ihn als Dauernder des Wildstiers.
+83636	Spruch, um zu veranlassen, daß NN sich umdrehe, um zu [...] Erde
+83637	[Von] NN, gerechtfertigt, zu sp[rechen]:
+83638	Ich bin der (göttliche) Löwe, der mit dem Bogen (bewaffnet) herausgeht.
+83639	Ich habe gefangen genommen.
+83640	(Ich) habe dem Horusauge nachgeeifert (zu) dieser Zeit, da ich angekommen bin.
+83641	"Dreh dich um, willkommen!"
+83642	{"Oh 'Der sich zur Ruhe beben hat'!"}
+83643	〈"Oh 'Der, dessen Ba sich am Himmel niederläßt, (denn) seine Feinde sind gefallen'!"〉
+83644	"Die 'Herrin von Waset (Theben)' ist willkommen (gekommen in Frieden) 〈in diesem ihrem Namen der 'Hathor, Herrin von Waset (Theben)'〉!"
+83645	"〈Willkommen ist (gekommen in Frieden)〉 Tait in diesem ihrem Namen der 'Herrin von Hetpet', die nach vorn gekommen ist, um die Frevler niederzuwerfen in diesem ihrem Namen der 'Hathor, Herrin von Nini-Nisut (Herakleopolis)'!"
+83646	"Die 'Goldene' ist willkommen (gekommen in Frieden) in diesem ihrem Namen der 'Hathor, Herrin von Ineb' (Memphis)!"
+83647	"(Dann) erglänzt 〈die 'Goldene'〉 an der Seite ihres Vaters in diesem ihrem Namen der Bastet!"
+83648	"Macht hat Hathor über die Frevler an ihrem Vater in diesem ihrem Namen der Sachmet!"
+83649	"Macht hat 'die Schöne' über ihre Schönheit in diesem ihrem Namen der 'Herrin von Imau' (Kom el-Hisn)!"
+83650	"Myrrhe ist auf 〈dem Scheitel〉 ihres Haares in diesem ihrem Namen der Neith!"
+83651	Zu rezitieren: 16 Mal!
+83652	Vorsteher der Priester ..., ein von seinem Herrn Geliebter ..., Vorsteher der edlen Stätten des Palastes ... Neb-kau-Hor.
+83653	Der Vornehme des Königs Pepi.
+83654	... die er [liebt], ... N[ofretete], sie lebe und sei [jung?] für immer und ewig.
+83655	... Merit[aton], die die große königliche Gemahlin Nofretete, sie [lebe] für immer und ewig, geboren hat.
+83656	... [Meket]aton, die die große königliche [Gemahlin] Nofretete, sie lebe für immer, [geboren] hat.
+83657	Die leibliche [Königstochter], die er liebt, Anchesenpaaton, die die große königliche Gemahlin Nofretete, sie lebe für immer, geboren hat.
+83658	Die leibliche [Königstochter], die er liebt, Neferneferuaton, die Kleine, die die große königliche [Gemahlin] Nofretete, sie lebe für immer, geboren hat.
+83659	$šnṯ$-Schlange, Teti kann nicht geschmäht/bekämpft werden.
+83660	Teti's Sykomore ist Teti's Sykomore.
+83661	Wen Teti auf seinem Weg findet, den ißt er für sich auf Stück für Stück(?).
+83662	War-Gefäß - 23 (Stück)
+83663	A[⸮_?]-Gefäß - 2 (Stück)
+83664	Mendjem-Korb - [?] (Stück)
+83665	Djenit-Korb - 2 (Stück)
+83666	Empfangenes für eine Spende (im) Regierungsjahr 4, Monat 1 der Winterjahreszeit im Sonnenheiligtum des Neferirkare.
+83667	Entnommen aus dem Ballen-Magazin:
+83668	Für dich sei die Straussen-Feder 〈für?〉 die Augen, damit dein Gesicht nicht ohne sie - die Straßenfeder - ist.
+83669	Der Aufseher derer, die zum Palast gehören, Priester des Niuserre und Versorgter bei seinem Herrn Hemu.
+83670	Du bist der mächtigste Gott von allen Göttern.
+83671	Das Auge ist an deinem Kopf hevorgekommen als Oberägyptische, Horus hat dir sein Auge an deine Stirn gegeben als oberägyptische Zauberreiche.
+83672	Das Auge ist an deinem Kopf hervorgekommen 〈als〉 Unterägyptische, 〈...〉 (?).
+83673	Du bist als König von Unterägypten erschienen und Horus und Thot haben sich dir zugesellt als die beiden Brüder des Königs von Unterägypten.
+83674	Du bist als König von Ober- und Unterägypten erschienen, denn(?) du hast Macht über alle Götter und ihre Kas.
+83675	Du bist Gebs Sohn, du wirst nicht sterben.
+83676	Macht gehört dir, Osiris Neith.
+83677	Ba(-Macht) gehört dir, Osiris Neith.
+83678	Du bist mächtig und wirst deine Feinde vertreiben.
+83679	Osiris Neith, sei zufrieden!
+83680	Horus, der ich bin (?), hat dir gegeben.
+83681	Osiris Neith, sei damit zufrieden!
+83682	Ich(?) habe (es) dir gegeben, damit du dadurch sehen kannst.
+83683	Du bist zufrieden geworden (?), (denn) er hat dir deinen Kopf gegeben.
+83684	Das Bringen des Totenopfers aus den Dörfern der Totenstiftung an allen Festen, täglich, ewiglich.
+83685	Atum ist der, der als ... entstand in Heliopolis.
+83686	Mögen sie sich diesen Pepi zwischen sich setzen.
+83687	Mögen sie diesen Pepi unter die Götter an die Spitze des Opfergefildes setzen.
+83688	Möge dieser Pepi zum Himmel emporsteigen, möge dieser Pepi zur Erde hinabsteigen, um des Lebens willen in Ewigkeit.
+83689	Unter (füg dich) den Menschen Mutterkuh!
+83690	... ein von seinem Herren Geliebter, Nefer-hetepu.
+83691	Der, welcher bei mir ist, rudere [kräftig]!
+83692	Das Überwinden des Sees seitens der [Rinder](herde).
+83693	Das Abwehren des Todes seitens des Hirten.
+83694	[...]; es werde ins Wasser gegeben.
+83695	Du mögest morgens früh aufstehen, um es zu mischen.
+83696	Es werde mit Stoff durchgeseiht [...]
+83697	Die Dinge stehen/stoppen(?) nicht(?) [...]
+83698	[Wenn du untersuchst] ihren Unterleib, und du es findest [...]
+83699	Zu tun, wie es (in) dieser Halle der Doppelten Maat geschieht, indem er (ein Mann) rein und sauber ist, bekleidet mit einem neuen Gewand und mit weißem Schuhwerk beschuht, seine Augen mit grüner und schwarzer Schminke geschminkt und mit bestem Myrrhen gesalbt, nachdem er Brot, Bier, Rinder, Vögel, Weihrauch auf dem Feuer, Gemüse und einen Opferstrauß dargebracht hat.

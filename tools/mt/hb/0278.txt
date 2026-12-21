@@ -1,0 +1,100 @@
+27800	[O du Neith!]
+27801	als Gabe des Osiris NN, gerechtfertigt
+27802	Hem-Re.
+27803	Sei willkommen bei Osiris!
+27804	Er möge bestattet sein in der westlichen Begräbnisstätte indem er sehr schön alt ist.
+27805	〈seine〉 beiden Federn sind wie (die) ein(es) $gmḥs.w$-Raubvogels.
+27806	Du stehst entfernt von ihm.
+27807	Du gehörst nicht zu ihnen.
+27808	Du wirst nicht unter ihnen sein.
+27809	Was getan wurde, ruht getan und was befohlen wurde, befohlen. (?)
+27810	Zum Himmel, zum Himmel, zum Großen Sitz, unter die Götter!
+27811	Horus hat veranlaßt, daß die Götter sich mit dir vereinigen, daß sie sich zu dir gesellen in deinem Namen '$snw.t$-Kapelle'.
+27812	Nähere dich Horus;
+27813	begib dich zu ihm.
+27814	Horus hat sich dir angeschlossen, er kann sich nicht von dir trennen; er hat dich belebt.
+27815	Beeil dich, empfang dir seine Rede und sei mit ihr zufrieden!
+27816	Er hat dir die Götter zusammengeholt, ohne daß einer unter ihnen ist, der sich von ihm entfernen könnte.
+27817	Vereinige dich (?) mit denen seines Leibes, denn sie haben dich liebgewonnen.
+27818	Horus hat für seinen Ka, der du bist, gehandelt, damit du zufrieden seist in deinem Namen 'Zufriedener Ka'/'Ka, der ruht'.
+27819	"Laßt ihn gesund sein! Laßt ihn am Leben sein! Laßt mich ihn gesund wiedersehen und ihn umarmen!"
+27820	Sei Schreiber!
+27821	Der Phylenschreiber Achet-hetepu.
+27822	Ein Opfer, das Osiris an all seinen Plätzen gibt:
+27823	Er möge geleitet durch seine Kas.
+27824	Sein Arm/Urkunde möge empfangen werden durch den Großen Gott.
+27825	Er möge geleitet werden auf den heiligen Wegen des Totenreiches sehr friedlich durch den Großen Gott.
+27826	Wie es fest ist, bin ich fest.
+27827	Wie es lebt, lebe ich.
+27828	Der einzige Freund (des Königs), Vorlesepriester und Hüter des Geheimnisses, der Versorgte beim großen Gott Heri-meru.
+27829	Sei/werde ein Schreiber!
+27830	Re wird sich auf dich stützen im Horizont.
+27831	Möge sie dir dein Herz kühlen in deinem Leib, im Haus deines Vaters Anubis.
+27832	nbs-Brot, [...];
+27833	Brot-Hälften, [...];
+27834	Du sollst ihm die vereinten Wasser reichen/herbeitragen, die in dir sind, und du sollst ihm die vereinten Wasser reichen/herbeitragen, die in dir entstehen werden.
+27835	Du sollst ihm Brot und Bier reichen/herbeitragen, die in dir sind, du sollst ihm Brot und Bier reichen/herbeitragen, die in dir entstehen werden.
+27836	Die Türen, die auf dir sind, stehen still wie 'Pfeiler seiner Mutter'.
+27837	Sie werden sich nicht für die Westlichen öffnen.
+27838	Sie werden sich nicht für die Nördlichen öffnen.
+27839	Sie werden sich (aber) für Horus öffnen.
+27840	Er ist es, der sie errichtet hat.
+27841	Du sollst nicht auf die Östlichen hören.
+27842	Du sollst nicht auf die Südlichen hören.
+27843	Ein Opfer, das der König und Osiris Chontamenti, der große Gott, der Herr von Abydos, geben.
+27844	Christusdorn-Früchte des Sebekhotep, des Sohnes der Idut-i
+27845	Der Gärtner holt 〈Wasser〉 mit dem Tragejoch;
+27846	Die leibliche Königstochter, die er liebt, Meketaton, die die große königliche Gemahlin, Nofretete, sie lebe für immer und ewig, geboren hat.
+27847	Stets geht er bei Tag hinaus.
+27848	Dann ist er wie einer von ihnen.
+27849	Diese Buchrolle ist etwas wahrhaftig sehr Geheimnisvolles.
+27850	Der ... Scheschi.
+27851	Ein Opfer, das der König gibt, ein Opfer, das Anubis, der vor der Gotteshalle ist, gibt :
+27852	Der Verwalter des Königsvermögens Kai-dewau.
+27853	Er spricht mit den Wels.
+27854	Möge ich die Unterwelt öffnen!
+27855	Möge ich meinen Vater Osiris sehen!
+27856	Das Herbeibringen der Sachen.
+27857	Worte-sprechen:
+27858	"Du bist Horus, Osiris' Sohn.
+27859	Du bist Gebs Nachkomme."
+27860	Eine Mitteilung darüber ist dies.
+27861	Eine Mitteilung an den Herrn, l.h.g. ist es.
+27862	Greif du, welcher bei mir ist, doch zu!
+27863	Du lebst.
+27864	(Es ist) ihm zugehörig.
+27865	Komm und sieh deinen Sohn, dem der (Gau) Großer Schwarzer dient, dem die $wrr.t$-Krone dient.
+27866	Festduft-Öl, Hekenu-Öl, Sefetj-Öl, Nechenem-Öl, Tewaut-Öl, Bestes des Koniferen-Öls, Bestes des libyschen Öls.
+27867	Deinem Haus(halt) geht es ausgezeichnet.
+27868	Mache dir um sie keine Sorgen (wörtl.: setze dein Herz nicht hinter sie)!
+27869	Variante: Das sind Ewigkeit und Unendlichkeit.
+27870	Ich bin einer, der zu euch geworden ist.
+27871	"Komm doch!
+27872	Da umarmte dort einer den anderen.
+27873	Das ist die Entstehung seines Namens "Kater".
+27874	Es ist der Schlächter des Osiris.
+27875	Ich werde nicht in ihre Kessel fallen.
+27876	Variante: "Gewalttätiger" ist sein Name.
+27877	Variante: "Der über seiner Angelegenheit ist" ist sein Name.
+27878	Millionen beugen meinetwegen ihre Arme.
+27879	Ich bin Uto, Herrin des verzehrenden Feuers.
+27880	[$dp.t$-Brot, 4.]
+27881	Osiris NN, gerechtfertigt ist Horus.
+27882	Nimm (oder: sieh?) das Horusauge, das er zugewiesen hat.
+27883	$npꜣ.t$-Kuchen, 2 Portionen.
+27884	Einziger Freund (des Königs), Hüter des Diadems, Leiter der Friseure des Palastes, der von seinem Herrn Geliebte Tjy.
+27885	Hüter des Geheimnisses des Morgenhauses, der Vorsteher des Teiches Tjy.
+27886	Oberhaupt von El-Kab, Vorlesepriester, Hüter des Geheimnisses, der Liebling seines Herrn Tjy.
+27887	Nun war es so, daß er stromaufwärts auf dem Weg zur Residenzstadt war, um ihn in die Schreibschule (wörtl.: Lehrzimmer der Schrift) zu bringen (wörtl.: geben) unter die Kinder der hohen Beamten, die an der Spitze der Residenzstadt waren.
+27888	Siehe, (es) gibt nichts Besseres als das Schreiben.
+27889	Ich werde dafür sorgen, daß du das Schreiben 〈mehr〉 liebst als deine Mutter.
+27890	Es ist nämlich wichtiger als jeder (andere) Beruf.
+27891	Ich kann keinen Bildhauer mit einer Botschaft (beauftragt) feststellen.
+27892	[nXnm-Öl, 1];
+27893	twAwt-Öl, [1];
+27894	(Personenangaben bezüglich der Dienste auf der) Prozessionsbarke.
+27895	Isched-Früchte des Chen-wj-zau-i
+27896	Ein Opfer, das der König gibt, ein Opfer, das Osiris 〈〈gibt〉〉:
+27897	Osiris, der Herr von Abydos
+27898	Zieht den Wein!
+27899	Zieht zu mir!

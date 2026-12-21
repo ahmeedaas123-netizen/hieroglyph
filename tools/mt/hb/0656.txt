@@ -1,0 +1,100 @@
+65600	Ein Langhornrind, zum Stall gehörig.
+65601	Ein Jungtier des Langhornrindes, zum Stall gehörig.
+65602	Der [--zerstörte Titelreihe--] und [Leiter der] Friseure [Ni-kau-nesut].
+65603	[Personennamen:] Meru-ka; Totenpriester Iti --Zerstörung--
+65604	Wasser [der Wasserspende];
+65605	Hknw-Öl und sfT-Öl;
+65606	zwei Beutel mit grüner Augenschminke (und mit) schwarzer Augenschminke;
+65607	[Weihrauch]  (aufs) Feuer (?), eine Opferplatte; das Totenopfer geben;
+65608	Opfergabe des Königs, befindlich in der breiten Halle;
+65609	Sns-Gebäck für das Frühstück;
+65610	ein Dwjw-Krug für das Frühstück;
+65611	zwei Näpfe mit Wasser;
+65612	Frühstück: Sns-Gebäck(und) ein Dwjw-Krug;
+65613	wt-Brot;
+65614	rtH-Brot;
+65615	zwei HTA-Brote;
+65616	zwei nHrw-Brote;
+65617	jm-tA-Brot;
+65618	xnf-Kuchen;
+65619	Hbnnwt-Brot;
+65620	ASr-Brot;
+65621	qmHw-Brot;
+65622	vier jdAt-Brote gib hinter dich, Totenpriester!;
+65623	Seine Tochter Henutes.
+65624	Der Priester des Niuserre und Versorgte beim großen Gott Inpu-hetepu.
+65625	Der Priester des Anubis, der von der Gotteshalle der Wadjet, und Balsamierer Inpu-hetepu.
+65626	Ein Opfer, das der König (und) Osiris, der Vorderste der Westlichen, der große Gott, Herr von Abydos, gibt.
+65627	Ein Opfer für sie, das der König gibt und ein Opfer, das Anubis gibt, täglich.
+65628	Der Sem-Priester, Leiter aller Schurze, Güterverwalter von Dep (und der Wirtschaftsanlage) Seba-Hor-chenti-pet, der Leiter derer, in denen die Götter sind(?), Cheni.
+65629	... der Versorgte bei Anubis, der auf seinem Berg ist, Seschem-nefer.
+65630	Ich stoße durch deine Sohle.
+65631	Ein neues Des-Gefäß ist es, weil du schön nach oben kommst.
+65632	Buchrolle, um einen Ach beim Herzen des Re auszuzeichnen, veranlassen, daß er bei Atum mächtig sei, ihn bei Osiris groß sein lassen, sein Ansehen bei der Neunheit veranlassen.
+65633	Man führe (es) aus am zweiten und sechsten Monatstag, am Uag-Fest, am Thot-Fest, am Geburtstag des Osiris (1. Epagomene), am Sokar-Fest und der Nacht des 〈H〉aker-Festes.
+65634	Du sollst es stets tun, ohne zuzulassen, daß irgendjemand zuschaut außer deines wirklich Vertrauten und des Vorlesepriester, der dich begleitet, ohne zuzulassen, daß jemand anderer zuschaut, und ohne einen Diener, der von draußen hereinkommen könnte.
+65635	Der "Verklärte", für den man dies ausführt, dessen Ba geht stets mit den Lebendigen heraus.
+65636	Stets ist er machtvoll unter den Göttern, die ihn nicht abwehren.
+65637	Diese Götter, sie umringen ihn, indem sie ihn als einen der ihren anerkennen.
+65638	Er wird dich wissen lassen, was im Licht geschieht.
+65639	Du sollst nicht viele Worte darüber verlieren ("keine Menge von Sprüchen zulassen")!
+65640	Es sei denn, du bist zusammen mit einem wirklich Vertrauten.
+65641	Etwas millionenfach wirklich Bewährtes.
+65642	Gebe er (Min) dir Gunst und Beliebtheit.
+65643	Bedenke doch, was ich dir sagte: 'Es gibt keine Frau', (da) ich vereinigt bin mit dir.
+65644	Der Höfling (und) [leibliche] Königs[sohn Seschat]-hetepu.
+65645	Die [Verwalterin des] Königs[vermögens] Meret-ities.
+65646	Tausend an Brot, tausend an Bier (und) Rind.
+65647	Tausend an Kleidung, tausend an Alabastergefäßen (und) Geflügel (und) weiße Säbelantilope.
+65648	1 (mal) Wasser-Libation, 1 (mal) Weihrauch-Feuer, 1 (mal) Festduftöl, 1 (mal) Hekenu-Öl, 1 (mal) Sefetj-Öl, 1 (mal) Nechenem-Öl, 1 (mal) Tewaut-Öl, 1 (mal) das Beste des Koniferen-Öls, 1 (mal) 〈〈das Beste〉〉 des libyschen Öls, 1 Beutel grüner Augenschminke, 1 〈〈Beutel〉〉 schwarzer Augenschminke, 2 (mal) Stoffstreifen-Paar, 1 (mal) Weihrauch-Feuer, 1 (mal) Wasserspende (mit) zwei (Duft-)Kügelchen, Opferplatte, 2 (mal) ein Königsopfer, 2 (mal) ein Königsopfer im Hof,  hinsetzen! 1 (mal), 1 (mal) Frühstücksgebäck, 1 (mal) Djuju-Getränkekrug, 1 (mal) Wet-Brot ...
+65649	1 (mal) Frühstücks-Getränkekrug, 1 (mal) Wet-Brot, 1 (mal) Retech-Brot, 2 (mal) Hetja-Brot, 2 (mal) Neheru-Brut, 4 (mal) Depet-Gebäck, 4 (mal) Pezen-Gebäck, 4 (mal) Schenes-Gebäck, 4 (mal) Imi-ta-Brot, 4 Portionen Chenefu-Kuchen, 4 Portionen Hebenenut-Brot, 4 (mal) Qemehu-Qema-Brot, 4 (mal) Idat-Brot hinter dir, 4 (mal) Paut-Kuchen, 4 (mal) Ascher-Brot, 4 Portionen Zwiebeln, 1 Schenkel, 1 Iwa-Fleischstück, 1 Zechen-Fleischstück, 1 Sut-Fleischstück, 1 Fleischstück von der Rippe, 1 (mal) Grillklein, ...1 (mal) ...
+65650	2 (mal) Schauit-Kuchen, [2] Portionen Nepat-Kuchen,  [2] Portionen Getreidespeise, [2] Djeseret-Bier, 2 Portionen fermentiertes Djeseret-Bier, 2 Portionen Bier, 2 Portionen Chenemes-Bier, 2 Portionen Sechepet-Getränk, 2 Djuju-Krüge Sescher-Opfergabe, 2 Portionen Feige, 2 Portionen Wein, 2 Abesch-Krüge Wein, 2 Portionen Wein, 2 Portionen Wein, 2 Portionen Wein, 2 Portionen Hebenenut-Brot, 2 Portionen Chenfu-Kuchen, 2 Portionen Isched-Frucht, 2 Portionen weiße Sechet-Körner, 2 Portionen frische 〈〈Sechet-Körner〉〉, 2 Portionen Emmer-Röstlinge, 2 Portionen Korn-Röstlinge, 2 Portionen Babat-Körner ...
+65651	[...] Schu.
+65652	Werde daran gegeben 4 Tage lang.
+65653	Werde {{fein}} zermahlen;
+65654	werde durch Tücher geseiht (?);
+65655	Wachs: 1, Fett: 1, Olivenöl: 1, Honig: 1, Johannisbrot: 1, Gerste, vollständig ausgeglüht: 1.
+65656	(Die Wunde) werde darüber verbunden 4 Tage lang.
+65657	Ein anderes (Heilmittel) für Wundsekret, (wenn) es sich anhäuft:
+65658	Wachs: 1, Öl/Fett: 1, Fett: 1.
+65659	Weihrauch: 1, Johannisbrot: 1, Rinderfett: 1.
+65660	Heilmittel für eine Wunde am ersten Tag:
+65661	Wenn sie sich aber wegen ihres Wundsekrets verschließt, so sollst du sie mit Steinbockfett, $sfṯ$-Öl und zerriebenen $tḥwꜣ$-Pflanzen verbinden.
+65662	Nachdem sie sich verschlossen hat, sollst du eine Salbe zum Stärken der Gefäße 〈herstellen〉.
+65663	(Die Wunde) werde darüber verbunden, so dass er gesund wird.
+65664	(Die Wunde) werde darüber verbunden, bis ihre Öffnung aufgeht (und) bis sie verfault.
+65665	Werde vermengt.
+65666	Ein anderes Heilmittel für eine Schwellung (?) an einer Wunde:
+65667	Blätter der Dornakazie: 1
+65668	Werde an die Wunde gegeben.
+65669	Das ist das Beseitigen einer Schwellung (?).
+65670	Was zu tun ist gegen eine Wunde auf der Brust:
+65671	Werde an die Brust gegeben.
+65672	(Diese) werde darüber verbunden.
+65673	Was zu tun ist gegen eine Wunde am Nacken:
+65674	Unterägyptisches Salz: 1, $ꜥfꜣ$-Pflanzen: 1.
+65675	Werde mit Öl/Fett zermahlen.
+65676	Kot, Gerste.
+65677	Gerste, gekocht: 1, Johannisbrot: 1, Weihrauch: 1, Öl/Fett: 1.
+65678	Ein anderes (Heilmittel) zum Wachsenlassen der Haut:
+65679	Werde an die Öffnung des Wundsekrets (d.h. wohl: an die mit Wundsekret verschlossene Öffnung der Wunde) gegeben.
+65680	Brot von Christdornfrüchten.
+65681	Werde mit Wasser gekocht.
+65682	(Die betroffene Stelle) werde darüber in angenehmer Wärme verbunden.
+65683	Johannisbrot, Unterägyptisches Salz.
+65684	Werde mit Harn gekocht.
+65685	Werde daran (d.h. an das Sekret) gegeben.
+65686	Gummiharz: 1, Natron: 1, Blätter der Dornakazie: 1.
+65687	(Die Wunde) werde damit gesalbt.
+65688	Fett der Ziege: 1, Wachs: 1, Duftharz: 1, Kampferholz: 1, frisches Olivenöl: 1.
+65689	Werde an das Wundsekret gegeben, so dass er gesund wird.
+65690	Kot vom Menschen, zermahlen mit Bodensatz von süßem Bier, $sfṯ$-Öl, Honig.
+65691	Ein anderes (Heilmittel zum) Lindern von Wundsekret:
+65692	Vollständige (d.h. Nicht ausgenommene) Buntbarsche: 7, Johannisbrot: 1, Wachs: 1, Fayence: 1, Honig: 1.
+65693	Worte zu sprechen: (Ich) habe dir alle Freude gegeben.
+65694	their gods shall not accept their white bread.
+65695	I am one great of the great festive offering.
+65696	I built the house of (my) father, I renewed every offering of Siut.
+65697	one (of whom) the two lands know that his counsels are excellent, ⏎ one whose praise the people are acquainted with, ⏎ whose reputation the Lord of the Two Lands created, ⏎ one efficient of conduct when he is sent, ⏎ possessor of praise under any account.
+65698	Wasser der [Wasserspende], [...];
+65699	Weihrauch (aufs) [Feuer], [...];

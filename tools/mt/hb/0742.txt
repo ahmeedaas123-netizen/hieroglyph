@@ -1,0 +1,100 @@
+74200	Ich habe bewirkt, was für mich der bewirken wird, der gehandelt hat, so daß ich fröhlich bin (?).
+74201	Ich habe die "Stärke"/den Wsr-Stab ergriffen.
+74202	Ich habe Hotep angekündigt.
+74203	Im Opfergefilde sein.
+74204	Ich bin dorthin gekommen.
+74205	Mein Ba ist hinter mir.
+74206	Meine Nahrung ist vor mir.
+74207	Herrin Beider Länder, festige meinen "Zauber"!
+74208	Ich habe mich an das erinnert, was ich von ihm vergessen hatte.
+74209	Ich bin lebendig.
+74210	Es gibt keinen verwundeten (Körperteil) an mir.
+74211	Es gibt kein verwundetes (Glied) an mir.
+74212	Ich habe Freude bewirkt.
+74213	Mögest du meinetwegen zufrieden sein!
+74214	Mögest du mein Sperma versammeln(?).
+74215	Ich habe Luft empfangen.
+74216	Hotep zu sein, der Herr der Atemluft.
+74217	Ich bin in dich (Gefilde/Stätte) gekommen.
+74218	Ich habe mein Haupt entblößt.
+74219	Re schloß die Augen.
+74220	Und ich bin erwacht.
+74221	Ich habe die Hesat-Kuh (=Himmelsgewässer) beschienen.
+74222	Ich ruhe des Nachts.
+74223	Das ist seine Ration(?).
+74224	Große Stadt, in dich bin ich gelangt.
+74225	Ich werde Überschwemmung zuweisen.
+74226	Ich werde Frischwasser herleiten.
+74227	Ich bin dieser einzigartige, hohe Stier aus Lapislazuli, der Herr des Gefildes, Gottes-Stier.
+74228	Sirius hat zu mir zu ihren (nächtlichen) Zeiten gesprochen.
+74229	Schwemmland, zu dir bin ich gelangt.
+74230	Möge ich eine Mahlzeit essen!
+74231	Möge ich über meine Filets verfügen!
+74232	Ich gürte mich mit meinem sjꜣ.t-Kleid, gleich Re, der im Himmel ist, dem die Götter folgen.
+74233	Ich bin ein Gefolgsmann des Re, die im Himmel sind (sic, Pl., die Gefolgsleute).
+74234	Hotep zu sein.
+74235	Herrin Beider Länder, ich bin zu dir gelangt.
+74236	Ich bin ein Fänger, der für sich Gutes ißt.
+74237	Ich habe meinen Vater gesehen.
+74238	Ich habe meine Mutter erkannt.
+74239	Möge ich (meinerseits) begatten!
+74240	Möge ich die Schlangen fangen!
+74241	Wenn er erntet, pflüge ich.
+74242	Und ich ernte.
+74243	Hesat-Kuh, ich bin zu dir gelangt.
+74244	Abwehrender aus Lapislazuli, möge ich den Winden der Neunheit folgen!
+74245	Großer, gib mir meinen Kopf!
+74246	Ich habe den Kopf des Horus angefügt, mit lapilazulifarbenen Augen, indem (es) nach seinem Wunsch getan ist.
+74247	"Reiche", ich bin zu dir gelangt --- zum Dach des Gebäudes.
+74248	Ich habe Hu geboren.
+74249	---
+74250	Mein Sinn ist wachsam.
+74251	Mein Haupt ist mit der Weißen Krone versehen.
+74252	Ich werde die "Oberen" leiten.
+74253	Ich werde die "Unteren" gedeihen lassen.
+74254	Ich bin der Stier, der Herr der Götter, der (im) "Türkis" (Himmel) entlanggeht.
+74255	Gerste, Emmer, Gottesgau, ich bin zu dir gelangt.
+74256	Wehre mich nicht ab!
+74257	Ich habe das Unwetter aufgehoben.
+74258	Ich habe die Stimme erhoben.
+74259	Ich habe Lobpreis gespendet.
+74260	Hotep zu sein, als Herr des Gefildes
+74261	Atemluft weht zu seiner Nase
+74262	Horus über* seinem Gefilde
+74263	"Blutrotes", "Schwemmland", "Herrin Beider Länder"
+74264	Kas der "Verklärten"
+74265	Es gibt keine Fische darin.
+74266	Es gibt keinerlei Kriechtiere darin.
+74267	Seine Länge ist die Länge des Himmels.
+74268	pflügen
+74269	An offering which the king gives (and) Osiris, Lord of Busiris, the great god, Lord of Abydos: May he give an invocation offering (of) bread, beer, bulls, fowl, alabaster, linen, and all good and pure things of which the god lives
+74270	I came out of my city, I descendend from my nome.
+74271	I did not order beating from (?) my (?) man.
+74272	Funerary meal.
+74273	--Zerstörung-- jene [Schrift?] für die Kunstfertigkeit des verklärenden Vorlesepriesters, gemäß seinem verklärt Sein,  (und) der den Opferbedarf der Opferausstattung täglich macht.
+74274	[--Zerstörung--] Nekropole.
+74275	[--Zerstörung--] Versorgter beim großen Gott.
+74276	Butischer (Wein), 2 Portionen.
+74277	Ein Opfer, das der König gibt, ein Opfer, das Anubis, der vor der Gotteshalle ist, der Imiut (Anubis), gibt:
+74278	Wenn ich sehe, dass du mir beistehst, dann werde ich dir ein Men-Maß von Zermet-Getränk aus Qadi (Kilikien)  geben, und ebenso einen Dez-Maß(?) Bier und ebenso meinen ... Mann mit(?) ... und Weißbrot ...
+74279	... der Würdige Set-kai.
+74280	Gurken und Wein; Rosinen; Christdorn-Frucht, Isched-Frucht.
+74281	Ach, möget ihr veranlassen zu opfern!
+74282	Sie möge worfeln für Anubis.
+74283	Ein zu ihrer ober- und unterägyptischen Tenne Gehöriger.
+74284	Sie hat nach ihrem Leopardenfell geschaut.
+74285	He, das Verborgene ist für Gott!
+74286	(Wein) aus Pelusium, [2] Portionen.
+74287	Der Verwalter des Königsvermögens ... Wab-Priester [des Königs] ... Aktenschreiber des Königs in (dessen) Angesicht ... Schreiber ...
+74288	Ein... von Wacholderbaum(holz).
+74289	Der Einzige Schmuck des Königs (Titel) Tjeteti.
+74290	[...] sein(?) Harn [...]
+74291	Möge Pharao, er lebe, sei heil und gesund, gesund sein!
+74292	O Aton, führe ihn der Ewigkeit zu, (nämlich) den Wa-en-Re, der mit seinem Ka erschafft!
+74293	O vollkommener Herrscher, der Denkmäler für seinen Vater erschafft, möge er es für immer und ewig wiederholen, o guter Herr!
+74294	(So sagen) die Polizisten von Achetaton.
+74295	Möge er Millionen von Generationen entstehenlassen, denn er ist wie Aton ewiglich!
+74296	Der Vorsteher der Aufträge der Gottesopfer in den beiden Häusern Iren-Ptah.
+74297	Der Versorgte bei Osiris Iren-Ptah.
+74298	Der Kammerdiener des Königs, Scheschi.
+74299	Der Königsnoble und Vorsteher der Dolmetscher Intef.

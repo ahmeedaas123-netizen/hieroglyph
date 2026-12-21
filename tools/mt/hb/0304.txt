@@ -1,0 +1,100 @@
+30400	Spruch, um nach Rasetjau zu gelangen:
+30401	In der Reinheit des Osiris ist mir von den Mumiengestaltigen Ach-Macht verliehen.
+30402	Möge ich in Rasetjau ein hohes Alter erlangen!
+30403	Ich wurde über die Stätten des Osiris geführt.
+30404	Der Versorgte beim großen Gott, der Aufseher der Totenpriester Ni-su.
+30405	... der tut was sein Herr lobt ...
+30406	Halte nach Steuerbord zum [schön]en Westen!
+30407	Das ist ein guter Anfang.
+30408	Kapitän der Schiffsmannschaft ...
+30409	Der Aufseher der Ser-Beamten, der Prospekteur Kaj
+30410	Er möge bestattet werden in der Nekropole...
+30411	Schenes-Gebäck für das Frühstück 1 (mal), Djuju-Krug 〈〈für das Frühstück〉〉 1 (mal), Wet-Brot 1 (mal), Retech-Brot 1 (mal), Hetja-Brot 2 (mal), Neheru-Brot 2 (mal), Depet-Gebäck 2 (mal), Pezen-Brot 4 (mal), Schenes-Gebäck 4 Portionen, Ta-imi-ta-Brot 4 (mal), Chenfu-Kuchen 4 (mal), Hebenenut-Brot 4 (mal), Kemechu-kema-Brot 4 (mal), 4 (mal) Idat-Brot hinter dir, Paut-Brot 4 (mal), Ascher-Brot 4 (mal), 4 Portionen Zwiebeln, Hepesch-Fleisch 1 (mal), [Iwa-Fleisch 1] (mal), Sechen-Fleisch [1] (mal), Swt-Fleisch 1 (mal), Rippchenfleisch 4 (mal), Grillklein 1 (mal), Leber 1 (mal), Milz 1 (mal), Hau-Fleisch 1 (mal), Brustfleisch  1 (mal), Graugans 1 (mal), Bläßgans 1 (mal), Spießente 1 (mal), Graugans 1 (mal), Taube 1 (mal);
+30412	Zif-Brot 1 (mal), Schaut-Kuchen 2 (mal), Nepat-Kuchen 2 (mal), Mezet-Speise 2 (mal), Dscheseret-Bier 2 Portionen, fermentiertes Dscheseret-Bier 2 Portionen, Henket-Bier 2 Portionen, Heket-Chenemes-Bier 2 Portionen, Sechepet-Bier 2 Portionen, Pecha-Bier 2 Portionen, 2 Sescheret-Krüge, Feigen 2 Portionen, Wein  2 Portionen, 2 Abesch-Weinkrüge, 2 Imti-Weinkrüge, 2 Senu-Weinkrüge, Chenfu-Kuchen ... Hamu-Wein 2 Portionen, [...], helle Sechet-Körner ..., frische Sechet-Körner..., Emmer-Röstgut 2 Portionen, Gersten-Röstgut 2 Portionen, Baba-Körner 2 Portionen, Christusdornenfrucht 2 Portionen, Christusdornfrucht-Brot 2 Portionen, ... 2 Portionen, jede süße Opfergabe 2 Portionen, jede Frischware 2 Portionen, jede Henket-Opfergabe und jede Brothälfte 2 Portionen, Auserwähltes des Besten des Opferst
+30413	Unas durchzieht Schu und er durchschreitet Aker.
+30414	Er küßt die Rote Krone, (er) den der Gott warf/schuf (?).
+30415	Unas ist der, der den Auftrag des Unwetters ausführt.
+30416	Ein anderer Spruch zur Fahrt in der großen Barke des Re.
+30417	Siehe doch, die Sterne sind in Heliopolis, das Sonnenvolk in Cheraha!
+30418	Spruch, um im Totenreich den Ka eines Mannes zufriedenzustellen.
+30419	Sei gegrüßt, Ka als(?) meine Lebenszeit!
+30420	Siehe, ich bin zu dir gekommen, erschienen, Ba-haft, stark und eingelassen.
+30421	Hole mir bḏ-Natron und Weihrauch!
+30422	Und jener böse Vorwurf, den ich gesagt haben sollte, jene zur Bosheit gehörende Sünde, die ich getan haben sollte, es gibt keinen, der mir sie anlastet ("gibt").
+30423	Denn ich bin ja jenes grüne wꜣḏ-Amulett, das an die Kehle des Re gehört.
+30424	Ich bin Denen im Horizont gegeben.
+30425	Sind sie frisch, bin ich frisch.
+30426	Sind sie frisch, ist mein Ka frisch.
+30427	Sind sie frisch, ist meine Lebenszeit frisch wie sie.
+30428	Mein Ka ist wie sie ernährt.
+30429	Der mit der Waage wägt, hoch ist seine Maat bis hin zur Nase des Re bei Tag.
+30430	Mein Ka, du sollst aus dir keinen Kopf und Arme machen (?).
+30431	Mir gehören ein sehendes Auge und hörende Ohren.
+30432	Ich bin doch kein Stier vom Schlachtvieh, (kein) Totenopfer!
+30433	Ich gehöre zu den Oberen der Nut.
+30434	$gw$-Gras: 1/8 (Dja), $šꜣšꜣ$-Früchte: 1/8 (Dja), "Haarfrüchte": 1/16 (Dja), Malachit: 1/64 (Dja), $shr.t$-Harz/-Halbedelstein: 1/32 (Dja), $psḏ$-Schoten: 1/32 (Dja), Honig: ein halbes $ꜥrq$-Maß (?).
+30435	Ein anderes (Heilmittel) zum Beseitigen der $ꜥꜣꜥ$-Krankheit/Einwirkung, (verursacht durch) einen Gott (oder) einen Toten, im Bauch eines Mannes:
+30436	Blätter der Dornakazie: 1/32 (Dja), Blätter des $ꜥr.w$-Baumes: 1/32 (Dja), $qꜣꜣ$-Früchte (?) des $ꜥr.w$-Baumes: 1/32 (Dja), Johannisbrot: 1/8 (Dja), Salz: 1/32 (Dja), Weintrauben: 1/8 (Dja), das Innere einer Süßwassermuschel: 1/32 (Dja), $šꜣšꜣ$-Früchte: 1/8 (Dja), $šꜣms$-Pflanzen: 1/16 (Dja), Honig: ein halbes $ꜥrq$-Maß (?).
+30437	$jns.t$-Pflanzen: 1/8 (Dja), Feigen: 1/8 (Dja), unterägyptischer Sellerie: 1/32 (Dja), $qsn.tj$-Mineral (?): 1/32 (Dja), Honig: 1/16 (Oipe = 4 Dja), Weintrauben: 1/32 (Dja), Erdmandeln: 1/32 (Dja), Brot von Christdornfrüchten: 1/16 (Dja), $jbw$-Pflanzen: 1/32 (Dja), Koriander: 1/16 (Dja).
+30438	Werde vor dem Schlafengehen getrunken.
+30439	Sellerie: 1/16 (Dja), $jbw$-Pflanzen: 1/32 (Dja), süßes Bier: 1/16+1/64 (Oipe = 5 Dja).
+30440	$jbw$-Pflanzen: 1/64 (Dja), Sellerie: 1/32 (Dja), $tḥwꜣ$-Pflanzen: 1/64 (Dja), süßes Bier: 1/32 (Oipe = 2 Dja).
+30441	$jns.t$-Pflanzen: 1/8 (Dja), Feigen: 1/8 (Dja), Sellerie: 1/16 (Dja), Ocker: 1/32 (Dja), $šꜣšꜣ$-Früchte: 1/8 (Dja), Honig: 1/32 (Dja), Wasser: 1/32 (Oipe = 2 Dja).
+30442	Weintrauben: 1/16 (Dja), Erdmandeln: 1/8 (Dja), Brot von Christdornfrüchten: 1/16 (Dja), $jbw$-Pflanzen: 1/16 (Dja), Sellerie: 1/32 (Dja), $jns.t$-Pflanzen: 1/16 (Dja), Wasser: 1/32 (Oipe = 2 Dja).
+30443	Sofort (wirksame) Mittel zum Beseitigen der $ꜥꜣꜥ$-Krankheit/Einwirkung, (verursacht) von einem Gott (oder) von einem Toten, (und zum Beseitigen) des Schlagens (?) einer jeden Sache:
+30444	Feigen: 1/8 (Dja), Wüstendatteln (?): 1/8 (Dja), Grütze vom $sw.t$-Emmer: 1/32 (Dja), Ocker: 1/32 (Dja), Wasser: 1/64 (Oipe = 1 Dja).
+30445	Feigen: 1/8 (Dja), Ocker: 1/16 (Dja), Gummiharz: 1/32 (Dja), Wasser: 1/32+1/64 (Oipe = 3 Dja).
+30446	Ein sofort (wirksames) Mittel zum Beseitigen (der Einwirkung) eines Toten im Rumpf, (zum) Beseitigen einer $ꜥꜣꜥ$-Krankheit/Einwirkung, (verursacht) von einem Gott (oder) einem Toten, (sowie) der Krankheitsauslöser (?) und des Schlagens (?) einer jeden üblen Sache:
+30447	Unterägyptischer Sellerie: 1/32 (Dja), Erdmandeln: ein viertel (Dja), geritzte Sykomorenfrüchte: 1/8 (Dja), Feigen: 1/8 (Dja), $mjmj$-Getreide: 1/64 (Dja), $šꜣšꜣ$-Früchte: 1/64 (Dja), Honig: 1/32 (Dja), Wasser: 1/32 (Oipe = 2 Dja).
+30448	Mehl von Erdmandeln: 1/8 (Dja), Feigen: 1/8 (Dja), Weintrauben: 1/8 (Dja), $jns.t$-Pflanzen: 1/16 (Dja), "Haarfrüchte": 1/16 (Dja), $gw$-Gras: 1/32 (Dja), Kreuzkümmel: 1/64 (Dja), Honig: 1/8 (Dja), Wasser: 1/32 (Oipe = 2 Dja).
+30449	Ocker: 1/32 (Dja), Gummiharz: 1/32 (Dja), Feigen: 1/8 (Dja), Weinbeeren/Rosinen: ein halbes Dja (?), Wüstendatteln (?): 1/8 (Dja), Grütze vom $sw.t$-Emmer: ein halbes Dja (?), Wasser: 1/32 (Oipe = 2 Dja).
+30450	Feigen: 1/8 (Dja), Grütze vom $sw.t$-Emmer: 1/8 (Dja), Honig: 1/8 (Dja), Ocker: 1/32 (Dja), Wasser: 1/16+1/64 (Oipe = 5 Dja).
+30451	Ein anderes (Heilmittel), ein sofort (wirksames) Mittel zum Kühlen des $ḥꜣ.tj$-Herzens:
+30452	Feigen: 1/8 (Dja), $jns.t$-Pflanzen: 1/8 (Dja), Ocker: 1/8 (Dja), Honig: 1/32 (Dja), Wasser: 1/32 (Oipe = 2 Dja).
+30453	Ein anderes (Heilmittel), ein sofort (wirksames) Mittel, zum ordnungsgemäßen Beseitigen einer $ꜥꜣꜥ$-Krankheit/Einwirkung im Rumpf und im $ḥꜣ.tj$-Herzen:
+30454	Mehl von $jbw$-Pflanzen: 1/64 (Dja), Mehl vom Koriander: 1/16 (Dja), süßes Bier: 1/64 (Oipe = 1 Dja).
+30455	$jbw$-Pflanzen: 1/64 (Dja), Koriander: 1/16 (Dja), $tḥwꜣ$-Pflanzen: 1/64 (Dja), $šꜣms$-Pflanzen: 1/16 (Dja), $mjmj$-Getreide: 1/16 (Dja), $šꜣšꜣ$-Früchte: 1/8 (Dja), Honig: ein halbes (Dja?).
+30456	Ein anderes (Heilmittel) zum Abwehren einer $ꜥꜣꜥ$-Krankheit/Einwirkung:
+30457	Werde darauf (d.h. auf die betroffene Stelle) gegeben.
+30458	'Der Vertraute (= Sänftenträger) geht langsam, wenn er (in der Sänftenprozession) auszieht.'
+30459	'Der Vertraute (= Sänftenträger) ist heil.'
+30460	'Der Vertraute (= Sänftenträger) ist gesund.'
+30461	... Chentischi an der (Pyramidenanlage) 'Die Vollkommenheit des Meryre dauert' ... der Würdige [...Qar.]
+30462	Er möge bestattet werden in der Nekropole, (nämlich) der Aufseher der Priester von (der Pyramidenanlage) 'Die Plätze des Teti dauern' und Vorsteher der Aufträge, der {{Kammerdiener des Königs Hesi}}.
+30463	Der Unteraufseher der Chentuschi am Palast und der tagtäglich von seinem Herrn Geliebte Imi-set-kai.
+30464	Ein Eselfüllen.
+30465	Feuer, 1;
+30466	Weihrauch, [1];
+30467	eine Wasserspende [...], [...];
+30468	setz dich!; ein Totenopfer, 1;
+30469	Sns-Gebäck für das Frühstück, 1, (und) ein Dwjw-Krug (für das Frühstück), 1;
+30470	Pepi Neferkare ist es, ⸢der übrig bleiben wird⸣.
+30471	Der Sem-Prieste und Leiter jedes Schurzes, der einzige Freund (des Königs) Cheteti.
+30472	Er hat Generationen über Generationen entstehen lassen, der vollkommene Herrscher!
+30473	Solange Aton aufgeht, dauert er ewiglich.
+30474	Re hat sich im Binsengefilde gereinigt, Horus hat sich im Binsengefilde gereinigt, (und auch) Pepi hat sich im Binsengefilde gereinigt.
+30475	Schu hebt diesen Pepi hoch.
+30476	Nut, gib ihm deine Hand!
+30477	--Zerstörung--  ... Idat-Brot hinter dir --Zerstörung-- jede Frischware, Bestes des Altars --Zerstörung-- Opferumlauf -- Zerstörung--.
+30478	Das Bringen des Kleinviehs ... (für) Pepy-anchu, der Mittlere.
+30479	Du wirst die Nacht in der Nachtbarke verbringen, du [wirst] in der Morgenbarke [aufwachen], denn du bist der, der auf die Götter (hinab)schaut; es gibt keinen Gott, der auf dich (hinab)schaut.
+30480	Vater, nimm Nemti-em-za-ef Merenre [mit dir] zu seiner Mutter Nut!
+30481	Mögen die Türflügel des Himmels für Nemti-em-za-ef Merenre geöffnet werden, mögen die Türflügel des Wassergebiets (des Himmels) für ihn aufgetan werden.
+30482	Ich* bin zu dir gekommen, da du befohlen hast, daß Nemti-em-za-ef Merenre an deiner Seite ⸢sitze⸣, neben $Dwꜣ.w$, im Horizont.
+30483	Er ist weggeflogen, Nemti-em-za-ef Merenre fliegt weg [von euch], (ihr) Menschen, wie Vögel (es tun).
+30484	Nemti-em-za-ef Merenre befreit seine Hände von euch wie eine Nilgans und er nimmt seinen Leib von euch fort wie eine Weihe.
+30485	Der Vornehme des Königs und Gutsvorsteher Id.
+30486	... (Versorgter bei dem Großen Gott o.ä.), Herr der Wahrheit.
+30487	Dein Wasser ist die Überschwemmung; deine Wasserspende ist die große Überschwemmung, die aus dir hervorgekommen ist.
+30488	Schweigt also und hört sie, diese Rede, die dieser Merire sagt, (nämlich) daß er verklärt sei an der Spitze der Verklärten, daß er mächtig sei an der Spitze der Lebenden und an der Seite Chontamentis sitzen werde.
+30489	Deine beiden Fladenbrote sind aus der Breiten Halle, deine beiden Rippenstücke von der Gottesschlachtbank.
+30490	Richte dich auf, empfange dir [dieses dein warmes] Brot und ⸢diese deine⸣ [warmen Biere], (die Biere) die aus deinem Haus kommen und (das Brot) das dir gegeben wird.
+30491	Das Bringen jeder schönen Sache des Anubi, der auf seinem Berge ist, für Nefer-seschem-Ptah, sein Kosename ist Scheschi.
+30492	Die Kanäle sind voll, die Wasserläufe fließen über - mit der Reinigung, die von Osiris kommt.
+30493	Das Herbeibringen eines Jungtieres des Langhornrindes zur Grabkammer.
+30494	[Geflügel] - 12 (Einheiten).
+30495	Die Handwerkerschaft des Kai-em-anch.
+30496	Der ... Güterverwalter von (der Anlage) Stern des Horus, Erster des Himmels, ... Priester von Horus-Anubis, der vor dem Haus des Geleites residiert, ... Vorsteher jeder Arbeit des Königs, ... Vorsteher aller Pflanzen, ... und Versorgte bei seinem Herrn Tjy.
+30497	Das Bringen der Gaben, der Frischware und jeder schönen Sache seitens der Totenpriester zu dem Senior-Verwalter der Provinz und Versorgten beim großen Gott Ptah-hetepu.
+30498	[1] Mal vorhanden
+30499	Der Herr der Beiden Länder, Nefer-cheperu-Re-wa-en-Re, dem Leben gegeben ist, Herr der [Kronen], Echnaton, der groß [in seiner] Zeit ist; die große königliche Gemahlin Nofretete ...

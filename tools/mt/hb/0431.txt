@@ -1,0 +1,100 @@
+43100	"[(Denn) ich nahm einen Mann, (obwohl) ich (nur) eine Frau bin, um] deinen Namen leben zu lassen auf Erden!"
+43101	"Ich brachte ihn zur [Welt ("gab ihn auf Erden"), (daß) er deine Gestalt beschütze, dein Leid gesunden lasse (und) das Übel gegen den wende, der es hervorgebracht hat]!"
+43102	"[Der Thron des Geb ist dein, (denn) du bist sein Sohn (und) sein Liebling]!"
+43103	["He, Osiris Chontamenti (und) Osiris] Nesmin selig, geboren [von] Tschentohe selig, [(als) jenes Elend zum ersten Mal geschehen war, machte man für dich eine Grabkammer in Busiris, zu] deiner Balsamierung (und) um deinen Geruch angenehm zu machen!"
+43104	" 'Anubis, [der aus dem Bereich der Balsamierungshalle herausgekommen ist', wird deine Feinde niederstrecken jeden Tag]!"
+43105	"[Die (beiden) Klagenden agierten für dich] (und) sie wehklagten um dich, (während) dein Sohn Horus deine Widersacher niederstreckte (und) [die Fessel an Seth legte]!"
+43106	"[Die Götter standen da in Klage über das große Leid (das Übel), das Dir geschehen ist]!"
+43107	"[Thot stand am Eingang der Balsamierungshalle] seine Ritualanweisung (laut) rezitierend, (damit) er deinen Ba belebe jeden Tag!"
+43108	"[Du zogst aus in der Nacht, getragen ("unter dir") von den Horussöhnen, Horus war vor Dir] den Strick (zur Fesselung der Feinde?) in seinen Händen zur Bereitung deiner Wege!"
+43109	"Propheten (und) Gottesväter [sind im (Zustand der) Reinheit, um deinen Mund zu öffnen, während des (Rituals des) Mundöffnens]!"
+43110	"[Der oberste Ritualist ("Vorlesepriester") (und) die Wab-Priester], ihr [(Buch der) Verklärungssprüche] in ihren Händen, rezitieren daraus vor dir!"
+43111	"Der Sem-Priester öffnet deinen Mund (mit den Worten): "Sokar [in der Henu-Barke ist der Triumphierende, (denn) deine Feinde sind gefallen (und) gefällt"]!"
+43112	"[He, Osiris Chontamenti] (und) Osiris Nesmin selig,  geboren von Tschentohe selig, [komm zu mir, mein Ib-Herz sehnt sich nach dir, mein Hati-Herz beweint dich]!"
+43113	"[Herzensmüder, komm zu deiner Schwester], Onnophris  der Triumphierende, komm zu deiner Gattin!"
+43114	"He, Osiris Chontamenti, Götter (und) [Göttinen, (trauernd) ihr Haupt] auf ihren Knien, sehnen ("strecken") sich nach deinem Kommen zu ihnen!"
+43115	"Die Menschen [sind in lautem Jammer ohne deinen Anblick]!"
+43116	"[Vollkommen ist] dein Leib, geheilt ist dein Leiden, vertrieben alles Übel!"
+43117	"Der Hüter deines Leibes (Horus?) beschützt 〈dich〉 [(und) es gibt keinen Schmerz (mehr) für dich]!"
+43118	"[Perfekt ist dein Leib (und) es gibt keinen Körperteil, der dir fehlt]!"
+43119	"[He, Osiris Chontamenti] (und) Osiris Nesmin selig, geboren von Tschentohe selig, 〈alle deine Körperteile sind (wieder) fest an ihrem Platz〉!"
+43120	"[Perfekt ist dein Haupt, das deine 'Große Krone' trägt, dein Haar ist von] echtem Lapislazuli, Osiris Chontamenti!"
+43121	"[Perfekt sind deine Ohren, die die Bitten] von Millionen [erhören], Osiris Chontamenti!"
+43122	"Perfekt ist dein Mund, mit dem du sprichst, (denn) Horus hat dir deinen Mund eingefügt, Osiris [Chontamenti]!"
+43123	"[Perfekt sind deine beiden Unterkiefer (und) dein Gesicht ist gefestigt, Osiris Chontamenti]!"
+43124	"[Perfekt sind deine Augenbrauen] (und) dein [Bart] leuchtet von Strahlenglanz, Osiris Chontamenti!"
+43125	"[Perfekt ist deine Zunge als Führer der beiden Länder], die deine Feinde vertilgen wird ("an deinen Feinden leckt"), Osiris Chontamenti!"
+43126	"Perfekt ist deine Brust durch deine Natronreinigung [(und) deine Kehle (Luftröhre), sie soll nicht mehr eng sein, Osiris Chontamenti]!"
+43127	"[Perfekt ist dein Nacken, der deinen (Hals)schmuck trägt, (und) Amulette beschützen] deinen Hals, Osiris Chontamenti!"
+43128	"Perfekt ist dein Penis (und) deine Hoden, um zu koitieren, Osiris Chontamenti!"
+43129	"Perfekt sind 〈deine〉 Zehen, (denn) sie sollen die beiden Himmel erreichen, Osiris Chontamenti!"
+43130	"Perfekt sind deine beiden Fußsohlen auf Erden, unter denen das Wasser hervorkommt, Osiris Chontamenti!"
+43131	"He, Osiris Chontamenti (und) Osiris Nesmin selig, geboren von Tschentohe selig, du bist gesund an deinem Leibe, vertrieben ist deine Krankheit, geheilt ist dein Leiden, jener Jammer, er soll nicht (wieder)kommen ewiglich!"
+43132	"Komm zu uns, 〈Bruder, komm zu uns〉, (denn) die Herzen leben (nur) dann, wenn Du kommst (in der Zeit deines Kommens)!"
+43133	"He, Osiris Chontamenti, erhebe dich" - zwei Mal -, "du sollst nicht (mehr) müde sein!"
+43134	"Die Nilschwemme kommt auf den Befehl deines Wortes hin, um Menschen (und) Götter leben zu lassen von dem Nass, das aus deinem Leibe herauskommt!"
+43135	"Maat" - zwei Mal - "ist mit dir (und) sie wird sich von dir keinen Tag entfernen, (denn so) wird kein Unrecht an dich herankommen, wo immer du bist (an jedem Ort, an dem du bist)!"
+43136	Tefnut, sie sagt: "He, Osiris Chontamenti, ich bin 〈deine〉 Mutter, die ihr Vater schwängerte am Tage des Unheils, (doch) sie gebar in Freude!"
+43137	"Ich nahm die Erscheinungsform der "Verzehrenden (Flamme)" an, um alle seine Feinde niederzuwerfen; gleichermaßen alles, was (alle 'Fälle'/Aktionen) ich tat 〈für〉 meinen Vater Re in der Urzeit, werde 〈ich〉 (auch) für Osiris Chontamenti tun ('ich werde sie tun für . . .'), um seine Gestalt von Neuem entstehen zu lassen, (denn) ich bin die Mutter deiner Mutter (und) ich bin deine älteste Tochter!"
+43138	"Ich habe dir deinen Namen gemacht in allen Gauen (und) allen (heiligen) Stätten, die (nun) beständig in ("unter der") (Ehr)furcht sind vor dir!"
+43139	"Freude, Osiris Chontamenti, herrschte ('war entstanden') in Theben, als du erschienst auf Erden als (göttliches) Kind!"
+43140	"Abydos ist deine Stadt in Oberägypten, du bist (auch) dort jeden Tag als Osiris Chontamenti, großer Gott, Herr von Abydos!"
+43141	"Ptah südlich seiner Mauer, sein Herz ist froh (und)  frohlockt 〈aus〉 Liebe zu dir!"
+43142	"Wadjit ist hoch an deinem Haupte (als Uräusschlange), sie weiht dir Seneb-Pflanzen in Chemmis (und) 〈sie〉 wirft alle deine Feinde nieder!"
+43143	"Bastet behütet dich in (Bu)Bastis, sie läßt die (Ehr)Furcht vor dir jedermann gegenwärtig sein ('gibt die Furcht vor dir vor jedermann') (und) groß ist deine Kraft gegen deine Feinde!"
+43144	"He, Osiris Chontamenti (und) Osiris Nesmin selig, geboren von Tschentohe selig, dein Name dauert in den Gauen (und) er (dein Name) soll nicht fehlen (in den Gauen) für immer (und) ewig, erhebe dich also (zwei Mal)!"
+43145	"(Denn) meine wirkungsmächtigen Verklärungen (Sprüche), die ich (Isis) vollzogen habe [für ihn, es gibt keinen] deinesgleichen, mit dem dies geschehen ist!"
+43146	"He, Osiris Chontamenti, Igeret ist erfüllt von deinem Namen (und) Horus, er wirft Seth nieder!"
+43147	"He, Osiris Chontamenti, 〈Re〉 ist in Herzenfreude, Atum ist im Frohlocken aus Liebe zu dir (und) Thot, der Sohn des Re, sein Herz ist erfreut!"
+43148	"Der Strahlenglanz von Re scheint auf deinen Leichnam (und) seine Strahlen lassen deine Kehle [atmen]!"
+43149	Ihr sollt empfangen alle guten, reinen (und) süßen Dinge, Weihrauch (und) Wasserspende mit den Opfergaben für Osiris Chontamenti, den großen Gott (und) Herrn von Abydos, im täglichen Zyklus!
+43150	Das Bringen der (beiden) Statuen des einzigen Freundes (des Königs), Hüter des Geheimnisses des Morgenhauses und des von seinem Herrn Geliebte, Tjy, nach dem Westgrab.
+43151	Öl/Fett, $zꜣ-wr$-Mineral (Großer-Schutz-Mineral), Blätter der Dornakazie.
+43152	(Es) werde fein zerrieben (wörtl.: zerrieben, indem es fein/glatt gemacht ist);
+43153	(Es) werde zu einer einzigen Masse gekocht.
+43154	(Er/es) werde in den Anus/Mastdarm gegeben, so daß er (d.h. der Patient) sofort gesund wird.
+43155	Spruch, um zu verhindern, daß der Sitz und der Thron des NN ihm im Totenreich geraubt werden; er sagt:
+43156	Mein Sitz, mein Thron! Kommt, wandelt zu mir!
+43157	Ich bin euer Herr.
+43158	Götter! Kommt als mein Gefolge!
+43159	Ihr gehört zu mir.
+43160	Mein Vater ist es, der euch erschaffen hat.
+43161	Versorgter bei seinem Herrn Chie.
+43162	Es ist sehr angenehm.
+43163	Das Ausschmücken/Herstellen der Sandalen.
+43164	... vorhanden ...
+43165	... (Beschädigungsangabe:) Ein häufiges Geschehen des Handwerkers an ihnen, ... sein Fuß an ihrer Unterseite ... oft; 1 (Stück) vorhanden...
+43166	[Objektbezeichnung] 1 (Stück); Aktion des Handwerkers (an der) Innenseite; 〈〈Ein häufiges Geschehen des Handwerkers an ihnen〉〉 - ihr Fuß und ihr hinteres Ende (sind beschädigt) - 1 (Stück) - vorhanden ...
+43167	[Objektbezeichnung] 1 (Stück); [Beschädigungsvermerk] 1 (Stück) - 〈〈Ein häufiges Geschehen des Handwerkers an ihnen〉〉 seine beiden Ränder ihres hinteren Endes (sind beschädigt) - 1 (Stück) - vorhanden ...
+43168	[Objektbezeichnung] 1 (Stück); [Beschädigungsvermerk] als Großes ist es auf den Boden gefallen, 1 (Stück) - 〈〈Ein häufiges Geschehen des Handwerkers an ihnen〉〉; sie (= das Objekt) ist zerschlagen; er (= das Große) ist auf den Boden gefallen, 1 (Stück) vorhanden
+43169	[Objektbezeichnung] 1 (Stück); [Beschädigungsvermerk]  ... an ihr sehr oft; 〈〈Ein häufiges Geschehen des Handwerkers an ihnen〉〉; er (= das Große?) ist auf den Boden gefallen...
+43170	Buchrolle von der Auszeichnung eines "Verklärten" bei Res Sinn; veranlassen, daß er bei Atum mächtig sei; ihn bei Osiris groß zu machen; ihn beim Vorsteher des Westens/Chontamenti stark zu machen; sein Ansehen bei der Neunheit veranlassen.
+43171	Sie* werde am Tag des Monatsfestes ausgeführt, am 6. und 15. Monatstag, am Uag-Fest, am Thot-Fest, am Geburtstag des Osiris, am Fest des Min und in der Nacht des Haker-Ritus.
+43172	Ein Geheimnis in der Unterwelt, ein Mysterium im "Schweigeort", Berge aufbrechen, das Wüstental erschließen, ein völlig unbekanntes Geheimnis.
+43173	Den Sinn eines "Verklärten" zu festigen, seinen Gang zu weiten, veranlassen, daß er gehen kann, die Farbe(?) von ihm vertreiben - Variante: machen - und sein Gesicht zu öffnen, gemeinsam mit dem Gott.
+43174	Es soll nicht zugelassen werden, daß irgendein Mensch zusieht außer dem König und dem Vorlesepriester.
+43175	Das Gesicht eines Diener, wenn er von draußen kommt, soll (es) nicht sehen.
+43176	Jeder "Verklärte", für den man diese Buchrolle ausführt, dessen Ba geht bei Tag mit den Lebendigen heraus.
+43177	Er ist mächtig unter den Göttern - Augenpaar(sic) -, ohne daß er abgewehrt wird - als etwas millionenfach Bewährtes.
+43178	Diese Götter, sie umgeben ihn und erkennen ihn an.
+43179	Er wird (dich) wissen lassen, welches Schicksal ihm beschieden ist ("das ihm als Schicksal Geschehen" oder "was ihm als Schicksal geschieht").
+43180	Kein anderer aus dem ganzen Volk soll (sie) jemals kennen.
+43181	Keinem Menschen soll (sie) weitergesagt werden.
+43182	Einem Auge* soll (sie) nicht verraten werden.
+43183	Und kein Hören (des Textes) gibt es für ein Ohr.
+43184	Ihr Anblick soll nicht gestattet sein, außer ihm (dem Ausführenden) und dem, der ihn unterrichtet hat.
+43185	Du sollst nicht viel (darüber) reden ("geschwätzig sein") - Variante: (es) weitergeben - außer dir selbst und deinem Vertrauten/Liebling ("der in deinem Herzen ist").
+43186	Du sollst (es) im Innern eines Zeltes aus Tuch ausführen, mit Stern〈en〉 aus gelber Farbe ganz besetzt.
+43187	Es ist ein wahrhaftiges Geheimnis.
+43188	Einen "Verklärten" im Totenreich ernähren und seinem Ba auf Erden Nahrung geben; veranlassen, daß er ewig lebendig ist.
+43189	Nichts soll Macht über ihn haben.
+43190	Sei gegrüßt, Re, der durch seine Sonnenscheibe scheint, Lebendiger, der aus dem Horizont hervorgeht!
+43191	Osiris NN, gerechtfertigt, kennt deinen Namen.
+43192	Er kennt den Namen der sieben Kühe und des zu diesen gehörigen Stiers, die den Lebendigen Brot und Bier geben und die Westbewohner ernähren.
+43193	Möget ihr ihm Ach-Macht verleihen!
+43194	Möget ihr ihn führen.
+43195	Osiris NN, gerechtfertigt, folgt euch hinter euch ("unter eurem Hinterteil").
+43196	Er ist ein "Verklärter" im Totenreich.
+43197	"Ka-Tempel, Allherrin" (1. Kuh)
+43198	"Himmelsgewölk, die den Gott erhebt" (2. Kuh)
+43199	"Treffliche, die ihren Platz vorne hat" (3. Kuh)

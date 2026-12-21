@@ -1,0 +1,100 @@
+50200	Es gibt keine Grenze für deinen Fuß am Himmel; du wirst nicht abgewiesen werden/du hast keinen Widersacher auf Erden.
+50201	Denn du bist ein Verklärter, den Nut geboren hat und den [Nephthys] gesäugt hat, als sie dich zusammenfügten.
+50202	Steh auf, du Verklärter Teti mit großer Kraft, geschmückt als Großer Wildstier!
+50203	Du wirst nicht abgewiesen werden/Du hast keinen Widersacher an irgendeinem Ort, an den du gehen wirst.
+50204	[...] ein Opfer, das [der König] gebe, [...].
+50205	Das Bringen von Ausgelöstem (=Fleischstücke) durch die Totenpriester seiner Stiftung, das aus allen seinen Dörfern geliefert wird.
+50206	... für den Iri-pat Meri, sein [⸮ältester?]Sohn, einziger Freund (des Königs), Vorlesepriester und Aufseher der Priester von (der Pyramidenanlage) 'Die Vollkommenheit des Pepj dauert' Mery-Teti.
+50207	Das Herbeibringen der für ihn aus seinen Dörfern und seinen Gütern Unter- und Oberägyptens gebrachten Gaben seitens seiner Kinder und seiner Brüder und den Totenpriestern seiner  Totenstiftung am Wag-Fest, am Thot-Fest und an den Festen jeden Tages (für) den Siegler des Königs von Unterägypten, Vorsteher der Arbeitsverwaltung, einziger Freund (des Königs), dem Versorgten bei Osiris Meryre-anchu.
+50208	Der Vornehme des Königs und Freund des Hauses Bebi.
+50209	Des Totenpriesters Nebis Sohn Bebi.
+50210	Oh, Re, Strahlenherr, mögest du im Angesicht des Osiris NN, gerechtfertigt, scheinen!
+50211	Er möge dich am Morgen preisen!
+50212	Er möge dich am Abend (durch Opfer + Gebete) zufriedenstellen!
+50213	Sein Ba gehe mit dir gen Himmel hinaus, indem er in der Tagesbarke abfährt und in der Abendbarke landet!
+50214	Er mische sich unter die "Unermüdlichen" am Himmel!
+50215	(Personenbeischrift:) Hetep-sepet.
+50216	(Personenbeischrift:) Per-nedju.
+50217	Lobpreis dir, o [lebender] Aton, ... die Bürger  ...
+50218	[Der Größte] der Sehenden [des Aton im] Aton[tempel] von [Achetaton] Merire.
+50219	Ein Totenopfer für den Hatia, Siegler des Königs von Unterägypten, einziger Freund (des Königs) und Vorlesepriester Djau.
+50220	Einziger Freund (des Königs) und ein von seinem Herrn Geliebter, Tjy.
+50221	... Freund des Hauses ... Tjy.
+50222	Sein ältester Sohn, der Vorsteher des Teiches Demedj.
+50223	Einziger Schmuck des Königs Nefer-hetepes.
+50224	Der Schreiber des Archivs Kai-em-tjenenet.
+50225	Das ist für den Ka des Vorstehers der Arbeitsverwaltung Mehu.
+50226	Sein Sohn, der Aufseher derer, die zum Palast gehören, Chuy.
+50227	Oh preisender Mann! Der Ba kommt zu Mehu.
+50228	Wasserspende, Weihrauch, 2 Kügelchen Natron, jede süße Sache, Natron, Wer-Brot, tausend an Brot, tausend an Bier, tausend an Kleidung, tausend an Alabastergefäßen, tausend an Kuh, tausend an Rind, tausend an (Geflügel).
+50229	Der Würdenträger und Vorsteher der Schreiber Chui-wi-wer.
+50230	Osiris Neith, nimm dir das Horusauge, das er von Seth gerettet hat, nachdem 〈er〉 es geraubt hatte.
+50231	Buchrolle, um einen "Verklärten" auszuzeichnen, die am Tag des Monatsfestes zu benutzen ist
+50232	Re erscheint in seinem Horizont.
+50233	Seine Neunheit ist hinter ihm.
+50234	Es tritt der Gott aus seinem verborgenen Platze hervor.
+50235	{Nahrung}〈Zittern〉 befällt den östlichen Horizont des Himmels auf die Stimme Nuts hin.
+50236	Mögest du den Nordwind einsaugen!
+50237	Mögest du das Rückenmark einsaugen!
+50238	Mögest du den Tag fangen!
+50239	Mögest du Maat schnuppern!
+50240	Mögest du das Gefolge teilen!
+50241	Mögest du mit der Barke gen Gegenhimmel fahren!
+50242	Mögen sich die "Großen" auf deine Stimme hin regen!
+50243	Mögest du deine Knochen zählen!
+50244	Mögest du deine Glieder zusammenraffen!
+50245	Mögest du dein Gesicht dem schönen Westen zuwenden!
+50246	Du bist ja jenes Bild aus Gold unter den Zweigen der Sonnenscheiben(sic).
+50247	Der Himmel bebt.
+50248	Jauchzen/Spannung ist in deinem (Treidel)strick.
+50249	Osiris NN, gerechtfertigt, ist ein Großer, der Res Ureret Krone umsorgt und Speisen zuweist.
+50250	Osiris NN, gerechtfertigt, ist einer mit unversehrter Angelegenheit in jener ersten Generation von Res Vorfahren.
+50251	Osiris NN, gerechtfertigt, ist ein Unversehrter auf Erden und im Totenreich.
+50252	Osiris NN, gerechtfertigt, ist ein Unversehrter wie Re, jeden Tag.
+50253	Osiris NN, gerechtfertigt, wird nicht laufen(?).
+50254	Ewig wird er nicht "ermatten" in diesem Land.
+50255	Wie schön ist es, mit den Augen zu sehen, während die Ohren auf Maat hören - zweimal.
+50256	Osiris NN, gerechtfertigt, ist Re mit "heiligen" Rudern im Gefolge des Nun.
+50257	Osiris NN, gerechtfertigt, hat nicht (weiter)gesagt, was er gesehen hat.
+50258	NN, gerechtfertigt, hat nicht weitererzählt, was er im Hause des "Geheimnisses" gesehen hat.
+50259	Jauchzen und Jubel für Osiris NN, gerechtfertigt!
+50260	Der Gottesleib des Re beschreitet das Urwasser (Nun) unter denen, die den Ka des Gottes zufriedenstellen mit dem, was er mag.
+50261	Osiris NN, gerechtfertigt, ist ein Falke von großer Gestalt.
+50262	Inzwischen hast du ein Bild des Re aus nubischem Ocker auf einer neuen Schale angefertigt, das (indem es) an den Bug dieser Barke gesetzt wird.
+50263	Und du hast inzwischen ein Bild dieses "Verklärten", von dem du möchtest, daß er ausgezeichnet wird, in diese Barke gelegt.
+50264	Das bedeutet, daß seine Fahrt in der Barke des Re stattfindet.
+50265	Re persönlich sieht ihn darin.
+50266	Es bedeutet die Auszeichnung dieses "Verklärten" im Herzen des Re und zu veranlassen, daß er bei der Neunheit mächtig sei.
+50267	Dann sehen ihn die Götter als einen von ihnen an.
+50268	Wenn ihn die Toten sehen, fallen sie auf ihre Gesichter.
+50269	Durch Res Strahlen wird er im Totenreich erblickt werden.
+50270	[Der Vorsteher] der Sänger [des Palastes] und Versorgte beim großen Gott Ni-maat-Re.
+50271	(Gegenstand) sehr oft (beschädigt): 1 (mal vorhanden).
+50272	Einziger Freund, beide Augen des Königs, Beschützer von Ägypten, der den großen Palast in der Pracht betritt --...-- Vorhalle.
+50273	Möge man die Bitte richten (wörtl.: geben), dass der König von einem zu ihm Befehle erteilt.
+50274	Der Würdige bei allen Göttern und beim König --...-- in Letopolis --...-- Sohn des Würdigen bei Hathor, Herrin der Mauer (d.h. Memphis), der Priester Paheter, den die Herrin des Hauses Tauiru erzeugte.
+50275	Als (wörtl.: indem) alle Riten für deinen Ka vollkommen durchgeführt wurden, beschützte er die Balsamierungsstätte Deiner Majestät.
+50276	Da sprach er die heiligen Worte bis sie beendeten.
+50277	Um die Bitten zu erfüllen (wörtl. vollenden), rief er die Priester von ferne.
+50278	Sein Herz ist mit der Gunst der Priester gefüllt, mehr als Millionen aller Dinge und (wörtl.: indem) sie bitten um sein Wohlergehen --...-- Götter, mögen sie zur Ewigkeit leben.
+50279	Möge der Gott ihn preisen und mögen die Priester ihn lieben, die darüber jubeln --...--, wenn es --...-- befohlen wird.
+50280	Die Gottesväter und Priester --...-- im Tempel des Apis-Osiris, der an der Spitze der Westlichen ist, die Verklärung --...-- im Horizonten.
+50281	[...], der Vorsteher der Priester, der Versorgte [...].
+50282	Der Siegler des Königs von Unterägypten und Vorsteher der Arbeitsverwaltung Hetep-kai.
+50283	... (Die Fahrt ?) zum Land ...
+50284	Er soll Nemti-em-za-ef Merenre dem Vater des Nemti-em-za-ef Merenre, dem Mond, zuweisen, und dem Abkömmling des Nemti-em-za-ef Merenre, dem Morgendlichen Gott, und jenen vier Kindern, die auf der östlichen Seite des Himmels sitzen.
+50285	Groß ist der Vater des Nemti-em-za-ef Merenre, groß ist der Vater des Nemti-em-za-ef Merenre; Nemti-em-za-ef Merenre wird ein Großer des Vaters sein.
+50286	... in der Gunst des Amun-Re, des Königs der Götter, deines vollkommenen Herrn.
+50287	... habe ich ihn ausgesandt zu dem (Ort), wo du bist ...
+50288	Oh, er ist unterwegs um zu berichten ... zu Hor-pa-en-Aset mehr als (?) mir selbst ...
+50289	... gemeinsam mit ihm ... hören(?) ..?..  ... seine ... 7 Jahre(?) zu/bis (?) ...
+50290	... mein Maß an Silber(?) für(?) mein ... unterwegs sein, um loszumarschieren ... die Kleider, die die Leute  wegnahmen von ...
+50291	... das, was die Leute machten seinem Bruder .
+50292	... der Versorgte durch den Großen Gott
+50293	Sein Sohn (-?-)-pechet.
+50294	Aufseher der Schreiber der zꜣb-Verwaltung Djati.
+50295	Anfang der Sprüche des Eintretens bei den geheimen Toren von Osiris Haus im Binsengefilde.
+50296	Von NN, gerechtfertigt, zu sprechen, wenn er an das erste Tor des Osiris gelangt:
+50297	"Schrecklicher" ist der Name seines (des Tores) Pförtners.
+50298	Von NN, gerechtfertigt, zu sprechen, wenn sie (sic!) zum zweiten Tor von Osiris Haus gelangt:
+50299	"Der angreifend 'gebiert'" ist der Name seines (des Tores) Pförtners.

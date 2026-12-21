@@ -1,0 +1,100 @@
+80300	Ich bin am Vorderbein.
+80301	Gib mir dieses Blut!
+80302	Ein Opfer, das der König gibt, ein Opfer, das Anubis, der auf seinem Berge ist, gibt  ...
+80303	--Zerstörung-- [Er möge begraben sein in der Nekropole durch den (o.ä.)] großen Gott.
+80304	Ein Totenopfer für ihn an dem täglichen Fest, dem Fest zum Monatsanfang und dem Halbmonatsfest am 15. Tag des Monats, (nämlich dem) Höfling, Palastleiter uns Herr der Ehrwürdigkeit bei seinem Herrn, Debeheni.
+80305	Der Höfling, Palastleiter und Verwalter der Zuwendungen des Lebenshauses, der tut, was sein Herr wünscht, Debeheni.
+80306	Der Hüter des Geheimnisses des Morgenhauses Debeheni.
+80307	Der einzige Freund (des Königs) und Hüter des Diadems Debeheni.
+80308	Das (Harfe) Schlagen für den Ka.
+80309	Das (Harfe) Schlagen.
+80310	$hj.w$-Schlange, leg dich hin/bleib liegen.
+80311	[...], leg dich hin/bleib liegen.
+80312	Du, der in seinem Loch ist, [...] gegen ihn Duft [...]
+80313	Das Große Oberhaupt des Achmim-Gaues, der Vorsteher der oberäg. Gerste, [...] Tjeti-iqer.
+80314	Der Angehörige ihrer Stiftung Seni.
+80315	Ich handle gemäß dem, das du loben wirst.
+80316	Der Edle des Königs und Versorgte durch den Großen Gott.
+80317	Ich bin dein wahrer Diener, der für deinen Ka gehandelt hat, der dem Gott treu ist.
+80318	Täglich bringe ich die Nacht wach zu, weil ich nach allen Zaubersprüchen dieses Gottes suche.
+80319	Mit Fröhlichkeit beschenken sie (die Zaubersprüche) eine lange Lebenszeit auf der Erde.
+80320	Möge er und mein älterer Bruder, der Schreiber des Königs Hor, der im Gefolge des Königs ist, den Zustand eines Würdigen und die Bestattung im Schönen Westen erreichen.
+80321	Theben ist angenehm.
+80322	Nach Norden zu fahren, ist verhaßt.
+80323	Beliebt ist die Größe des Amun, des Schiffers (?; wörtl.: des zum Schiff (?) Gehörigen) [... ... ...] wiederum nordwärts.
+80324	Der Versorgte beim großen Gott, der Verwalter des Königsvermögens und Vorsteher des Magazins Iri-ru.
+80325	An diesem Tag, als man in Achetaton in dem Mattenzelt war, das seine Majestät in Achetaton errichtet hatte und [dessen Name "Aton ist zufrieden" ist, erschien seine Majestät] mit einem Pferdegespann auf einem großen Streitwagen aus Elektrum, genau wie Aton, wenn er im Horizont aufgeht und er die Erde mit seiner Liebe erfüllt hat.
+80326	Einschlagen des schönen Weges nach Achetaton am Jahrestag des Auffindens durch seine Majestät (wörtlich: das seine Majestät gemacht hat), um es als Denkmal für Aton zu gründen, [wie] sein Vater "Re-Harachte, der im Horizont jubelt in seinem Namen Sonnenlicht, das in der Sonne ist" (=Aton), der Leben für immer und ewig gibt, [befohlen hat], um darin für ihn ein Denkmal zu errichten.
+80327	Empfangen von Gunst und Liebe zugunsten von Leben, Wohlergehen und Gesundheit des Königs von Ober- und Unterägypten, der von der Maat lebt, Herr der Beiden Länder, Nefer-cheperu-Re-Wa-en-Re, dem Leben für immer und ewig gegeben ist, Sohn des Re, der von der Maat lebt, Herr der Kronen, Echnaton, der groß in seiner Zeit ist.
+80328	Der Eid, den der König von Ober- und Unterägypten, der von der Maat lebt, Nefer-cheperu-Re-Wa-en-Re, Sohn des Re, der von der Maat lebt, Echnaton, der groß in seiner Zeit ist, er lebe für immer und ewig, geleistet hat:
+80329	Was die südliche Stele betrifft, die auf dem östlichen Berg von Achetaton steht, sie ist eine Stele von Achetaton, eine, die ich an seiner Grenze aufgestellt habe.
+80330	Fertigt die mittlere Stele, die sich auf dem westlichen Berg von Achetaton befindet, gegenüber von ihr auf dem westlichen Berg von Achetaton.
+80331	[Sie] (die Inschrift) soll nicht mit Gips verputzt werden.
+80332	Wiederholung des Eides im 6. [sic!] Regierungsjahr, 1. (Monat) der Peret-Jahreszeit, (Tag) 6 [sic!], als man in Achetaton war und als Pharao, er lebe, sei heil und gesund, erschienen war um die Stelen des Aton, die auf dem Berg an der südlichen Grenze von Achetaton sind, zu erblicken für seinen Vater, den lebenden Aton.
+80333	Und die nördliche Stele, die sich auf dem östlichen Berg von Achetaton befindet sei gegenüber(?) von der nördlichen Stele, die sich gegenüber auf [dem westlichen] Berg [von] Achetaton befindet, damit sie die nördliche Grenze von Achet[aton] werde.
+80334	Ebenso sei die mittlere Stele, [die] sich auf [dem] östlichen [Berg von] Achet[aton] befindet, ge[genüber](?) von [der mittleren] Stele, [die sich] ge[genüber] auf [dem westlichen Berg] von [Achetaton] befindet.
+80335	... es existiert (alles) für meinen Vater ...
+80336	...] gegen sie (?) [...
+80337	Es ist sein [...] für/des [...
+80338	...] im Büro des Hauses des Stoffes (?) [...
+80339	Sie kleidete sich mit feinem Leinen [...
+80340	...] mit/und [...
+80341	...] die Untertanen, sprechen [...
+80342	...] die löst, was verknotet ist (oder: die Schwierigkeiten löst) [...
+80343	...] mit vollkommenem Herzen, und bringe zu [...
+80344	...] uns/wir [...] Tag [...
+80345	...] sein Herz beim Sehen [...
+80346	...] seine Sachen, süß [...
+80347	Nun sagte seine Majestät: [...
+80348	...] loben [...
+80349	... Nit-anch-Hathor, seine Frau.
+80350	Anderer Spruch, um die Bas von Pe zu kennen:
+80351	Es ist Re, der es ihm als Ersatz für die folgendermaßen (entstandene - "als/durch dieses") Verletzung an seinem Auge gab:
+80352	Re sagte zu Horus:
+80353	"Laß mich dies sehen, was mit deinen Augen geschehen ist!"
+80354	Als er es sah, sagte dann Re zu Horus:
+80355	"Schau doch auf jenes schwarze Schwein!"
+80356	Als er es anblickte, war daraufhin die Verletzung seiner Augen sehr "wütend" (=schmerzhaft).
+80357	"Siehe, mein Auge entspricht diesem Schlag, den Anubis gegen mein Auge getan hat."
+80358	Daraufhin "verschluckte er sein Herz" (scill.: wurde er bewußtlos).
+80359	Da sagte Re zu diesen Göttern:
+80360	"Abscheu sei das Schwein für Horus, damit er gesund werde!"
+80361	(So) entstand die völlige ("große") Verabscheuung des Schweins, ausgesprochen für Horus und diese Götter, die ihm folgen..
+80362	Als Horus klein ("in seiner Kindheit") war, bestand das Schlachtvieh für die Götter (noch) aus seinen Rindern, aus seinem Kleinvieh und aus seinen Schweinen.
+80363	Amset, Hapi, Duamutef und Qebehsenuef: Ihr Vater ist Horus.
+80364	Der Mann möge gedeihen!
+80365	Der Aufruhr ist erloschen."
+80366	(So) enstand sein Name "Horus, der auf seiner Fayence(?) ist".
+80367	Das sind Amset und Hapi.
+80368	Erhebt euer Gesicht, Götter, die in der Unterwelt sind, wegen dieses Osiris NN, gerechtfertigt!
+80369	Seht, er ist der Große Gott geworden!
+80370	Möge ich gen Himmel ausfahren!
+80371	Möge ich das Firmament durchfahren!
+80372	Man breche meinetwegen in der Barke in Jubel aus!
+80373	Man rufe mir in der Morgenbarke zu!
+80374	Möge ich Re im Innern des Schreines erblicken, da ich seine Sonnenscheibe täglich zufriedengestellt habe!
+80375	Möge ich den Abdju-Fisch schauen!
+80376	Sein Fall ist eingetreten/sein Wesen ist entstanden (?).
+80377	Der Bösartige ist gemäß dem, was er angekündigt hat, gefallen.
+80378	Ich werde mit dem Schwert in den Wirbel schneiden.
+80379	Ich werde dir öffnen, Re, in gutem Fahrtwind.
+80380	Die Nachtbarke, sie vernichet die Angreifer.
+80381	Res Mannschaft ist in Jubel, da sie ihn sehen, den Lebensherrn.
+80382	Sein Sinn ist froh, da sie (Mannschaft?) alle seine Feinde gefällt hat.
+80383	Dabei sehe ich Horus mit dem Steuerstrick und Thot mit der Maat auf seinen Armen.
+80384	Alle Götter (brechen in) Jubel (aus), da sie ihn sehen, wie er in Frieden gekommen ist, der "Verklärer" der Herzen der "Verklärten".
+80385	Osiris NN, gerechtfertigt, gehört mit ihnen zum Westen mit frohem Sinn.
+80386	Der Senior-Verwalter der Provinz Sechem-anch-Ptah.
+80387	Tausend an Geflügel und ḥnq.t-Opfer, tausend an Alabastergefäßen und Kleidung, tausend an Brot, tausend an Bier, 〈〈tausend〉〉 an Rind.
+80388	Teti's Hunger ist bei Schu, Teti's Durst bei Tefnut.
+80389	Teti wird von dem leben, wovon Schu lebt.
+80390	Teti wird von dem essen, wovon Tefnut isst.
+80391	Ein Opfer, das der König ihm [gibt]: Opferbedarf und Opferausstattung dem Würdigen Ni-maat-Re.
+80392	Seine Ehefrau, die er liebt, Meret-ities.
+80393	Ach wenn Du doch zu (deiner) Liebsten kommen würdest, eilends wie ein Königsbote in Eile,
+80394	dessen Herrn Herz sich um (den Inhalt) seiner Botschaft sorgt,
+80395	dessen Herz den Wunsch (hat), (jede von) ihnen zu hören.
+80396	Für ihn sind alle Poststationen (?) vorbereitet.
+80397	Pferde (stehen) für ihn auf dem Rastplatz bereit.
+80398	Ein Wagen (steht) vorbereitet auf seinem Platz.
+80399	Sobald er das Haus der Liebsten erreicht hat, bricht sein Herz in Jubel aus. (Pausezeichen: Strophenende)

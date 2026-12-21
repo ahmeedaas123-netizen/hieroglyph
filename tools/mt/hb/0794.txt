@@ -1,0 +1,100 @@
+79400	Deine beiden Ohren werden nicht hören.
+79401	...] singen und tanzen ...
+79402	Die Götter sind zufrieden mit dir, ohne [gegen dich zu zürnen.]
+79403	...] deine Vergeltung/Belohnung nach dem Alter.
+79404	Mögest du gesalbt werden mit den besten Salbölen, wie die Gerechten.
+79405	Du sollst sie beräuchern mit $mjmj$-Früchten (Durra?) an ihrem Uterus, so dass sie verhütet, dass sie empfängt.
+79406	Dann sollst du ihr ein Heilmittel [machen(?)], um es zu lösen:
+79407	Werde getrunken, vier Morgen lang.
+79408	[Unterscheiden] ⸢einer Frau⸣, die gebären wird, von ⸢einer Frau⸣, ⸢die⸣ [nicht] ⸢gebären wird⸣:
+79409	Werde von der Frau geschluckt.
+79410	Was man sagt dazu als anderes / weiteres Mittel:
+79411	Werde eingeschlossen in Milch einer (Frau), die einen Jungen geboren hat.
+79412	Werde in ihre Vulva eingegossen.
+79413	Sie soll beräuchert werden mit Nilpferdkot.
+79414	Wenn sie Harn [ausscheidet] und Kot oder Winde zur gleichen Zeit, so wird sie gebären.
+79415	[Ein anderes] Feststellen:
+79416	Wenn sie sich schlafen legst, so salbst du ihre Brust, ihre Unterarme (und) ihre Oberarme mit neuem Fett / Öl.
+79417	Am Morgen betrachtest du sie.
+79418	"Sie wird schwanger werden."
+79419	Wenn du die Iris (lit. Gestalt) ihrer Augen findest, indem das eine wie ein Asiate, das andere wie ein Nubier ist, so wird sie nicht gebären.
+79420	Wenn 〈du〉 sie findest mit nur einer Farbe (von den beiden), so wird sie gebären.
+79421	Ein anderes Feststellen, ob eine Frau gebären (oder) ob sie nicht gebären wird:
+79422	Gerste; Emmer.
+79423	Die Frau befeuchte (sie) täglich mit ihrem Urin, wie die Datteln (und) wie den Sand; in zwei Beuteln.
+79424	Wenn (nur) die Gerste wächst, so bedeutet es einen Jungen.
+79425	Wenn (nur) der Emmer wächst, so bedeutet es ein Mädchen.
+79426	Wenn sie nicht wachsen, wird sie nicht gebären.
+79427	$jnnk$-Pflanze (Konyza?): 1, Weihrauchharz: 1, Sellerie: 1, $pzn$-Brot: 1, Galle des Rindes: 1.
+79428	Ein anderes Heilmittel gegen Schleimstoffe in den Ohren:
+79429	$ꜥfꜣ.y$-Pflanze (Klee?).
+79430	Werde mit $jbr$-Öl / Salbe bestrichen.
+79431	Ein anderes Heilmittel gegen Schleimstoffe im Ohr:
+79432	Bleiglanz: 1, Milchrahm / -fett: 1.
+79433	Früchte der $šꜣms$-Pflanze (Pyrethrum?): 1/64 (Dja), Kreuzkümmel: 1/64 (Dja), "Haarfrucht": 1/64 (Dja), Wacholderbeeren: 1/8 (Dja), „Lebenskraut“: 1/4 (Dja), $ꜥfꜣ.y$-Pflanze (Klee?): 1/32 (Dja), Blätter der Dornakazie: 1/32 (Dja), ___ der $ḏꜣjs$-Pflanze 1/64 (Dja), Honig: 1/8 (Dja), süßes Bier: 2/64 (Oipe = 2 Dja).
+79434	Das Auftragen von Ton.
+79435	Das Abfüllen des Bieres.
+79436	[Königsbefehl an den Großwesir, den Vorsteher der Aktenschreiber des Königs (und) Vorsteher jeder Arbeit des Königs Senedjem-ib, der Große.]
+79437	[Zur Kenntnis ist genommen worden die Rede dieses deines Briefes, den] du zum König zum Palast [geschickt hast], um meiner Majestät Kenntnis zu geben, dass ein Königserlass zu dir gebracht worden ist ...--Rest_zerstört--
+79438	[Siehe, du sagst zu] meiner Majestät, dass du einen See/Revier/Garten(?) machen wirst gemäß dem im [Palast] Gesagten.
+79439	... die Arbeit im Palast ohne dich.
+79440	Siehe, du sagst zu meiner Majestät, dass du zu ... Sedfest.
+79441	Meine Majestät hat [sehr] gewünscht, diese deine Rede zu hören.
+79442	Der Ka des Asosi wird dich nicht wegen irgendeiner Sache in die Hand deines Feindes geben.
+79443	... [Du bist einer, für] ihn wird meine Majestät jede Sache [machen], die [meine Majestät] bekannt macht, welches der Vorsteher jeder Arbeit des Königs sogleich sagt.
+79444	Beobachte die Arbeit im Palast.
+79445	Siehe, du --Texteil_zerstört-- [beim Wachen, das] er in der Nacht wie am Tag [machte, um jeden Königsbefehl meiner Majestät] dort [täglich auszuführen].
+79446	Wahrlich, [ich weiß,] dass Re mich liebt, weil er dich mir gegeben hat.
+79447	Thot, der Herr des Abhackens.
+79448	Das Niederwerfen Asiens.
+79449	Gerste des "einzigen Königsfreundes", Vorlesepriesters Ka-em-senu
+79450	Gerste (aus) dem Privathaushalt
+79451	1 (mal) Wasser , 1 (mal) Weihrauchfeuer, 1 (mal) Festduftöl, 1 (mal) Chekenu-Öl, 1 (mal) Sefetj-Öl, 1 (mal) Nechenem-Öl, 1 (mal) Tewaut-Salböl;
+79452	1 (mal) Koniferen-Öl der ersten Klasse, 1 (mal) Tjechenu-Öl 〈〈der ersten Klasse〉〉, grüne Augenschminke, schwarze Augenschminke, 2 (Paar )Zeugstreifen, 1 (mal) Weihrauchfeuer, 2 (mal) Wasserspende (mit) beiden (Duft)kugeln;
+79453	1 Opferplatte, [1] Königsopfer und Hofopfer, 'Hinsetzen!' 1 (mal), 1 Schenes-Gebäck (und) Djuju-Krug (zum) Frühstück, 1 Wet-Brot, 1 Retech-Brot, 1 (mal) Djeseret-Bier;
+79454	1 (mal) Chenemes-Bier, 1 Schenes-Gebäck (zum) Tragen, 1  Hauptmahlzeit, 1 Doppel-Portion Wasser, 1 (mal) Natron, 1 (mal) Schenes-Gebäck und Djuju-Krug (zum) Frühstück;
+79455	1 Wet-Brot, 1 Retech-Brot, 2 (mal) Chetja-Brot, 4 (mal) Necheru-Brot, 4 (mal) Depet-Brot, 4 (mal) Pezen-Brot, 4 (mal) Schenes-Brot;
+79456	4 (mal) Imi-ta-Brot, 4 (mal) Chenefu-Kuchen, 4 (mal) Chebenenut-Brot, 4 (mal) Kemechu-kema-Brot, 4 (mal) Idat-Brote (für) hinter dich (legen), 4 (mal) Pat-Gebäck, 4 (mal) Ascher-Brot;
+79457	4 Portionen Zwiebeln, 1 Schenkel, 1 Iwa-Fleischstück, 1 (mal) Zechen-Fleisch, 1 (mal) Sut-Fleisch, 4 (mal) ⏎ Rippenfleisch, 1 Bratenstück;
+79458	1 (mal) Leber, 1 (mal) Milz, 1 (mal) Cha-Fleisch, 1 (mal) Bestes vom Iuf-Fleisch, 1 Graugans, 1 Bläßgans, 1 Spießente (und)  Graugans;
+79459	1 Es-Gans, [1] Taube, [1] Zjf-Brot, [2] (mal) Schat-Kuchen, 2 (mal) Nepat-Kuchen, 2 (mal) Weizenspeise, 1 Portion Djseret-Getränk;
+79460	1 (mal) Djseret-jatet-Getränk, [1] Portion Chenemes-Bier, [1] (mal) Bier, 1 Portion Sechepet-Getränk, 1 Portion Pecha-Saft, 1 Portion Feigen, [1] Portion Wein;
+79461	1 Portion Wein, 1 Portion Wein, 1 Portion Wein, 1 Portion Wein, [1] Portion Chebenenut-Brot, 2 Portion Chenfu-Kuchen; 1 Portion Jesched-Frucht;
+79462	1 [Portion helle (=gemahlen)] Gerste, [1] Portion [frische] Gerste, [Röstgut: 2 (Portionen) Weizen, Röstgut: 2 (Portionen) Gerste, 1] (mal) Christusdorn-Frucht, [1]  Christusdorn-Brot, [1] (mal) Erdmandeln;
+79463	[jede süße Sache,] jede Frischware, Cheneket-Opfer, Gesu-Gebäck, auserwählte Dinge --Zerstörung--.
+79464	Die Flamme [seines] Gluthauchs [ist gegen euch gerichtet], (ihr) hinter der Kapelle.
+79465	Lege dein Würdezeichen auf die Erde nieder für Unas!
+79466	Wenn du dich nicht von deinem Platz entfernst [und dein Würdezeichen für ihn auf die Erde niederlegst], dann wird Unas kommen, indem sein Gesicht das jenes Großen ist, des Herrn der Kraft, der (wieder) stark wurde an dem, was an ihm verletzt wurde;
+79467	dann wird [er Schus Arme unter Nut] wegschlagen;
+79468	Der Große steht also in seiner Kapelle auf [und legt sein Würdezeichen auf die Erde nieder für] Unas, (denn) er hat Hu in Besitz genommen und hat Macht über Sia.
+79469	'Sei tüchtig(?) dabei(beim Messerschärfen), so viel du kannst/wenn du Kraft hast!'.
+79470	... denn ich litt (an) einer Sache (= war krank) in der Verwaltung ... war ich sogleich gesund und ich betrat (wieder) die Residenz.
+79471	Du sollst (dich) nicht alleine sättigen, (wenn) deine Mutter eine Mittellose ist.
+79472	Du sollst nicht [frei aus]schreiten (?) [im] königlichen Palast - Leben, Heil, Gesundheit - oder am (?) Tor [... ...
+79473	Du sollst deinen Leib nicht schonen (wörtl.: schützen), solange du ein junger Mann bist.
+79474	Durch {seine} 〈die〉 (Arbeit der) Arme entsteht Nahrung, durch die (Arbeit der) Füße Speisen.
+79475	Du sollst nicht mit einer Sache prahlen, (wenn) sie dir nicht gehört.
+79476	Du sollst kein Verbrechen aufrichten/hinstellen (d.h. verfolgen, anrechnen), damit (?) es zu etwas Kleinem wird.
+79477	Wenn man einen Mastbaum, der liegt, (schon) gesehen hat, dann (nur) wie ein Bein/einen Fuß (d.h. unauffällig, obwohl eigentlich groß).
+79478	Du sollst kein geringes Verbrechen aufrichten/hinstellen (d.h. verfolgen, anrechnen).
+79479	Paß auf, daß es nicht groß/größer wird!
+79480	Du sollst keine Pläne erwägen für den morgigen Tag.
+79481	Er (der Plan) ist am heutigen Tag noch nicht angebrochen, bis daß der Morgen anbrechen wird.
+79482	Du sollst deine Nachbarn nicht ignorieren am Tag, wenn sie Not leiden, ⏎ damit sie dich deinetwegen (schützend) umgeben in [deinem Augen]blick (der Not).
+79483	Du sollst dein Fest nicht ohne deine Nachbarn feiern, ⏎ damit sie dich 〈mit〉 einer (Toten/Trauer)-Klage umgeben am Tag der Beerdigung.
+79484	Du sollst nicht mit Korn prahlen zur Zeit des Pflügens.
+79485	(Erst) auf dem Dreschplatz wird man (es) erblicken.
+79486	Deine Helfer, [sie] fallen (?) [... ...]
+79487	[Du sollst nicht ...] wachend/Traum (?), wissen ... [...
+79488	Es ist Wa-en-Re, der es (das Opfer) für dich befohlen hat, damit es dir für immer und ewig gehöre, o Gottesvater Eje.
+79489	Ein Opfer, das der König gibt, ein Opfer, das Anubis, der Imiut, der vor der Gotteshalle ist, gibt dem einzigen Freund (des Königs) und Vorlesepriester Ii-eni-Hor.
+79490	Ein Opfer, das der König gibt, ein Opfer, das Osiris, der an der Spitze von Busiris ist, gibt 〈〈dem einzigen Freund (des Königs) und Vorlesepriester Ii-eni-Hor〉〉.
+79491	Er möge bestattet werden in der Nekropole  in der westlichen Wüste, indem er sehr schön alt ist als Versorgter bei Unas und einzige Freund (des Königs) Ii-eni-Hor.
+79492	Ein Totenopfer für ihn als Königsopfer, das ihm gegeben wird an jeder Stelle der Residenz, dem Versorgten beim großen Gott und Vorlesepriester Ii-eni-Hor.
+79493	Er möge sterben, er möge den Himmelsozean durchqueren und er möge aufsteigen zum Großen Gott.
+79494	Gott möge seinen Arm ergreifen hin zu den Stellen ... (als) Versorgter beim Gott und Gelobter der Menschen, der Vorsteher der Chentuschi am Palast Ii-eni-Hor.
+79495	Er sagt: Ich bin ein Geliebter meines Vaters und ein Gelobter meiner Mutter.
+79496	Ich bin ferner ein Ach-Geist ..., ich kenne den Zauber und die Leute wussten, dass der Vornehmer des Königs Ii-eni-Hor (⸮ein trefflicher?) Vorlesepriester war.
+79497	Der einzige Freund (des Königs) und Vorlesepriester, der Vornehme des Königs Ii-eni-Hor.
+79498	... wie wünscht ...
+79499	Christusdornfrüchte der jüngeren Ipi, die dem Sebekhotep geboren wurde

@@ -1,0 +1,100 @@
+83100	1 (mal) Wasser zum Ausgießen, 1 (mal) Weihrauch (aufs) Feuer, 1 (mal) Festduftöl, 1 (mal) Hekenu-Öl, 1 (mal) Sefetj-Öl, 1 (mal) Nechenem-Öl, 1 (mal) Tewaut-Salböl, 1 (mal) Koniferen-Öl erster Klasse, 1 (mal) libysches Öl 〈〈erster Klasse〉〉, grüne Augenschminke: 2 Beutel, schwarze Augenschminke: 2 〈〈Beutel〉〉, 2 Paar Zeugstreifen, 1 (mal) Weihrauch (aufs) Feuer, 1 (mal) Wasserspende (mit) beiden (Duft)kugeln, eine Opferplatte,  (--mehrere Einer-Einträge zerstört--);
+83101	1 (mal) Schenes-〈〈Frühstücks〉〉gebäck, 1 Djuju-Frühstückskrug , 1 (mal) Wet-Brot, 1 (mal) Retech-Brot, 2 (mal) Hetja-Brot, 2 (mal) Necheru-Doppelbrot, 4 (mal) Depti-Doppelbrot, 4 mal Pezen-Brot, 4 (mal) Schenes-Gebäck, 4 (mal) Imita-Brot, 4 (mal) Kuchen, 4 (mal) Hebenenut-Gebäck, 4 (mal) Backwaren, 2 (mal) Idat-Brot 'hinter Dich!', 1 mal Paut-Gebäck, 4 mal Ascher-Brot, 4 Zwiebelportionen, 1 Stück Vorderschenkel, 1 Portion Iwa-Fleischknochen, 1 Portion Zechen-Fleisch, 1 Portion Sut-Fleisch, 4 (mal) Rippenfleisch, 1 (mal) Bratenstück, 1 (mal) Leber, 1 (mal) Milz, 1 (mal) Ha-Fleisch, 1 (mal) Bestes vom Iuf-Fleisch, 1 (mal) Graugans, 1 (mal) Bläßgans, 1 (mal) Spießente, 1 (mal) Se-Gans, 1 (mal) Taube;
+83102	Zu sprechen von NN, dem Wohlversorgten bei seinem Gott [...] für ihn(?):
+83103	Ich bin ein wꜣḏ-Amulett aus Feldspat, das kein Stoffband hat, (sondern) das der Arm des Thot stützt.
+83104	Es ist sein Abscheu die Verwundung.
+83105	Ist es heil, so bin (auch) ich heil.
+83106	Wie es  nicht verletzt werden wird, 〈so werde auch ich nicht verletzt werden〉 - und umgekehrt.
+83107	Wie [es] nicht geschlagen werden wird, [so werde auch ich nicht geschlagen werden - und umgekehrt].
+83108	"Willkommen in Frieden, Großer [---]"
+83109	[---] in seinem Namen [---]
+83110	Atum ist zufrieden über sein (wessen?) Auge.
+83111	Die Glieder [des] NN, gerechtfertigt, werden nicht gefesselt werden.
+83112	Spruch, um nicht zuzulassen, daß man das Herz des Osiris NN wegnimmt:
+83113	Seid gegrüßt, ihr Herren der Ewigkeit, Gründer der Unendlichkeit!
+83114	Nehmt nicht dieses mein Herz weg in diesem Jahr dieses Monats!
+83115	Nehmt nicht dieses (mein) Brustorgan weg!
+83116	Denn {was angeht} mein Herz ist das Herz dieses Großen Gottes, das Herz der Achtheit.
+83117	Jeder Gott, 〈dessen〉 Glied durch es (das Herz) spricht, wenn er sein Herz vorn aus seinem Leib entsendet, (dann) sieht sein Herz mehr als die Götter.
+83118	Mein Herz gehört mir!
+83119	Ich habe Macht über es.
+83120	Es wird nicht sagen, was ich getan habe!
+83121	Ich bin einer, der Macht über seinen eigenen Körper hat.
+83122	In diesem (meinem) Leib bist du!
+83123	[Die Türflügel des Himmels öffnen sich, die Türflügel des Wassergebiets (des Himmels) gehen auf für] den ⸢Östlichen⸣ [Horus], damit er bei Tagesanbruch herausgehe, nachdem er sich im Binsengefilde gereinigt hat.
+83124	Die Türflügel des Himmels öffnen sich, die Türflügel des Wassergebiets (des Himmels) gehen auf für Horus von $Šzm.t$, damit er bei Tagesanbruch herausgehe, 〈nachdem〉 er sich im Binsengefilde gereinigt hat.
+83125	Die Türflügel des Himmels öffnen sich, die Türflügel [des Wassergebiets (des Himmels) gehen auf für Osiris, damit er bei Tagesanbruch herausgehe, nachdem er sich im Binsengefilde gereinigt hat].
+83126	Die Türflügel des Himmels [öffnen sich], die Türflügel des Wassergebiets (des Himmels) gehen auf für Pepi, [damit er bei Tagesanbruch herausgehe, nachdem er sich im Binsengefilde gereinigt hat].
+83127	Jemand ist also bei Tagesanbruch herausgegangen, nachdem er sich im Binsengefilde gereinigt hat: Horus von $Šzm.t$ ist [bei Tagesanbruch] herausgegangen, [nachdem er sich im Binsengefilde gereinigt hat].
+83128	[Jemand ist also bei Tagesanbruch herausgegangen, nachdem er sich im] ⸢Binsengefilde⸣ [gereinigt hat]: Osiris ist bei Tagesanbruch herausgegangen, [nachdem er sich im Binsengefilde gereinigt hat].
+83129	[Jemand ist also bei Tagesanbruch herausgegangen, nachdem er sich im] ⸢Binsengefilde⸣ [gereinigt hat]: dieser Pepi ist bei Tagesanbruch herausgegangen, nachdem er sich im Binsengefilde gereinigt hat.
+83130	Die Erde wird hoch unter den Füßen dieses Pepi.
+83131	Tefnut ergreift den Arm dieses Pepi.
+83132	[Sokar ist es], der diesen Pepi reinigen wird.
+83133	[Re] ist es, [der seinen Arm diesem Pepi reichen wird].
+83134	[Dieser Pepi wird also vorn sein an der Spitze] der Neunheit.
+83135	[Dieser] Pepi wird [seinen Platz, der im Wassergebiet (des Himmels) ist], einnehmen.
+83136	[Nehmt] diesen [Pepi] mit euch, ewig lebend.
+83137	[Beischrift vor König, der vor Amun, Mut und Chons steht, hinter sich in 3 Subregistern Gefangene; Südwand außen, Osthälfte im Cachette-Hof, obere Hälfte] ⏎ [§63] Kriegsgefangene aus den nördlichen Fremdländern [vorführen], die gekommen waren, um [die Grenzen] Seiner Majestät anzugreifen (und) die Seine Majestät geschlagen hatte.
+83138	Ihre Angehörigen als Kriegsgefangene herbeibringen, um die Scheunen(betriebe) für seinen Vater Amun (mit Arbeitskräften) zu füllen.
+83139	[Beischrift über den Gefangenen hinter dem 1. Prinzen der 2. Reihe von unten] ⏎ [§70] (Das sind) Mariannu(-Krieger) des elenden Naharina (= heutiges Nordsyrien).
+83140	[Beischrift vor dem 1. Prinzen der 3. Reihe von unten, der Gefangene vorführt] ⏎ [§71] (Das ist) [der erste Wagenlenker] Seiner Majestät, königliche Schreiber und Vorsteher der Pferde.
+83141	[Beischrift über Gefangenen hinter 1. Prinz der 3. Reihe von unten] ⏎ [§72] (Das sind) Mariannu(-Krieger) von Aleppo.
+83142	[Beischrift über den Gefangenen hinter dem 2. Prinz der 1. Reihe vonunten] ⏎ [§74] (Das sind) die Kinder der Großen (= Fürsten) des Landes Chatti.
+83143	[Beischrift vor dem 4. Prinzen der 2. Reihe von unten, der Gefangene vorführt] ⏎ [§87] [Vorführen der Tribute hinter] Seiner Majestät dur[ch] den Königssohn [Meri]re.
+83144	[Beischrift über Gefangenen hinter dem König] ⏎ [§93] (Das sind) die Großen (= Fürsten) der Fremdländer, die Seine Majestät bei seinem Sieg über das Fremdland Retjenu (= Syrien) herbeigebracht hat, um die Scheune [seines] erhabenen [Vaters] Amun-Re, Königs der Götter, (mit Arbeitskräften) zu füllen bestehend aus dem, was sein starkes Sichelschwert/Arm erbeutet hatte.
+83145	[Beischrift über der Figur des Amun-Re] ⏎ [§95] Worte sprechen durch Amun-Re, Herrn des Himmels:
+83146	"Mein geliebter, leiblicher Sohn, Herr der Beiden Länder Usermaatre-setepenre, (ich) gebe dir (hiermit) alle Stärke und jeden Sieg."
+83147	[Beischrift über der Figur der Mut, die hinter Amun.Re steht] ⏎ [§96] Mut, die Herrin von Ischeru, die Herrin des Himmels, die Gebieterin der Götter.
+83148	[Beischrift über Chons in Theben Neferhotep, der hinter Mut steht] ⏎ [§97] [Worte] spr[echen durch] Chons in Theben Neferhotep:
+83149	"(Ich) ge[be dir] (hiermit) alles Leben und Wohlergehen"
+83150	Tausend an Brot, Bier und Fladen, an Rind, tausend an Kleidung.
+83151	[Betrachten der Zeremonien (o.ä.),]... die für sie gemacht werden.
+83152	Anfang der (wörtl.: aus der) Lehre, die verfaßt hat die Majestät des Königs von Ober- und Unterägypten 𓍹Sehetep-ib-Re𓍺 - L.H.G. -, der Sohn des Re 𓍹Amenemhat𓍺 - L.H.G. -, der Gerechtfertigte, der (wörtl.: indem er) in einem Offenlegen der Wahrheit (d.h. in einer Vision?) zu seinem Sohn, dem Allherrn, spricht.
+83153	Nähere (dich) ihnen nicht!
+83154	Sei nicht für dich allein!
+83155	Kenne keinen Freund und keine Söhne (oder: der Söhne)!
+83156	(Denn) ein Gefährte wird keinen Erfolg bringen (wörtl.: nicht vollenden können).
+83157	Ich verbringe die Nacht damit, dein eigenes Herz für dich zu schützen, weil ich nicht zu den (unzuverlässigen) Anhängern eines Mannes (von Rang) an deinem Unglückstag gehöre.
+83158	Ich habe den, der nicht ist, 〈sowie〉 den, der nichts hat, (?) (ans Ziel) gelangen lassen.
+83159	Es war der, der meine Speisen aß, der einen Vorwurf gegen mich für dich erhob (?).
+83160	Der, dem ich seine Arme gegeben habe, erschuf deshalb (oder: damit) Hinterlist.
+83161	Die mit meiner Myrrhe gesalbt waren, vergossen das Wasser meines Getreidespeichers (oder: Fundaments).
+83162	(Und) man wird nicht kämpfen.
+83163	Der Hofstaat hat nicht auf mich gehört wegen dessen, was ich dir anvertraut habe (?; oder: weil ich dir (mein Amt) vererbe). (?)
+83164	Man hat sich 〈nicht〉 mit dir zusammengesetzt.
+83165	Haben in der Vergangenheit Frauen je {Truppen und} Militäreinheiten 〈befehligt/aufgestellt〉?
+83166	Wird man bei mir geschmälert, wenn der Erdboden intakt ist? (?)
+83167	Werden {deine Kleinheit} 〈die kleinen Leute〉 wegen ihrer Arbeit erinnert?
+83168	〈Unheil〉 ist nicht {zu mir} über mich gekommen, seit {den Kindern} 〈meiner Geburt〉.
+83169	Ich betrat Elephantine (oder: ich bin bis nach Elephantine gereist) und {Lobpreis} 〈ich begab mich in die andere Richtung〉 zu den Deltasümpfen.
+83170	Man hat bei mir nicht gehungert;
+83171	(und) man hat bei mir nicht gedürstet.
+83172	(Und) alles, was ich angeordnet habe, ist an der {Stelle des Gefährten} 〈entsprechenden (d.h. richtigen) Stelle〉.
+83173	die Türen sind 〈aus〉 Kupfer;
+83174	die Riegel sind 〈aus〉 Bronze;
+83175	O Sesostris - L.H.G. -, deine Füße machen sich auf den Weg.
+83176	Dir gehört dein eigenes Herz.
+83177	Siehe, man handelt für mich an meinem Anfang, ich erschaffe (wörtl.: knote) für dich an meinem (?) Ende.
+83178	Ich bin der, der {die Seienden, die in deinem Herzen sind} das, was in deinem Herzen ist, an Land bringt (d.h. zum Erfolg bringt).
+83179	Das Siegel ist an der {Stelle des Gefährten} 〈richtigen Stelle〉, als etwas, was ich für dich angefangen (oder: bestimmt?) habe.
+83180	{Gefäße} 〈Jubel〉 ist in der Barke des Re.
+83181	Da ist dein Königtum erschaffen worden vor mir. (??)
+83182	Errichte Statuen!
+83183	Du mögest kämpfen für (oder: acht geben auf) den, der dich kennt, und den, den du kennst (??; oder: und weil du mich kennst??), denn er kann sich/ihn nicht wünschen/lieben an der Seite seiner Majestät L.H.G. (??)
+83184	Dies(er Satz) bedeutet, daß es gut und zufriedenstellend (zu Ende) kommt.
+83185	(Widmung:) für den Ka des fähigen Gelobten, dessen mit vollkommenem Verhalten, des Schreibers des Schatzhauses Qa-gabt, (sowie für den Ka) des Schreibers des Schatzhauses Hori.
+83186	"Re-Harachte, der im Horizont jubelt in seinem Namen Sonnenlicht, das in der Sonne ist" (=Aton), der Leben für immer und ewig [gibt].
+83187	[... unter] die horizontischen [Götter].
+83188	Die beiden Schilfbündel des Himmels sind für Re hingelegt worden, damit er damit zum Horizont übersetze unter die horizont[ischen] Götter.
+83189	[...], das Binsengefilde [ist] mit Wasser [gefüllt].
+83190	Pepi Neferkare wird also zum Horizont hinabsteigen unter die horizontischen Götter.
+83191	⸢Jubel⸣ [für Pepi Neferkare, ...]!
+83192	Ein Qesnu-Vogel.
+83193	Das Bringen eines Qesnu-Vogels.
+83194	Das Setzen (eines Qesnu-Vogels) in den Kasten.
+83195	Spruch zur Schlangenabwehr.
+83196	Oh, Rerek-Schlange, gehe (=komme) nicht!
+83197	Siehe, Geb und Schu haben sich dir entgegengestellt.
+83198	Du hast eine Maus gefressen, Res Abscheu!
+83199	Du hast die Knochen einer verwesten Katze verschlungen.

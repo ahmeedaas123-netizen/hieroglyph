@@ -1,0 +1,100 @@
+25800	Ich bin das Gestern.
+25801	Werde gegessen über 4 Tage hinweg.
+25802	Viermal zu sprechen.
+25803	Du sollst das bitte zur Kenntnis nehmen.
+25804	Ein Steinbock.
+25805	Das Schlagen auf der Harfe.
+25806	Wasser der Wasserspende, 1;
+25807	Festduftöl, 1;
+25808	Von NN zu rezitieren:
+25809	Malz
+25810	Qar.
+25811	Ich gebe ihm Jubel.
+25812	Er wird nicht nochmals sterben.
+25813	Versieh dein Gesicht mit ihm.
+25814	Eine weiße Säbelantilope.
+25815	Der Totenpriester.
+25816	Mehl
+25817	(Bildbeischrift:) Ein Jungtier eines Rindes.
+25818	Als Gans habe ich geschnattert.
+25819	[...], 2;
+25820	[... ... ...]
+25821	Weihrauch (aufs) Feuer;
+25822	Festduftöl;
+25823	ASrt-Grillklein, 1;
+25824	sr-Gans, 1;
+25825	Frühstück: Sns-Gebäck, 1, (und) ein Dwjw-Krug, 1;
+25826	Osiris ist mit seinem Ka gegangen.
+25827	Ein weiteres Heilmittel:
+25828	Da sagte Djedi:
+25829	Ein Opfer, das der König gibt, ein Opfer, das Anubis, der auf seinem Berge ist, gibt:
+25830	bestes Zedernöl, 1, (und bestes) libysches Salböl, 1;
+25831	Das Zerlegen eines Langhornrindes.
+25832	Ich bin rein.
+25833	setz dich doch!, 1;
+25834	Das ist Horus.
+25835	Schön Tanzen für deinen Ka, täglich.
+25836	Dies ist eine Sendung, um meinen Herrn in Kenntnis zu setzen,
+25837	Der Sohn des Re, der von der Maat lebt, Herr der Kronen, Echnaton, der groß in seiner Zeit ist.
+25838	[O Pepi!]
+25839	Ich habe für dich gekämpft.
+25840	Eine Haremsdame.
+25841	(Die betroffene Stelle) werde damit eingerieben.
+25842	Es wirft nieder alle deine Feinde für dich.
+25843	Löst ihn!
+25844	Bindet ihn los!
+25845	Laßt ihn zur Erde!
+25846	Eine andere Beschwörung:
+25847	Werde an die Augen gegeben.
+25848	Die beiden Schilfbündel des Himmels sind von der Morgenbarke für Re hingelegt worden, damit Re auf ihnen zu Harachte zum Horizont übersetze.
+25849	Die beiden Schilfbündel des Himmels sind von der Abendbarke für Harachte hingelegt worden, damit Harachte auf ihnen zu Re zum Horizont übersetze.
+25850	Veranlasse meine Beliebtheit!" sagt der Herr des einen Gesichtes über mich.
+25851	Mögest du mich lösen!
+25852	Oh du Osiris Pepi!
+25853	Nähere dich Horus, begib dich zu ihm, sei nicht fern von ihm!
+25854	Geb hat dir Horus geholt, damit er dir ihre Herzen zuweise.
+25855	Isis hat dich vereinigt.
+25856	Die Herrin der Beiden Länder, [Nofretete], sie lebe für immer und ewig.
+25857	Ein Opfer, das der König gibt, ein Opfer das Anubis 〈〈gibt〉〉:
+25858	[ein männlicher Personenname].
+25859	O Re!
+25860	Reisen nach Süden.
+25861	Ein Schreibergehilfe.
+25862	Osiris Neith, nimm dir das Horusauge, das er (Seth) herausgezogen hat.
+25863	Werde vor dem Schlafengehen gegessen.
+25864	werde nachts dem Tau ausgesetzt.
+25865	eine Opferplatte, 1;
+25866	die beiden Opfergaben des Königs, 2;
+25867	Wer-nuu.
+25868	Für diesen Pepi.
+25869	Der Vorsteher der Jünglinge der Residenz Mersu-anch.
+25870	Ein Gesicht ist auf ein Gesicht gefallen.
+25871	Das Bringen eines Jungtieres des Langhornrindes.
+25872	Anderer Spruch.
+25873	Ich bin gekommen, um meinen Vater Osiris zu sehen.
+25874	Osiris Unas, nimm dir das Horusauge, das er (Seth) herausgezogen hat.
+25875	Ich bin die Frau, der Erleuchter der Finsternis.
+25876	Er hat veranlaßt, daß Thot die Gefolgsleute des Seth vor dir zurückweichen läßt.
+25877	Geb hat dein Wesen gesehen und dich an deinen Platz gesetzt.
+25878	und er hat veranlaßt, daß du ihn mit deiner Hand packst - er soll dir nicht entschlüpfen.
+25879	Er möge wandeln auf den schönen Wegen.
+25880	Ich kenne das Morgen.
+25881	Dieses Mitteilungsschreiben ist dir aus folgendem Grund gebracht worden:
+25882	Ein Jungtier der Mendes-Antilope.
+25883	Hüte dich davor!
+25884	Ein Vorsteher des Rinderstalls.
+25885	Du hast die Beiden Länder mit deiner Liebe erfüllt.
+25886	Du bist sein Vater.
+25887	Eine Spießente.
+25888	Iri.
+25889	Regierungsjahr 30, Monat 3 der Überschwemmungszeit, Tag 7.
+25890	Dein Abscheu ist in meinem Leib.
+25891	Hknw-Öl, 1;
+25892	eine Wasserspende und zwei Kügelchen (Natron), 2;
+25893	eine Opferplatte; das Totenopfer geben, 2;
+25894	Falle, gleite davon!
+25895	Für [diesen] Pepi.
+25896	Wende dich um/ab!
+25897	Ich kenne jenes Binsengefilde des Re.
+25898	Ich bin Re.
+25899	Oh Pepi!

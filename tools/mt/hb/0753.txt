@@ -1,0 +1,100 @@
+75300	[Weizenspeise], ⸢2⸣.
+75301	Ein Totenopfer an jedem guten täglichen Fest jeden Tag dem Versorgten beim großen Gott, dem Aktenschreiber des Königs in (dessen) Angesicht Qar.
+75302	Oh Weitausschreitender, der aus Heliopolis stammt, ich habe kein Unrecht begangen!
+75303	Oh Schattenverschlinger, der aus den Beiden Quellöchern stammt, ich habe nicht gestohlen!
+75304	Oh Schreckgesicht, der aus Rasetjau stammt, ich habe nicht unrechtmäßig Menschen getötet!
+75305	Oh Ruti, der aus dem Himmel stammt, ich habe das Maß nicht beschädigt!
+75306	Oh, dessen Augen aus Feuer sind, der aus Letopolis stammt, ich habe keine Verminderung begangen!
+75307	Oh Knochenbrecher, der aus Herakleopolis stammt, ich habe nicht gelogen!
+75308	Oh, Dessen Atem Feuer ist, der aus Memphis stammt, ich habe kein Essen weggenommen!
+75309	Oh, Dessen Füße heiß sind, der aus der Dämmerung stammt, ich habe nicht(s) nachlässig getan!
+75310	Oh, Weißzähniger, der aus dem Fayum stammt, ich habe nicht gefrevelt!
+75311	Oh Blutfresser, der aus der Schlachtstätte stammt, ich habe kein göttliches Kleinvieh geschlachtet!
+75312	Oh Eingeweidefresser, der aus der Gerichtsversammlung stammt, ich habe nicht ḥnw getan!
+75313	Oh Hacker(? vgl. ꜥḏ), der aus Heliopolis stammt, ich war nicht geschwätzig!
+75314	Oh, Der sieht, was er holen wird, 〈der stamm〉 aus dem Min-Tempel, ich war kein Sodomist!
+75315	Oh, Oberster der "Großen", der aus dem nꜥr.t-Baum herausgeht, der aus Busiris stammt, ich habe keinen Schrecken verbreitet!
+75316	Oh Herr von Letopolis, der aus dem Gau von Xois stammt, ich habe nicht gefrevelt!
+75317	Oh, Der sich vergeht, der aus dem Heiligtum stammt, meine Aussage war nicht unbedacht ("heiß")!
+75318	Oh Herr der Gesichter, der aus Nedit stammt, ich war nicht übereilt!
+75319	Oh Herr des Hörnerpaars, der aus Sais stammt, ich war bei keiner Rede geschwätzig!
+75320	Ich habe weder Leid noch Unrecht angetan!
+75321	Ich habe mich nicht über meinen Vater beschwert!
+75322	Oh "Sänger", der aus dem Nun stammt, ich habe keinen Lärm ("Höhe von Geräusch") gemacht!
+75323	Oh, Der dem Volk befiehlt, der aus Sais stammt, ich habe keinen Gott geschmäht!
+75324	Oh, Der Gutes verleiht, der aus Heliopolis stammt, ich habe keinen Opferkuchen der Götter angetastet!
+75325	Ich habe keinen Diener seinem Herrn schlecht gemacht!
+75326	Oh Nehebkau, der aus seiner Höhle stammt, ich habe seine Pläne nicht ausgeführt!
+75327	Ich habe nicht befohlen!
+75328	Oh, "Mit unnahbarem Kopf", der aus seinem Schrein hervorgeht, seine (sic! =Osiris NN?) Pläne waren nicht (zu) groß!
+75329	Ich habe nicht genommen, was den "Verklärten" reserviert war!
+75330	Ein Opfer, das der König gebe und Anubis, der Herr von Sepa und 'Der vor der Götterhalle ist':
+75331	Möge sie gut geleitet werden in die Begräbnisstätte.
+75332	Ein Opfer, das der König und Osiris geben.
+75333	Möge er ein Totenopfer geben (bestehend aus) Brot, Bier, Rindern und Geflügel für den Ka des Stellvertreters des Siegelvorstehers, Sobekiry, des Gerechtfertigten.
+75334	dem die Herrschaft in Heliopolis gegeben wurde, groß an Gestalten in Busiris,
+75335	groß an Beliebtheit während des irdischen Lebens,
+75336	dem Rechtfertigung in Anwesenheit der versammelten Götterneunheit gegeben wurde,
+75337	Das Verehren des Osiris durch den Stellvertreter des Siegelvorstehers, Sobekiry, den Gerechtfertigten.
+75338	Ein Opfer, das der König gibt, ein Opfer, das Anubis, der vor der Götterhalle ist, der Balsamierer, der auf seinem Berg ist, der Herr der Nekropole, gibt:
+75339	[Er möge] bestattet [werden in der Nekropole ...]
+75340	[$wt$-Brot, 1.]
+75341	Die Liebe der/zur Liebsten ist in [---]
+75342	Ich werde sie vor allen Leuten küssen.
+75343	Sie sollen von meiner Liebe [(zu) ihr] erfahren.
+75344	Als sie mich anblickte, war (es) erfrischend. (Pauszeichen: Liedende)
+75345	Um dich herum, schau dir (es) an!
+75346	Geh zu deiner Sache!
+75347	[Anfang der Lehre], die verfaßt hat der Erbfürst und Graf, der Gottesvater [und Gottesgeliebte, der Hüter] des Geheimnisses des Palastes des Königs - möge er leben, heil und gesund sein -, [der Vorsteher des ganzen Landes], der Sem-Priester und Leiter [aller Schurze, der Vorsteher der Stadt und Wesir, Kairsu, Sohn des NN (?), der mit/in einer Lehre zu] seinen [Kindern spricht]:
+75348	[Ich werde etwas Wichtiges sagen,]
+75349	[ich werde euch hören lassen (oder: indem ich euch hören lassen werde),]
+75350	[ich werde euch wissen lassen] einen ewig währenden Ratschlag (wörtl.: einen Ratschlag, der zur Ewigkeit gehört), einen wahrhaften [Lebensregel], den Status des Ehrwürdigen/Versorgten zu erlangen.
+75351	[Verehrt den König i]n eurem Innersten (wörtl.: im Innern eurer Leiber)!
+75352	Erfleht [seine Majestät - möge er leben, heil und gesund sein - in euren Herzen!]
+75353	[Verbreitet] die Furcht (oder: den Respekt) vor ihm jedem Tag!
+75354	[Erzeugt Jubel für ihn zu jeder Zeit!]
+75355	Es (d.h. der König) ist (ein) Sia (d.h. der Gott der Erkenntnis) dessen, was in den Herzen ist.
+75356	[Seine Augen erforschen jeden Leib.]
+75357	Es ist (ein) Re, [unter dessen Führung man lebt.]
+75358	Eine Ziege.
+75359	[Pferde]: Das erste große Pferdegespann seiner Mejestät (namens) Amun-[_]...
+75360	Das Herbeibringen eines Jung[tieres des Langhornrindes].
+75361	Die Königstochter und Ehrwürdige Iabtet
+75362	[Mach(t) mir den Weg frei], damit ich [auf] ihm passiere.
+75363	Dein dir gehöriger Lobpreis(?) ist fortgenommen worden, weißer Lochbewohner, von dem, der aus(?) dem/als(?) Wurm hervorkam(?) /der dem Wurm entkam (?).
+75364	Das Verklären durch den Balsamierer
+75365	Teti's Platz ist weit gemacht worden zusammen mit/bei Geb.
+75366	Teti's Stern ist hoch gemacht worden zusammen mit/bei Re.
+75367	Teti ist jenes Auge des Re, das nachts empfangen und geboren wird, jeden Tag.
+75368	Wovon er ißt, davon ißt (auch) Pepi Neferkare.
+75369	Wovon er trinkt, davon trinkt (auch) Pepi Neferkare.
+75370	Schenkelstück und $sꜣšr.t$-Gebäck, das ist Pepi Neferkare's Spende.
+75371	Spruch, um zu verhindern, daß NN, gerechtfertigt, zur Schlachtbank des Gottes verschleppt werde; er sagt:
+75372	Mein Abscheu ist das Eintreten zur Schlachtbank des Gottes.
+75373	Ein verhülltes Bein - zweimal - bewache es!
+75374	Ein Bein ist was sie fanden, das sie begruben.
+75375	[Ein Opfer, das der König gibt, 〈〈ein Opfer〉〉, das Anubis, der vor der Gotteshalle ist, 〈〈gibt〉〉:]
+75376	Sie möge bestattet werden in der westlichen Begräbnisstätte, indem sie sehr schön alt ist, bei dem Großen Gott, (nämlich) die, die Horus und Seth schaut, die groß an Gunst ist, die Königsgemahlin, seine Geliebte Bu-nefer.
+75377	Niederschlagen der Fremdländer.
+75378	[Da baute seine Majestät Denkmäler] ... [bis zum Ende] der Ewigkeit ...
+75379	[Er übertraf die Taten] seit der Zeit der Vorfahren.
+75380	[Er vermehrte ihre Altäre(?), bestehend aus] Gold, Silber, Bronze und Kupfer, ohne Ende an [irgendwelchen Dingen.]
+75381	Seine Majestät, er lebe, sei heil und gesung, reinigte [die Sklaven etc.] ... wobei ihre Arbeitsleistung dem Palast und dem [Schatzhaus des Herrn der Beiden Länder] zugerechnet wurde.
+75382	Ich ließ sie beschützt und behütet sein für meine Väter, [alle Götter, damit] sie beim Ausführen dessen, was ihre Kas wünschen, zufrieden sind, damit sie Ägypten bewahren mögen.
+75383	Die Herren der Heiligtümer [waren in Jubel].
+75384	Jubel war überall im [ganzen] Land.
+75385	- des geliebten Sohnes [des Vaters Amun-Re, des Königs] der Götter, der ihn (den König) geschaffen hat, um ihn (den Gott) zu erschaffen.
+75386	- des Königs von Ober- und Unterägypten, Djeser-cheperu-Re-setep-en-Re (ursprüngl. Fassung: Neb-cheperu-Re), geliebt von Amun, [dessen wahrhaft] ältester Sohn, den er liebt, der dem Vater, der ihn gezeugt hat, huldigt, [dessen] Königsherrschaft [die Königsherrschaft] (seines) Vaters Osiris ist,
+75387	Da war [seine Majestät, er lebe, sei heil und gesund, verjüngt ...]
+75388	Er ist einer mit kräftigem Arm, groß an Kraft, erhoben über die Stärke, groß an Kraft wie der Sohn der Nut, ...
+75389	Spruch um dem Osiris NN im Totenreich seinen "Zauber" zu bringen:
+75390	Dabei ist (mein) "Zauber" aus jedem Ort, wo er ist, und von jedem Mann, bei dem er ist, versammelt, jagdlustiger(?) als Windhunde, schneller als der Schatten.
+75391	Der Res Fähre bringt, dein Tau sitze stramm, wenn deine Fähre(?) zur Flammeninsel schwimmt, wobei sie im Totenreich sichtbar ist!
+75392	So ist dein "Zauber" aus jedem Ort, wo es (Pl.) ist, und von jedem Mann, bei dem er ist, versammelt, jagdlustiger(?) als ein Windhund, schneller als der Schatten - Variante: mit schnellem Schu/schneller 〈als〉 Schu.
+75393	Variante: schneller als Schu
+75394	Der Reiher ist der Erschaffer der Götter zum Schweigen, damit der erhitzte Reiher schreit.
+75395	Dabei ist mir mein "Zauber" aus jedem Ort von dem, bei dem er ist, gegeben, jagdlustiger(?) 〈als〉 ein Windhund, schneller 〈als〉 der Schatten.
+75396	Großer der Zehn von Oberägypten Kai-wabu
+75397	Tausend an Brot, tausend an Bier, tausend an Gebäck, tausend an Alabaster und Kleidung, tausend an Rind, tausend an Vögel täglich für den Großer der Zehn von Oberägypten Kai-wabu.
+75398	Der Sohn des Re, Herr der Kronen, Echnaton.
+75399	Die große königliche Gemahlin, die er liebt, Herrscherin von Ober- und Unterägypten, Herrin der Beiden Länder, Nofretete, sie lebe für immer und ewig.

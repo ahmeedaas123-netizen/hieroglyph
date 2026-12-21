@@ -1,0 +1,100 @@
+65200	NN, den die NN geboren hat, hat den Riegel beschworen.
+65201	Er ist Ptah.
+65202	NN, den die NN geboren hat, hat das Loch beschwört.
+65203	Er ist der „Verborgen-ist-sein-Name“ (= Amun).
+65204	Er hat seinen Thron, seine Kammer (und) sein Bett beschworen.
+65205	Nicht werden sie kommen gegen ihn, in der Nacht, am Tage, zu irgendeiner Zeit.
+65206	Nicht werden sie herabkommen [gegen] die vier Edlen Damen, [deren Feuersbrünste hinter ihnen sind (?)], deren Flammen in [ihren Mündern sind] [… …] Schilfrohr, Johannisbrotfrüchte [… …].
+65207	Ich bin zu dir gekommen, Nephthys.
+65208	Ich bin zu dir gekommen, Abendbarke.
+65209	Möget ihr euch an ihn, diesen Unas, erinnern.
+65210	Orion ist von der Unterwelt eingekreist/umfangen worden, als sich der, der im Horizont lebt, reinigte/als sich der Lebende im Horizont reinigte.
+65211	Sothis ist von der Unterwelt eingekreist/umfangen worden, als sich der, der im Horizont lebt, reinigte/als sich der Lebende im Horizont reinigte.
+65212	Dieser Unas ist von der Unterwelt eingekreist/umfangen worden, als sich der, der im Horizont lebt, reinigte/als sich der Lebende im Horizont reinigte.
+65213	Er wurde ihretwegen verklärt, er wurde ihretwegen kühl, in den Armen seines Vaters, in den Armen Atums.
+65214	der hati-a-Fürst, "einzige Königsfreund", Vorlesepriester Mechu
+65215	... die ganze Umgebung ...
+65216	... ihm gehörig, ohne daß sie gaben den zugehörigen -[?]- zu unserem Kinder
+65217	Sie erbaten es für ihn.
+65218	(Absender): Vom Imen-... ...
+65219	Steh auf, damit du rein seist und damit dein Ka rein sei.
+65220	Werde rein!
+65221	Deine Mutter Nut, die Große Vereinigerin(?)/das Große Sieb(?), wird dich reinigen, sie wird dich schützend umfangen.
+65222	"Nimm dir deinen Kopf und vereinige dir deine Knochen!", sagt Geb.
+65223	"Vernichte das Übel, das an diesem Pepi ist; das Übel, das an ihm ist, höre auf", sagt Atum.
+65224	[Der Verwalter des Königsvermögens und] Vor[steher] des großen Gutes Anch-Schepseskaf.
+65225	Sein ältester Sohn, sein Geliebter, der Verwalter des [Königs]vermögens Ii-mery.
+65226	Sein Sohn, der Schreiber Fek[...].
+65227	[Wasser der Wasserspende, 1];
+65228	[Weihrauch (aufs) Feuer, 1];
+65229	[Festduftöl, 1];
+65230	[Hknw-Öl, 1];
+65231	[sfT-Öl, 1];
+65232	t[wAw]t-Öl, [1];
+65233	[bestes] Zedernöl, [1], (und bestes) [libysches Salböl, 1];
+65234	Beutel mit [grüner Augenschminke, 1]; (und Beutel mit) schwarzer Augenschminke, 1;
+65235	das Totenopfer [geben], [1];
+65236	die beiden Opfergaben des Königs, [2];
+65237	Opfergabe des Königs (befindlich in der) breiten Halle, [2];
+65238	... [Nefer-]seschem[-Ptah], (mit) Kosename Scheschi.
+65239	Es ist der [...] (und) [Vorsteher des] Tempels Senwosrets Sohn Chacheperra-seneb, der zu dem Hausvorsteher Horemsaef spricht, mit den Worten: Du sollst wissen, daß der Schut (ein Titel?) Horheteps Sohn Chacheperra-seneb veranlaßt [...].
+65240	Ach mögest du von der Süßigkeit(?) geben!
+65241	[Regierungsjahr] 37(?), vierter(?) Monat des Winters, Tag 8.
+65242	Gebracht von ....
+65243	Der Vorsteher der Sänger des Palastes --Zerstörung-- [Ni-maat-Re].
+65244	Der Himmel öffnet sich, [die Erde] öffnet sich.
+65245	[..., die Türflügel] der $šꜣb.t$-Pflanzen [gehen au]f für Seth.
+65246	... er möge bestattet werden in der westlichen Begräbnisstätte, indem er schön alt ist ... der Würdige ...
+65247	(Ein Totenopfer usw.)... an jedem Fest, täglich, dem leiblichen Königssohn ...
+65248	Der Würdeige, einziger Freund (des Königs), der Kammerdiener des Königs, ...
+65249	Der Vorsteher der Huftiere Nefer(?) ... dem Amun-Re, König der Götter ...
+65250	Du hast genommen diese ...
+65251	Und du sagtest vor dem ... [Gott?] ... ich gebe es/sie zu ... , mein Oberarm war im Schmerz (?) ... es dort kommen mein/dein/ihr(?) ... als Frau.
+65252	Eile ... eure Leut, um zu bringen ... meine Götter, die sein werden ... Opfer zu dem, welcher ... Schriftstück des glatten Leinestoffes ... gefüllt.
+65253	Oh ich war im Unrecht, [aber?] ...
+65254	Der Vorsteher der Huftiere Nefer an ....
+65255	... eine Vergesslichkeit des Herrn, l.h.g. ist es.
+65256	Möge dich loben Chentechtai, der Herr von Athribis, aber eine Vergeßlichkeit ist es.
+65257	Eine Mitteilung für den Herrn, l.h.g. ist es.
+65258	Gut ist, wenn der Herr, .l.h.g. es hört.
+65259	Totenpriester Mereri.
+65260	Totenpriester Ini.
+65261	Sein ⸢Abscheu ist Schlaf⸣, [er haßt Müdigkeit].
+65262	[Dein Fuß wird nicht passiert werden, dein] Schreiten wird [nicht] niedergetrampelt werden.
+65263	[Du sollst ba-mächtig werden und] ⸢ba-mächtig sein⸣, [du sollst angesehen werden und angesehen sein].
+65264	[Der Schrecken vor dir soll das Herz der Götter befallen wie (vor) der Roten Krone auf dem König von Unterägypten, wie (vor) der Mizut-Krone] auf [dem König von Oberägypten, wie (vor)] ⸢der Locke⸣ auf den ⸢Mentju-Nomaden⸣.
+65265	[Du sollst nach der Hand] ⸢der Nicht-Untergehenden⸣ [greifen].
+65266	[Pe wird für dich stromauf fahren], Hierakonpolis [wird für dich stromab fahren].
+65267	[Du bist als oberägyptischer Schakal hinabgestiegen, wie Anubis], der auf [seinem Bauch] ist, [wie Wepiu], der an der Spitze von Heliopolis ist.
+65268	[Das große] ⸢Mädchen⸣, [das in Heliopolis wohnt, hat dir ihre Arme] ⸢gereicht⸣, [...]
+65269	[Deine Plätze] unter ⸢den Göttern sollen fortdauern⸣, [...].
+65270	[Dein Duft ist ihr Duft, dein Schweiß ist der Schweiß] der beiden Neunheiten.
+65271	[...], deine Hand soll das Horus-Szepter ergreifen, [...].
+65272	[Statte dich aus], bis ⸢Re⸣ kommt. (?)
+65273	[Der Himmel wird nicht leer sein von] dir ⸢in Ewigkeit⸣.
+65274	Der Verwalter des Königsvermögens Kai-her-setef.
+65275	Tausend an --Zerstörung--, tausend an Brot, tausend an Pezen-Brot.
+65276	Tausend an (verschiedenen Opfergaben), tausend an (verschiedenen Opfergaben).
+65277	[Ein Opfer], das der König [gibt] ... dem Versorgten durch den Großen Gott, Sechem-kai.
+65278	Ein Opfer, das Anubis, der Imiut, [gibt]:
+65279	Ein Totenopfer für ihn am Neujahrsfest, am [Thot-Fest], am Wag-Fest, (und) an jedem täglichen Fest.
+65280	〈〈Ein Opfer, das Anubis〉〉, der Herr der Nekropole, 〈〈[gibt]〉〉 dem [Leiter] der Pächterstellen des Pala[stes], der Wab-Priester des Königs, der Priester des Cheops, den sein Herrn liebt, 〈〈Sechem-kai〉〉.
+65281	Seine Ehefrau, die Verwalterin des [Köni]gsvermögens [...]
+65282	[Der Vorsteher der Chentuschi am Palast NN]
+65283	Sein Sohn, sein Geliebter.
+65284	Er sei schön begraben, der einzige Freund (des Königs) Wep-em-nefret.
+65285	[...] Rechtfertigung bei den Göttern.
+65286	[...] ihn die Götter.
+65287	['Hinsetzen!' 1 (mal), 1 (mal) Schenes-Frühstücksgebäck (und) Djuju-(Frühstücks)krug], 1 (mal) Wet-Brot, 1 (mal) Retech-Brot, 1 Nemeset-Krug Djeseret-Bier, 1 〈〈Nemeset-Krug〉〉 Bier, Trage-Schenes-Gebäck - 1 Portion; [Schenes-Gebäck zur Hauptmahlzeit - 1 (Mal); Getränkekrug zur Hauptmahlzeit - 1 (Mal)]; 1 Sut-Fleischstück; [2] Portionen Wasser; [2] Portionen Natron; Schene[s-Gebäck (und) Getränkekrug zum Frühstück - 2 (Mal); 1 Wet-Brot; 1 Retech-Brot; 1 Chetja-Brot; 2 Necheru-Brote];
+65288	[4 Depet-Brote; 4 Pezen-Brote]; 4 (Mal) Schenes-Gebäck; 4 Imi-ta-Brote; Chenfu-Kuchen - 4 Portionen; 4 Chebenenut-Brote; 4 Kemechu-kema-Brote; [4 Idat-Brote (für) hinter dich (legen); 4 (mal) Pat-Gebäck; 4 Ascher-Brote; 4 Zwiebeln; 1 Schenkel; 1 Iwa-Fleischstück; 1 (mal) Zechen-Fleisch; 1 (mal) Sut-Fleisch; 1 (mal) Rippenfleisch; 1 (mal) Bratenstück; 1 (mal) Leber];
+65289	[1 (mal) Milz; 1 (mal) Cha-Fleisch; 1 (mal) Bestes vom Juf-Fleisch]; 1 (mal) Ra-Gans; 1 (mal) Tscherep-Geflügel; 1 (mal) Zet-Geflügel; [1] (mal) Ser-Gans; [1 (mal) Taube; 1 (mal) Zif-Brot; 2 (mal) Schat-Kuchen; 2 (mal) Nepat-Kuchen; 2 (mal) Weizenspeise; 2 (mal) Djseret-Getränk; 2 (mal) Djseret-jatet-Getränk; 2 (mal) Bier; 2 (mal) Sechepet-Getränk; 2 (mal) Pecha-Saft; 2 (mal) Sescher-Getränk im Djuju-Krug];
+65290	[2] Feigen; [2] (mal) Wein; [2 Abesch-Krüge Wein; 2 (mal) Wein; 2 (mal) Wein; 2 (mal) Wein; 2 (mal) Chebenenut-Brot, 2 (mal) Chenfu-Kuchen; 2 (mal) Isched-Früchte; 2 (mal) helle (=gemahlen) Gerste; 2 (mal) frische Gerste; Röstgut: 2 (mal) Weizen; Röstgut: 2 (mal) Gerste; 2 (mal) Babat-Körner; 2 (mal) Christusdorn-Früchte; 2 (mal) Christusdorn-Brot]; 2 Portionen Erdmandeln; 1 (mal) jede süße Sache.
+65291	--Zerstörung-- 4 mal Rippenstück, 4 mal Grillklein --Zerstörung--
+65292	--Zerstörung-- Bier der Chenemes-Art 2 Portionen, Bier 2 Portionen, Sechepet-Bier 2 Portionen;
+65293	--Zerstörung-- Röstgut von Korn 2 Portionen, Babat-Körner 2 Portionen, Christusdornfrucht 2 Portionen;
+65294	Brot der Christusdornfrucht 2 Portionen, Erdmandeln 2 Portionen, jede süße Sache 1 Portion, jedes Frischgemüse 1 Portion, Henket-Opfergabe 1 Portion, Brothälften --Zerstörung-- ⸮Bestes des Opferständers?, Auserlesenes, Opferspeise "Ausgebreites", tausend an Brot, tausend an Bier, tausend an Alabastergefäßen, tausend an Kleidung.
+65295	[Gesamtsumme:] 100
+65296	Ni-maat-Ptah: 10 (Einheiten).
+65297	Men-hetepu-Kakai: 20 (Einheiten).
+65298	Semer-ka: 10 (Einheiten).
+65299	Men-Kau-[?]: 10 Einheiten.

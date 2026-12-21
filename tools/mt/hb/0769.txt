@@ -1,0 +1,100 @@
+76900	Wie zufrieden (ist ...)!
+76901	Wie frisch ist indessen dein Gesicht, Unterweltlicher!
+76902	Die Klageweiber, sie raufen sich über dich die Haare.
+76903	Sie ringen deinetwegen die Hände ("schlagen mit ihren Armen").
+76904	Sie schreien (klagend) um dich.
+76905	Sie weinen um dich.
+76906	Dein Ba jubelt.
+76907	Dein Leichnam ist ꜣḫ-mächtig.
+76908	Hoch sind die Bau des Re im Westen.
+76909	???
+76910	Es erscheinen die Bau in ihrer Erhebung aus der Höhle des Jenseits wegen der Bau des Unterweltlichen Re, Leib der zornigen? sic!) Bau, der im Leib seines Ba ruht.
+76911	Oh Osiris, ich bin ein Diener deines Heiligtums, ein Vertrauter deines Tempels.
+76912	Die Befehlsgewalt ist dir anbefohlen.
+76913	Mögest du veranlassen, daß ich den Unterweltlichen erscheine, der Große Stern, der seinen Bedarf bringt, der sein (sic!) Inneres durchwandert, der Sohn des Re, der aus Atum hervorgegangen ist.
+76914	Stets gehe ich (friedlich) ins Jenseits unter.
+76915	Ich bin mächtig in der tiefen Nacht.
+76916	Ich kann in sie eintreten.
+76917	Ich kann aus ihr hervorgehen.
+76918	Die Arme des Tatenen sind es, die mich empfangen und mich erheben.
+76919	Ich kenne die Sprüche.
+76920	Möget ihr mich führen!
+76921	Möget ihr jubeln, 〈möget ihr〉 jubilieren wie (über) Re!
+76922	Jubelt über mich wie (über) Osiris!
+76923	Ich habe euch eure Opfer festgesetzt.
+76924	Möget ihr über eure Spenden verfügen wie Re es mir aufgetragen hat!
+76925	Ich bin sein (Res) Erbe auf Erden.
+76926	Gebt mir den Weg frei, Opferbringer!
+76927	Seht, ich kann das Jenseits betreten.
+76928	Ich dringe zum schönen Westen vor.
+76929	Ich festige das Szepter des Orion, das Nemes-Tuch des "Geheimnamigen".
+76930	Ihr sollt mich nicht an eure Pfähle festbinden!
+76931	Ihr sollt mich nicht an den Ort der Delinquenten setzen!
+76932	Ich bin der Erbe des Osiris, der im Jenseits sein Nemes-Tuch enpfangen hat.
+76933	Schaut mich doch an, wie ich erschienen bin als Hervorkommen aus eurem Leib, geworden zu "Dessen Vater geehrt ist".
+76934	Schaut mich doch an!
+76935	Möget ihr über mich jubeln!
+76936	Seht, ich bin erhöht, bin zu dem mit vollständiger Gestalt geworden.
+76937	Möget ihr meinem Sohn den Weg eröffnen!
+76938	Möget ihr auf euren Wohnungen stehen!
+76939	Möget ihr veranlassen, daß ich im Schönen Westen friedlich untergehen kann!
+76940	öffnet mir einen Platz bei euch!
+76941	eröffnet mir eure Wege!
+76942	Schiebt für mich eure Riegel zurück!
+76943	Denn, Re, der dieses Land leitet, du bist ja der Leiter der Bau.
+76944	Du bist es, der die Götter recht führt.
+76945	Ich bin "Der zu seinem Eingang gehört", den die Treidler treideln.
+76946	Ich bin der Eine, der seine Tore bewacht, der die Götter an ihre Plätze gesetzt hat.
+76947	Ich bin der in seinem Standort als Unterweltlicher.
+76948	Ich bin (der von) den Grenzen des Jenseits.
+76949	Ich bin der mit Opferspeisen vorne in der Igeret.
+76950	(Denn) ich habe mir meine Opferspeisen im Westen geschaffen durch(?) die Bas, die Götter sind.
+76951	Ich bin der geheime Phönix.
+76952	Ich bin es, der eintritt, damit er sich im Jenseits niederlasse, der herausgeht, da er sich im Nut-Himmel niederläßt.
+76953	Ich bin der Herr der "Bogen" (=Himmelsdach o. ä.) des Himmels, der den Gegenhimmel durchzieht, da er hinter Re gesetzt ist.
+76954	Meine Opferspeisen sind im Himmel in Res Gefilde.
+76955	Meine Opferspenden sind in der Erde im Binsengefilde.
+76956	Möge ich richten wie Thot!
+76957	Möge ich (durch)laufen, was mein Wunsch mir vorgibt ("spannt/ausbreitet")!
+76958	Möge ich meinem Gang entsprechend laufen in meiner Würde dessen mit geheimen Besitz(?)!
+76959	Meine Gestalt ist (die der) Beiden Götter.
+76960	Ich bin einer über der Opferspende der Dat-Götter, der den "Verklärten" Opferspeisen gibt.
+76961	Ich bin der Tapfere, der seine Feinde schlägt.
+76962	Du/Ihr seid ja diejenigen, die Re führen, die Treidler, die im Himmel oben sind.
+76963	Ich bin der abgeschirmte Ba vorn im Westen.
+76964	[O] ⸢Große Neunheit⸣, [die in] Heliopolis [ist]!
+76965	Möget ihr veranlassen, [daß] Merire [dauert, und möget ihr veranlassen, daß diese (Pyramidenanlage) Men-nefer dauert], ⸢ewiglich⸣, [wie der Name des Atum, der an der Spitze der] Großen Neunheit [ist, dauert].
+76966	Wie der Name des [Osiris im] ⸢Thinitischen Gau⸣ dauert, so wird [der Name des Merire] dauern [und Men-nefer] ebenso, [ewiglich].
+76967	[Wie der Name des] Seth in [Ombos dauert], so wird ⸢der Name⸣ [des] ⸢Pepi⸣ dauern, wird diese Pyramide des Pepi Neferkare dauern und Men-nefer ebenso, ewiglich.
+76968	[Wie der Name des Chenti-irti in Letopolis fortdauert, so wird] der Name des Merire [dauern und Men-nefer ebenso, [ewiglich].
+76969	Der Vorsteher der Magazinverwaltung Imi.
+76970	[...] Götter, [für] den ...(?) gemacht wurde(?) [...], das unvergänglich ist.
+76971	Siehe, Pepi ist ⸢...⸣ [...]
+76972	[...] dein [...]
+76973	Dieser Pepi hat von [...] gegessen [...]
+76974	... hinsetzen!, Frühstück ..., Wet-Brot, Retech-Brot, Krug Gemolkenes ... zur Hauptmahlzeit: Schenes-Gebäck, zur Hauptmahlzeit: Djuju-Krug, Sut-Fleisch, Wasser-Napf, Natron, Frühstück: Schenes-Gebäck, Frühstück: Djuju-Krug;
+76975	Der unteräg. Siegler, Stolist des Min, [...].
+76976	Der Hatia Cheni-anchu.
+76977	Heru-ka-[chet-werui-Arbeitstrupp, Phyle XY].
+76978	Der Vorsteher der Schreiber und Leiter der Schreiber Ptah-hetepu.
+76979	Das Spenden des Wassers.
+76980	... außer mir.
+76981	Tue diese für ihn und tue dies für mich, (weswegen?) du geschickt hast ... in Leben (?).
+76982	Wenn ich dich erreicht habe nach dem Fest des Dewen-anwi ... den König weil du (es) erneut wünschst ...
+76983	... du/dein... die Götter, die im Himmel und auf Erden sind, wie dein Diener da wünscht.
+76984	... (um) für mich ein Begräbniss wegen das Alter zu machen ... (?)....
+76985	Du weißt, daß ...
+76986	Re erscheint, mit seinem Uräus auf ihm, gegen diese Schlange, die aus der Erde hervorkam, die unter meinen Fingern ist.
+76987	Er soll {seinen} den Kopf dieser Schlange abschneiden mit diesem Messer, das die Hand der Mafdet ist, die im Lebenshaus ist.
+76988	$hj.w$-Schlange, bleib liegen!
+76989	Eine Wasserspende geben.
+76990	Möge er ein schönes Begräbnis (im) Berg von Achetaton, dem Ort der Gunst, in dem du existierst, gewähren.
+76991	...]. Er hat den Weg (frei)gegeben (?; oder: Er hat den Weg genommen; oder: Er hat den Weg gezeigt) [...
+76992	...] das Festgewand [...
+76993	...] du hast gegeben [...
+76994	...] bis ihr vergeßt [...
+76995	...] der Ach zum Ort [...
+76996	...indem] er rein ist (?), eine Binse in der Hand [...
+76997	... (den Gott) mit schönem (?)] Gesicht.
+76998	... geh]en in [...
+76999	... wir/unser.
