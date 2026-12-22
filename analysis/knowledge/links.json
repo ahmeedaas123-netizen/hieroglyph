@@ -3056,6 +3056,166 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-22"
+  },
+  {
+   "id": "L303",
+   "a": "r877691",
+   "b": "r864035",
+   "type": "contrast",
+   "note": "يشغل ≠ يملأ",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L304",
+   "a": "r877691",
+   "b": "r867224",
+   "type": "opposite",
+   "note": "يسدّ ↔ يفتح",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L305",
+   "a": "r877691",
+   "b": "r873623",
+   "type": "construction",
+   "note": "عوض حتى الرضا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L306",
+   "a": "r877691",
+   "b": "r877331",
+   "type": "construction",
+   "note": "الأنف المسدود: 13 / 1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L307",
+   "a": "r877691",
+   "b": "r870488",
+   "type": "ethics",
+   "note": "الحقّ لا الرشوة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L308",
+   "a": "r877691",
+   "b": "r865883",
+   "type": "ethics",
+   "note": "الضربة تُجازى بمثلها",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L309",
+   "a": "r877691",
+   "b": "r875189",
+   "type": "construction",
+   "note": "يتسلّم عوضه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L310",
+   "a": "r871616",
+   "b": "r871646",
+   "type": "construction",
+   "note": "نوت الأم تحتضن: 18 / 2.3",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L311",
+   "a": "r871616",
+   "b": "r871442",
+   "type": "contrast",
+   "note": "اتّحد بالشمس بدل مات",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L312",
+   "a": "r871616",
+   "b": "r864770",
+   "type": "parallel",
+   "note": "صور الموت الحسن",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L313",
+   "a": "r871616",
+   "b": "r867224",
+   "type": "construction",
+   "note": "بئر مفتوحة للصامت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L314",
+   "a": "r866222",
+   "b": "r872840",
+   "type": "construction",
+   "note": "قلب حلو: 97 / 22.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L315",
+   "a": "r866222",
+   "b": "r877331",
+   "type": "construction",
+   "note": "نَفَس حلو: 40 / 3.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L316",
+   "a": "r866222",
+   "b": "r866216",
+   "type": "contrast",
+   "note": "يُحَسّ ≠ يُرى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L317",
+   "a": "r866222",
+   "b": "r875870",
+   "type": "contrast",
+   "note": "زوال الألم ≠ العافية",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L318",
+   "a": "r866222",
+   "b": "r873623",
+   "type": "parallel",
+   "note": "كلاهما صار «يستريح»",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
   }
  ]
 }

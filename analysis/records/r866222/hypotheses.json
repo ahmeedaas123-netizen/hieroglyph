@@ -1,0 +1,66 @@
+{
+ "uid": "r866222",
+ "t": "nḏm",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ما يريح بلا خشونة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "القلب، الهواء، الشفاء، الجلوس",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ثلاث حلاوات",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "مقارنة bnj وjꜣm",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الوجه جميل والقلب حلو",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "مقارنة nfr",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الخرّوب مصدر الصوت والمعنى",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "M29؛ ثلاثة شواهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
