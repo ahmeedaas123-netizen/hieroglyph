@@ -1,0 +1,96 @@
+{
+ "uid": "r868859",
+ "t": "wḏꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: السلامة من الضرر والنقص (لا الازدهار)",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "الرجوع سالمًا ~120/338",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "swḏꜣ jb = يُبلّغ: يُسلِّم قلب السيد",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "jb 81/156",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الوجات = العين السليمة بعد الفقء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "wḏꜣ.t؛ سارق العين",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "المخزن = حيث تبقى الأشياء سالمة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "O1؛ pr-wḏꜣ.w",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "الباقي ويمضي من الجذر نفسه",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "جذور TLA منفصلة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "text": "ꜥnḫ-wḏꜣ-snb: بقاء/سلامة/صحة",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "ثلاثة أوجه متمايزة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
