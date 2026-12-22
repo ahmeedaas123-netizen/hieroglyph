@@ -3,3 +3,5 @@
 - mt/out.jsonl.gz: الترجمة الآلية (OPUS-MT) لكل الـ85,458 جملة.
 - mt/merge2.py: يدمج hb فوق الآلية في att/t/*.json (يتطلب نماذج ct2 غير المرفوعة فقط عند إعادة الترجمة الآلية).
 - study/: دراسة المحركات الخارجية (العينة 300، القاموس الثابت، pipeline.py، evaluate.py).
+- datav.py: بعد أي تغيير في ملفات البيانات (.json) شغّل `python3 tools/datav.py` — يكتب بصمة كل ملف في index.html، فلا يُعاد تنزيل إلا الملفات التي تغيّرت (بدل رفع HDV).
+- عند تغيير app.js أو engine.js أو lab.js ارفع `window.__BUILD` في index.html.

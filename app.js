@@ -317,7 +317,7 @@
       (KX.w || []).forEach(function (r) { if (BYID.has(r.i)) return; reindex(r); ALL.push(r); BYID.set(r.i, r); });
       Object.keys(KX.fill || {}).forEach(function (id) { var r = BYID.get(id); if (r && !r.h && !r.hx) { r.hx = KX.fill[id].h; r.mdcx = KX.fill[id].m || null; r.hs = { src: 'kk', c: KX.fill[id].c, k: KX.fill[id].k }; } }); } } catch (e) { /* optional layer */ }
     BROWSE = ALL.filter(function (r) { return (disp(r) || r.im) && (r.a || (BAAR && BAAR[r.i]) || (r.n === 6 && r.e) || (r.n === 8 && r.e)) && !r.o; });
-    buildGroups(); BROWSE = collapse(BROWSE);
+    await buildGroups(); BROWSE = collapse(BROWSE);
     rebuildUser();
     $('count').textContent = ALL.length.toLocaleString('ar-EG') + ' كلمة — يُحمَّل الباقي…';
     loadRel();
@@ -388,9 +388,9 @@
         aadd.push(r); }); LEMA = []; await pushChunks(aadd); } catch (e) { /* optional layer */ }
     try { if (XF2) Object.keys(XF2).forEach(function (id) { var r = BYID.get(id), v = XF2[id]; if (r && !r.h && !r.hx) { r.hx = v[0]; r.hs = v[1] === 'aed' ? { src: 'aed', n: v[2] } : { src: 'x', f: v[2] }; } }); } catch (e) { /* optional layer */ }
     applySvgSigns(); fixPlaceholders(); DV++;
-    dedupe();
+    await dedupe();
     BROWSE = ALL.filter(function (r) { return (disp(r) || r.im) && (r.a || (BAAR && BAAR[r.i]) || (r.n === 6 && r.e) || (r.n === 8 && r.e)) && !r.o; });
-    buildGroups(); BROWSE = collapse(BROWSE);
+    await buildGroups(); BROWSE = collapse(BROWSE);
     rebuildUser();
     LOADED = true;
     $('count').textContent = ALL.length.toLocaleString('ar-EG') + ' كلمة';
@@ -521,7 +521,17 @@
      (it still opens by id), and the setting «إظهار المكرر» brings everything back. */
   var DUP = { on: true, removed: [], groups: 0, kept: 0, keptGroups: 0, ex: [] };
   try { DUP.on = localStorage.getItem('hd_dedup') !== '0'; } catch (e) {}
-  function dkey(x) { return String(x == null ? '' : x).normalize('NFC').replace(/\s+/g, ' ').trim(); }
+  /* the same strings repeat across sources: each distinct text is normalized once (same result, much less work at startup).
+     Pure-ASCII text is already in NFC form, so it skips normalize(). */
+  var DKC = null;
+  function dkey0(x) { var s = x == null ? '' : String(x); if (!s) return ''; return (/^[\x00-\x7f]*$/.test(s) ? s : s.normalize('NFC')).replace(/\s+/g, ' ').trim(); }   // mostly unique texts (signs): no memo
+  function dkey(x) {
+    var s = x == null ? '' : String(x); if (!s) return '';
+    if (DKC) { var c = DKC.get(s); if (c !== undefined) return c; }
+    var v = (/^[\x00-\x7f]*$/.test(s) ? s : s.normalize('NFC')).replace(/\s+/g, ' ').trim();
+    if (DKC) DKC.set(s, v);
+    return v;
+  }
   function protectedIds() {
     var P = new Set();
     S.fav.forEach(function (i) { P.add(i); }); S.hist.forEach(function (i) { P.add(i); });
@@ -540,21 +550,34 @@
     return false;
   }
   function richness(r) { var n = 0; DUPF.forEach(function (f) { if (dkey(r[f])) n++; }); return n + (r.mdc ? 1 : 0) + (r.g ? 1 : 0); }
-  function dedupe() {
+  async function dedupe() {
     DUP.removed = []; DUP.groups = 0; DUP.kept = 0; DUP.keptGroups = 0; DUP.ex = [];
-    ALL.forEach(function (r) { r._also = null; r._dupOf = null; });
-    var by = new Map(), order = new Map();
-    ALL.forEach(function (r, ix) {
-      order.set(r, ix);
-      var hh = dkey(r.h), tt = dkey(r._tlx ? E.convMdc(String(r.tl).trim()) : r.t);   // Hierowords: converted form of the source transliteration
-      if (!hh || !tt || r.u) return;
-      var k = hh + '\u0001' + tt, a = by.get(k); if (!a) { a = []; by.set(k, a); } a.push(r);
-    });
+    DKC = new Map();
+    /* one pass: groups hold entry positions (a single number until a second copy appears), so no per-entry arrays or
+       maps are built for the ~130,000 words that have no copy; position in ALL = dictionary order. Fields are only
+       cleared where set: writing a new property onto every one of ~180,000 entries reshapes them all (slow). */
+    var by = new Map(), A = ALL;
+    for (var ix = 0; ix < A.length; ix++) {
+      if (ix && ix % 20000 === 0) await YIELD();   // in slices: the page stays responsive at the end of loading
+      var r0 = A[ix];
+      if (r0._also) r0._also = null; if (r0._dupOf) r0._dupOf = null;
+      if (r0.u) continue;
+      var hh = dkey0(r0.h); if (!hh) continue;
+      var tt = dkey(r0._tlx ? E.convMdc(String(r0.tl).trim()) : r0.t); if (!tt) continue;   // Hierowords: converted form of the source transliteration
+      var k = hh + '\u0001' + tt, g = by.get(k);
+      if (g === undefined) by.set(k, ix); else if (typeof g === 'number') by.set(k, [g, ix]); else g.push(ix);
+    }
     var P = protectedIds(), drop = new Set();
-    by.forEach(function (a) {
-      if (a.length < 2) return;
-      // keeper: most information, then earliest in the dictionary (original source first)
-      a.sort(function (x, y) { return (richness(y) - richness(x)) || (order.get(x) - order.get(y)); });
+    var groups = [];
+    by.forEach(function (g) { if (typeof g !== 'number') groups.push(g); });
+    by = null;
+    for (var gi = 0; gi < groups.length; gi++) {
+      if (gi && gi % 4000 === 0) await YIELD();
+      var g = groups[gi];
+      // keeper: most information, then earliest in the dictionary (original source first); richness counted once per entry
+      var dg = g.map(function (i) { return [richness(A[i]), i]; });
+      dg.sort(function (x, y) { return (y[0] - x[0]) || (x[1] - y[1]); });
+      var a = dg.map(function (p) { return A[p[1]]; });
       var keep = [a[0]], gone = [];
       for (var i = 1; i < a.length; i++) {
         var r = a[i];
@@ -565,8 +588,9 @@
       }
       if (gone.length) { DUP.groups++; gone.forEach(function (r) { drop.add(r); DUP.removed.push(r.i); }); if (DUP.ex.length < 40) DUP.ex.push([keep[0].i, gone.map(function (r) { return r.i; })]); }
       if (keep.length > 1) { DUP.keptGroups++; DUP.kept += keep.length - 1; }
-    });
+    }
     if (DUP.on && drop.size) ALL = ALL.filter(function (r) { return !drop.has(r); });   // still in BYID: links/history open it
+    DKC = null;
     window.__DUP = DUP;
   }
   function dupModal() {
@@ -766,11 +790,23 @@
     if (by.size <= 1) return [a];
     var out = Array.from(by.values()); if (unk.length) out.push(unk); return out;
   }
-  function buildGroups() {
-    var by = new Map();
-    ALL.forEach(function (r) { r.gp = null; r.gk = null; if (!r.g || r.u || r.o || r.im || NOMERGE.has(r.i)) return; if (r.ml && /\[[^\]]+\]|\{[A-Z]\d/.test(r.e || '')) return; var a = by.get(r.g); if (!a) { a = []; by.set(r.g, a); } a.push(r); });
+  var YIELD = function () { return new Promise(function (ok) { setTimeout(ok, 0); }); };
+  /* collected in slices (the page stays responsive at the end of loading); the groups themselves are switched in one
+     step afterwards, so a list drawn in between never shows half-built groups */
+  async function buildGroups() {
+    var by = new Map(), A = ALL;
+    for (var i0 = 0; i0 < A.length; i0 += 20000) {
+      if (i0) await YIELD();
+      for (var j = i0, e = Math.min(A.length, i0 + 20000); j < e; j++) {
+        var r = A[j];
+        if (!r.g || r.u || r.o || r.im || NOMERGE.has(r.i)) continue;
+        if (r.ml && /\[[^\]]+\]|\{[A-Z]\d/.test(r.e || '')) continue;
+        var a = by.get(r.g); if (a === undefined) by.set(r.g, r); else if (Array.isArray(a)) a.push(r); else by.set(r.g, [a, r]);
+      }
+    }
+    A.forEach(function (r) { if (r.gp) r.gp = null; if (r.gk) r.gk = null; });   // only where set (no reshaping of every entry)
     var ng = 0, nm = 0, nsplit = 0, parts = [];
-    by.forEach(function (a) { if (a.length < 2) return; var sp = splitLayouts(a); if (sp.length > 1) nsplit++; sp.forEach(function (x) { parts.push(x); }); });
+    by.forEach(function (a) { if (!Array.isArray(a)) return; var sp = splitLayouts(a); if (sp.length > 1) nsplit++; sp.forEach(function (x) { parts.push(x); }); });
     parts.forEach(function (a) {
       if (a.length < 2) return;
       var best = a[0], bs = -1;
