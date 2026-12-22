@@ -1,0 +1,66 @@
+{
+ "uid": "r866186",
+ "t": "ḏd",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يُخرج ما عنده في كلمات",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "r-ḏd، ḏd pw",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الكذب يُقال والماعت تُقال وتُفعل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "35 / 5.3؛ 17 / 9.6",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "jb يتكلّم وḥꜣ.tj يبتعد عن القول",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf+",
+     "why": "8 / 31.4",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "sḏd يجعل الحدث يتكلّم",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "الصيغة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

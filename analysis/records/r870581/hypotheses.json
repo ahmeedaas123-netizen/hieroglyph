@@ -1,0 +1,66 @@
+{
+ "uid": "r870581",
+ "t": "ẖpn",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: العضو الأمامي ذو القوة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الساق ثم الذراع ثم السيف",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "للقوة أعضاء حيوان",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf+",
+     "why": "wsr، pḥ.tj، ḫpš",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الدبّ الأكبر فخذ ست",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "نصّان منفصلان",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ḫpš من «منتفخ»",
+   "status": "rej",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "rej",
+     "why": "علامة وسياق مختلفان",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

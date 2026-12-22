@@ -4866,6 +4866,206 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L484",
+   "a": "r874607",
+   "b": "r866594",
+   "type": "contrast",
+   "note": "يُدخَل ≠ يدخل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L485",
+   "a": "r874607",
+   "b": "r871442",
+   "type": "construction",
+   "note": "يجرّني إلى الموت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L486",
+   "a": "r874607",
+   "b": "r871013",
+   "type": "construction",
+   "note": "يشدّ الوتر ويسحب الحبل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L487",
+   "a": "r874607",
+   "b": "r870986",
+   "type": "construction",
+   "note": "روستاو سُمّيت بما سال",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L488",
+   "a": "r874607",
+   "b": "r864410",
+   "type": "contrast",
+   "note": "أتوا وأدخلوني",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L489",
+   "a": "r866186",
+   "b": "r870986",
+   "type": "construction",
+   "note": "يقول بالفم: 186 / 71.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L490",
+   "a": "r866186",
+   "b": "r870728",
+   "type": "construction",
+   "note": "يقول الكذب: 35 / 5.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L491",
+   "a": "r866186",
+   "b": "r870488",
+   "type": "construction",
+   "note": "قل الماعت، افعل الماعت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L492",
+   "a": "r866186",
+   "b": "r864317",
+   "type": "parallel",
+   "note": "يتكلّم بفمه ويعمل بذراعيه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L493",
+   "a": "r866186",
+   "b": "r864098",
+   "type": "contrast",
+   "note": "الكلام أقوى من القتال",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L494",
+   "a": "r866186",
+   "b": "r870530",
+   "type": "construction",
+   "note": "بعد الفحص يقول",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L495",
+   "a": "r866186",
+   "b": "r871478",
+   "type": "construction",
+   "note": "يفعل ما يُقال",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L496",
+   "a": "r866186",
+   "b": "r871214",
+   "type": "contrast",
+   "note": "94 / 85.8 لا فرق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L497",
+   "a": "r866186",
+   "b": "r870581",
+   "type": "construction",
+   "note": "ذراع الملك لسانه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L498",
+   "a": "r870581",
+   "b": "r876932",
+   "type": "construction",
+   "note": "يقطع الفخذ: 7 / 0.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L499",
+   "a": "r870581",
+   "b": "r868754",
+   "type": "construction",
+   "note": "ذراعاه قويتان",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L500",
+   "a": "r870581",
+   "b": "r870242",
+   "type": "parallel",
+   "note": "الذراع والقوة: 7 / 0.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L501",
+   "a": "r870581",
+   "b": "r875189",
+   "type": "construction",
+   "note": "خذ السيف",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L502",
+   "a": "r870581",
+   "b": "r864098",
+   "type": "construction",
+   "note": "10 / 1.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L503",
+   "a": "r870581",
+   "b": "r870557",
+   "type": "construction",
+   "note": "الفخذ والضلع: 45 / 1.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
