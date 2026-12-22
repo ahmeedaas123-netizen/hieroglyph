@@ -82,25 +82,40 @@
     '.ancur{border:1.5px solid #2e6b2e;background:rgba(46,107,46,.06)}.ancur h3{margin:0 0 6px;font-size:1rem}.ancur p{margin:6px 0}' +
     '.anwarn{color:#9c3c2c;font-size:.85rem}.anhead{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 12px 10px;background:var(--tab);color:var(--tabfg)}' +
     '.anhead .back{background:var(--chip);border:1px solid var(--chipb);color:var(--tabfg);height:42px;padding:0 16px;border-radius:12px;font-weight:700}' +
-    '.anhead .ttl{font-weight:700;font-size:1.05rem}.anhi{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:.1em}.anhi .spr{display:inline-block}.anhiw{direction:ltr;text-align:center;background:var(--sand);border-radius:12px;padding:10px 8px;margin-top:8px;font-family:var(--hiero)}.anlat{direction:ltr;unicode-bidi:isolate}';
-  var wrap = null, body = null, title = null;
+    '.anhead .ttl{font-weight:700;font-size:1.05rem;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}.anhead .back{white-space:nowrap;flex:none}.anhead .anto{padding:0 12px;font-size:.9rem}.andeep>.dh{cursor:pointer}.anhi{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:.1em}.anhi .spr{display:inline-block}.anhiw{direction:ltr;text-align:center;background:var(--sand);border-radius:12px;padding:10px 8px;margin-top:8px;font-family:var(--hiero)}.anlat{direction:ltr;unicode-bidi:isolate}';
+  var wrap = null, body = null, title = null, gob = null;
   function ensureUI() {
     if (wrap) return;
     var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
     wrap = h('div', { id: 'anwrap' });
     var back = h('button', { class: 'back', text: 'رجوع ›', onclick: function () { if (history.state && history.state.an) history.back(); else close(); } });
     title = h('div', { class: 'ttl' });
+    gob = h('button', { class: 'back anto', text: 'صفحة الكلمة ›', onclick: function () { if (CURID) openWord(CURID); } });
     body = h('div', { class: 'anbody' });
-    wrap.append(h('div', { class: 'anhead' }, back, title), body);
+    wrap.append(h('div', { class: 'anhead' }, back, title, gob), body);
     document.body.appendChild(wrap);
-    window.addEventListener('popstate', function () { if (wrap.classList.contains('open')) close(); });
+    window.addEventListener('popstate', function (e) { var st = e.state; if (st && st.an && st.id) { stash(); show(st.id, st.k); } else if (wrap.classList.contains('open')) close(); });
   }
-  function close() { wrap.classList.remove('open'); body.textContent = ''; }
+  /* التنقل: كل تحليل خطوة في سجل المتصفح {an,id,k}. الصفحة التي نغادرها تُحفظ كما هي (المكان والأقسام المفتوحة) فيعيدها «رجوع» خطوة واحدة */
+  var STASH = {}, STK = [], CURID = null, CURK = null;
+  function stash() {
+    if (!CURK) return;
+    var f = document.createDocumentFragment(), top = wrap.scrollTop; while (body.firstChild) f.appendChild(body.firstChild);
+    STASH[CURK] = { f: f, top: top, title: title.textContent }; STK.push(CURK); if (STK.length > 25) { var o = STK.shift(); if (STK.indexOf(o) < 0) delete STASH[o]; }
+    CURK = CURID = null;
+  }
+  function close() { stash(); wrap.classList.remove('open'); body.textContent = ''; }
+  /* فتح صفحة الكلمة نفسها فوق التحليل؛ و«رجوع» منها يعيد إلى التحليل */
+  function openWord(id) {
+    var same = location.hash === '#w-' + id;
+    if (same) { try { history.pushState(null, '', location.href); } catch (e) {} }
+    close(); HD.openRel(id);
+  }
   function grade(k) { var t = { doc: 'موثّق', meas: 'مقاس', ind: 'مؤشر', weak: 'ضعيف/تفسير' }[k]; return h('span', { class: 'angrade g-' + k, text: t }); }
   var STEPP = null;
   function step(n, ttl, q) { var s = h('div', { class: 'anstep' }, h('div', { class: 'anst' }, h('span', { class: 'ann', text: nf(n) }), h('span', { text: ttl }))); if (q) s.append(h('div', { class: 'anq', text: q })); (STEPP || body).append(s); return s; }
   function wordBtn(r, extra) {
-    return h('button', { class: 'sgword', onclick: function () { if (history.state && history.state.an) history.back(); close(); setTimeout(function () { HD.openRel(r.i); }, 30); } },
+    return h('button', { class: 'sgword', onclick: function () { openWord(r.i); } },
       h('span', { class: 'sgwt anlat', text: r.t + (extra ? '  ' + extra : '') }), h('span', { class: 'sgwa', text: arOf(r) || r.e || r.d || '' }));
   }
   function wordList(arr, cap, extraFn) {
@@ -319,11 +334,18 @@
     return root;
   }
 
+  /* الكلمة التي يفتحها الرابط: الأكثر شواهد بين كلمات الوحدة التي لفظها هو لفظ الرابط نفسه (لا مشتق منها) */
+  function mainOf(d, x) {
+    var u = d.units[x], w = u || d.words[x], m = HD.byId(w.main), n = HD.attCounts() || {}, best = null;
+    if (!u || (m && m.t === u.t)) return w.main;
+    Object.keys(d.map).forEach(function (i) { var r = d.map[i] === x && i !== x.slice(1) && HD.byId(i); if (r && r.t === u.t && (!best || (n[i] || 0) > (n[best] || 0))) best = i; });
+    return best || w.main;
+  }
   function wbtn(d, x, label) {
     var w = d.words[x] || { t: x }; var u = d.units[x];
     var t = w.t + (u && u.mean ? ' «' + u.mean + '»' : '');
     if (!w.main) return h('span', { class: 'anw0', text: t });
-    return h('button', { class: 'anw' + (u ? ' dp' : ''), title: u ? 'له تحليل متعمق' : '', onclick: function () { window.__HDAN.open(w.main); } }, mdInline(h('span'), (label || '') + t));
+    return h('button', { class: 'anw' + (u ? ' dp' : ''), title: u ? 'له تحليل متعمق' : '', onclick: function () { window.__HDAN.open(mainOf(d, x)); } }, mdInline(h('span'), (label || '') + t));
   }
   function patItem(d, pt, self) {
     var li = h('li'); mdInline(li, '**' + pt.text + '** {{' + pt.g + '}}');
@@ -363,9 +385,9 @@
     after.after(m); m.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
   function deepBlock(D) {
-    var b = h('div', { class: 'andeep' }, mdInline(h('div', { class: 'dh' }), '📜 ' + D.t + ' ' + (D.h || '') + (D.mean ? ' — «' + D.mean + '»' : '')));
+    var b = h('div', { class: 'andeep' }, mdInline(h('div', { class: 'dh', onclick: function () { if (CURID) openWord(CURID); } }), '📜 ' + D.t + ' ' + (D.h || '') + (D.mean ? ' — «' + D.mean + '»' : '')));
     (D.sibs || []).forEach(function (o) {
-      b.append(h('button', { class: 'ansib', onclick: function () { window.__HDAN.open(o.main); } },
+      b.append(h('button', { class: 'ansib', onclick: function () { window.__HDAN.open(mainOf(D.ALL, Object.keys(D.ALL.units).filter(function (k) { return D.ALL.units[k] === o; })[0])); } },
         mdInline(h('span'), 'كلمة أخرى تُنطق وتُكتب مثلها: ' + o.t + ' «' + o.mean + '» — لها تحليلها الخاص ›')));
     });
     if (D.reader) b.append(h('div', { class: 'rd' }, mdRender(D.reader, true)));
@@ -586,17 +608,27 @@
       return o;
     });
   }
+  function show(id, k) {
+    var r = HD.byId(id); if (!r) return;
+    ensureUI();
+    wrap.classList.add('open'); CURID = id; CURK = k;
+    var o = STASH[k]; body.textContent = '';
+    if (o && o.f.childNodes.length) { body.append(o.f); title.textContent = o.title; delete STASH[k]; wrap.scrollTop = o.top; return; }
+    wrap.scrollTop = 0; title.textContent = 'تحليل اللفظ: ' + (r.t || '');
+    body.append(h('div', { class: 'note', text: 'جاري التحليل…' }));
+    var b = baseOf(r);
+    (HD.attCounts() ? Promise.resolve() : HD.attGet('att/lemmas.json').then(function (n) { HD.setAttCounts(n); })).then(function () { return Promise.all([curated(b, r), deep(r)]); }).then(function (cd) {
+      setTimeout(function () { if (CURK === k) render(r, cd[0], cd[1]); }, 10);
+    });
+  }
   window.__HDAN = {
     open: function (id) {
-      var r = HD.byId(id); if (!r) return;
-      ensureUI();
-      wrap.classList.add('open'); wrap.scrollTop = 0;
-      try { history.pushState({ an: 1 }, ''); } catch (e) {}
-      body.textContent = ''; body.append(h('div', { class: 'note', text: 'جاري التحليل…' }));
-      var b = baseOf(r);
-      (HD.attCounts() ? Promise.resolve() : HD.attGet('att/lemmas.json').then(function (n) { HD.setAttCounts(n); })).then(function () { return Promise.all([curated(b, r), deep(r)]); }).then(function (cd) {
-        setTimeout(function () { render(r, cd[0], cd[1]); }, 10);
-      });
+      if (!HD.byId(id)) return;
+      if (wrap && wrap.classList.contains('open') && String(CURID) === String(id)) return;
+      ensureUI(); stash();
+      var k = 'k' + Date.now() + Math.random().toString(36).slice(2, 6);
+      try { history.pushState({ an: 1, id: id, k: k }, ''); } catch (e) {}
+      show(id, k);
     }
   };
 })();
