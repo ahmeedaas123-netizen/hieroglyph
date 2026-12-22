@@ -1,0 +1,51 @@
+{
+ "uid": "r876371",
+ "t": "sm",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "يعيل الضعيف",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "سير الدولة الوسطى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "العشب من الإطعام",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "لا جملة تجمعهما",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الكاهن من «يعيل»",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp-",
+     "why": "اللفظ فقط",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

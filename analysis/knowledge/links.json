@@ -5546,6 +5546,176 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L552",
+   "a": "r868856",
+   "b": "r867293",
+   "type": "contrast",
+   "note": "يقطع ≠ يشقّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L553",
+   "a": "r868856",
+   "b": "r870488",
+   "type": "construction",
+   "note": "الحكم بالحقّ: 5 / 1.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L554",
+   "a": "r868856",
+   "b": "r870521",
+   "type": "construction",
+   "note": "يحكم الإله: 35 / 12.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L555",
+   "a": "r868856",
+   "b": "r870557",
+   "type": "construction",
+   "note": "الالتماس ثم الفصل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L556",
+   "a": "r868856",
+   "b": "r865985",
+   "type": "construction",
+   "note": "المشي قطعه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L557",
+   "a": "r868856",
+   "b": "r864098",
+   "type": "contrast",
+   "note": "يُحاكم ≠ يقاتل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L558",
+   "a": "r870614",
+   "b": "r865898",
+   "type": "construction",
+   "note": "37 / 9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L559",
+   "a": "r870614",
+   "b": "r864728",
+   "type": "construction",
+   "note": "يبقى في مكانه: 44 / 8.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L560",
+   "a": "r870614",
+   "b": "r870533",
+   "type": "construction",
+   "note": "يقدّم مكانه: 25 / 1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L561",
+   "a": "r870614",
+   "b": "r873914",
+   "type": "construction",
+   "note": "المكان الخفيّ: 22 / 2.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L562",
+   "a": "r870614",
+   "b": "r875903",
+   "type": "construction",
+   "note": "المكان المنيع: 13 / 2.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L563",
+   "a": "r870614",
+   "b": "r873572",
+   "type": "construction",
+   "note": "يحكم العرش: 9 / 0.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L564",
+   "a": "r870614",
+   "b": "r877691",
+   "type": "construction",
+   "note": "يجهّز العرش: 8 / 0.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L565",
+   "a": "r870614",
+   "b": "r868913",
+   "type": "construction",
+   "note": "يأتي البا إلى مكانه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L566",
+   "a": "r876371",
+   "b": "r867386",
+   "type": "construction",
+   "note": "يأكل العشب: 10 / 0.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L567",
+   "a": "r876371",
+   "b": "r867194",
+   "type": "construction",
+   "note": "العشب الأخضر: 5 / 0.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L568",
+   "a": "r876371",
+   "b": "r870728",
+   "type": "construction",
+   "note": "الكذب خضارهم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
