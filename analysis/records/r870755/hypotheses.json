@@ -1,0 +1,81 @@
+{
+ "uid": "r870755",
+ "t": "ḏꜣi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: القطع من جانب إلى جانب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "النهر والسماء والطريق",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الخصم = من يعترض",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "Z9 في الفعل؛ ḏꜣi̯ ꜥ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الميت يعبر إلى الشرق",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "44 مقابل 11",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "جناس «الإثم لا يرسو» مقصود",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "پتاح حتب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "كتاب البردي من الجذر",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp-",
+     "why": "U28 4%",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
