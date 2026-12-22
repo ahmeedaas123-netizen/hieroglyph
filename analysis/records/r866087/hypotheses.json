@@ -1,0 +1,126 @@
+{
+ "uid": "r866087",
+ "t": "tm",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: التمام = بلوغ النهاية (كَمُل/انتهى)",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "تجمع الكمال والعدم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "كَمُل، الكل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "tmm.tj، الكل في PT",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "انتهى ← فني",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "G37؛ أبوفيس؛ العدميون",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "فعل النفي من «انتهى من الفعل»",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "583/846؛ يليه مصدر؛ بقي في القبطية",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "stm السببي = يُفني",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "stm PT",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "text": "أتوم = التامّ: الكل قبل التفرّق والنهاية بعد الكمال",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "إجماع على الاشتقاق",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H7",
+   "text": "tm جمعي مقابل nb توزيعي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "nb توزيعي، tm جمعي؛ nb-tm",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H8",
+   "text": "U15 زلّاجة تُقرأ صوتًا",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "tm.t زلّاجة كلمة مستقلة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
