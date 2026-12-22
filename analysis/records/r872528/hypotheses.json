@@ -1,0 +1,96 @@
+{
+ "uid": "r872528",
+ "t": "ḏdi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الانتصاب فلا يسقط ← الدوام",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "يجمع الفروع",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ثنائية ثبات/قدرة في الثالوث",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "ḏd wꜣs 69/82",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الثبات ← «دون انقطاع» في الطقس",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "ḏd-mdw ḏdi̯ 38",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الثبات نقيض الميت الساقط (قيامة أوزير)",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "رفع جد؛ mwt A14",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "الضمان والثبات صورتهما عظم الظهر",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "F39 / ḏd Rückgrat",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "text": "أصل العمود: نبات أم عمود فقري",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "uid": "r875804",
+ "t": "ḏr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الحدّ/الطرف",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "يجمع كل الفروع",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "منذ = حدّ البداية",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "140/255",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "r-ḏr «إلى الحد» = الكل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "r-ḏr 223؛ nb-r-ḏr 132",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الغريب = من وراء الحدّ",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "ḏrḏr مضعّف",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "الأسلاف = عند أول حدّ الزمن",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "ḏr.tjw؛ ḏr-ꜥ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "text": "اقتراح TLA «يُبعد» هو الأصل",
+   "status": "rej",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "rej",
+     "why": "الفعل 26 فقط",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

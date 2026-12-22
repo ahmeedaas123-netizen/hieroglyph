@@ -1,0 +1,81 @@
+{
+ "uid": "r867170",
+ "t": "wꜣs",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: القدرة الممنوحة (عصا السلطة) = عزّة + خير",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "يجمع ترجمتي TLA",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الواس عصا المنصب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "jm.jt-ḫt wꜣs",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الواس يُرضَع مع الحياة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "ꜥnḫ-wꜣs حليب؛ تفيض",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "طيبة سُمّيت بشارتها",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "R19",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "wꜣs يحلّ محل wḏꜣ في الصيغة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "ꜥnḫ wꜣs snb",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "uid": "r872036",
+ "t": "nbi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الصوغ (إذابة وصبّ وتشكيل)",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "يسبك/الذهب/يشكّل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الذهب = المادة المصوغة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "S12+N33؛ مع الفضة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "يُشكّل = يخلق/يُربّي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "عظامك مصوغة؛ تمثال من طين",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "اللهب وأنبوب النفخ من جذر الصوغ",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "r872057 لهب/أنبوب نفخ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "يسبح من الجذر (السائل يجري)",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp-",
+     "why": "ẖr: يسبح تحتك حاملًا",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

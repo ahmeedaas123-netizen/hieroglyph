@@ -1,0 +1,66 @@
+{
+ "uid": "r875870",
+ "t": "snb",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: خلوّ الجسد من الوجع",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "ḥr-ꜥ.wj 23؛ mn.t",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "snbb يتبادل العافية = يتحيّى",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "snbb ḥnꜥ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "ثلاثية ꜥnḫ-wḏꜣ-snb: بقاء/حماية خارجية/صحة داخلية",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "wḏꜣ=رجوع سالمًا، snb=طب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "العافية متصلة بالنَّفَس",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "P5 في snb هواء/مروحة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

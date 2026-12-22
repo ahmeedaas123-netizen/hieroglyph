@@ -1,0 +1,81 @@
+{
+ "uid": "r873572",
+ "t": "ḥqꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: تدبير النطاق باليد (لا الملك)",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "ḥqꜣ-ḥw.t 86؛ S38 عصا الراعي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الأصل إداري ثم صار للملك والآلهة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "مدير الضيعة الأقدم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "nb صاحب ↔ ḥqꜣ مدبِّر",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "ḥqꜣ-ḥw.t يدير ما ليس له",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "المكيال ḥqꜣ.t من الجذر (مكيال المدبّر)",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "open",
+     "why": "S38+U10",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "الحكام الأجانب ḥqꜣ لا nswt",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "ḫꜣs.t 18",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

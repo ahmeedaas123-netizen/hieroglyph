@@ -1,0 +1,81 @@
+{
+ "uid": "r866672",
+ "t": "tp",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الرأس = الطرف المتقدّم (أعلى، أول، أفضل)",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "كل الفروع",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "tp حرف جرّ «فوق»",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "413؛ tp tꜣ 210",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الحاجب = تحت رأس الملك: الرتبة بالقرب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "ẖr.j-tp-nswt 446",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "على رأسه = وحده",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "wꜥi̯ ḥr tp=f 32",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "توازٍ مع «رأس» العربية (استعاري لا اشتقاقي)",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "استعارات متطابقة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
