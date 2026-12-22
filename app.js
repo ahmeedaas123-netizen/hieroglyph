@@ -2021,7 +2021,7 @@
       if (!ANLOAD) ANLOAD = new Promise(function (ok, no) { var sc = document.createElement('script'); sc.src = 'analyzer.js?v=' + (window.__BUILD || '1'); sc.onload = ok; sc.onerror = function () { ANLOAD = null; no(); }; document.body.appendChild(sc); });
       ANLOAD.then(function () { window.__HDAN && window.__HDAN.open(r.i); }, function () { toast('تعذّر تحميل المحلل الآن'); });
     } });
-    attGet('deep.json').then(function (d) { var u = d && d.map && d.map[r.i]; if (u && d.units[u]) { bt.textContent = '📜 التحليل المتعمق للفظ ' + d.units[u].t + ' ›'; bt.classList.add('andeepbtn'); } });
+    attGet('deep.json').then(function (d) { var u = d && d.map && d.map[r.i]; if (u && d.units[u]) { bt.textContent = '📜 التحليل المتعمق: ' + d.units[u].t + (d.units[u].mean ? ' «' + d.units[u].mean + '»' : '') + ' ›'; bt.classList.add('andeepbtn'); } });
     return bt;
   }
   function attBlock(r) {

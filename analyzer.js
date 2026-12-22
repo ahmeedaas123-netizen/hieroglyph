@@ -73,6 +73,7 @@
     '.andeep{border:1.5px solid #2e6b2e;border-radius:18px;padding:12px 14px;margin-top:12px;background:rgba(46,107,46,.05)}.andeep>.dh{font-weight:700;font-size:1.05rem;margin-bottom:4px}.andeep .dm{font-size:.8rem;opacity:.7;margin-bottom:6px}' +
     '.andeep details{border-top:1px solid var(--line);padding:6px 0}.andeep summary{cursor:pointer;font-weight:700;padding:4px 0;list-style:none}.andeep summary::-webkit-details-marker{display:none}.andeep summary:before{content:"▸ ";opacity:.6}.andeep details[open]>summary:before{content:"▾ "}' +
     '.andeep .rd .rh{font-weight:700;font-size:1rem;margin:14px 0 4px;color:#1f4d1f}.andeep .rd .rh:first-child{margin-top:6px}.andeep .rd p{font-size:1rem;line-height:1.9;margin:4px 0}.andeep .rd li{font-size:.97rem;line-height:1.9;margin:6px 0}.andeep .dg{display:inline-block;font-size:.72rem;padding:0 7px;border-radius:9px;background:#e3eedf;color:#2e5e2e;margin-inline-start:4px;vertical-align:middle;white-space:nowrap}' +
+    '.ansib{display:block;width:100%;text-align:right;margin:6px 0 4px;padding:9px 12px;border-radius:12px;border:1px dashed #2e6b2e;background:#f3f8f1;color:#1f4d1f;font:600 .9rem var(--ui);cursor:pointer}' +
     '.anil{display:inline-flex!important;align-items:flex-end;vertical-align:middle;direction:ltr;margin:0 2px}.anil .spr{display:inline-block}' +
     '.andeep details.full{margin-top:10px}.andeep details.full>summary{color:#5b3a12}.anauto{margin-top:12px;border:1px solid var(--line);border-radius:16px;padding:8px 12px}.anauto>summary{cursor:pointer;font-weight:700;padding:4px 0;color:#7a6a55}' +
     '.andeep h3{font-size:.98rem;margin:10px 0 4px}.andeep h4{font-size:.92rem;margin:8px 0 4px}.andeep p,.andeep li{line-height:1.75;font-size:.93rem}.andeep ul,.andeep ol{margin:4px 0;padding-inline-start:20px}.andeep blockquote{margin:6px 0;padding:6px 10px;border-inline-start:3px solid var(--ochre);background:rgba(228,176,74,.08);border-radius:8px}' +
@@ -258,7 +259,12 @@
   var DEEPD = null;
   function deep(r) {
     if (!DEEPD) DEEPD = fetch('deep.json?v=' + (window.__BUILD || '')).then(function (x) { return x.ok ? x.json() : null; }).catch(function () { return null; });
-    return DEEPD.then(function (d) { var u = d && d.map && d.map[r.i]; return u ? d.units[u] : null; });
+    return DEEPD.then(function (d) {
+      var u = d && d.map && d.map[r.i]; if (!u) return null;
+      var D = d.units[u]; D.uid = u;
+      D.sibs = Object.keys(d.units).filter(function (k) { return k !== u && d.units[k].t.replace(/\s.*$/, '') === D.t.replace(/\s.*$/, ''); }).map(function (k) { return d.units[k]; });
+      return D;
+    });
   }
   function mdInline(el, t) {
     String(t).split(/(\*\*[^*]+\*\*|`[^`]+`|\{\{[^}]+\}\})/).forEach(function (p) {
@@ -307,7 +313,11 @@
     return root;
   }
   function deepBlock(D) {
-    var b = h('div', { class: 'andeep' }, mdInline(h('div', { class: 'dh' }), '📜 ' + D.t + ' ' + (D.h || '')));
+    var b = h('div', { class: 'andeep' }, mdInline(h('div', { class: 'dh' }), '📜 ' + D.t + ' ' + (D.h || '') + (D.mean ? ' — «' + D.mean + '»' : '')));
+    (D.sibs || []).forEach(function (o) {
+      b.append(h('button', { class: 'ansib', onclick: function () { window.__HDAN.open(o.main); } },
+        mdInline(h('span'), 'كلمة أخرى تُنطق وتُكتب مثلها: ' + o.t + ' «' + o.mean + '» — لها تحليلها الخاص ›')));
+    });
     if (D.reader) b.append(h('div', { class: 'rd' }, mdRender(D.reader, true)));
     var full = h('details', { class: 'full' }); full.append(h('summary', { text: 'الأدلة والتفاصيل الكاملة' }), mdRender(D.md)); b.append(full);
     if (D.updated) b.append(h('div', { class: 'dm', text: 'آخر تحديث ' + D.updated }));
