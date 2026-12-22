@@ -301,6 +301,7 @@
         var stack = [], base = null;
         while (i < lines.length && /^\s*(- |\d+\. )/.test(lines[i])) {
           var ln = lines[i], ind = ln.match(/^\s*/)[0].length, ord = /^\s*\d+\. /.test(ln), txt = ln.replace(/^\s*(- |\d+\. )/, '');
+          if (/^\{\{[^}]+\}\}\s*$/.test(txt) && stack.length) { var tgt = stack[stack.length - 1].ind < ind ? stack[stack.length - 1].el.lastChild : (stack.length > 1 ? stack[stack.length - 2].el.lastChild : null); if (tgt) { tgt.insertBefore(mdInline(h('span'), ' ' + txt), Array.prototype.find.call(tgt.childNodes, function (n) { return n.tagName === 'UL' || n.tagName === 'OL'; }) || null); i++; continue; } }
           while (stack.length && stack[stack.length - 1].ind > ind) stack.pop();
           if (!stack.length || stack[stack.length - 1].ind < ind) { var lst = h(ord ? 'ol' : 'ul'); if (stack.length) { var lastLi = stack[stack.length - 1].el.lastChild; (lastLi || stack[stack.length - 1].el).append(lst); } else { base = lst; } stack.push({ ind: ind, el: lst }); }
           stack[stack.length - 1].el.append(mdInline(h('li'), txt)); i++;
