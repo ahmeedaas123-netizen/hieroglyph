@@ -449,6 +449,206 @@
    "status": "hyp",
    "era": "new",
    "from": "2026-12-22"
+  },
+  {
+   "id": "L46",
+   "a": "r875876",
+   "b": "r867170",
+   "type": "contrast",
+   "note": "wꜣs عطيّة / sḫm تمكّن",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L47",
+   "a": "r875876",
+   "b": "r873572",
+   "type": "contrast",
+   "note": "ḥqꜣ إدارة / sḫm تمكّن",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L48",
+   "a": "r875876",
+   "b": "r874316",
+   "type": "sign",
+   "note": "S42 تُقرأ sḫm وḫrp",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L49",
+   "a": "r874316",
+   "b": "r871676",
+   "type": "ritual",
+   "note": "تقديس القربان: sqr يضرب / ḫrp يسوق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L50",
+   "a": "r874316",
+   "b": "r873572",
+   "type": "contrast",
+   "note": "ḥqꜣ مدبِّر نطاق / ḫrp قائد عمل",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L51",
+   "a": "r867386",
+   "b": "r866909",
+   "type": "supply",
+   "note": "wnm m ꜥnḫ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L52",
+   "a": "r867386",
+   "b": "r866672",
+   "type": "orientation",
+   "note": "الاتجاهات بالجسد",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L53",
+   "a": "r873623",
+   "b": "r867386",
+   "type": "chain",
+   "note": "القربان يُؤكل فيُرضي",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L54",
+   "a": "r873623",
+   "b": "r874316",
+   "type": "ritual",
+   "note": "ḫrp ḥtp-nṯr",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L55",
+   "a": "r873623",
+   "b": "r871442",
+   "type": "image",
+   "note": "الغروب ḥtp سكون / الموت راحة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L56",
+   "a": "r870521",
+   "b": "r871442",
+   "type": "transform",
+   "note": "الميت ← بالتطهير ← إله",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L57",
+   "a": "r870521",
+   "b": "r864704",
+   "type": "compound",
+   "note": "jmꜣḫ.w-ḫr-nṯr-ꜥꜣ 492",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L58",
+   "a": "r866216",
+   "b": "r866087",
+   "type": "parallel",
+   "note": "تمام ← نفي في tm وnfr",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L59",
+   "a": "r866216",
+   "b": "r875804",
+   "type": "pair",
+   "note": "ḏr منذ ↔ nfr.yt-r حتى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L60",
+   "a": "r864317",
+   "b": "r866087",
+   "type": "grammar",
+   "note": "فعل عام ← أداة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L61",
+   "a": "r864317",
+   "b": "r873623",
+   "type": "ritual",
+   "note": "jri̯ يقيم القربان؛ ḥtp القربان",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L62",
+   "a": "r870221",
+   "b": "r873623",
+   "type": "chain",
+   "note": "pr.t-ḫrw ← ḥtp",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L63",
+   "a": "r870221",
+   "b": "r866672",
+   "type": "image",
+   "note": "pr.y «لا ثاني له» ↔ wꜥi̯ ḥr tp=f",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L64",
+   "a": "r867281",
+   "b": "r873572",
+   "type": "ranks",
+   "note": "wr أمير / ḥqꜣ حاكم أجنبي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L65",
+   "a": "r867281",
+   "b": "r866216",
+   "type": "construction",
+   "note": "nfr wr.t 228",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
   }
  ]
 }

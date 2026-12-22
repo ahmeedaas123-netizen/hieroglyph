@@ -23,7 +23,7 @@ for l in sorted(LK, key=lambda l: (l['status'] in ('untested',), -BY.get(l['b'] 
 for r in RV: add(r['uid'], 'إعادة نظر', r['reason'])
 for p in PT:
     for u in p['to_test']:
-        if u in BY: add(u, 'اختبار نمط', '%s: %s' % (p['id'], p['text']))
+        if u in BY and u not in studied: add(u, 'اختبار نمط', '%s: %s' % (p['id'], p['text']))
 # ٣ البقية
 def rest(f, group, why):
     for u in W:

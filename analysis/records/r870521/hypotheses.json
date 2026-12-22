@@ -1,0 +1,66 @@
+{
+ "uid": "r870521",
+ "t": "nṯr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الحال المقدّسة الطاهرة يُنقل إليها",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "إله/نطرون/بخور/يصير إلهيًا",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "النطرون = «الإلهي»",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "nṯr.j نطرون؛ nṯri̯ يطهّر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "البخور = ما يجعله إلهيًا",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "s-nṯr",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الراية تدل على حضور الإله غير المرئي",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "R8",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

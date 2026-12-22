@@ -1,0 +1,81 @@
+{
+ "uid": "r875876",
+ "t": "sḫm",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: التمكّن من الشيء والتصرّف فيه (لا القوة المجردة)",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "m/jm 348/600؛ أعضاء 116",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "صورة العبادة = مكان تمكّن الإله",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "R8؛ في صورتك",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "wꜣs/ḥqꜣ/sḫm ثلاث قدرات بثلاث عصيّ",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "عطيّة/إدارة/تصرّف",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ينسى = فقدان التمكّن",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp-",
+     "why": "D35",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "S42 صورة الشيء لا صوت خالص",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "S42 98% صورة الصولجان",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

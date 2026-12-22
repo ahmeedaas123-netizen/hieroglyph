@@ -1,0 +1,66 @@
+{
+ "uid": "r870221",
+ "t": "pri̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الخروج من الداخل إلى الظاهر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "m 1016/2396",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "قربان الصوت: الكلمة تُخرج القربان",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "pr.t-ḫrw",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "فصل برت = موسم خروج الأرض والنبات",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "pr.t N5؛ pr.w حقل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "البيت pr = الداخل الذي يُخرج منه",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "open",
+     "why": "O1",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

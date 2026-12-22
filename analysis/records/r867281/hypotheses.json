@@ -1,0 +1,66 @@
+{
+ "uid": "r867281",
+ "t": "wrr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الزيادة على الغير (حجم/قدر/عمر/شدة)",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "كل الفروع",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "wr أمير الأجانب (لا nswt)",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "135/695",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "مراتب الحكم بأربع كلمات",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "nswt/ḥqꜣ/wr/nb",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "العربة wrry.t مستعارة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "منذ 1351 ق.م",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

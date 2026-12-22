@@ -1,0 +1,66 @@
+{
+ "uid": "r873623",
+ "t": "ḥtp",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الرضا بعد الكفاية ← السكون",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "يجمع الفروع",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الرضا يُكتب بالقربان الذي يجلبه",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "R4 100%",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الغروب = سكون الشمس",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "94 جملة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "سلسلة الإمداد",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "jmꜣḫ/ḥtp/wnm/ꜥnḫ",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

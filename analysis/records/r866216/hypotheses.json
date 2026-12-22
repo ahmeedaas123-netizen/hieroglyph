@@ -1,0 +1,66 @@
+{
+ "uid": "r866216",
+ "t": "nfr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الكمال = بلوغ التمام",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "يجمع الحسن والنهاية والنفي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "التمام ← لا شيء ← النفي والصفر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "nfr pw؛ nfr.w عجز",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "النهاية ← حتى",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "nfr.yt-r 30",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "المجنّدون = الفتيان في كمالهم",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "A17",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

@@ -5,7 +5,7 @@
   {
    "id": "H1",
    "text": "النواة: «أن يبقى الكائن قائمًا حيًّا بما يُمدّه»",
-   "status": "inf+",
+   "status": "text",
    "alt": null,
    "refs": [
     "P5"
@@ -15,6 +15,12 @@
      "session": "2026-12-22-1",
      "grade": "inf+",
      "why": "تفسّر أكثر من 95% من الشواهد؛ فروعها لها أدلة بنيوية",
+     "evidence": "new"
+    },
+    {
+     "session": "2026-12-22-2",
+     "grade": "text",
+     "why": "ṯꜣw عطيّة 25%؛ ꜥnḫ-wꜣs حليب؛ jmꜣḫ؛ mwt انقطاع",
      "evidence": "new"
     }
    ]
@@ -71,7 +77,7 @@
   {
    "id": "H5",
    "text": "العضو/الجندي: «الحيّ» يُعدّ فردًا في القوائم",
-   "status": "inf",
+   "status": "inf+",
    "alt": "H5b: من «المقيم» (ꜥnḫ + m = يسكن)",
    "refs": [],
    "history": [
@@ -79,6 +85,12 @@
      "session": "2026-12-22-1",
      "grade": "inf",
      "why": "معاني TLA 400614؛ Berlev (عسكري)",
+     "evidence": "new"
+    },
+    {
+     "session": "2026-12-22-2",
+     "grade": "inf+",
+     "why": "شبكة السيد/المُعال: jmꜣḫ.w ḫr nb=f",
      "evidence": "new"
     }
    ]
@@ -97,6 +109,12 @@
      "session": "2026-12-22-1",
      "grade": "text",
      "why": "sqr-ꜥnḫ (21) وtp-ꜥnḫ؛ ترجمة TLA العربية «أسير حرب حي»",
+     "evidence": "new"
+    },
+    {
+     "session": "2026-12-22-2",
+     "grade": "text",
+     "why": "mwt يُكتب بالأسير المقيّد A13: الفرق الإمداد",
      "evidence": "new"
     }
    ]
@@ -240,6 +258,36 @@
      "session": "2026-12-22-1",
      "grade": "hyp",
      "why": "كتابتان فقط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H16",
+   "text": "ꜥnḫ-wḏꜣ-snb ثلاث دوائر: بقاء/حماية خارجية/صحة داخلية",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-2",
+     "grade": "inf+",
+     "why": "wḏꜣ رجوع سالم / snb طب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H17",
+   "text": "ثالوث ꜥnḫ-ḏd-wꜣs: إمداد/انتصاب/قدرة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-2",
+     "grade": "text",
+     "why": "ḏd wꜣs 69؛ تحيا كعنخ وتدوم كجد",
      "evidence": "new"
     }
    ]

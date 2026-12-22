@@ -1,0 +1,81 @@
+{
+ "uid": "r874316",
+ "t": "ḫrp",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يتقدّم ويسوق إلى الوجهة",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "يجمع الفروع",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "يقود = يدفع من الأمام بالعصا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "ḫrp.t حبل الدفة؛ m jꜣꜣ.t",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "يقدّم/الضرائب = يسوق إلى صاحبه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "ḫrp ḥtp-nṯr؛ ḫrp.wt",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "sqr وḫrp وجهان لحركة تقديس القربان",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "sqr wdn.t / ḫrp ḥtp-nṯr",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "P1 ينطبق جزئيًا: صوت + صورة مخصصة",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "S42 مخصص بعد الحروف",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
