@@ -4476,6 +4476,176 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L445",
+   "a": "r870530",
+   "b": "r864632",
+   "type": "construction",
+   "note": "الحاشية: تفحص = تعدّ jp",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L446",
+   "a": "r870530",
+   "b": "r870488",
+   "type": "construction",
+   "note": "الميزان والماعت: 8 / 0.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L447",
+   "a": "r870530",
+   "b": "r863999",
+   "type": "contrast",
+   "note": "يقيس ≠ يحمل",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L448",
+   "a": "r870530",
+   "b": "r872840",
+   "type": "construction",
+   "note": "قياسه للقلب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L449",
+   "a": "r870530",
+   "b": "r865985",
+   "type": "construction",
+   "note": "مشية القلب",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L450",
+   "a": "r870530",
+   "b": "r867296",
+   "type": "construction",
+   "note": "يُكال حتى يفيض",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L451",
+   "a": "r870530",
+   "b": "r870986",
+   "type": "construction",
+   "note": "اللسان ميزان",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L452",
+   "a": "r865898",
+   "b": "r866957",
+   "type": "opposite",
+   "note": "القيام والجلوس: 34 / 9.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L453",
+   "a": "r865898",
+   "b": "r870569",
+   "type": "contrast",
+   "note": "المريض يجلس والدواء ينام",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L454",
+   "a": "r865898",
+   "b": "r867293",
+   "type": "construction",
+   "note": "يجلس ليحكم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L455",
+   "a": "r865898",
+   "b": "r870692",
+   "type": "contrast",
+   "note": "يجلس ≠ يحطّ",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L456",
+   "a": "r865898",
+   "b": "r870986",
+   "type": "construction",
+   "note": "اجلس ويدك على فمك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L457",
+   "a": "r873509",
+   "b": "r863255",
+   "type": "contrast",
+   "note": "ينزل ≠ يصعد",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L458",
+   "a": "r873509",
+   "b": "r873809",
+   "type": "contrast",
+   "note": "يمدح ≠ يتعبّد",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L459",
+   "a": "r873509",
+   "b": "r871526",
+   "type": "contrast",
+   "note": "ممدوحًا ثم محبوبًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L460",
+   "a": "r873509",
+   "b": "r864317",
+   "type": "construction",
+   "note": "يفعل ما يُمدح: 139 / 33.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L461",
+   "a": "r873509",
+   "b": "r866594",
+   "type": "construction",
+   "note": "يدخل ممدوحًا: 19 / 6.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

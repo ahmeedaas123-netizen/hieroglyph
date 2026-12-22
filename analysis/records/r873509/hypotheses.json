@@ -1,0 +1,81 @@
+{
+ "uid": "r873509",
+ "t": "ḥzi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: رضا الأعلى معلنًا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الملك، الإله، السيد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "المديح ينزل والتسبيح يصعد",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf+",
+     "why": "مع استثناءات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "يدخل ممدوحًا ويخرج محبوبًا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "ثلاث لوحات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "يمدح ويغنّي",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "W14",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "الثناء ماء يُسكب",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp-",
+     "why": "لا نص",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

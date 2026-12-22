@@ -1,0 +1,66 @@
+{
+ "uid": "r865898",
+ "t": "ḥmsi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ينزل على موضعه فيصير له",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "العرش 47 / 1.2؛ السكن",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الجلوس حكم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "wḏ 23 / 6.3؛ wḏꜥ 9 / 2.4",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "اجلس واصمت",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "15 / 2؛ آني",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ḥms القضيب",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "شاهد واحد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

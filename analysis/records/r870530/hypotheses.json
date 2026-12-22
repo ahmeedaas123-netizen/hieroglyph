@@ -1,0 +1,66 @@
+{
+ "uid": "r870530",
+ "t": "ḫꜣi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: مقياس يُعرف به",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الحاشية الطبية",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الفحص عدّ بالأصابع",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "jp mn.t m ḏbꜥ.w",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الميزان m- + يقيس",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "form",
+     "why": "mḫꜣ.t",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ḫy من ḫꜣi̯؟",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "العلامات مختلفة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
