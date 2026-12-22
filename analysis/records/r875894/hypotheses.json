@@ -1,0 +1,81 @@
+{
+ "uid": "r875894",
+ "t": "dšr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: لون الحرارة والهيجان",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "نار، عين، دم، غضب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الأرض الحمراء نصف العالم أمام السوداء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "7 / 0.1",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الأحمر ضدّ الأخضر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "«من حمرتكِ… أخضر بالحياة»",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الأحمر لون ست",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "تمثال الشمع؛ 1 / 1.2",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "كسر القدر الحمراء طرد للعدوّ",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "بلا نص شارح",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "uid": "r866243",
+ "t": "ṯni̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الفرز عن الأشباه لا الرفع",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "«لم أفرّق»؛ الخلق؛ r وḫnt",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الخلق تمييز الأرض عن الماء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "«قبل أن تتميّز»",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "mṯn سلوك وولاء، wꜣ.t طريق يُفتح",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "mḏd وrḫ مقابل nfr",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الطريق من التمييز",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "علامتان مشتركتان",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "«يرفع» نواة لكل الوحدة",
+   "status": "rej",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "rej",
+     "why": "لا يفسّر «لم أفرّق بين الكبير والصغير»",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
