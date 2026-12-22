@@ -1691,6 +1691,126 @@
    "status": "form",
    "era": "new",
    "from": "2026-12-22"
+  },
+  {
+   "id": "L170",
+   "a": "r870242",
+   "b": "r864704",
+   "type": "construction",
+   "note": "pḥ jmꜣḫ «يبلغ حال المبجَّل» 5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L171",
+   "a": "r870242",
+   "b": "r868754",
+   "type": "contrast",
+   "note": "لا pḥ.tj للمسكين أمام wsr",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L172",
+   "a": "r870242",
+   "b": "r875804",
+   "type": "contrast",
+   "note": "الآخر ↔ الحافة",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L173",
+   "a": "r870242",
+   "b": "r867113",
+   "type": "opposite",
+   "note": "يُنهي المسافة ↔ يفتحها",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L174",
+   "a": "r873815",
+   "b": "r866957",
+   "type": "contrast",
+   "note": "جهد ↔ حال: 250/467 مقابل 1/2037؛ معًا 18",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L175",
+   "a": "r873815",
+   "b": "r866237",
+   "type": "opposite",
+   "note": "نزل ولم ينهض: قادش",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L176",
+   "a": "r873815",
+   "b": "r866021",
+   "type": "opposite",
+   "note": "مُدخَل ↔ مُخرَج في أبوصير: 15",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L177",
+   "a": "r873698",
+   "b": "r871442",
+   "type": "construction",
+   "note": "قبل أن ينشأ الموت: PT 571",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L178",
+   "a": "r873815",
+   "b": "r871442",
+   "type": "construction",
+   "note": "ارفع نفسك أيها المتعب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L179",
+   "a": "r873698",
+   "b": "r871646",
+   "type": "contrast",
+   "note": "ينشأ ↔ يولد: PT 571",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L180",
+   "a": "r873698",
+   "b": "r864317",
+   "type": "construction",
+   "note": "jri̯ ḫpr.w 52",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L181",
+   "a": "r873698",
+   "b": "r866087",
+   "type": "construction",
+   "note": "أتوم وخپرر في تحية واحدة",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
   }
  ]
 }
