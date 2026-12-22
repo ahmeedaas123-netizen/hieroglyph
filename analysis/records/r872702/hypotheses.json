@@ -1,0 +1,156 @@
+{
+ "uid": "r872702",
+ "t": "ḥri̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: أن يكون الشيء على مسافة أو يُجعل بعيدًا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "النواة: البعد والإبعاد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "يبتعد عن: البعد الأفقي هو الأصل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "ḥri̯ r/jr 94/154",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "السببية sḥri̯ = يطرد الشر",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "sḥri̯: الشر/الموت/ست",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "العلوّ بعد عمودي (يطير)",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "تبتعد عن الأرض إلى السماء؛ G40",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "الرهبة = ما يُبعد الآخرين",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "4 من 67 صريحة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "text": "Ḥr.t وSḥrr.t صدى الإلهة البعيدة",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "LGG: Ferne / Die sich Entfernende",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H7",
+   "text": "اسم حورس من البعد أم من العلوّ",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "open",
+     "why": "Loprieno: فوق أو بعيد أو كلاهما؛ D2 في 4/653 فقط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H8",
+   "text": "الطريق ḥr.t من البعد لا من الوجه",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "N31 مخصص البعد وصوتية ḥr",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H9",
+   "text": "الرهبة قد تكون كلمة مستقلة ضمّها TLA",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "open",
+     "why": "كتابة Aa19 تشبه ḥr يستعد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H10",
+   "text": "ḥrḥr يحرس = يُبقي بعيدًا",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp-",
+     "why": "شاهد واحد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
