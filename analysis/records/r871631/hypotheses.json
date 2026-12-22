@@ -1,0 +1,51 @@
+{
+ "uid": "r871631",
+ "t": "ẖnw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: جوف يحيط بما فيه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "العين والمقرّ والخيمة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "المقرّ وجهة المسافر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "spr وꜥq وpḥ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الداخل من الجلد",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "لفظ وعلامة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

@@ -6206,6 +6206,146 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L618",
+   "a": "r871631",
+   "b": "r870557",
+   "type": "construction",
+   "note": "يبلغ المقرّ: 11 / 1.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L619",
+   "a": "r871631",
+   "b": "r866594",
+   "type": "construction",
+   "note": "يدخل: 13 / 1.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L620",
+   "a": "r871631",
+   "b": "r870242",
+   "type": "construction",
+   "note": "يصل: 6 / 1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L621",
+   "a": "r871631",
+   "b": "r867224",
+   "type": "construction",
+   "note": "الخيمة مفتوحة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L622",
+   "a": "r871631",
+   "b": "r871442",
+   "type": "construction",
+   "note": "نهاية الجسد في المقرّ",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L623",
+   "a": "r872357",
+   "b": "r872417",
+   "type": "construction",
+   "note": "الملك هو الغذاء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L624",
+   "a": "r872357",
+   "b": "r873572",
+   "type": "contrast",
+   "note": "منصب ≠ يد على أرض",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L625",
+   "a": "r872357",
+   "b": "r873509",
+   "type": "construction",
+   "note": "18 / 7.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L626",
+   "a": "r872357",
+   "b": "r864704",
+   "type": "construction",
+   "note": "10 / 3.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L627",
+   "a": "r872357",
+   "b": "r870521",
+   "type": "construction",
+   "note": "94 / 37.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L628",
+   "a": "r868883",
+   "b": "r871676",
+   "type": "construction",
+   "note": "sqr wdn.t: 15 / 0.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L629",
+   "a": "r868883",
+   "b": "r870665",
+   "type": "contrast",
+   "note": "قربان ≠ هدية",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L630",
+   "a": "r868883",
+   "b": "r863999",
+   "type": "construction",
+   "note": "يحمل الثقل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L631",
+   "a": "r868883",
+   "b": "r867257",
+   "type": "construction",
+   "note": "7 / 1.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
