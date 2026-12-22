@@ -1,0 +1,81 @@
+{
+ "uid": "r867296",
+ "t": "wbn",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يطلع من حافّته ويفيض",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "المكيال، الدم، النار، البيضة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الجرح ما يفيض منه الدم",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "N8 + D26؛ wbn مع الدم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الفيض ظلم كالنقص",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الفلّاح الفصيح",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "sbn يتوّج = يجعله يشرق",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp-",
+     "why": "جملتان، بلا شمس",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "العنقاء من wbn",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "جملة واحدة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

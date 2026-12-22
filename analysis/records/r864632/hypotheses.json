@@ -1,0 +1,81 @@
+{
+ "uid": "r864632",
+ "t": "jp",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يمرّ عليه حتى يعرفه ويضعه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "حورس وأبوه؛ القلب؛ التخصيص",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "عدّ الجسد إفاقة ونضج",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "متون الأهرام؛ نقش ورسائل الدولة الحديثة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "ṯnw يحصي وjp يعترف",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf+",
+     "why": "ليلة أبيدوس",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "المعدود كامل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "mḥ.tj sjp.tj",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "Jp.t-s.wt من jp؟",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "لا نص يشرحه",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

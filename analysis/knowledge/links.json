@@ -4036,6 +4036,226 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L401",
+   "a": "r870704",
+   "b": "r867296",
+   "type": "contrast",
+   "note": "الملك يظهر / الشمس تشرق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L402",
+   "a": "r870704",
+   "b": "r870590",
+   "type": "construction",
+   "note": "الظاهر بالتاج الأبيض",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L403",
+   "a": "r870704",
+   "b": "r876239",
+   "type": "construction",
+   "note": "يظهر نجمًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L404",
+   "a": "r870704",
+   "b": "r867257",
+   "type": "construction",
+   "note": "يتطهّر ويظهر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L405",
+   "a": "r870704",
+   "b": "r878120",
+   "type": "construction",
+   "note": "تلّ من تراب وسط البحر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L406",
+   "a": "r867296",
+   "b": "r873623",
+   "type": "opposite",
+   "note": "يشرق ↔ يغرب: 56 / 4.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L407",
+   "a": "r867296",
+   "b": "r864107",
+   "type": "construction",
+   "note": "الأفق 64 / 4.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L408",
+   "a": "r867296",
+   "b": "r873809",
+   "type": "construction",
+   "note": "الصباح 22 / 3.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L409",
+   "a": "r867296",
+   "b": "r866909",
+   "type": "construction",
+   "note": "يحيون حين تشرق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L410",
+   "a": "r867296",
+   "b": "r864035",
+   "type": "contrast",
+   "note": "يملأ ≠ يفيض",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L411",
+   "a": "r867296",
+   "b": "r870488",
+   "type": "construction",
+   "note": "لا فيضان للماعت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L412",
+   "a": "r867296",
+   "b": "r870221",
+   "type": "contrast",
+   "note": "يطلع من حافّة ≠ يخرج",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L413",
+   "a": "r864632",
+   "b": "r871214",
+   "type": "contrast",
+   "note": "يتعرّف ≠ يعرف",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L414",
+   "a": "r864632",
+   "b": "r875876",
+   "type": "construction",
+   "note": "عدّ القلب والسلطان عليه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L415",
+   "a": "r864632",
+   "b": "r864107",
+   "type": "construction",
+   "note": "عدّ الـꜣḫ.w",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L416",
+   "a": "r864632",
+   "b": "r871442",
+   "type": "contrast",
+   "note": "الأموات بـṯnw",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L417",
+   "a": "r864632",
+   "b": "r864035",
+   "type": "parallel",
+   "note": "كاملة ومفحوصة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L418",
+   "a": "r864632",
+   "b": "r871166",
+   "type": "construction",
+   "note": "ليلة عدّ السنين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L419",
+   "a": "r864632",
+   "b": "r869516",
+   "type": "construction",
+   "note": "العنقاء المراجِع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L420",
+   "a": "r870704",
+   "b": "r872399",
+   "type": "construction",
+   "note": "يظهر عاليًا: 12 / 1.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L421",
+   "a": "r870704",
+   "b": "r872870",
+   "type": "construction",
+   "note": "الأسرة مع العيد: 10 / 2.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L422",
+   "a": "r867296",
+   "b": "r870710",
+   "type": "parallel",
+   "note": "الشمس بأشعتها في الجرح والشعاع",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
