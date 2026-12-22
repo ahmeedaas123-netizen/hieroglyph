@@ -6056,6 +6056,156 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L603",
+   "a": "r867395",
+   "b": "r873818",
+   "type": "opposite",
+   "note": "فقرة مرتخية: 6 / 0.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L604",
+   "a": "r867395",
+   "b": "r867257",
+   "type": "construction",
+   "note": "يتطهّر ثم يلبس: 5 / 1.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L605",
+   "a": "r867395",
+   "b": "r871478",
+   "type": "contrast",
+   "note": "الثوب ليس من الإتقان",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L606",
+   "a": "r864716",
+   "b": "r873914",
+   "type": "contrast",
+   "note": "غياب ≠ سرّ: 11 / 0.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L607",
+   "a": "r864716",
+   "b": "r870521",
+   "type": "construction",
+   "note": "اختفى الإله الذي يعرف",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L608",
+   "a": "r864716",
+   "b": "r871214",
+   "type": "construction",
+   "note": "يعرف الخفيّ: 14 / 3.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L609",
+   "a": "r864716",
+   "b": "r864719",
+   "type": "contrast",
+   "note": "لا لعب بالغرب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L610",
+   "a": "r864716",
+   "b": "r870482",
+   "type": "opposite",
+   "note": "لا يُرى ويسمع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L611",
+   "a": "r864716",
+   "b": "r875903",
+   "type": "construction",
+   "note": "منيع خفيّ: 5 / 0.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L612",
+   "a": "r872315",
+   "b": "r871013",
+   "type": "contrast",
+   "note": "عصا ≠ وتر",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L613",
+   "a": "r872315",
+   "b": "r868754",
+   "type": "contrast",
+   "note": "7 / 0.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L614",
+   "a": "r872315",
+   "b": "r875876",
+   "type": "contrast",
+   "note": "ملك ≠ إله",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L615",
+   "a": "r872315",
+   "b": "r864098",
+   "type": "construction",
+   "note": "ينتصر بالكلام",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L616",
+   "a": "r872315",
+   "b": "r870581",
+   "type": "construction",
+   "note": "بطل بقوة ذراعه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L617",
+   "a": "r872315",
+   "b": "r864728",
+   "type": "construction",
+   "note": "نصر باقٍ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

@@ -1,0 +1,51 @@
+{
+ "uid": "r867395",
+ "t": "wnḫ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يلتصق دون أن يُشدّ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "شرح الطبيب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "wnḫ للطقس وḥbs للستر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "المقارنة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "mnḫ.t من m- + wnḫ",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "البادئة m-",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
