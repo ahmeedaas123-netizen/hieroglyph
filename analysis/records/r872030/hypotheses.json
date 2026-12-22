@@ -1,0 +1,201 @@
+{
+ "uid": "r872030",
+ "t": "nb",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: «صاحب الشيء: من يكون الشيء له وتحت يده»",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "كل التراكيب علاقة «له»؛ nb + اسم صفة يستحيل فهمه «حاكم»",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "السيد = صاحب الأشخاص (علاقة التابع)",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "563 جملة بضمير؛ mrr.w-nb=f 129؛ jmꜣḫ.w-ḫr-nb=f 120",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "nb + اسم صفة = «ذو»",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "snḏ 15، nḫt 11، jmꜣḫ 10 (+127 لقب)، ꜥnḫ 9، pḥ.tj 8",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ربّ المكان",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "nb-Tꜣ.wj 358، nb-tꜣ-ḏsr 281، nb-Ꜣbḏ.w 199",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "المالك",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "Besitzer؛ «صاحب هذه الضيعة»؛ nb ḫ.t",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "text": "ربّة البيت nb.t-pr",
+   "status": "doc",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "doc",
+     "why": "192 شاهدًا من 2723 ق.م",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H7",
+   "text": "المثنّيات = صاحبا نصفي المُلك",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "حورس/ست، نخبت/واجت، التاجان، الصلّان؛ استثناء: نادبتا إدفو",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H8",
+   "text": "«سيد» و«كل» أصل واحد («صاحب الكل»)",
+   "status": "rej",
+   "alt": "مدخلان متجانسان",
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "rej",
+     "why": "قبطية ⲛⲏⲃ مقابل ⲛⲓⲙ؛ تركيب متعاكس؛ جذران في TLA",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H9",
+   "text": "السلة V30 تتبع الصوت (nb.t «سلة»)",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "98%؛ تُكتب بها «كل»؛ كلمة السلة نفسها n-b-t + V30",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H10",
+   "text": "المخصص يحدد صاحب السيادة لا المعنى",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "G7 35%، A1 20%، A41 5%، B1",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H11",
+   "text": "عائلة الذهب/الصياغة تُميَّز كتابيًا بـS12/S13",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "nbw ذهب S12؛ nb قلادة S12؛ nb.y صائغ؛ nb الخالق S13؛ لا S12 في كتابات «سيد»",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H12",
+   "text": "nb-ꜥnḫ «سيد الحياة» = التابوت: صاحب الحياة/وعاؤها",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "82010 (شاهدان، 664 ق.م)؛ يلتقي مع نواة ꜥnḫ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H13",
+   "text": "نادبتا أوزير nb.tj: زوج أسطوري خارج «نصفي المُلك»",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "إدفو، متأخر",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
