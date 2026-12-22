@@ -1,0 +1,81 @@
+{
+ "uid": "r866237",
+ "t": "hꜣi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: النزول إلى موضع أدنى",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "D54 87%",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "عكس النزول هو الخروج pri̯",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "71 جملة؛ jꜥr 0",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "يولد = ينزل من البطن",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "كتاب الموتى 17؛ نشيد آتون",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "hꜣw الجوار/الزمن من الجذر",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "D54 0%",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "shꜣ الفوضى كلمة أخرى",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "E20/E21 لا D54",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

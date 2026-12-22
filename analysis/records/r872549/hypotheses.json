@@ -1,0 +1,66 @@
+{
+ "uid": "r872549",
+ "t": "rk",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: العهد المنسوب إلى صاحبه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "نحو 70 من 79",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ḏr rk nṯr = أول التاريخ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "14 جملة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الأصل «الجوار» كما في hꜣw",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "m-rk متأخر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الطريق مخصص ثانٍ للبعد الزمني",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "39%",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
