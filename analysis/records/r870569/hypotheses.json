@@ -1,0 +1,81 @@
+{
+ "uid": "r870569",
+ "t": "sḏr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يتمدّد ويمرّ عليه الليل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "يبيت ساهرًا؛ الدواء",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الليل حمل والفجر ولادة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "jwr 7 / 0.4؛ msi̯ 19 / 3.7",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "ميزان الحاكم الليل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "سير الدولة القديمة والوسطى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الأذن ما يُرقد عليه",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "m + sḏr",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "sḏr «يؤمّن» من ḏr",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp-",
+     "why": "نادر",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

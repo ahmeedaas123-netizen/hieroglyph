@@ -1,0 +1,66 @@
+{
+ "uid": "r870986",
+ "t": "rʾ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: فتحة يعبر منها الشيء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "المدخل، المصبّ، الجرح",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "يخرج من الفم ويدخل الأذن",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "89 / 19.7؛ 9 / 1.2",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "البعث رضاعة ثانية",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "ببي؛ آني",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الكسر لقمة",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "لا نص",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

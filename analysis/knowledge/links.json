@@ -4256,6 +4256,226 @@
    "status": "form",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L423",
+   "a": "r876932",
+   "b": "r866243",
+   "type": "contrast",
+   "note": "يختار ≠ يميّز",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L424",
+   "a": "r876932",
+   "b": "r872840",
+   "type": "construction",
+   "note": "أفضل المنتقى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L425",
+   "a": "r876932",
+   "b": "r864632",
+   "type": "construction",
+   "note": "مختار ومعدود",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L426",
+   "a": "r876932",
+   "b": "r873818",
+   "type": "construction",
+   "note": "مختار الأقوال",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L427",
+   "a": "r876932",
+   "b": "r870593",
+   "type": "parallel",
+   "note": "الخراب",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L428",
+   "a": "r876932",
+   "b": "r867248",
+   "type": "construction",
+   "note": "فريد اختير",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L429",
+   "a": "r870986",
+   "b": "r867293",
+   "type": "construction",
+   "note": "يُشقّ: 75 / 2.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L430",
+   "a": "r870986",
+   "b": "r870221",
+   "type": "construction",
+   "note": "يخرج الكلام: 89 / 19.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L431",
+   "a": "r870986",
+   "b": "r866594",
+   "type": "contrast",
+   "note": "يدخل الأذن: 9 / 1.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L432",
+   "a": "r870986",
+   "b": "r877331",
+   "type": "construction",
+   "note": "النَّفَس: 26 / 3.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L433",
+   "a": "r870986",
+   "b": "r871646",
+   "type": "construction",
+   "note": "الثدي في الفم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L434",
+   "a": "r870986",
+   "b": "r864107",
+   "type": "construction",
+   "note": "السحر في الفم: 18 / 2.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L435",
+   "a": "r870569",
+   "b": "r871442",
+   "type": "parallel",
+   "note": "ينامون كالميت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L436",
+   "a": "r870569",
+   "b": "r873623",
+   "type": "construction",
+   "note": "تغرب فينامون",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L437",
+   "a": "r870569",
+   "b": "r871646",
+   "type": "construction",
+   "note": "الليل حمل: 19 / 3.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L438",
+   "a": "r870569",
+   "b": "r871166",
+   "type": "construction",
+   "note": "يتجدّد: 5 / 0.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L439",
+   "a": "r870569",
+   "b": "r866957",
+   "type": "opposite",
+   "note": "يرقدون فلا يقومون",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L440",
+   "a": "r870569",
+   "b": "r866909",
+   "type": "parallel",
+   "note": "للأذن اسمان",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L441",
+   "a": "r876932",
+   "b": "r870986",
+   "type": "construction",
+   "note": "اختر الحسن لتقوله",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L442",
+   "a": "r876932",
+   "b": "r871526",
+   "type": "contrast",
+   "note": "يختار ≠ يحبّ: 5 / 3.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L443",
+   "a": "r870569",
+   "b": "r865916",
+   "type": "construction",
+   "note": "اسقط وارقد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L444",
+   "a": "r870986",
+   "b": "r873698",
+   "type": "construction",
+   "note": "يصير كما يخرج من فم الإله",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
