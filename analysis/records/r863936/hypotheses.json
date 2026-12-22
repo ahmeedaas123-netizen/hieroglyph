@@ -1,0 +1,81 @@
+{
+ "uid": "r863936",
+ "t": "bjꜣi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ما هو من السماء",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "الجناس الثلاثي؛ «يشقّ معدنها»؛ bjꜣ-n-p.t",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "bjꜣ سماء تُعبر وp.t سماء لها أبواب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "17/0.3",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الكاتب جمع المعدن والعجب والبعد",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "العرش في متون الأهرام",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "المعدن نيزكي",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "اسم الحديد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "الخُلُق من العجيبة",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "الناب في الاثنين",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "uid": "r875171",
+ "t": "špsi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: قيمة مكتملة تُجَلّ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "ꜥꜣ.t وꜥpr مقابل nfr وḏsr",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "النبل إنعام",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "špss ḫr: 13 / 1.4",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "القيمة في الصدق",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "پتاح حتب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "القرفة «النفيسة»",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "بلا نص",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

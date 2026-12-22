@@ -2446,6 +2446,126 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-22"
+  },
+  {
+   "id": "L242",
+   "a": "r875171",
+   "b": "r864107",
+   "type": "construction",
+   "note": "ꜣḫ ꜥpr špss: 43 / 7.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L243",
+   "a": "r875171",
+   "b": "r870521",
+   "type": "construction",
+   "note": "الإله الجليل: 94 / 18",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L244",
+   "a": "r875171",
+   "b": "r870488",
+   "type": "construction",
+   "note": "الماعت نفاسة القول",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L245",
+   "a": "r875171",
+   "b": "r868754",
+   "type": "contrast",
+   "note": "غنى النفائس / غنى القوّة",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L246",
+   "a": "r863936",
+   "b": "r870755",
+   "type": "construction",
+   "note": "السماء تُعبر: 17 / 0.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L247",
+   "a": "r863936",
+   "b": "r872036",
+   "type": "construction",
+   "note": "سبك المعدن",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L248",
+   "a": "r863936",
+   "b": "r871442",
+   "type": "opposite",
+   "note": "العرش الذي يبتعد عنه الموتى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L249",
+   "a": "r863936",
+   "b": "r866243",
+   "type": "construction",
+   "note": "لا تحيدوا عن خُلُقي",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L250",
+   "a": "r873941",
+   "b": "r872228",
+   "type": "contrast",
+   "note": "عين تنتبه / يد تنتزع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L251",
+   "a": "r873941",
+   "b": "r866909",
+   "type": "construction",
+   "note": "zꜣ ꜥnḫ خلفه: 44 / 12",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L252",
+   "a": "r873941",
+   "b": "r872417",
+   "type": "construction",
+   "note": "الكا تؤدّي الحراسة: 13 / 2.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L253",
+   "a": "r873941",
+   "b": "r875804",
+   "type": "construction",
+   "note": "احذر من حدّك",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-22"
   }
  ]
 }
