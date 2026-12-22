@@ -1,0 +1,66 @@
+{
+ "uid": "r877331",
+ "t": "ṯꜣw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الهواء المتحرّك الدافع المُحيي (ريح = نَفَس)",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "ريح 108، نَفَس 260، كتابة واحدة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "النَّفَس عطيّة من الإله/الملك",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "يعطي 108/436",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الشراع يكتب الهواء غير المرئي بأثره",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "P5 100%",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الملّاح ṯꜣw كلمة مستقلة",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "open",
+     "why": "V13-F40-D36",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
