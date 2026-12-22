@@ -11,6 +11,8 @@ out = {'v': 1, 'units': {}, 'map': {}}
 def mean_of(u, uid):
     def first(x): return re.split(r'[؛;]', (x.get('a') or x.get('e') or ''))[0].strip()
     m = first(BYW.get(u['main'], {}))
+    mw = BYW.get(u['main'], {})
+    if uid.startswith('r') and mw.get('t') and mw.get('t') != u['t'] and uid[1:] in BYW: m = ''   # العضو الأشهر اسم علم بلفظ آخر (حورس) → معنى الجذر
     if (not m or m.startswith('[')) and uid[1:] in BYW: m = first(BYW[uid[1:]]).strip('[] ')
     return m.strip('[] ')
 for uid in sorted(os.listdir(os.path.join(A, 'records'))):
