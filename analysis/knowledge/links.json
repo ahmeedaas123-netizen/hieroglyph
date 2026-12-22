@@ -1581,6 +1581,116 @@
    "status": "form",
    "era": "new",
    "from": "2026-12-22"
+  },
+  {
+   "id": "L159",
+   "a": "r870710",
+   "b": "r864371",
+   "type": "contrast",
+   "note": "شعاع يُرمى ↔ ضياء يُدخل فيه؛ 0 جمل",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L160",
+   "a": "r870710",
+   "b": "r866909",
+   "type": "construction",
+   "note": "يحيا الناس حين تعطي أشعتك: 29",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L161",
+   "a": "r870710",
+   "b": "r871646",
+   "type": "contrast",
+   "note": "الأب يُلقي والأم تلد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L162",
+   "a": "r875102",
+   "b": "r875804",
+   "type": "parallel",
+   "note": "الكل دائرة ↔ الكل حدّ",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L163",
+   "a": "r875102",
+   "b": "r873809",
+   "type": "construction",
+   "note": "الدوات تحيط بأوريون",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L164",
+   "a": "r875102",
+   "b": "r863897",
+   "type": "construction",
+   "note": "داخل الذراعين 18",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L165",
+   "a": "r867293",
+   "b": "r873623",
+   "type": "construction",
+   "note": "فصل بين الاثنين حتى رضيا: 8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L166",
+   "a": "r867293",
+   "b": "r870488",
+   "type": "construction",
+   "note": "تحوت يفصل الماعت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L167",
+   "a": "r867293",
+   "b": "r867113",
+   "type": "construction",
+   "note": "شقّ الطريق: 27",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L168",
+   "a": "r867293",
+   "b": "r871646",
+   "type": "construction",
+   "note": "البكر يفتح البطن",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L169",
+   "a": "r867293",
+   "b": "r870593",
+   "type": "graphic",
+   "note": "العصوان المتقاطعتان: قطع",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-22"
   }
  ]
 }
