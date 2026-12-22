@@ -1,0 +1,66 @@
+{
+ "uid": "r864719",
+ "t": "jmn",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: جهة اليمين والوصول",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "اليمين؛ الشمس",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الغرب جميل والشرق جهة فعل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "المقارنة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "«خفيّ» يخصّ الغرب",
+   "status": "rej",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "rej",
+     "why": "الشرق 9 / 1.3",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الغرب «المخفيّ»",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "تشابه لفظ",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

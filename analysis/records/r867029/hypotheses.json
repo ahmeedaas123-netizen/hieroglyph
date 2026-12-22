@@ -1,0 +1,51 @@
+{
+ "uid": "r867029",
+ "t": "ꜥšꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: عدد يصعب عدّه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الرمل، السنين",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الكثرة للعدد والعِظَم للواحد",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "المقارنة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "السحلية: صوت أم معنى",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "I1 100%",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

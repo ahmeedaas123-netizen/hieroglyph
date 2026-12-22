@@ -5396,6 +5396,156 @@
    "status": "inf+",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L537",
+   "a": "r867029",
+   "b": "r866252",
+   "type": "contrast",
+   "note": "عدد ≠ قدر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L538",
+   "a": "r867029",
+   "b": "r867281",
+   "type": "contrast",
+   "note": "كثير ≠ كبير",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L539",
+   "a": "r867029",
+   "b": "r867248",
+   "type": "opposite",
+   "note": "الواحد والجمع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L540",
+   "a": "r867029",
+   "b": "r870986",
+   "type": "construction",
+   "note": "كثير الصوت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L541",
+   "a": "r867029",
+   "b": "r866594",
+   "type": "construction",
+   "note": "لا تدخل في جمع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L542",
+   "a": "r867029",
+   "b": "r864098",
+   "type": "construction",
+   "note": "13 / 4.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L543",
+   "a": "r864719",
+   "b": "r866216",
+   "type": "construction",
+   "note": "الغرب الجميل: 301 / 30.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L544",
+   "a": "r864719",
+   "b": "r867296",
+   "type": "opposite",
+   "note": "الشرق يشرق والغرب يستقبل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L545",
+   "a": "r864719",
+   "b": "r871442",
+   "type": "contrast",
+   "note": "10 / 4.3 لا فرق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L546",
+   "a": "r864719",
+   "b": "r874730",
+   "type": "construction",
+   "note": "يرسو في الغرب: 11 / 1.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L547",
+   "a": "r864719",
+   "b": "r873914",
+   "type": "construction",
+   "note": "خفاء الأفقين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L548",
+   "a": "r873893",
+   "b": "r867257",
+   "type": "parallel",
+   "note": "طاهر وبارد: 18 / 2.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L549",
+   "a": "r873893",
+   "b": "r873623",
+   "type": "construction",
+   "note": "السكيبة والقربان: 30 / 2.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L550",
+   "a": "r873893",
+   "b": "r867224",
+   "type": "construction",
+   "note": "أبواب qbḥ.w: 57 / 2.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L551",
+   "a": "r873893",
+   "b": "r870710",
+   "type": "construction",
+   "note": "يسكب السكيبة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
