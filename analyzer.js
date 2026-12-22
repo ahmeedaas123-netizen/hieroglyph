@@ -29,7 +29,7 @@
     'mich mir dich dir uns euch dieser diese dieses jener jede jeder jedes alle alles was wer wo da dann denn doch ja nein ' +
     'he she they we you him them our your their my me us any each been being have had has do does did will would shall should can could may might ' +
     'mein meine meinen meinem meiner dein deine deinen deinem deiner unser unsere unseren euer eure ihrer seines ihres dessen deren denen welche welcher welches ' +
-    'jetzt dort hier wieder schon sehr ganz soll sollen will wollen kann können muss müssen darf gibt gab wurden worden wäre hätte ').split(' ');
+    'jetzt dort hier wieder schon sehr ganz soll sollen will wollen kann können muss müssen darf gibt gab wurden worden wäre hätte etwas jemand jemanden jemandem tun machen thing things one ').split(' ');
   var STOPS = {}; STOP.forEach(function (w) { if (w) STOPS[w] = 1; });
   var PREF = ['herbei', 'heraus', 'herein', 'voran', 'hinab', 'hinauf', 'empor', 'zurück', 'dar', 'be', 'ver', 'er', 'ent', 'zer', 'ge', 'an', 'auf', 'aus', 'ein', 'vor', 'ab', 'zu', 'mit', 'über', 'unter', 'nach', 'um'];
   var SUF = ['ungen', 'ung', 'lichkeit', 'lich', 'keit', 'heit', 'isch', 'ig', 'enden', 'ende', 'end', 'ern', 'en', 'er', 'es', 'em', 'et', 'st', 'e', 'n', 's', 'ings', 'ing', 'ed', 'ly', 'ies', 'ers'];
@@ -143,7 +143,8 @@
       var st = {}; its.forEach(function (it) { for (var k in it.st) st[k] = (st[k] || 0) + 1; });
       its.sort(function (x, y) { return (y.att - x.att) || ((x.r.y === 'verb' ? 0 : 1) - (y.r.y === 'verb' ? 0 : 1)); });
       var lab = its.map(function (it) { return arOf(it.r); }).filter(Boolean)[0] || its[0].r.e || its[0].r.d;
-      return { items: its, stems: st, label: String(lab).split(/[؛;]/)[0].trim(), verb: its.some(function (it) { return it.r.y === 'verb'; }), att: its.reduce(function (s, it) { return s + it.att; }, 0), ctx: 0 };
+      var labs = []; its.forEach(function (it) { var a = String(arOf(it.r) || it.r.e || it.r.d || '').split(/[؛;]/)[0].trim(); if (a && labs.indexOf(a) < 0 && labs.length < 3) labs.push(a); });
+      return { items: its, stems: st, label: labs.join(' / ') || String(lab).split(/[؛;]/)[0].trim(), verb: its.some(function (it) { return it.r.y === 'verb'; }), att: its.reduce(function (s, it) { return s + it.att; }, 0), ctx: 0 };
     });
 
     /* ٤. اللفظ داخل الكلمات الأخرى (بحدود العناصر فقط) */
@@ -179,7 +180,8 @@
         return Promise.all(used.map(function (f) { return HD.attGet('att/t/' + ('00' + f).slice(-3) + '.json').then(function (rows) { return [f, rows]; }); })).then(function (fr) {
           var M = new Map(fr); var sample = [];
           pick.slice(0, 400).forEach(function (x) { var rows = M.get(Math.floor(x.s / 800)); var row = rows && rows[x.s % 800]; if (row && row[2]) sample.push({ r: x.r, row: row, p: x.p }); });
-          return { total: total, sample: sample, lems: lems };
+          var bg = []; fr.forEach(function (x) { var rows = x[1] || []; for (var j = 0; j < rows.length; j += 3) if (rows[j] && rows[j][2]) bg.push(rows[j][2]); });
+          return { total: total, sample: sample, lems: lems, bg: bg };
         });
       });
   }
@@ -202,6 +204,48 @@
   }
 
   /* ---------- العرض ---------- */
+  /* شرح المشترك داخل مجموعة معنى: الأفعال كلها + أدوار الأسماء المشتقة + الفكرة المتكررة */
+  var ROLE = [
+    ['أداة أو شيء يُستعمل فيه', /\b(scepter|sceptre|staff|stick|rod|tool|instrument|implement|vessel|jar|rope|cord|chisel|knife|net|mallet|hammer|zepter|stab|gefäß|werkzeug|seil|messer)\b/i],
+    ['ناتجه أو ما يُقدَّم', /\b(offering|offerings|tax|taxes|dues|levy|tribute|product|produce|yield|gift|gifts|revenue|abgabe|abgaben|steuer|steuern|opfer|gabe|ertrag)\b/i],
+    ['من يقوم بالفعل أو يقع عليه', /\b(one who|he who|those who|ruler|chief|leader|director|overseer|master|lord|servant|priest|guardian|keeper|follower|retainer|teacher|pupil|scribe|maker|builder|bearer|worker|workers|singer|petitioner|traveller|traveler|messenger|envoy|warrior|fighter|embalmer|inspector|agent|protector|rescuer|potter|sculptor|subjects|herrscher|leiter|vorsteher|diener|priester|wächter|gefolgsmann|kämpfer)\b/i],
+    ['مكانه', /\b(place|house|chamber|room|hall|shrine|seat|stall|ort|haus|platz|stätte)\b/i],
+    ['حالته أو معناه المجرد', /\b[a-z]{3,}(ness|ity|ship|hood|ment)\b|\b(strength|power|fear|joy|life|death|health|truth|beauty)\b|\b[a-zäöü]{3,}(ung|heit|keit|schaft)\b/i]
+  ];
+  var NOUNY = { substantive: 1, epitheton_title: 1, root: 0, undefined: 1 };
+  function roleOf(r) { if (!NOUNY[r.y]) return -1; var g = gloss(r); for (var i = 0; i < ROLE.length; i++) if (ROLE[i][1].test(g)) return i; return -1; }
+  function arShort(r) { return String(arOf(r) || r.e || r.d || '').split(/[؛;]/)[0].trim(); }
+  function explainCluster(c, g7, C, title) {
+    var box = h('div', { class: 'ancand top' }, h('div', { class: 'anlbl' }, document.createTextNode(title), grade(g7)));
+    var verbs = [], roles = ROLE.map(function () { return []; }), other = [];
+    c.items.forEach(function (it) {
+      var a = arShort(it.r); if (!a) return;
+      if (it.r.y === 'verb') { if (verbs.indexOf(a) < 0) verbs.push(a); return; }
+      var k = roleOf(it.r), L = k >= 0 ? roles[k] : other; if (L.indexOf(a) < 0) L.push(a);
+    });
+    /* الفكرة المتكررة: كلمات معنى تشترك فيها كلمتان أو أكثر من المجموعة */
+    var shared = Object.keys(c.stems).filter(function (k) { return c.stems[k] >= 2; }).sort(function (x, y) { return c.stems[y] - c.stems[x]; });
+    var seenW = {}, idea = [];
+    shared.forEach(function (k) {
+      var w = showW(k); if (seenW[w] || idea.length >= 3) return; seenW[w] = 1;
+      var ex = c.items.filter(function (it) { return stems(gloss(it.r))[k]; });
+      var ar = ex.map(function (it) { return arShort(it.r); }).filter(Boolean)[0] || '';
+      if (ar && seenW['ar:' + ar]) { seenW['ar:' + ar].n = Math.max(seenW['ar:' + ar].n, ex.length); return; }
+      var o = { w: w, n: ex.length, ar: ar }; idea.push(o); if (ar) seenW['ar:' + ar] = o;
+    });
+    var parts = [];
+    if (verbs.length) parts.push((verbs.length > 1 ? (c.fam ? 'أفعال العائلة (' + nf(verbs.length) + '): ' : 'أفعال المجموعة (' + nf(verbs.length) + '): ') : (c.fam ? 'فعل العائلة: ' : 'فعل المجموعة: ')) + verbs.slice(0, 8).join('، ') + (verbs.length > 8 ? '…' : '') + '.');
+    if (idea.length) { var N = c.items.length, strong = idea[0].n >= Math.max(2, N * 0.5); parts.push('ما يتكرر بينها: ' + idea.map(function (x) { return 'فكرة «' + (x.ar || x.w) + '» (' + x.w + ') في ' + nf(x.n) + ' من ' + nf(N) + ' كلمة'; }).join('، ') + (strong ? ' — فالمشترك هو هذا المعنى، وكل كلمة تطبّقه على مجال مختلف.' : ' — تكرار جزئي لا يغطي العائلة كلها، فلا يكفي وحده لتسمية النواة.')); }
+    var rl = []; roles.forEach(function (L, i) { if (L.length) rl.push(ROLE[i][0] + ': ' + L.slice(0, 4).join('، ')); });
+    if (rl.length) parts.push('والأسماء المشتقة تسمّي أطراف هذا الفعل — ' + rl.join('؛ ') + '.');
+    if (other.length) parts.push('كلمات أخرى في المجموعة: ' + other.slice(0, 5).join('، ') + '.');
+    if (c.fam && !idea.length && verbs.length > 1) parts.splice(1, 0, 'هذه الأفعال لا تشترك في كلمة معنى واحدة في المعاجم؛ فالمشترك بينها يُستنتج من الأطراف التي تسمّيها الأسماء المشتقة أدناه، لا من تطابق لفظي.');
+    parts.forEach(function (t) { box.append(h('p', { text: t })); });
+    if (c.fam) { box.append(h('div', { class: 'anmeta', text: 'تضم ' + nf(c.items.length) + ' كلمة موزعة على ' + nf(c.fam) + ' مجموعات معنى.' })); return box; }
+    box.append(h('div', { class: 'anmeta', text: C.sample.length ? ('تدعمها الجمل: ' + nf(c.ctx) + ' من ' + nf(C.sample.length) + ' جملة في العيّنة، وتضم ' + nf(c.items.length) + ' كلمة.') : ('تضم ' + nf(c.items.length) + ' كلمة في القاموس؛ لا شواهد لتأكيدها.') }));
+    return box;
+  }
+
   function render(r0, CUR) {
     var A = analyze(r0);
     body.textContent = '';
@@ -275,7 +319,13 @@
       var freq = {}; sw.forEach(function (ws) { var seen = {}; ws.forEach(function (w) { if (w.length < 4 || seen[w]) return; seen[w] = 1; freq[w] = (freq[w] || 0) + 1; }); });
       var famStems = {}; A.clusters.forEach(function (c) { for (var k in c.stems) famStems[k] = 1; });
       var extra = Object.keys(freq).filter(function (w) { if (freq[w] < Math.max(4, sw.length * 0.04)) return false; for (var k in famStems) if (w.indexOf(k) >= 0 || k.indexOf(w) >= 0) return false; return true; })
-        .sort(function (x, y) { return freq[y] - freq[x]; }).slice(0, 10);
+        .sort(function (x, y) { return freq[y] - freq[x]; }).slice(0, 30);
+      if (C.bg && C.bg.length > 200 && extra.length) {
+        var bgc = {}; extra.forEach(function (w) { bgc[w] = 0; });
+        C.bg.forEach(function (t) { var seen = {}; words(t).forEach(function (w) { w = stem(w); if (bgc[w] !== undefined && !seen[w]) { seen[w] = 1; bgc[w]++; } }); });
+        extra = extra.filter(function (w) { var lift = (freq[w] / sw.length) / ((bgc[w] + 1) / C.bg.length); return lift >= 3; });
+      }
+      extra = extra.slice(0, 10);
 
       /* ٦ */
       s6box.remove();
@@ -310,7 +360,7 @@
       });
 
       /* ٧ */
-      if (CUR) {
+      if (CUR && (CUR.p || CUR.branches)) {
         var cb = h('div', { class: 'ancand ancur' }, h('h3', {}, document.createTextNode('تحليل مراجَع لهذا اللفظ'), grade(CUR.grade || 'weak')));
         (CUR.p || []).forEach(function (t) { cb.append(h('p', { text: t })); });
         if (CUR.branches) { var ul = h('div', { class: 'anlist' }); CUR.branches.forEach(function (x) { ul.append(h('div', { class: 'anrow' }, h('span', { text: x[0] }), grade(x[1]))); }); cb.append(ul); }
@@ -318,12 +368,23 @@
         if (CUR.open) cb.append(h('p', { class: 'anmeta', text: 'غير مفسَّر: ' + CUR.open }));
         s7box.append(cb);
       }
+      if (CUR && CUR.core) {
+        var cc = h('div', { class: 'ancand ancur' }, h('h3', {}, document.createTextNode('ما المشترك بين معاني هذا الجذر؟'), grade(CUR.coreGrade || CUR.grade || 'weak')));
+        cc.append(h('p', { text: CUR.core }));
+        if (CUR.out) cc.append(h('p', { class: 'anmeta', text: 'خارج النواة: ' + CUR.out }));
+        cc.append(h('p', { class: 'anmeta', text: 'صياغة مراجَعة من معاني كل كلمات الجذر في TLA. القرابة بين الكلمات موثّقة، أما طريق تفرّع كل معنى من النواة فتفسير يُقرأ مع أدلة الجمل أدناه.' }));
+        s7box.append(cc);
+      }
       if (cl.length) {
         var top = cl[0], second = cl[1];
         var close = second && top.ctx && second.ctx >= top.ctx * 0.7;
         var g7 = (C.sample.length && top.ctx >= 20) ? 'meas' : (C.sample.length && top.ctx >= 5) ? 'ind' : 'weak';
-        s7box.append(h('div', { class: 'ancand top' }, h('div', { class: 'anlbl' }, document.createTextNode('النواة المرشحة آليًا: «' + top.label + '»'), grade(g7)),
-          h('div', { class: 'anmeta', text: C.sample.length ? ('أكثر مجموعة معنى تدعمها الجمل: ' + nf(top.ctx) + ' من ' + nf(C.sample.length) + ' جملة في العيّنة، وتضم ' + nf(top.items.length) + ' كلمة.') : ('أكبر مجموعة معنى في القاموس (' + nf(top.items.length) + ' كلمة)؛ لا شواهد لتأكيدها.') })));
+        if (cl.length > 1) {
+          var allIt = [], allSt = {}; cl.forEach(function (c) { c.items.forEach(function (it) { allIt.push(it); }); for (var k in c.stems) allSt[k] = (allSt[k] || 0) + c.stems[k]; });
+          var famC = { items: allIt, stems: allSt, ctx: 0, fam: cl.length };
+          s7box.append(explainCluster(famC, 'weak', C, (CUR && CUR.core) ? 'الأدلة الآلية: أفعال العائلة كلها وأدوار أسمائها' : 'ما المشترك بين أفعال هذه العائلة؟ (استخراج آلي)'));
+        }
+        s7box.append(explainCluster(top, g7, C, 'أقوى مجموعة معنى في الجمل'));
         var dictTop = A.clusters.slice().sort(function (x, y) { return (y.items.length - x.items.length) || (y.att - x.att); })[0];
         if (C.sample.length && dictTop && dictTop !== top) s7box.append(h('div', { class: 'note', text: 'الشواهد غيّرت الترتيب: في المعاجم أكبر مجموعة هي «' + dictTop.label + '»، لكن الجمل تستعمل «' + top.label + '» أكثر.' }));
         if (close) s7box.append(h('div', { class: 'note', text: 'احتمالان متقاربان: «' + top.label + '» و«' + second.label + '» — الفرق في الشواهد صغير، فلا يُحسم بينهما.' }));
@@ -333,7 +394,7 @@
           rest.forEach(function (c) { s7box.append(h('div', { class: 'anrow' }, h('span', { text: c.label }), h('span', { class: 'anmeta', text: nf(c.items.length) + ' كلمة' + (C.sample.length ? ' · ' + nf(c.ctx) + ' جملة' : '') }))); });
         }
         if (extra.length) s7box.append(h('div', { class: 'note', text: 'كلمات متكررة في الشواهد خارج معاني القاموس قد تعدّل النواة: ' + extra.slice(0, 5).join('، ') + ' (راجع المرحلة ٦).' }));
-        if (!CUR) s7box.append(h('div', { class: 'note', text: 'صياغة «الفعل المشترك» وشرح طريق تفرع كل معنى منه تفسير بشري؛ هنا الترتيب والأدلة الآلية فقط. التحليل المراجَع متاح حاليًا لعدد من الألفاظ ويُزاد تدريجيًا.' }));
+        if (!CUR || !CUR.core) s7box.append(h('div', { class: 'note', text: 'الشرح أعلاه مركّب آليًا من معاني كلمات المجموعة في القاموس وأدوارها؛ هو قراءة للأدلة لا حكم نهائي. الشرح المراجَع متاح حاليًا لأكبر ١٥٠ جذرًا ويُزاد تدريجيًا.' }));
       }
 
       /* ٨ */
@@ -381,9 +442,18 @@
   }
 
   var CURD = null;
-  function curated(base) {
-    if (!CURD) CURD = fetch('analyses.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
-    return CURD.then(function (d) { return d && d[base] || null; });
+  function curated(base, r) {
+    if (!CURD) CURD = fetch('analyses.json?v=' + (window.__BUILD || '')).then(function (x) { return x.ok ? x.json() : {}; }).catch(function () { return {}; });
+    return CURD.then(function (d) {
+      d = d || {};
+      var RL = HD.rel && HD.rel(), ids = ((RL && RL.rootsOf.get(r.i)) || []).slice(); ids.unshift(r.i);
+      var rc = null; for (var i = 0; i < ids.length; i++) if (d['r' + ids[i]]) { rc = d['r' + ids[i]]; break; }
+      var bc = d[base] || null;
+      if (!rc) return bc;
+      var o = {}; if (bc) for (var k in bc) o[k] = bc[k];
+      o.core = rc.core; o.out = rc.out; if (!bc) o.grade = rc.grade || 'weak'; else o.coreGrade = rc.grade;
+      return o;
+    });
   }
   window.__HDAN = {
     open: function (id) {
@@ -393,7 +463,7 @@
       try { history.pushState({ an: 1 }, ''); } catch (e) {}
       body.textContent = ''; body.append(h('div', { class: 'note', text: 'جاري التحليل…' }));
       var b = baseOf(r);
-      (HD.attCounts() ? Promise.resolve() : HD.attGet('att/lemmas.json').then(function (n) { HD.setAttCounts(n); })).then(function () { return curated(b); }).then(function (cur) {
+      (HD.attCounts() ? Promise.resolve() : HD.attGet('att/lemmas.json').then(function (n) { HD.setAttCounts(n); })).then(function () { return curated(b, r); }).then(function (cur) {
         setTimeout(function () { render(r, cur); }, 10);
       });
     }
