@@ -1,0 +1,51 @@
+{
+ "uid": "r871184",
+ "t": "rmni̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الكتف جانب يحمل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "يحمل، يعادل، نظير",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الإنسان ميزان",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الفلّاح الفصيح",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "النصف من الكتف",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf+",
+     "why": "قصّتان؛ مقياس الحقل",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

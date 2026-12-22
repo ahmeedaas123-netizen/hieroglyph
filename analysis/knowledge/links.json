@@ -5066,6 +5066,196 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L504",
+   "a": "r870542",
+   "b": "r867224",
+   "type": "opposite",
+   "note": "يختم ↔ يفتح: 8 / 1.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L505",
+   "a": "r870542",
+   "b": "r870986",
+   "type": "construction",
+   "note": "يختم فمه: 13 / 2.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L506",
+   "a": "r870542",
+   "b": "r873941",
+   "type": "parallel",
+   "note": "يحرس ويختم: 5 / 0.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L507",
+   "a": "r870542",
+   "b": "r871442",
+   "type": "construction",
+   "note": "يحبس ظلال الموتى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L508",
+   "a": "r868913",
+   "b": "r864107",
+   "type": "contrast",
+   "note": "البا مع الجثة، الـꜣḫ مع القلب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L509",
+   "a": "r868913",
+   "b": "r872417",
+   "type": "contrast",
+   "note": "الجثة 51 / 3، الخبز للكا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L510",
+   "a": "r868913",
+   "b": "r864632",
+   "type": "construction",
+   "note": "يوم عدّ الباوات",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L511",
+   "a": "r868913",
+   "b": "r873623",
+   "type": "construction",
+   "note": "يستريح على جثته",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L512",
+   "a": "r868913",
+   "b": "r870221",
+   "type": "construction",
+   "note": "يخرج: 63 / 26.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L513",
+   "a": "r868913",
+   "b": "r875876",
+   "type": "parallel",
+   "note": "44 / 1.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L514",
+   "a": "r868913",
+   "b": "r871214",
+   "type": "construction",
+   "note": "المكان الذي عرفه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L515",
+   "a": "r868913",
+   "b": "r870521",
+   "type": "construction",
+   "note": "با الإله",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L516",
+   "a": "r868913",
+   "b": "r867293",
+   "type": "construction",
+   "note": "فتح فمه لباه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L517",
+   "a": "r868913",
+   "b": "r871478",
+   "type": "construction",
+   "note": "البا الممتازة: 25 / 1.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L518",
+   "a": "r868913",
+   "b": "r874607",
+   "type": "construction",
+   "note": "يجرّني إلى الموت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L519",
+   "a": "r871184",
+   "b": "r875903",
+   "type": "construction",
+   "note": "يرفع كتفه في الشرق: 6 / 0.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L520",
+   "a": "r871184",
+   "b": "r867224",
+   "type": "construction",
+   "note": "يفتح ذراعيه: 13 / 1.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L521",
+   "a": "r871184",
+   "b": "r863999",
+   "type": "contrast",
+   "note": "كتف ≠ يد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L522",
+   "a": "r871184",
+   "b": "r870986",
+   "type": "parallel",
+   "note": "الشفتان ذراعا الميزان",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

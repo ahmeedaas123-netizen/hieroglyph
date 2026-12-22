@@ -1,0 +1,51 @@
+{
+ "uid": "r870542",
+ "t": "ḫtm",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يُغلق بسلطة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الخزانة، الحصن، العقد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ختم الفم حكمة أو غلبة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "خمس جمل مستقلّة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الأداة أم الفعل أسبق",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "الدولة القديمة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
