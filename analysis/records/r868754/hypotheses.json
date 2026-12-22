@@ -1,0 +1,81 @@
+{
+ "uid": "r868754",
+ "t": "wsr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: القوة على الغير",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "wsr r؛ المسكين والأقوى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الغنى فرع متأخر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "الدولة الوسطى فما بعد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "F12 صورة العنق المسمّى wsr.t",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "العنق F12 100% مع F51",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "القوة من العنق",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "«عالي العنق»",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "أوزير من الجذر",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "open",
+     "why": "F12 0/547",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

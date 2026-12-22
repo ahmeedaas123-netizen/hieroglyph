@@ -1,0 +1,66 @@
+{
+ "uid": "r871646",
+ "t": "msi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الإخراج إلى الوجود",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "الولادة والتمثال والنبات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الأب jri̯ والأم msi̯",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "24 نصًّا",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "التمثال يولد",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "تمثال آمون، پتاح، أوزير",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "العشاء = ولادة الليل",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp-",
+     "why": "N2 69%",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

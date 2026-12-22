@@ -1,0 +1,66 @@
+{
+ "uid": "r866252",
+ "t": "ꜥꜣi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: النموّ والامتداد في الشيء نفسه",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "الورم، يكبر، كبر القلب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ꜥꜣ نموّ وwr زيادة على الغير",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "توزيع «جدًّا» والأمير والورم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "كبر القلب فرح أو شجاعة أو غرور",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "نحو 32 جملة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "sꜥꜣ الجنين والمخاض كلمتان أخريان",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "بلا O29",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
