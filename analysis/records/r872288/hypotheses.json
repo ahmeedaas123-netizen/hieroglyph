@@ -1,0 +1,51 @@
+{
+ "uid": "r872288",
+ "t": "ḫbi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يأخذ من مقدار معلوم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الكيل واليوم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ناقص الصوت ↔ صادق الصوت",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "تحوت في كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "مكان الإعدام",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "من ينقص أم يقتل",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

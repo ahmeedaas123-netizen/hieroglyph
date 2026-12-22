@@ -5886,6 +5886,176 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L586",
+   "a": "r872288",
+   "b": "r870488",
+   "type": "opposite",
+   "note": "ناقص الصوت ↔ صادق الصوت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L587",
+   "a": "r872288",
+   "b": "r870593",
+   "type": "contrast",
+   "note": "نقص عدد ≠ فساد حال",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L588",
+   "a": "r872288",
+   "b": "r866594",
+   "type": "construction",
+   "note": "لن أدخل مكان الإعدام: 7 / 0.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L589",
+   "a": "r872288",
+   "b": "r868913",
+   "type": "construction",
+   "note": "كن با ولا تدخل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L590",
+   "a": "r872288",
+   "b": "r874304",
+   "type": "construction",
+   "note": "ينقص صوته: 5 / 0.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L591",
+   "a": "r873920",
+   "b": "r864035",
+   "type": "opposite",
+   "note": "العين الفارغة والممتلئة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L592",
+   "a": "r873920",
+   "b": "r870728",
+   "type": "construction",
+   "note": "خالٍ من الكذب: 5 / 0.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L593",
+   "a": "r873920",
+   "b": "r877331",
+   "type": "construction",
+   "note": "شو يسحب الهواء: 12 / 1.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L594",
+   "a": "r873920",
+   "b": "r863999",
+   "type": "construction",
+   "note": "شو يرفع: 8 / 1.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L595",
+   "a": "r873920",
+   "b": "r864770",
+   "type": "construction",
+   "note": "يخلو من الرسوّ: 6 / 0.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L596",
+   "a": "r874304",
+   "b": "r872399",
+   "type": "construction",
+   "note": "عالي الصوت: 10 / 0.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L597",
+   "a": "r874304",
+   "b": "r870488",
+   "type": "construction",
+   "note": "صوت صادق: 19 / 1.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L598",
+   "a": "r874304",
+   "b": "r866186",
+   "type": "contrast",
+   "note": "ما يُسمع ≠ ما يُقال",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L599",
+   "a": "r874304",
+   "b": "r870986",
+   "type": "contrast",
+   "note": "الصوت عند غيرك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L600",
+   "a": "r874304",
+   "b": "r864098",
+   "type": "construction",
+   "note": "العدوّ والقتال: 8 / 1.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L601",
+   "a": "r874304",
+   "b": "r865916",
+   "type": "contrast",
+   "note": "أربعة أعداء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L602",
+   "a": "r874304",
+   "b": "r867029",
+   "type": "construction",
+   "note": "كثير الصوت: 11 / 1.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

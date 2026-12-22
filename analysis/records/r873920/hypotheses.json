@@ -1,0 +1,51 @@
+{
+ "uid": "r873920",
+ "t": "šwi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ليس فيه ما يملؤه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الجوع والبراءة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "البراءة فراغ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الإثم والكذب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "شو من الفراغ",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "العلامة والمعنى",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
