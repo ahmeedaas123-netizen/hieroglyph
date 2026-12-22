@@ -259,6 +259,26 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-22"
+  },
+  {
+   "id": "L27",
+   "a": "r864704",
+   "b": "r870488",
+   "type": "condition",
+   "note": "jri̯.n=j jz pn r jmꜣḫ=j n jri̯.t=j mꜣꜥ.t",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L28",
+   "a": "r864704",
+   "b": "r866909",
+   "type": "supply",
+   "note": "jmꜣḫ ضمان الإمداد بعد الموت",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-22"
   }
  ]
 }

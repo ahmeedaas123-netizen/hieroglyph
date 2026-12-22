@@ -1,0 +1,81 @@
+{
+ "uid": "r864704",
+ "t": "jmꜣḫ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: حق مضمون عند الأعلى (مؤونة)",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "يأتي مع ḫr «لدى X» دائمًا",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الضامن انتقل من الملك إلى الآلهة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "ḫr-nswt OK فقط؛ ḫr-Wsjr/Jnp.w لاحقًا",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "nb-jmꜣḫ = ذو التبجيل",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "nb-jmꜣḫ 127",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "العمود الفقري أصل المعنى (السند/النخاع المخبوء)",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "open",
+     "why": "لا شاهد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "الماعت ثمن الـjmꜣḫ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "«لأكون مزوَّدًا لأني عملت الماعت»",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
