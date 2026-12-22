@@ -1,0 +1,81 @@
+{
+ "uid": "r866021",
+ "t": "šdi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: السحب من الداخل إلى الخارج",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "237 نزع + 19 حفر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ينقذ = يسحب من الخطر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "85؛ يوازي nḥm",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "يتلو = يُخرج الكلام من اللفافة",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "104 من كل العصور",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "يُرضع/يُربّي من الجذر",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "13",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "شدت = المستخرجة من الماء",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "بلا شرح",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

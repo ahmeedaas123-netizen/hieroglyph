@@ -1,0 +1,96 @@
+{
+ "uid": "r864107",
+ "t": "ꜣḫ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: فاعلية نافذة إلى الغير",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "n «لـ» في نحو 100 جملة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الروح = ميت عاد أثره",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "58 جملة تقابل mwt",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الأفق = موضع الصيرورة ꜣḫ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "PT 217: m bw ꜣḫ.n=ṯnj jm",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "sꜣḫ يتم بالتلاوة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "šdi̯ 12، المرتّل 24",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "صلة بالضوء jꜣḫ.w",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "3 جمل فقط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "text": "فصل ꜣḫ.t والحقل من الجذر",
+   "status": "rej",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "rej",
+     "why": "لا G25 في أي كتابة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

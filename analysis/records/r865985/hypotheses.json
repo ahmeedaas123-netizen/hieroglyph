@@ -1,0 +1,81 @@
+{
+ "uid": "r865985",
+ "t": "šmi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: المضيّ نحو وجهة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "r 159",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الرحيل الأخير حالة لا نهاية",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "PT 213",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "sšmi̯ سببيّ من šmi̯",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "open",
+     "why": "المعنى يوافق، والكتابة 1% فقط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "القنّب والإسطبل متجانسان",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "N37 صوتًا، بلا رجلين",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "تمثال الموكب = الصورة التي تُقاد",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "G7/R8",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

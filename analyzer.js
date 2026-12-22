@@ -267,17 +267,21 @@
       return D;
     });
   }
+  function glyphText(el, p) {
+    p.split(/([\u{13000}-\u{1345F}]+)/u).forEach(function (q, k) {
+      if (!q) return;
+      if (k % 2 && HD.hiero && HD.hiero()) { var e = HD.hieroEl('anil', q, 1.25); el.append(e); }
+      else el.append(document.createTextNode(q));
+    });
+    return el;
+  }
   function mdInline(el, t) {
     String(t).split(/(\*\*[^*]+\*\*|`[^`]+`|\{\{[^}]+\}\})/).forEach(function (p) {
       if (!p) return;
       if (/^\{\{.*\}\}$/.test(p)) { el.append(h('span', { class: 'dg', text: p.slice(2, -2) })); return; }
-      if (/^\*\*.*\*\*$/.test(p)) el.append(h('b', { text: p.slice(2, -2) }));
+      if (/^\*\*.*\*\*$/.test(p)) el.append(glyphText(h('b', {}), p.slice(2, -2)));   // الرموز داخل الخط العريض تُرسم أيضًا
       else if (/^`.*`$/.test(p)) el.append(h('code', { text: p.slice(1, -1) }));
-      else p.split(/([\u{13000}-\u{1345F}]+)/u).forEach(function (q, k) {
-        if (!q) return;
-        if (k % 2 && HD.hiero && HD.hiero()) { var e = HD.hieroEl('anil', q, 1.25); el.append(e); }
-        else el.append(document.createTextNode(q));
-      });
+      else glyphText(el, p);
     });
     return el;
   }

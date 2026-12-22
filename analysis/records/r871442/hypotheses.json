@@ -91,6 +91,21 @@
      "evidence": "new"
     }
    ]
+  },
+  {
+   "id": "H7",
+   "text": "الميت نوعان: mwt مقطوع مقيَّد، وꜣḫ مؤثّر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-3",
+     "grade": "text",
+     "why": "58 جملة تجمع ꜣḫ وmwt؛ PT 666 طريقان",
+     "evidence": "new"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,111 @@
+{
+ "uid": "r870590",
+ "t": "ḥḏ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: السطوع (ضوء أو بياض)",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "الفعل والصفة معًا في متون الأهرام؛ N5 في 40–50%",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "مضيء الوجه = كريم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "15 جملة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الفضة = الأبيض من معادن الصائغ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "S12 83%",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ḥḏi̯ «يُتلف» كلمة أخرى",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "G37 لا N5",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "المقمعة سُمّيت لبياض رأسها",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "بلا شاهد نصي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "text": "الناب «الأبيض»",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp-",
+     "why": "T3 لا يظهر في كتاباته",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H7",
+   "text": "ترتيب الذهب والفضة انقلب مع الزمن (في بياناتنا)",
+   "status": "rej",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "rej",
+     "why": "36 مقابل 15 دون تحوّل",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

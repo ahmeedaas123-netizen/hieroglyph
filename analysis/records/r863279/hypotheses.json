@@ -1,0 +1,81 @@
+{
+ "uid": "r863279",
+ "t": "jꜥr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: البلوغ إلى الهدف حتى المسّ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "n 82 من 120؛ بلوغ العظم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "يقدّم = يرفع إلى",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "O41 73%؛ الماعت 18",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الصلّ = الصاعدة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "اللفظ والهيئة فقط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "البوّابة = موضع الصعود",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp-",
+     "why": "بلا مخصص صعود",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "الفكّ واللفافة والماعز والحصاة متجانسات",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "لا رابط في السياق",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

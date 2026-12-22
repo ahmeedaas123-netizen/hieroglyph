@@ -14,6 +14,12 @@
      "grade": "text",
      "why": "كل الفروع",
      "evidence": "new"
+    },
+    {
+     "session": "2026-12-22-3",
+     "grade": "text",
+     "why": "ḥwi̯ للماء والاندفاع، وsqr 0 ماء من 106: الأثر هو الفارق",
+     "evidence": "new"
     }
    ]
   },
@@ -65,7 +71,7 @@
   {
    "id": "H5",
    "text": "عصا ضرب القربان = ḫrp",
-   "status": "hyp",
+   "status": "hyp-",
    "alt": null,
    "refs": [],
    "history": [
@@ -73,6 +79,12 @@
      "session": "2026-12-22-1",
      "grade": "hyp",
      "why": "—",
+     "evidence": "new"
+    },
+    {
+     "session": "2026-12-22-3",
+     "grade": "hyp-",
+     "why": "PT 459/511/519/614: ḥwi̯ m ꜥbꜣ ↔ ḫrp m jꜣꜣ.t، عصوان مختلفتان",
      "evidence": "new"
     }
    ]

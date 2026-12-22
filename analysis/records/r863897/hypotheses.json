@@ -1,0 +1,81 @@
+{
+ "uid": "r863897",
+ "t": "ꜥw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الذراع الممدودة، وجزء من كلّ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "1274 جملة ذراع/يد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الذراع ← حروف جر وظروف",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "m-ꜥ 893، ḥr-ꜥ.wj 113، tp-ꜥ 61",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "العضو ← الغرفة",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "ꜥ.t بمخصصين",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "القطيع = ما تحت عصا الراعي",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "S39 في 31%",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "يستحق = يمدّ يده إلى",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "شاهدان",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

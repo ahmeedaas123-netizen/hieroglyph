@@ -65,7 +65,7 @@
   {
    "id": "H5",
    "text": "الباقي ويمضي من الجذر نفسه",
-   "status": "hyp",
+   "status": "hyp-",
    "alt": null,
    "refs": [],
    "history": [
@@ -73,6 +73,12 @@
      "session": "2026-12-22-1",
      "grade": "hyp",
      "why": "جذور TLA منفصلة",
+     "evidence": "new"
+    },
+    {
+     "session": "2026-12-22-3",
+     "grade": "hyp-",
+     "why": "swḏꜣ «يمضي» يُكتب بـM13/M14 في 21/23، وswḏꜣ «يحفظ» بـU28 في 97%",
      "evidence": "new"
     }
    ]

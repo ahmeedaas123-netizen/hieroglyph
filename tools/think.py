@@ -125,7 +125,7 @@ def q(uid, act, *a, session=None):
 def pattern(args, era='new', status=None):
     p = os.path.join(KN, 'patterns.json'); D = J(p, {'patterns': []})
     if args[0] == 'new':
-        pid = 'P%d' % (len(D['patterns']) + 1)
+        pid = 'P%d' % (max([int(x['id'][1:]) for x in D['patterns']] + [int(m['id'][1:]) for x in D['patterns'] for m in x.get('merged', [])] + [0]) + 1)   # لا يُعاد استعمال رقم نمط مدموج
         D['patterns'].append({'id': pid, 'text': args[1], 'status': args[2], 'evidence': [{'uid': args[3], 'era': era, 'note': args[4]}], 'counter': [], 'to_test': [], 'history': [{'session': TODAY, 'status': args[2]}]}); print('نمط جديد', pid)
     else:
         P = next(x for x in D['patterns'] if x['id'] == args[0]); kind = args[1]

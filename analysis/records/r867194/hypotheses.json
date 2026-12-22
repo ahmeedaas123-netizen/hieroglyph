@@ -1,0 +1,81 @@
+{
+ "uid": "r867194",
+ "t": "wꜣḏ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الطزاجة (ضدّ الذبول والفساد)",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "218 مقابل 82؛ ضدّ ḥwꜣ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الازدهار والتوفيق من النضارة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "43580 وغيره",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "تاج الشمال «الأخضر» تجنّبٌ للأحمر",
+   "status": "doc",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "doc",
+     "why": "Baines 1985",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "البردي صورة الكلمة ومعناها",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "M13 لاسم البردي نفسه",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "الكوبرا والبلطي من الجذر",
+   "status": "rej",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "rej",
+     "why": "لا M13 ولا سياق",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

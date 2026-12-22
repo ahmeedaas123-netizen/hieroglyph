@@ -140,6 +140,12 @@
      "grade": "doc",
      "why": "مداخل TLA",
      "evidence": "new"
+    },
+    {
+     "session": "2026-12-22-3",
+     "grade": "doc",
+     "why": "اكتمل النظام بالذراع",
+     "evidence": "new"
     }
    ]
   },
@@ -199,6 +205,21 @@
      "session": "2026-12-22-2",
      "grade": "text",
      "why": "D2 4/653",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H14",
+   "text": "الوجه المضيء = الكرم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-3",
+     "grade": "text",
+     "why": "15 جملة، من الدولة الوسطى",
      "evidence": "new"
     }
    ]

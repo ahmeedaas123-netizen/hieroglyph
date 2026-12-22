@@ -50,7 +50,7 @@
   {
    "id": "H4",
    "text": "الثبات نقيض الميت الساقط (قيامة أوزير)",
-   "status": "inf",
+   "status": "inf+",
    "alt": null,
    "refs": [],
    "history": [
@@ -58,6 +58,12 @@
      "session": "2026-12-22-1",
      "grade": "inf",
      "why": "رفع جد؛ mwt A14",
+     "evidence": "new"
+    },
+    {
+     "session": "2026-12-22-2",
+     "grade": "inf+",
+     "why": "ꜥḥꜥ «قُم» للميت وsꜥḥꜥ ḏd بالفعل نفسه",
      "evidence": "new"
     }
    ]
