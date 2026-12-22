@@ -36,7 +36,7 @@
    - `flag <uidآخر> … --from <uid>` إذا مسّ الاكتشافُ كلمة أخرى.
 6. اكتب ملف الجلسة باختصار، ثم حدّث `current.md` فقط حيث تغيّر الفهم.
 7. `python3 tools/think.py close <uid> <session> "ملخص"`، وأضف `--no-change` إن لم يظهر جديد.
-8. `python3 tools/priority.py`، ثم commit وpush.
+8. `python3 tools/priority.py`، ثم `tools/deep.py` + `tools/datav.py` + رفع `__BUILD`، ثم commit وpush وتحديث نسخة Claude.
 9. اعرض على المستخدم **الجديد وما تغيّر فقط**، أو «لا جديد بعد البحث» بوضوح.
 
 
@@ -57,7 +57,7 @@
    - ابحث خارجيًا عند الحاجة، واذكر المصدر.
 4. اكتب `current.md` على قالب `TEMPLATE.md`، ونسخة الجلسة في `sessions/<id>.md`.
 5. سجّل الفرضيات والأسئلة بـ`think.py hyp/q`. حدّث الشبكة بـ`pattern/link`، و`flag` لأي كلمة سابقة مسّها الاكتشاف.
-6. `think.py close`، ثم `priority.py`، ثم commit وpush.
+6. `think.py close`، ثم `priority.py`، ثم **`tools/deep.py` + `tools/datav.py` + رفع `__BUILD`** حتى يظهر التحليل في القاموس (زر «📜 التحليل المتعمق» في محلل اللفظ)، ثم commit وpush وتحديث نسخة Claude.
 7. اعرض باختصار:
    - النواة وأهم الفروع.
    - الاكتشافات بين الكلمات (أنماط تأكدت أو انتقضت، كلمات سابقة عُلّمت لإعادة النظر).

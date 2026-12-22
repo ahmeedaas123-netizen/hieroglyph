@@ -70,6 +70,10 @@
     '.anverd{font-weight:700;margin-top:4px;font-size:.95rem;line-height:1.55}.anv-ph{color:#1d4f91}.anv-sem{color:#2e6b2e}.anv-det{color:#7b5ea7}.anv-un{color:var(--ink-2)}' +
     '.anlist{display:grid;gap:6px;margin-top:6px}.anmore{margin-top:6px}' +
     '.ansent{border-inline-start:3px solid var(--ochre);padding:4px 10px;margin:8px 0}.ansent .de{direction:ltr;text-align:left;color:var(--ink-2);font-size:.85rem}' +
+    '.andeep{border:1.5px solid #2e6b2e;border-radius:18px;padding:12px 14px;margin-top:12px;background:rgba(46,107,46,.05)}.andeep>.dh{font-weight:700;font-size:1.05rem;margin-bottom:4px}.andeep .dm{font-size:.8rem;opacity:.7;margin-bottom:6px}' +
+    '.andeep details{border-top:1px solid var(--line);padding:6px 0}.andeep summary{cursor:pointer;font-weight:700;padding:4px 0;list-style:none}.andeep summary::-webkit-details-marker{display:none}.andeep summary:before{content:"▸ ";opacity:.6}.andeep details[open]>summary:before{content:"▾ "}' +
+    '.andeep h3{font-size:.98rem;margin:10px 0 4px}.andeep h4{font-size:.92rem;margin:8px 0 4px}.andeep p,.andeep li{line-height:1.75;font-size:.93rem}.andeep ul,.andeep ol{margin:4px 0;padding-inline-start:20px}.andeep blockquote{margin:6px 0;padding:6px 10px;border-inline-start:3px solid var(--ochre);background:rgba(228,176,74,.08);border-radius:8px}' +
+    '.andeep .tw{overflow-x:auto;margin:6px 0}.andeep table{border-collapse:collapse;font-size:.84rem;min-width:100%}.andeep td,.andeep th{border:1px solid var(--line);padding:4px 6px;vertical-align:top}.andeep th{background:rgba(0,0,0,.04)}.andeep code{font-family:inherit;background:rgba(0,0,0,.05);padding:0 3px;border-radius:4px}' +
     '.ancur{border:1.5px solid #2e6b2e;background:rgba(46,107,46,.06)}.ancur h3{margin:0 0 6px;font-size:1rem}.ancur p{margin:6px 0}' +
     '.anwarn{color:#9c3c2c;font-size:.85rem}.anhead{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 12px 10px;background:var(--tab);color:var(--tabfg)}' +
     '.anhead .back{background:var(--chip);border:1px solid var(--chipb);color:var(--tabfg);height:42px;padding:0 16px;border-radius:12px;font-weight:700}' +
@@ -246,11 +250,64 @@
     return box;
   }
 
-  function render(r0, CUR) {
+  /* التحليل المتعمق الحالي (deep.json ← analysis/records/<uid>/current.md) */
+  var DEEPD = null;
+  function deep(r) {
+    if (!DEEPD) DEEPD = fetch('deep.json?v=' + (window.__BUILD || '')).then(function (x) { return x.ok ? x.json() : null; }).catch(function () { return null; });
+    return DEEPD.then(function (d) { var u = d && d.map && d.map[r.i]; return u ? d.units[u] : null; });
+  }
+  function mdInline(el, t) {
+    String(t).split(/(\*\*[^*]+\*\*|`[^`]+`)/).forEach(function (p) {
+      if (!p) return;
+      if (/^\*\*.*\*\*$/.test(p)) el.append(h('b', { text: p.slice(2, -2) }));
+      else if (/^`.*`$/.test(p)) el.append(h('code', { text: p.slice(1, -1) }));
+      else el.append(document.createTextNode(p));
+    });
+    return el;
+  }
+  function mdRender(md) {
+    var root = h('div'), lines = String(md).split('\n'), i = 0, cur = h('details'); cur.append(h('summary', { text: 'بطاقة التحليل ودرجات الدليل' })); root.append(cur);
+    function cells(l) { return l.replace(/^\s*\|/, '').replace(/\|\s*$/, '').split('|').map(function (c) { return c.trim(); }); }
+    while (i < lines.length) {
+      var l = lines[i];
+      if (/^# /.test(l) || /^---\s*$/.test(l) || !l.trim()) { i++; continue; }
+      var m = /^## (.*)/.exec(l);
+      if (m) { var d = h('details'); if (/الخلاصة/.test(m[1])) d.open = true; d.append(mdInline(h('summary'), m[1])); root.append(d); cur = d; i++; continue; }
+      if ((m = /^(###+) (.*)/.exec(l))) { cur.append(mdInline(h(m[1].length === 3 ? 'h3' : 'h4'), m[2])); i++; continue; }
+      if (/^\s*\|/.test(l)) {
+        var rows = []; while (i < lines.length && /^\s*\|/.test(lines[i])) { rows.push(lines[i]); i++; }
+        var tb = h('table'), hd = cells(rows[0]); var tr = h('tr'); hd.forEach(function (c) { tr.append(mdInline(h('th'), c)); }); tb.append(tr);
+        rows.slice(1).forEach(function (rw) { if (/^\s*\|[\s\-:|]+\|\s*$/.test(rw)) return; var tr2 = h('tr'); cells(rw).forEach(function (c) { tr2.append(mdInline(h('td'), c)); }); tb.append(tr2); });
+        cur.append(h('div', { class: 'tw' }, tb)); continue;
+      }
+      if (/^> /.test(l)) { var bq = h('blockquote'); while (i < lines.length && /^> /.test(lines[i])) { mdInline(bq, lines[i].slice(2) + ' '); i++; } cur.append(bq); continue; }
+      if (/^\s*(- |\d+\. )/.test(l)) {
+        var stack = [], base = null;
+        while (i < lines.length && /^\s*(- |\d+\. )/.test(lines[i])) {
+          var ln = lines[i], ind = ln.match(/^\s*/)[0].length, ord = /^\s*\d+\. /.test(ln), txt = ln.replace(/^\s*(- |\d+\. )/, '');
+          while (stack.length && stack[stack.length - 1].ind > ind) stack.pop();
+          if (!stack.length || stack[stack.length - 1].ind < ind) { var lst = h(ord ? 'ol' : 'ul'); if (stack.length) { var lastLi = stack[stack.length - 1].el.lastChild; (lastLi || stack[stack.length - 1].el).append(lst); } else { base = lst; } stack.push({ ind: ind, el: lst }); }
+          stack[stack.length - 1].el.append(mdInline(h('li'), txt)); i++;
+        }
+        cur.append(base); continue;
+      }
+      var para = []; while (i < lines.length && lines[i].trim() && !/^(#|>|\s*\||\s*- |\s*\d+\. |---)/.test(lines[i])) { para.push(lines[i]); i++; }
+      cur.append(mdInline(h('p'), para.join(' ')));
+    }
+    return root;
+  }
+  function deepBlock(D) {
+    var b = h('div', { class: 'andeep' }, h('div', { class: 'dh', text: '📜 التحليل المتعمق' }),
+      h('div', { class: 'dm', text: 'تحليل بحثي للفظ ' + D.t + ' كله، يتطور مع كل جلسة تفكير' + (D.updated ? ' — آخر تحديث ' + D.updated : '') + '. تحته مراحل التحليل الآلي.' }));
+    b.append(mdRender(D.md)); return b;
+  }
+
+  function render(r0, CUR, DEEP) {
     var A = analyze(r0);
     body.textContent = '';
     title.textContent = 'تحليل اللفظ: ' + (A.base || r0.t);
     body.append(h('div', { class: 'note', text: 'المحلل يبدأ من اللفظ، يجمع معانيه وشواهده، يقترح النواة الدلالية المشتركة، ثم يختبر هل العلامات المختارة مرتبطة بالمعنى أم بالصوت فقط. كل نتيجة معها درجة دليلها، والأرقام من بيانات القاموس نفسها (قائمة TLA/AED الأساسية).' }));
+    if (DEEP) { body.append(deepBlock(DEEP)); CUR = null; }
     if (!A.base) { body.append(h('div', { class: 'anwarn', text: 'لا يوجد لهذه الكلمة نطق صوتي (ترانسليتريشن) يمكن تحليله.' })); return; }
 
     /* ١ */
@@ -463,8 +520,8 @@
       try { history.pushState({ an: 1 }, ''); } catch (e) {}
       body.textContent = ''; body.append(h('div', { class: 'note', text: 'جاري التحليل…' }));
       var b = baseOf(r);
-      (HD.attCounts() ? Promise.resolve() : HD.attGet('att/lemmas.json').then(function (n) { HD.setAttCounts(n); })).then(function () { return curated(b, r); }).then(function (cur) {
-        setTimeout(function () { render(r, cur); }, 10);
+      (HD.attCounts() ? Promise.resolve() : HD.attGet('att/lemmas.json').then(function (n) { HD.setAttCounts(n); })).then(function () { return Promise.all([curated(b, r), deep(r)]); }).then(function (cd) {
+        setTimeout(function () { render(r, cd[0], cd[1]); }, 10);
       });
     }
   };

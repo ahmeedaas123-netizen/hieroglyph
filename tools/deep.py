@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+"""يبني deep.json للتطبيق: التحليل الحالي الواحد لكل كلمة مدروسة (current.md فقط — بلا الجلسات ولا التاريخ).
+يُشغَّل بعد إغلاق أي جلسة، ثم tools/datav.py ورفع __BUILD."""
+import json, os, re
+H = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); A = os.path.join(H, 'analysis')
+WL = {u['uid']: u for u in json.load(open(os.path.join(A, 'worklist.json')))['units']}
+out = {'v': 1, 'units': {}, 'map': {}}
+for uid in sorted(os.listdir(os.path.join(A, 'records'))):
+    p = os.path.join(A, 'records', uid, 'current.md')
+    if not os.path.exists(p) or uid not in WL: continue
+    md = open(p, encoding='utf-8').read()
+    md = re.sub(r'^> آخر تحديث:.*\n+', '', md, flags=re.M)          # تفاصيل داخلية
+    log = json.load(open(os.path.join(A, 'records', uid, 'log.json'))) if os.path.exists(os.path.join(A, 'records', uid, 'log.json')) else {'sessions': []}
+    u = WL[uid]
+    out['units'][uid] = {'t': u['t'], 'h': u['h'], 'updated': (log['sessions'][-1]['date'] if log['sessions'] else ''), 'n': len(log['sessions']), 'md': md}
+    for m in u['members']: out['map'][m] = uid
+json.dump(out, open(os.path.join(H, 'deep.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+print(len(out['units']), 'وحدة،', len(out['map']), 'كلمة مربوطة')
