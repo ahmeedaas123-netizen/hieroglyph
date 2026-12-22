@@ -1,0 +1,81 @@
+{
+ "uid": "r872417",
+ "t": "kꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: القوة التي تُبقي وتعطي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "الطعام والحظوة والحماية بالمقارنة مع البا",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الكا تبقى والبا تذهب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "bꜣ مع السماء والخروج والجثة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الطعام من الكا",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "D28 في كل الكتابات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "العلامة ذراعان تعطيان",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "kꜣ dwn ꜥ.wj=f",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "الثور والكا أصل واحد",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "الجامع الإنجاب",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

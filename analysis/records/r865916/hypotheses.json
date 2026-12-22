@@ -1,0 +1,51 @@
+{
+ "uid": "r865916",
+ "t": "ḫr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: فقد القيام، غير النزول",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "ḥr ḥr، ḫft.j، ṯzi̯ بالمقارنة مع hꜣi̯",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "العدوّ ساقط قبل أن يسقط",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "قادش",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "السقوط على الشيء احتضان",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "نوت، متون الأهرام",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

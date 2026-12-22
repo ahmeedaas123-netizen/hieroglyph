@@ -1,0 +1,66 @@
+{
+ "uid": "r869516",
+ "t": "bnu̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "التكوّر والبروز يجمع أكثر الكلمات",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "الورم كالكرة؛ كرة البذرة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الكاتب ربط العنقاء بـ«يمضي»",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "bnn=k m Bn.w",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "العنقاء من wbn «يشرق»",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "1 / 0.3",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "«ينجو، يذهب» نواة لكل الوحدة",
+   "status": "rej",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "rej",
+     "why": "لا يفسّر الكرة والورم",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

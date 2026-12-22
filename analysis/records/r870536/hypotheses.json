@@ -1,0 +1,66 @@
+{
+ "uid": "r870536",
+ "t": "ḫsf",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: مواجهة، والنتيجة بحسب من أمامك",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "ḫsf.w × ḥꜥi̯ مقابل الصدّ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "المعنى الودّي أقدم ظهورًا",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "قديمة 21 من 40",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الرجل بالعصا أُضيف بعد الدولة القديمة",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "A24: 0 ← 83%",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الغزل من المواجهة",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp-",
+     "why": "بلا دليل نصي",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

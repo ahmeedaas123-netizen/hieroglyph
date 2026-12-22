@@ -1,0 +1,81 @@
+{
+ "uid": "r876239",
+ "t": "sbꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النجم والباب والتعليم أصل واحد",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "open",
+     "why": "2/0.5 و1/0.1: لا يكفي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ꜥꜣ مصراع يُفتح وsbꜣ عبور يأذن",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "wn وzn مقابل ꜥq وšnꜥ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "التعليم سمع",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "22 / 4.6",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "التعليم القديم تعليم حرفة",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "ثماني جمل في مناظر العمل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "المعلّم بدأ مرشدًا على النهر",
+   "status": "rej",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "rej",
+     "why": "السياق: جزّار، صاقل، رقص",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

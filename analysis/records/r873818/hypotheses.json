@@ -1,0 +1,66 @@
+{
+ "uid": "r873818",
+ "t": "ṯꜣz",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الضمّ بعقدة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "العظام والرأس والحبل والفقرة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الصعوبة عقدة والحكم حلّ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "sr wḥꜥ ṯꜣz.t",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "القول كلمات معقودة",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "S24؛ ṯꜣz ṯꜣz.w",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الفرقة جماعة مضمومة",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "S24",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

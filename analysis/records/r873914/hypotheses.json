@@ -1,0 +1,51 @@
+{
+ "uid": "r873914",
+ "t": "štꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ما يصعب الوصول إليه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "الطريق العسير صار حسنًا؛ ꜥq خمسة أضعاف",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "štꜣ منيع وjmn مُخفى",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "jmn قليل مع ꜥq",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الأحراش من النواة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "6 جمل",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

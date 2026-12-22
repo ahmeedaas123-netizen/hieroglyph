@@ -1,0 +1,51 @@
+{
+ "uid": "r864035",
+ "t": "mḥ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ألّا يبقى فراغ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "الحضن والقلب والعين",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "العين السليمة عين ممتلئة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "mḥ wḏꜣ.t",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الدلتا كلمة أخرى",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "M15/M16",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
