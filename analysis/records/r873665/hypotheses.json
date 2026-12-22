@@ -1,0 +1,51 @@
+{
+ "uid": "r873665",
+ "t": "ḫwi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: حاجز دون الضرر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "يمنع التحلّل والنقص",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "أربعة أفعال للحماية",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "المقارنة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الإثم «ما يُمنع»",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "جملة لعب باللفظ",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

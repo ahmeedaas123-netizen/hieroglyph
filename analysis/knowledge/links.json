@@ -5256,6 +5256,146 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L523",
+   "a": "r872810",
+   "b": "r866087",
+   "type": "parallel",
+   "note": "التمام والفناء معًا",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L524",
+   "a": "r872810",
+   "b": "r870563",
+   "type": "parallel",
+   "note": "لا يهلك ولا يفنى: 10 / 0.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L525",
+   "a": "r872810",
+   "b": "r868913",
+   "type": "construction",
+   "note": "يُفني البا: 13 / 1.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L526",
+   "a": "r872810",
+   "b": "r870593",
+   "type": "contrast",
+   "note": "يُنهي ≠ يُنقص",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L527",
+   "a": "r872810",
+   "b": "r865883",
+   "type": "construction",
+   "note": "يضرب الرأس ويُفني البا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L528",
+   "a": "r872810",
+   "b": "r866216",
+   "type": "parallel",
+   "note": "كلمات التمام",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L529",
+   "a": "r873665",
+   "b": "r872228",
+   "type": "parallel",
+   "note": "أنقذ ثم احمِ: 7 / 1.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L530",
+   "a": "r873665",
+   "b": "r871616",
+   "type": "parallel",
+   "note": "يحتضن ويحمي: 8 / 0.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L531",
+   "a": "r873665",
+   "b": "r873941",
+   "type": "contrast",
+   "note": "حاجز ≠ عين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L532",
+   "a": "r873665",
+   "b": "r871526",
+   "type": "parallel",
+   "note": "أحبّك وحماك: 9 / 2.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L533",
+   "a": "r873665",
+   "b": "r866594",
+   "type": "construction",
+   "note": "دخلت في الحماية",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L534",
+   "a": "r873341",
+   "b": "r870986",
+   "type": "construction",
+   "note": "اضبط فمك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L535",
+   "a": "r873341",
+   "b": "r864317",
+   "type": "construction",
+   "note": "ينفّذ التكليف: 39 / 12",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L536",
+   "a": "r873341",
+   "b": "r872030",
+   "type": "contrast",
+   "note": "تُدير ≠ تملك",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

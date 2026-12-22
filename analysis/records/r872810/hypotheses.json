@@ -1,0 +1,51 @@
+{
+ "uid": "r872810",
+ "t": "ḥtm",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يبلغ به نهايته",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "G38؛ tm",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الإفناء يخصّ البا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "13 / 1.8؛ 10 / 1.2",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "عصفور السوء أُضيف للإهلاك",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "form",
+     "why": "91% في المتأخر",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
