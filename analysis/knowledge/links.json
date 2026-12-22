@@ -3516,6 +3516,186 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-22"
+  },
+  {
+   "id": "L349",
+   "a": "r872870",
+   "b": "r866216",
+   "type": "construction",
+   "note": "العيد الجميل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L350",
+   "a": "r872870",
+   "b": "r872033",
+   "type": "construction",
+   "note": "كل عيد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L351",
+   "a": "r872870",
+   "b": "r873809",
+   "type": "parallel",
+   "note": "الشمس علامة الوقت",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L352",
+   "a": "r872870",
+   "b": "r870665",
+   "type": "construction",
+   "note": "القربان في موعد",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L353",
+   "a": "r878120",
+   "b": "r871442",
+   "type": "construction",
+   "note": "الملك يكره الأرض",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L354",
+   "a": "r878120",
+   "b": "r866594",
+   "type": "construction",
+   "note": "لا يدخل في جب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L355",
+   "a": "r878120",
+   "b": "r866672",
+   "type": "construction",
+   "note": "على الأرض: الأحياء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L356",
+   "a": "r878120",
+   "b": "r867224",
+   "type": "contrast",
+   "note": "فم الأرض يُشقّ لا يُفتح",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L357",
+   "a": "r878120",
+   "b": "r874730",
+   "type": "construction",
+   "note": "لقاء السماء والأرض",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L358",
+   "a": "r878120",
+   "b": "r873698",
+   "type": "construction",
+   "note": "قبل أن تنشأ الأرض",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L359",
+   "a": "r878120",
+   "b": "r872870",
+   "type": "construction",
+   "note": "الأرض في عيد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L360",
+   "a": "r864881",
+   "b": "r870290",
+   "type": "contrast",
+   "note": "في مكانه ≠ في دائرة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L361",
+   "a": "r864881",
+   "b": "r864410",
+   "type": "construction",
+   "note": "لا جاء ثانية",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L362",
+   "a": "r864881",
+   "b": "r865985",
+   "type": "construction",
+   "note": "ذهب ولم يلتفت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L363",
+   "a": "r864881",
+   "b": "r866957",
+   "type": "construction",
+   "note": "واقف ملتفت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L364",
+   "a": "r864881",
+   "b": "r870488",
+   "type": "construction",
+   "note": "الماعت تستدير",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L365",
+   "a": "r864881",
+   "b": "r866180",
+   "type": "construction",
+   "note": "الوجه يرجع",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L366",
+   "a": "r864881",
+   "b": "r873623",
+   "type": "construction",
+   "note": "لطيف حين يرضى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

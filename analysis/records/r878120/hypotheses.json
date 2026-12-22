@@ -1,0 +1,66 @@
+{
+ "uid": "r878120",
+ "t": "tꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ما هو تحت، ضدّ السماء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "330 / 60.9",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الأرض جسد: فم، ارتجاف",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "متون الأهرام",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "كلمات الأرض تفترق برفقائها",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "ꜣḥ.t، ḫꜣs.t، Km.t",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الجثة للأرض وحدها دون السماء",
+   "status": "rej",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "rej",
+     "why": "13 / 5.4 و10 / 3.6",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
