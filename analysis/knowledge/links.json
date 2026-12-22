@@ -4646,6 +4646,226 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L462",
+   "a": "r871478",
+   "b": "r866216",
+   "type": "contrast",
+   "note": "متقن ≠ كامل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L463",
+   "a": "r871478",
+   "b": "r864107",
+   "type": "contrast",
+   "note": "البا mnḫ / الـꜣḫ jqr",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L464",
+   "a": "r871478",
+   "b": "r870986",
+   "type": "construction",
+   "note": "من استقامة اللسان",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L465",
+   "a": "r871478",
+   "b": "r870593",
+   "type": "opposite",
+   "note": "يصلح ما أُتلف",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L466",
+   "a": "r871478",
+   "b": "r871646",
+   "type": "construction",
+   "note": "الابن الكفء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L467",
+   "a": "r871478",
+   "b": "r871013",
+   "type": "parallel",
+   "note": "smnḫ وsrwḏ: 8 / 0.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L468",
+   "a": "r864098",
+   "b": "r865883",
+   "type": "contrast",
+   "note": "يقاتل مع ≠ يضرب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L469",
+   "a": "r864098",
+   "b": "r873623",
+   "type": "opposite",
+   "note": "السلام أنفع من القتال",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L470",
+   "a": "r864098",
+   "b": "r873941",
+   "type": "parallel",
+   "note": "احترس وتجنّب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L471",
+   "a": "r864098",
+   "b": "r867248",
+   "type": "construction",
+   "note": "يقاتل وحده: 15 / 1.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L472",
+   "a": "r864098",
+   "b": "r870530",
+   "type": "construction",
+   "note": "أحكام الطبيب الثلاثة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L473",
+   "a": "r864098",
+   "b": "r871526",
+   "type": "construction",
+   "note": "قاتل لأجل المحبّة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L474",
+   "a": "r864098",
+   "b": "r870563",
+   "type": "construction",
+   "note": "الصفّ ثم القتال",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L475",
+   "a": "r864098",
+   "b": "r864107",
+   "type": "construction",
+   "note": "السلام أنفع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L476",
+   "a": "r871013",
+   "b": "r864728",
+   "type": "contrast",
+   "note": "مشدود ≠ مستقرّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L477",
+   "a": "r871013",
+   "b": "r872528",
+   "type": "contrast",
+   "note": "وتر ≠ عمود",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L478",
+   "a": "r871013",
+   "b": "r870488",
+   "type": "construction",
+   "note": "قوّ الماعت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L479",
+   "a": "r871013",
+   "b": "r870530",
+   "type": "construction",
+   "note": "الأصابع تقيس الشدّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L480",
+   "a": "r871013",
+   "b": "r863279",
+   "type": "construction",
+   "note": "سلّم مشدود: 9 / 0.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L481",
+   "a": "r871013",
+   "b": "r867194",
+   "type": "contrast",
+   "note": "متين ≠ طازج",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L482",
+   "a": "r871013",
+   "b": "r871646",
+   "type": "construction",
+   "note": "صابرة ثلاث سنين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L483",
+   "a": "r871013",
+   "b": "r870593",
+   "type": "opposite",
+   "note": "يقوّي ما خُرّب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

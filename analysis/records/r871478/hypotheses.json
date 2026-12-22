@@ -1,0 +1,66 @@
+{
+ "uid": "r871478",
+ "t": "mnḫ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: مضبوط يؤدّي عمله",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الخطّة، العمل، «جيدًا» في الوصفات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الصفة من الإزميل",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf+",
+     "why": "U22 تبقى، وتغيب عن القماش",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "البا mnḫ والـꜣḫ jqr",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "25 / 1.7؛ 56 / 2.9",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "«لا كمال في يد الإله»",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "أمنموبي",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

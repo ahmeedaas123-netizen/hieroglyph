@@ -1,0 +1,66 @@
+{
+ "uid": "r864098",
+ "t": "ꜥḥꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: مواجهة بكل القوّة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "مع ḥnꜥ 68 / 11.7",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "أحكام الطبيب الثلاثة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "31 / 9 / 13",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "احترس = قاتل نفسك",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "28 جملة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "خرعحا موضع القتال",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "العلامة فقط",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
