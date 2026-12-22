@@ -3216,6 +3216,146 @@
    "status": "inf+",
    "era": "new",
    "from": "2026-12-22"
+  },
+  {
+   "id": "L319",
+   "a": "r863291",
+   "b": "r872399",
+   "type": "contrast",
+   "note": "ممتدّ ≠ عالٍ",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L320",
+   "a": "r863291",
+   "b": "r872840",
+   "type": "construction",
+   "note": "امتداد القلب: 75 / 8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L321",
+   "a": "r863291",
+   "b": "r863897",
+   "type": "construction",
+   "note": "امتداد الذراع هدية",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L322",
+   "a": "r863291",
+   "b": "r872594",
+   "type": "parallel",
+   "note": "العطاء ذراع ممتدّة",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L323",
+   "a": "r863291",
+   "b": "r866222",
+   "type": "contrast",
+   "note": "فرح يخرج ≠ راحة في الداخل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L324",
+   "a": "r863291",
+   "b": "r864410",
+   "type": "construction",
+   "note": "الظلم طويل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L325",
+   "a": "r870563",
+   "b": "r864728",
+   "type": "opposite",
+   "note": "باقٍ لا يفنى: 8 / 2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L326",
+   "a": "r870563",
+   "b": "r876239",
+   "type": "construction",
+   "note": "نجوم لا تعرف الفناء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L327",
+   "a": "r870563",
+   "b": "r864107",
+   "type": "construction",
+   "note": "آخ لا يفنى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L328",
+   "a": "r870563",
+   "b": "r866087",
+   "type": "parallel",
+   "note": "لن تفنى ولن تنتهي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L329",
+   "a": "r870563",
+   "b": "r870593",
+   "type": "contrast",
+   "note": "ممحوّ ≠ ناقص",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L330",
+   "a": "r870665",
+   "b": "r872594",
+   "type": "contrast",
+   "note": "يُكرم ≠ يعطي",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L331",
+   "a": "r870665",
+   "b": "r870488",
+   "type": "construction",
+   "note": "أهديك الماعت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L332",
+   "a": "r870665",
+   "b": "r863291",
+   "type": "parallel",
+   "note": "هديتان: إكرام وامتداد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-22"
   }
  ]
 }
