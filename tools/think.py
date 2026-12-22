@@ -102,6 +102,7 @@ def close(uid, sid, summary, nochange=False, changed=None):
     for r in R['revisit']:
         if r['uid'] == uid and r['open']: r['open'] = False; r['closed'] = sid
     W(p, R); print('أُغلقت الجلسة', sid, '—', summary)
+    import subprocess; subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'propagate.py'), '--mark', uid], stdout=subprocess.DEVNULL)
 
 def hyp(uid, hid, grade, why, session=None, text=None, era='new'):
     assert grade in G, 'درجة غير معروفة'

@@ -73,6 +73,7 @@
     '.andeep{border:1.5px solid #2e6b2e;border-radius:18px;padding:12px 14px;margin-top:12px;background:rgba(46,107,46,.05)}.andeep>.dh{font-weight:700;font-size:1.05rem;margin-bottom:4px}.andeep .dm{font-size:.8rem;opacity:.7;margin-bottom:6px}' +
     '.andeep details{border-top:1px solid var(--line);padding:6px 0}.andeep summary{cursor:pointer;font-weight:700;padding:4px 0;list-style:none}.andeep summary::-webkit-details-marker{display:none}.andeep summary:before{content:"▸ ";opacity:.6}.andeep details[open]>summary:before{content:"▾ "}' +
     '.andeep .rd .rh{font-weight:700;font-size:1rem;margin:14px 0 4px;color:#1f4d1f}.andeep .rd .rh:first-child{margin-top:6px}.andeep .rd p{font-size:1rem;line-height:1.9;margin:4px 0}.andeep .rd li{font-size:.97rem;line-height:1.9;margin:6px 0}.andeep .dg{display:inline-block;font-size:.72rem;padding:0 7px;border-radius:9px;background:#e3eedf;color:#2e5e2e;margin-inline-start:4px;vertical-align:middle;white-space:nowrap}' +
+    '.andeep .net,.andeep .anpm{margin-top:10px}.andeep .rh2{font-weight:700;color:#1f4d1f;margin:10px 0 2px;font-size:.95rem}.anws{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 2px}.anw{border:1px solid #2e6b2e55;background:#fff;color:#1f4d1f;border-radius:10px;padding:3px 9px;font:600 .82rem var(--ui);cursor:pointer}.anw.dp{background:#e7f1e4;border-color:#2e6b2e}.anw0{font-size:.82rem;opacity:.7;padding:3px 4px}.anwc{font-size:.78rem;color:#8a4b12;align-self:center}.anmap{display:block;width:100%;margin:10px 0 2px;padding:9px 12px;border-radius:12px;border:1px solid #2e6b2e;background:#f3f8f1;color:#1f4d1f;font:700 .9rem var(--ui);cursor:pointer}.anpm{border-top:2px solid #2e6b2e;padding-top:8px}' +
     '.ansib{display:block;width:100%;text-align:right;margin:6px 0 4px;padding:9px 12px;border-radius:12px;border:1px dashed #2e6b2e;background:#f3f8f1;color:#1f4d1f;font:600 .9rem var(--ui);cursor:pointer}' +
     '.anil{display:inline-flex!important;align-items:flex-end;vertical-align:middle;direction:ltr;margin:0 2px}.anil .spr{display:inline-block}' +
     '.andeep details.full{margin-top:10px}.andeep details.full>summary{color:#5b3a12}.anauto{margin-top:12px;border:1px solid var(--line);border-radius:16px;padding:8px 12px}.anauto>summary{cursor:pointer;font-weight:700;padding:4px 0;color:#7a6a55}' +
@@ -261,7 +262,7 @@
     if (!DEEPD) DEEPD = fetch('deep.json?v=' + (window.__BUILD || '')).then(function (x) { return x.ok ? x.json() : null; }).catch(function () { return null; });
     return DEEPD.then(function (d) {
       var u = d && d.map && d.map[r.i]; if (!u) return null;
-      var D = d.units[u]; D.uid = u;
+      var D = d.units[u]; D.uid = u; D.ALL = d;
       D.sibs = Object.keys(d.units).filter(function (k) { return k !== u && d.units[k].t.replace(/\s.*$/, '') === D.t.replace(/\s.*$/, ''); }).map(function (k) { return d.units[k]; });
       return D;
     });
@@ -313,6 +314,50 @@
     }
     return root;
   }
+
+  function wbtn(d, x, label) {
+    var w = d.words[x] || { t: x }; var u = d.units[x];
+    var t = w.t + (u && u.mean ? ' «' + u.mean + '»' : '');
+    if (!w.main) return h('span', { class: 'anw0', text: t });
+    return h('button', { class: 'anw' + (u ? ' dp' : ''), title: u ? 'له تحليل متعمق' : '', onclick: function () { window.__HDAN.open(w.main); } }, mdInline(h('span'), (label || '') + t));
+  }
+  function patItem(d, pt, self) {
+    var li = h('li'); mdInline(li, '**' + pt.text + '** {{' + pt.g + '}}');
+    var ws = h('div', { class: 'anws' });
+    pt.u.forEach(function (x) { if (x !== self) ws.append(wbtn(d, x)); });
+    if (pt.c.length) { ws.append(h('span', { class: 'anwc', text: 'استثناء:' })); pt.c.forEach(function (x) { if (x !== self) ws.append(wbtn(d, x)); }); }
+    if (ws.childNodes.length) li.append(ws);
+    return li;
+  }
+  function netBlock(D) {
+    var d = D.ALL, box = h('details', { class: 'net' });
+    box.append(h('summary', { text: 'الأنماط والروابط بالكلمات الأخرى' }));
+    if (D.net.l.length) {
+      box.append(h('div', { class: 'rh2', text: 'روابط هذه الكلمة' }));
+      var ul = h('ul'), seen = {};
+      D.net.l.forEach(function (l) { var li = h('li'); li.append(wbtn(d, l.o)); mdInline(li, ' ' + l.n + ' {{' + l.g + '}}'); ul.append(li); });
+      box.append(ul);
+    }
+    if (D.net.p.length) {
+      box.append(h('div', { class: 'rh2', text: 'أنماط تشارك فيها (ومعها كلماتها)' }));
+      var ul2 = h('ul');
+      d.patterns.forEach(function (pt) { if (D.net.p.indexOf(pt.id) >= 0) ul2.append(patItem(d, pt, D.uid)); });
+      box.append(ul2);
+    }
+    box.append(h('button', { class: 'anmap', text: 'خريطة كل الأنماط ›', onclick: function () { patMap(d, box); } }));
+    return box;
+  }
+  function patMap(d, after) {
+    var old = after.parentNode.querySelector('.anpm'); if (old) { old.remove(); return; }
+    var m = h('div', { class: 'anpm' });
+    m.append(h('div', { class: 'dh', text: 'خريطة الأنماط (' + d.patterns.length + ' نمطًا من ' + Object.keys(d.units).length + ' كلمة مدروسة)' }));
+    (d.groups.length ? d.groups : ['']).concat(['']).forEach(function (g, gi, arr) {
+      var ps = d.patterns.filter(function (pt) { return (pt.group || '') === g; }); if (!ps.length || arr.indexOf(g) !== gi) return;
+      m.append(h('div', { class: 'rh2', text: g || 'أخرى' }));
+      var ul = h('ul'); ps.forEach(function (pt) { ul.append(patItem(d, pt, null)); }); m.append(ul);
+    });
+    after.after(m); m.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
   function deepBlock(D) {
     var b = h('div', { class: 'andeep' }, mdInline(h('div', { class: 'dh' }), '📜 ' + D.t + ' ' + (D.h || '') + (D.mean ? ' — «' + D.mean + '»' : '')));
     (D.sibs || []).forEach(function (o) {
@@ -321,6 +366,7 @@
     });
     if (D.reader) b.append(h('div', { class: 'rd' }, mdRender(D.reader, true)));
     var full = h('details', { class: 'full' }); full.append(h('summary', { text: 'الأدلة والتفاصيل الكاملة' }), mdRender(D.md)); b.append(full);
+    if (D.net && D.ALL && (D.net.p.length || D.net.l.length)) b.append(netBlock(D));
     if (D.updated) b.append(h('div', { class: 'dm', text: 'آخر تحديث ' + D.updated }));
     return b;
   }

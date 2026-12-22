@@ -28,5 +28,24 @@ for uid in sorted(os.listdir(os.path.join(A, 'records'))):
     detail = re.sub(r'^# .*\n', '', detail, count=1, flags=re.M)
     out['units'][uid] = {'t': u['t'], 'h': u['h'], 'updated': (log['sessions'][-1]['date'] if log['sessions'] else ''), 'n': len(log['sessions']), 'reader': reader, 'md': detail, 'main': u['main'], 'mean': (re.search(r'<!-- عنوان: (.*?) -->', md).group(1).strip() if re.search(r'<!-- عنوان: (.*?) -->', md) else mean_of(u, uid))}
     for m in u['members']: out['map'][m] = uid
+# الشبكة: الأنماط والروابط (تُولَّد تلقائيًا من analysis/knowledge)
+KN = os.path.join(A, 'knowledge'); GR = {'doc': 'موثّق', 'text': 'تدعمه الشواهد', 'form': 'تدعمه الصيغة', 'inf+': 'استنتاج قوي', 'inf': 'استنتاج محتمل', 'hyp': 'فرضية', 'hyp-': 'فرضية ضعيفة', 'open': 'غير محسوم', 'rej': 'مرفوضة', 'untested': 'لم يُختبر', 'mixed': 'أدلة مختلطة'}
+PD = json.load(open(os.path.join(KN, 'patterns.json'))); LD = json.load(open(os.path.join(KN, 'links.json')))['links']
+def wref(x): w = WL.get(x, {}); return {'t': w.get('t', x), 'h': w.get('h') or '', 'main': w.get('main'), 'deep': x in out['units']}
+out['words'] = {}; out['patterns'] = []
+for pt in PD['patterns']:
+    us = []
+    for e in pt.get('evidence', []) + pt.get('counter', []):
+        if e['uid'] not in us: us.append(e['uid'])
+    cs = {e['uid'] for e in pt.get('counter', [])}
+    out['patterns'].append({'id': pt['id'], 'text': pt['text'], 'g': GR.get(pt['status'], pt['status']), 'group': pt.get('group', ''), 'u': [x for x in us if x not in cs], 'c': sorted(cs)})
+    for x in us: out['words'].setdefault(x, wref(x))
+out['groups'] = PD.get('groups', [])
+for uid in out['units']:
+    lk = []
+    for l in LD:
+        if uid in (l['a'], l['b']):
+            o = l['b'] if l['a'] == uid else l['a']; out['words'].setdefault(o, wref(o)); lk.append({'o': o, 'n': l['note'], 'g': GR.get(l['status'], l['status'])})
+    out['units'][uid]['net'] = {'p': [pt['id'] for pt in out['patterns'] if uid in pt['u'] or uid in pt['c']], 'l': lk}
 json.dump(out, open(os.path.join(H, 'deep.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 print(len(out['units']), 'وحدة،', len(out['map']), 'كلمة مربوطة')
