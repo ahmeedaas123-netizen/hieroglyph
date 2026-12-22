@@ -1,0 +1,51 @@
+{
+ "uid": "r864113",
+ "t": "jḫ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ما يكون لأحد أو يحدث له",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الملك والمكروه",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "«لم يحدث شيء» = سوء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "سير الدولة الوسطى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "«ماذا؟» من «شيء»",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "اللفظ واللفافة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

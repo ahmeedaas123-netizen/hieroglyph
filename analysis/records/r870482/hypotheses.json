@@ -1,0 +1,66 @@
+{
+ "uid": "r870482",
+ "t": "mꜣꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يصل بالعين فيغيّره",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الابتهاج، الحياة، الضرب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "أربع أعين",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "المقارنة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "من يرى ولا يُرى",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الموت؛ الحارس",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "المنجل صورة عين تحصد",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp-",
+     "why": "لا نص",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

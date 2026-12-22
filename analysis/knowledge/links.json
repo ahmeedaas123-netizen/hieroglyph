@@ -5716,6 +5716,176 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L569",
+   "a": "r871811",
+   "b": "r867194",
+   "type": "construction",
+   "note": "تميمة البردي من القيشاني: 15 / 0.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L570",
+   "a": "r871811",
+   "b": "r870704",
+   "type": "construction",
+   "note": "يظهر لامعًا: 6 / 0.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L571",
+   "a": "r871811",
+   "b": "r867296",
+   "type": "contrast",
+   "note": "بريق ≠ شروق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L572",
+   "a": "r864113",
+   "b": "r871214",
+   "type": "construction",
+   "note": "العارف بالأشياء: 53 / 22.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L573",
+   "a": "r864113",
+   "b": "r864317",
+   "type": "construction",
+   "note": "يفعل الأشياء: 272 / 127.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L574",
+   "a": "r864113",
+   "b": "r867248",
+   "type": "construction",
+   "note": "شيء واحد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L575",
+   "a": "r864113",
+   "b": "r866216",
+   "type": "construction",
+   "note": "كل شيء حسن: 269 / 49.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L576",
+   "a": "r864113",
+   "b": "r872030",
+   "type": "construction",
+   "note": "كل شيء: 771 / 118.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L577",
+   "a": "r870482",
+   "b": "r866216",
+   "type": "construction",
+   "note": "يرى الجمال: 57 / 4.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L578",
+   "a": "r870482",
+   "b": "r866909",
+   "type": "construction",
+   "note": "يحيون برؤية أشعّتك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L579",
+   "a": "r870482",
+   "b": "r873914",
+   "type": "opposite",
+   "note": "لم يُرَ ولم يُسمع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L580",
+   "a": "r870482",
+   "b": "r871442",
+   "type": "construction",
+   "note": "يرى ولا يُرى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L581",
+   "a": "r870482",
+   "b": "r864410",
+   "type": "construction",
+   "note": "جئت لأرى: 81 / 55.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L582",
+   "a": "r870482",
+   "b": "r870569",
+   "type": "construction",
+   "note": "النائم يرى الحلم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L583",
+   "a": "r870482",
+   "b": "r866180",
+   "type": "construction",
+   "note": "يرى بوجهه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L584",
+   "a": "r870482",
+   "b": "r871214",
+   "type": "contrast",
+   "note": "يرى الجمال ≠ يعرف الاسم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L585",
+   "a": "r870482",
+   "b": "r868913",
+   "type": "construction",
+   "note": "البا يرى جثته",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
