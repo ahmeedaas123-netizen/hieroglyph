@@ -1,0 +1,81 @@
+{
+ "uid": "r866015",
+ "t": "šrr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: أقلّ مما يُقاس به",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "مع الكبير 26 / 5.5",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "العصفور يضع الصغر مع النقص والشر",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "G37 97–100%",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "أنف للشمّ وأنف للحياة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "مقارنة fnḏ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الابن šrj لفظ البيت",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "الدولة الحديثة 116 من 151",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "الأنف من الجذر؟",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "open",
+     "why": "",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

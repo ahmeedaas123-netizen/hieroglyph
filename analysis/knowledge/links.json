@@ -2886,6 +2886,176 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-22"
+  },
+  {
+   "id": "L286",
+   "a": "r872399",
+   "b": "r866957",
+   "type": "construction",
+   "note": "عمر عالٍ: 35 / 1.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L287",
+   "a": "r872399",
+   "b": "r866252",
+   "type": "contrast",
+   "note": "عالٍ ≠ كبير",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L288",
+   "a": "r872399",
+   "b": "r867281",
+   "type": "contrast",
+   "note": "عالٍ ≠ عظيم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L289",
+   "a": "r872399",
+   "b": "r872702",
+   "type": "contrast",
+   "note": "قامة ≠ مسافة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L290",
+   "a": "r872399",
+   "b": "r870242",
+   "type": "construction",
+   "note": "بلغ علوّ السماء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L291",
+   "a": "r872399",
+   "b": "r872840",
+   "type": "construction",
+   "note": "عالي القلب متكبّر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L292",
+   "a": "r867224",
+   "b": "r867293",
+   "type": "contrast",
+   "note": "الباب ≠ الملتصق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L293",
+   "a": "r867224",
+   "b": "r865940",
+   "type": "parallel",
+   "note": "فعلان لبابين متوازيين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L294",
+   "a": "r867224",
+   "b": "r867347",
+   "type": "homonym",
+   "note": "الأرنب مشترك والباب يفصل",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L295",
+   "a": "r867224",
+   "b": "r876239",
+   "type": "construction",
+   "note": "يفتح الباب: 150 / 9.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L296",
+   "a": "r867224",
+   "b": "r864410",
+   "type": "construction",
+   "note": "لا تفتح لمن جاء بشرّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L297",
+   "a": "r867224",
+   "b": "r867113",
+   "type": "construction",
+   "note": "يفتح الطريق: 47 / 10.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L298",
+   "a": "r866015",
+   "b": "r866252",
+   "type": "opposite",
+   "note": "صغير ↔ كبير",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L299",
+   "a": "r866015",
+   "b": "r877331",
+   "type": "construction",
+   "note": "الأنف والهواء: 22 / 0.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L300",
+   "a": "r866015",
+   "b": "r864410",
+   "type": "graphic",
+   "note": "العصفور G37 للمصيبة والصغر",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L301",
+   "a": "r866015",
+   "b": "r872840",
+   "type": "construction",
+   "note": "القلب الصغير",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L302",
+   "a": "r866015",
+   "b": "r872399",
+   "type": "parallel",
+   "note": "مقاسات القلب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
   }
  ]
 }

@@ -1,0 +1,81 @@
+{
+ "uid": "r872399",
+ "t": "qꜣi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الارتفاع عن الأرض",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "المكان والصوت والخُلُق",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "العمر عالٍ والشيخوخة كبيرة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "34 / 0؛ 37 / 0",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "العلوّ مدح للإله وذمّ للناس",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "كتاب الموتى، الحِكَم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "التلّ من العلوّ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "متون الأهرام، «باسمك هذا»",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "المنحدر مصدر الصوت والمعنى",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "بلا نص",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
