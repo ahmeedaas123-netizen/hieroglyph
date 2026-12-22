@@ -3696,6 +3696,176 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L367",
+   "a": "r875753",
+   "b": "r871646",
+   "type": "contrast",
+   "note": "رمية ≠ ولادة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L368",
+   "a": "r875753",
+   "b": "r864317",
+   "type": "contrast",
+   "note": "إلهي ≠ لكل فاعل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L369",
+   "a": "r875753",
+   "b": "r873698",
+   "type": "construction",
+   "note": "خلقه فنشأ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L370",
+   "a": "r875753",
+   "b": "r870692",
+   "type": "parallel",
+   "note": "البطّة والعصا",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L371",
+   "a": "r875753",
+   "b": "r872594",
+   "type": "construction",
+   "note": "السماء تعطي والأرض تُخرج",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L372",
+   "a": "r875753",
+   "b": "r878120",
+   "type": "construction",
+   "note": "الأرض تُخرج",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L373",
+   "a": "r871103",
+   "b": "r865985",
+   "type": "contrast",
+   "note": "ما فُورق ≠ الوجهة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L374",
+   "a": "r871103",
+   "b": "r872702",
+   "type": "contrast",
+   "note": "حدث ≠ مسافة",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L375",
+   "a": "r871103",
+   "b": "r872840",
+   "type": "construction",
+   "note": "رقص القلب مفارقة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L376",
+   "a": "r871103",
+   "b": "r870557",
+   "type": "construction",
+   "note": "البوّابة: وصول وفصل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L377",
+   "a": "r871103",
+   "b": "r871526",
+   "type": "construction",
+   "note": "لا تكفّ عن الكتابة",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L378",
+   "a": "r871166",
+   "b": "r867194",
+   "type": "contrast",
+   "note": "عودة ≠ حال",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L379",
+   "a": "r871166",
+   "b": "r875870",
+   "type": "construction",
+   "note": "معافى حيّ شابّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L380",
+   "a": "r871166",
+   "b": "r866909",
+   "type": "contrast",
+   "note": "رجوع ≠ بقاء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L381",
+   "a": "r871166",
+   "b": "r866957",
+   "type": "construction",
+   "note": "العمر بالسنين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L382",
+   "a": "r871166",
+   "b": "r872870",
+   "type": "construction",
+   "note": "العيد يعود",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L383",
+   "a": "r871166",
+   "b": "r871646",
+   "type": "construction",
+   "note": "أولد وأتجدّد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

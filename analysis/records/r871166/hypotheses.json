@@ -1,0 +1,66 @@
+{
+ "uid": "r871166",
+ "t": "rnpi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يعود غضًّا كما بدأ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "كل يوم 31 / 1.4",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "السنة هي المتجدّدة",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf+",
+     "why": "متون الأهرام ونص متأخر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "ضدّه الشيخوخة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "5 / 0.7",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الشمس نموذج الميت",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "sḏr=j msi̯.kw rnpi̯.kw",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
