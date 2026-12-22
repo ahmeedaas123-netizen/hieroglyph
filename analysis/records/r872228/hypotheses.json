@@ -1,0 +1,66 @@
+{
+ "uid": "r872228",
+ "t": "nḥm",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الانتزاع من يد",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "m-ꜥ في 214 من 421",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "السلب والإنقاذ معنيان لفعل واحد منذ القديم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "عين حورس PT 54 وPT 357",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الإنقاذ فعل قوة",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "D40 61%",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "nḥm.n «يقينًا» من الفعل",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "open",
+     "why": "10 شواهد بلا D40",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

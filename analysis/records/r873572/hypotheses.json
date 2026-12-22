@@ -80,7 +80,7 @@
   {
    "id": "H6",
    "text": "الصورة الرعوية للحكم",
-   "status": "inf+",
+   "status": "text",
    "alt": null,
    "refs": [],
    "history": [
@@ -88,6 +88,12 @@
      "session": "2026-12-22-3",
      "grade": "inf+",
      "why": "ꜥw.t عصا/قطيع؛ PT 222 العصا في يد الملك تُحني الأرضين",
+     "evidence": "new"
+    },
+    {
+     "session": "2026-12-22-4",
+     "grade": "text",
+     "why": "mnj.w nfr لسيتي الأول وآمون: لقب صريح",
      "evidence": "new"
     }
    ]
