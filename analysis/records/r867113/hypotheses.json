@@ -1,0 +1,81 @@
+{
+ "uid": "r867113",
+ "t": "wꜣi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: المسافة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "بعيد/طريق/منذ القِدم بعلامة واحدة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "wꜣi̯ r = يؤول إلى حال سيئة غالبًا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "نحو 40 من 73",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "ḥri̯ عمودي وwꜣi̯ أفقي",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "السماء مقابل الخراب والطريق",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "طريق الحياة = السلوك",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "أمننخت، خيتي، بيعنخي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "الموج من البعد",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "12 شاهدًا بلا دليل كتابي",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

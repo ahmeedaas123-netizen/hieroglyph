@@ -1,0 +1,66 @@
+{
+ "uid": "r864371",
+ "t": "jꜣḫ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ضياء يملأ المكان ويُصعد عليه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "PT 421، 508",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الكاتب ربط الضياء بالـꜣḫ",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "G25 9/15",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "أصل واحد مع ꜣḫ",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp-",
+     "why": "بداية j؛ Janák 2013",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "صلة بـjꜣḫi̯ «يُغمر»",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp-",
+     "why": "تشابه لفظ",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

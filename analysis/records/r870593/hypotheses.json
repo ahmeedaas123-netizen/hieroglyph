@@ -1,0 +1,81 @@
+{
+ "uid": "r870593",
+ "t": "ḥḏi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الإنقاص المُفسد لا التدمير",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "نصيب، ساعة، مكيال، قلب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "كلمة غير ḥḏ «أبيض»",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "G37 0 مقابل 81؛ N5 0 مقابل 40",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "يُكدّر القلب فرع كبير",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "19 جملة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ضدّ wḏꜣ: السوء نقص",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "الاعتراف في كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "ḥḏ.w بالشمس خلط أم خطأ",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "open",
+     "why": "كتابة واحدة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
