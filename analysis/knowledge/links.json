@@ -1811,6 +1811,126 @@
    "status": "inf+",
    "era": "new",
    "from": "2026-12-22"
+  },
+  {
+   "id": "L182",
+   "a": "r867347",
+   "b": "r873698",
+   "type": "contrast",
+   "note": "بقاء ↔ انتقال؛ «كان قبل أن يحدث»",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L183",
+   "a": "r867347",
+   "b": "r866087",
+   "type": "construction",
+   "note": "tm-wnn غير الكائن",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L184",
+   "a": "r867347",
+   "b": "r864704",
+   "type": "construction",
+   "note": "wnn jmꜣḫ=f ḫr nb=f",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L185",
+   "a": "r867347",
+   "b": "r866957",
+   "type": "parallel",
+   "note": "wn.jn ↔ ꜥḥꜥ.n: أداتا سرد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L186",
+   "a": "r866594",
+   "b": "r870221",
+   "type": "opposite",
+   "note": "يدخل ↔ يخرج: 125 جملة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L187",
+   "a": "r866594",
+   "b": "r877331",
+   "type": "construction",
+   "note": "نَفَس الحياة ونَفَس الموت يدخلان: 9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L188",
+   "a": "r866594",
+   "b": "r871442",
+   "type": "construction",
+   "note": "الموت يدخل الجسد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L189",
+   "a": "r867248",
+   "b": "r870593",
+   "type": "graphic",
+   "note": "العصفور للنقص",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L190",
+   "a": "r867248",
+   "b": "r870521",
+   "type": "construction",
+   "note": "nṯr wꜥ 17",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L191",
+   "a": "r867248",
+   "b": "r873698",
+   "type": "construction",
+   "note": "صرتُ إلهًا واحدًا ثم ثلاثة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L192",
+   "a": "r867248",
+   "b": "r866672",
+   "type": "construction",
+   "note": "wꜥi̯ ḥr tp=f 31",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L193",
+   "a": "r867248",
+   "b": "r867347",
+   "type": "construction",
+   "note": "حين كنتُ وحيدًا في نون",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
   }
  ]
 }
