@@ -1,0 +1,141 @@
+{
+ "uid": "r870488",
+ "t": "mꜣꜥ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الاستقامة نحو الوجهة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "يجمع الحسي والمجرد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "مستقيم حسيًّا هو الأساس",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "الميزان القائم، الذراع، qꜣb-mꜣꜥ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "mꜣꜥ بعد اللقب = يشغله فعلًا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "الألقاب الحقيقية",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "يقود = يسير بالشيء مستقيمًا",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "D54؛ 24 جملة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "يقدّم = يوجّه الشيء إلى الإله",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "51 جملة؛ smꜣꜥ ← يصلّي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "text": "الريح المواتية = التي تحمل في الوجهة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "ريح مواتية",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H7",
+   "text": "mꜣꜥ-ḫrw صادق الصوت = المبرَّأ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "1671+",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H8",
+   "text": "Aa11 القاعدة المستوية صورة أصلية",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "mꜣꜥ قاعدة 66600؛ Pinch",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H9",
+   "text": "ريشة ماعت تتصل بالهواء",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "H6 ريشة شو",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
