@@ -1983,7 +1983,7 @@
     var menuBtn = h('button', { class: 'iconbtn', 'aria-label': 'المزيد', text: '⋯' });
     menuBtn.addEventListener('click', function (ev) { ev.stopPropagation(); menu.style.display = menu.style.display === 'none' ? 'block' : 'none'; });
     head.querySelector('.acts').append(menuBtn);
-    sheet.append(head, menu, h('div', { class: 'detail fadein' }, big, gline, blocks, attBlock(r), more));
+    sheet.append(head, menu, h('div', { class: 'detail fadein' }, big, gline, blocks, anBtn(r), attBlock(r), more));
     sheet.classList.add('open'); sheet.scrollTop = 0; document.body.style.overflow = 'hidden';
   }
 
@@ -2013,6 +2013,15 @@
     return null;
   }
   window.__HDATT = { lemma: function (r) { return attLemma(r); }, set: function (n) { ATTN = n; } };
+  /* محلل اللفظ (analyzer.js): يُحمَّل عند أول فتح فقط */
+  var ANLOAD = null;
+  function anBtn(r) {
+    if (!String(r.t || '').trim() || r.im || r.ar) return null;
+    return h('button', { class: 'attbtn anbtn', text: '🔬 تحليل اللفظ: معناه المشترك واختيار علاماته ›', onclick: function () {
+      if (!ANLOAD) ANLOAD = new Promise(function (ok, no) { var sc = document.createElement('script'); sc.src = 'analyzer.js?v=' + (window.__BUILD || '1'); sc.onload = ok; sc.onerror = function () { ANLOAD = null; no(); }; document.body.appendChild(sc); });
+      ANLOAD.then(function () { window.__HDAN && window.__HDAN.open(r.i); }, function () { toast('تعذّر تحميل المحلل الآن'); });
+    } });
+  }
   function attBlock(r) {
     var box = h('div', { class: 'attbox' });
     attGet('att/lemmas.json').then(function (n) {
@@ -2833,6 +2842,8 @@
     ensureEnc: ensureEnc, jsm: function () { return JSM; },
     srcName: srcName, layoutKey: layoutKey, splitLayouts: splitLayouts, rel: function () { return REL; }, state: function () { return S; }, save: function () { scheduleSave(); }, toast: toast, meanOf: meanOf,
     signEl: function (c, ch, w, hh) { return signEl(c, ch || GCMAP[c] || '', null, w || 60, hh || 48); },
+    attGet: attGet, attCounts: function () { return ATTN; }, setAttCounts: function (n) { ATTN = n; }, openRel: openRel,
+    ensureSI: ensureSI, si: function () { return SI; },
     E: E, bookSigns: function () { return SIGNS.map(function (o) { return { c: sgv(o, 'c'), p: sgv(o, 'p') }; }); }, glyphOf: function (c) { return GCMAP[c] || NOIMG[c] || ''; },
     ready: function () { return LOADED && !INDEXING; },
     version: function () { return ALL.length + ':' + S.words.length + ':' + Object.keys(S.edits).length + ':' + Object.keys(S.dr || {}).length; }

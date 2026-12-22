@@ -1,0 +1,401 @@
+/* محلل اللفظ — يدرس النواة الدلالية للّفظ ثم يختبر علاقة العلامات المختارة بها.
+   يعمل على بيانات القاموس الموجودة فقط (قائمة TLA/AED الأساسية، روابط الجذور، جمل النصوص، شرح العلامات)،
+   ويُحمَّل عند فتحه فقط فلا يبطئ فتح القاموس. لا يغيّر أي بيانات.
+   درجات الدليل: موثّق = ينص عليه المصدر؛ مقاس = عدد من البيانات؛ مؤشر = عدد قليل؛ مستنتج/ضعيف = تفسير. */
+(function () {
+  'use strict';
+  var HD = window.__HD; if (!HD) return;
+  var h = HD.h, E = HD.E;
+  var nf = function (n) { return Number(n).toLocaleString('ar-EG'); };
+
+  /* ---------- النص الصوتي ---------- */
+  var CONS = 'ꜣjꜥwbpfmnrhḥḫẖzsšqkgtṯdḏy';
+  function norm(t) { return String(t || '').normalize('NFC').toLowerCase().replace(/i̯/g, 'j').replace(/ı̯/g, 'j').replace(/ı/g, 'j').replace(/ꞽ/g, 'j').replace(/ỉ/g, 'j').replace(/i/g, 'j'); }
+  function skel(t) { var s = norm(t), o = ''; for (var i = 0; i < s.length; i++) if (CONS.indexOf(s.charAt(i)) >= 0) o += s.charAt(i); return o; }
+  /* عناصر الكلمة المركبة: «ḫrp-zẖꜣ.ww» → [ḫrp, zẖꜣ]؛ اللواحق بعد النقطة (.t .w .wt) ليست من اللفظ */
+  function elems(t) {
+    return String(t || '').replace(/\(.*?\)|\[.*?\]|⸢|⸣|〈|〉/g, ' ').split(/[\s\-=]+/).filter(Boolean)
+      .map(function (e) { return skel(e.split('.')[0]); }).filter(Boolean);
+  }
+  function baseOf(r) { var e = elems(r.t); return e.length ? e[0] : ''; }
+  function simpleForm(r, b) { var e = elems(r.t); return e.length === 1 && e[0] === b; }
+
+  /* ---------- كلمات المعاني (ألماني/إنجليزي) ---------- */
+  var STOP = (' the a an of to in on for be by with and or as is are was his her its from one who which at into out up kind type sort particle noun verb ' +
+    'gen etc lit sth someone something not no it this that these those some any all other also very much more most made make ' +
+    'der die das den dem des ein eine einer eines einem einen und oder zu zum zur im in am an auf aus bei mit von vom für über unter ' +
+    'nach vor um als wie ist sind war sein seine seiner seinem seinen ihre ihr ihren ihrem ihm ihn sie er es wir ich du man sich nicht ' +
+    'auch noch nur so dass daß wenn wird werden wurde haben hat hatte jmdn jmdm etw bez allg o ä u a usw s sp bzw ggf vgl ' +
+    'mich mir dich dir uns euch dieser diese dieses jener jede jeder jedes alle alles was wer wo da dann denn doch ja nein ' +
+    'he she they we you him them our your their my me us any each been being have had has do does did will would shall should can could may might ' +
+    'mein meine meinen meinem meiner dein deine deinen deinem deiner unser unsere unseren euer eure ihrer seines ihres dessen deren denen welche welcher welches ' +
+    'jetzt dort hier wieder schon sehr ganz soll sollen will wollen kann können muss müssen darf gibt gab wurden worden wäre hätte ').split(' ');
+  var STOPS = {}; STOP.forEach(function (w) { if (w) STOPS[w] = 1; });
+  var PREF = ['herbei', 'heraus', 'herein', 'voran', 'hinab', 'hinauf', 'empor', 'zurück', 'dar', 'be', 'ver', 'er', 'ent', 'zer', 'ge', 'an', 'auf', 'aus', 'ein', 'vor', 'ab', 'zu', 'mit', 'über', 'unter', 'nach', 'um'];
+  var SUF = ['ungen', 'ung', 'lichkeit', 'lich', 'keit', 'heit', 'isch', 'ig', 'enden', 'ende', 'end', 'ern', 'en', 'er', 'es', 'em', 'et', 'st', 'e', 'n', 's', 'ings', 'ing', 'ed', 'ly', 'ies', 'ers'];
+  function stem(w) {
+    w = w.toLowerCase(); if (w.length < 4) return w;
+    for (var i = 0; i < SUF.length; i++) { var s = SUF[i]; if (w.length - s.length >= 4 && w.slice(-s.length) === s) { w = w.slice(0, -s.length); break; } }
+    return w;
+  }
+  function core(st) { for (var i = 0; i < PREF.length; i++) { var p = PREF[i]; if (st.length - p.length >= 4 && st.indexOf(p) === 0) return st.slice(p.length); } return st; }
+  function words(s) { return (String(s || '').toLowerCase().replace(/ß/g, 'ss').match(/[a-zäöüé]+/g) || []).filter(function (w) { return w.length > 2 && !STOPS[w]; }); }
+  var STEMW = {};   // جذع → كلمة أصلية لعرضها (الجذوع نفسها للحساب فقط)
+  function stems(s) { var o = {}; words(s).forEach(function (w) { var st = stem(w); o[st] = 1; if (!STEMW[st]) STEMW[st] = w; var c = core(st); if (c !== st) { o[c] = 1; if (!STEMW[c]) STEMW[c] = w; } }); return o; }
+  function showW(st) { return STEMW[st] || st; }
+  function gloss(r) { return [r.e, r.d].filter(Boolean).join('; '); }
+  function arOf(r) { return (HD.effAr(r) || r.a || '').trim(); }
+  function hasAny(textStems, set) { for (var k in set) if (textStems[k]) return true; return false; }
+  function sentHas(sentWords, st) {   // الكلمة الألمانية المركبة تحتوي الجذع (herbeibringen ⊃ bring)
+    for (var i = 0; i < sentWords.length; i++) { var w = sentWords[i]; if (w === st || (st.length >= 4 && w.indexOf(st) >= 0)) return true; }
+    return false;
+  }
+  var LOAN = /loan|lehnwort|fremdwort/i;
+
+  /* ---------- بناء الواجهة ---------- */
+  var CSS = '#anwrap{position:fixed;inset:0;z-index:45;background:var(--sand);overflow-y:auto;-webkit-overflow-scrolling:touch;display:none}' +
+    '#anwrap.open{display:block}#anwrap .anbody{max-width:760px;margin:0 auto;padding:8px 14px calc(60px + env(safe-area-inset-bottom))}' +
+    '.anstep{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin-top:12px}' +
+    '.anst{display:flex;gap:8px;align-items:baseline;font-weight:700;margin-bottom:6px}.ann{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;border-radius:13px;background:var(--ochre);color:#fff;font-size:.85rem}' +
+    '.anq{color:var(--ink-2);font-size:.82rem;margin:-2px 0 8px}' +
+    '.angrade{display:inline-block;flex:none;align-self:center;line-height:1.5;font-size:.72rem;font-weight:700;border-radius:8px;padding:1px 7px;margin-inline-start:6px;vertical-align:middle;border:1px solid}' +
+    '.g-doc{color:#2e6b2e;border-color:#2e6b2e}.g-meas{color:#1d4f91;border-color:#1d4f91}.g-ind{color:#9a6a00;border-color:#9a6a00}.g-weak{color:#9c3c2c;border-color:#9c3c2c}' +
+    '.anrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;border-bottom:1px dashed var(--line)}.anrow:last-child{border-bottom:0}' +
+    '.anbar{height:7px;border-radius:4px;background:var(--ochre);opacity:.75;margin-top:3px}' +
+    '.ancand{border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;margin:8px 0}.ancand.top{border-color:var(--ochre);background:rgba(228,176,74,.10)}' +
+    '.anlbl{font-weight:700;font-size:1.05rem}.anmeta{color:var(--ink-2);font-size:.82rem}' +
+    '.anchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.anchip{border:1px solid var(--line);border-radius:10px;padding:2px 8px;font-size:.82rem;direction:ltr}' +
+    '.ansign{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--line)}.ansign:last-child{border-bottom:0}' +
+    '.ansg{width:62px;flex:none;text-align:center}.ansg img,.ansg svg,.ansg canvas,.ansg span{max-width:56px!important;max-height:56px!important}.ansg>*:first-child{display:flex;justify-content:center;align-items:center;height:58px;overflow:hidden}.ansg .code{font-size:.75rem;color:var(--ink-2);direction:ltr}' +
+    '.anverd{font-weight:700;margin-top:4px;font-size:.95rem;line-height:1.55}.anv-ph{color:#1d4f91}.anv-sem{color:#2e6b2e}.anv-det{color:#7b5ea7}.anv-un{color:var(--ink-2)}' +
+    '.anlist{display:grid;gap:6px;margin-top:6px}.anmore{margin-top:6px}' +
+    '.ansent{border-inline-start:3px solid var(--ochre);padding:4px 10px;margin:8px 0}.ansent .de{direction:ltr;text-align:left;color:var(--ink-2);font-size:.85rem}' +
+    '.ancur{border:1.5px solid #2e6b2e;background:rgba(46,107,46,.06)}.ancur h3{margin:0 0 6px;font-size:1rem}.ancur p{margin:6px 0}' +
+    '.anwarn{color:#9c3c2c;font-size:.85rem}.anhead{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 12px 10px;background:var(--tab);color:var(--tabfg)}' +
+    '.anhead .back{background:var(--chip);border:1px solid var(--chipb);color:var(--tabfg);height:42px;padding:0 16px;border-radius:12px;font-weight:700}' +
+    '.anhead .ttl{font-weight:700;font-size:1.05rem}.anhi{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:.1em}.anhi .spr{display:inline-block}.anhiw{direction:ltr;text-align:center;background:var(--sand);border-radius:12px;padding:10px 8px;margin-top:8px;font-family:var(--hiero)}.anlat{direction:ltr;unicode-bidi:isolate}';
+  var wrap = null, body = null, title = null;
+  function ensureUI() {
+    if (wrap) return;
+    var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
+    wrap = h('div', { id: 'anwrap' });
+    var back = h('button', { class: 'back', text: 'رجوع ›', onclick: function () { if (history.state && history.state.an) history.back(); else close(); } });
+    title = h('div', { class: 'ttl' });
+    body = h('div', { class: 'anbody' });
+    wrap.append(h('div', { class: 'anhead' }, back, title), body);
+    document.body.appendChild(wrap);
+    window.addEventListener('popstate', function () { if (wrap.classList.contains('open')) close(); });
+  }
+  function close() { wrap.classList.remove('open'); body.textContent = ''; }
+  function grade(k) { var t = { doc: 'موثّق', meas: 'مقاس', ind: 'مؤشر', weak: 'ضعيف/تفسير' }[k]; return h('span', { class: 'angrade g-' + k, text: t }); }
+  function step(n, ttl, q) { var s = h('div', { class: 'anstep' }, h('div', { class: 'anst' }, h('span', { class: 'ann', text: nf(n) }), h('span', { text: ttl }))); if (q) s.append(h('div', { class: 'anq', text: q })); body.append(s); return s; }
+  function wordBtn(r, extra) {
+    return h('button', { class: 'sgword', onclick: function () { if (history.state && history.state.an) history.back(); close(); setTimeout(function () { HD.openRel(r.i); }, 30); } },
+      h('span', { class: 'sgwt anlat', text: r.t + (extra ? '  ' + extra : '') }), h('span', { class: 'sgwa', text: arOf(r) || r.e || r.d || '' }));
+  }
+  function wordList(arr, cap, extraFn) {
+    var box = h('div', { class: 'anlist' }); cap = cap || 12;
+    function fill(all) { box.textContent = ''; arr.slice(0, all ? arr.length : cap).forEach(function (r) { box.append(wordBtn(r, extraFn ? extraFn(r) : '')); });
+      if (!all && arr.length > cap) box.append(h('button', { class: 'btn anmore', text: 'عرض الكل (' + nf(arr.length) + ')', onclick: function () { fill(true); } })); }
+    fill(false); return box;
+  }
+
+  /* ---------- التحليل ---------- */
+  function analyze(r0) {
+    var ALL = HD.all(), REL = HD.rel(), ATTN = HD.attCounts() || {};
+    var b = baseOf(r0);
+    var pool = ALL.filter(function (r) { return !r.n && r.t; });          // قائمة TLA/AED الأساسية: أنظف نطق ومعانٍ
+    var vars = ALL.filter(function (r) { return r.n === 5 && r.lm && r.g; }); // كتابات أخرى للكلمات من النصوص (مع عدد ورودها)
+    var A = { r0: r0, base: b, pool: pool };
+
+    /* ٢. العائلة: جذر TLA (موثّق) + نفس اللفظ مفردًا */
+    var roots = new Set(), fam = new Map(), viaRoot = new Set();
+    if (REL) {
+      (REL.rootsOf.get(r0.i) || []).forEach(function (x) { roots.add(x); });
+      if ((REL.kids.get(r0.i) || []).length) roots.add(r0.i);
+      if (!roots.size) pool.forEach(function (r) { if (r.y === 'root' && simpleForm(r, b)) roots.add(r.i); });
+      roots.forEach(function (rt) { (REL.kids.get(rt) || []).forEach(function (id) { viaRoot.add(id); }); viaRoot.add(rt); });
+    }
+    viaRoot.forEach(function (id) { var r = HD.byId(id); if (r && !r.n) fam.set(id, r); });
+    var same = pool.filter(function (r) { return simpleForm(r, b); });
+    var homo = [], semAdd = new Set();
+    var st0 = {}; fam.forEach(function (r) { if (!LOAN.test(gloss(r))) { var x = stems(gloss(r)); for (var k in x) st0[k] = 1; } });
+    same.forEach(function (r) {
+      if (fam.has(r.i)) return;
+      if (LOAN.test(gloss(r))) { homo.push({ r: r, why: 'دخيلة حسب المصدر' }); return; }
+      if (!viaRoot.size) { fam.set(r.i, r); return; }
+      /* ليست في جذر TLA: إن شاركت العائلة كلمات معناها فهي قريبة بالمعنى (تُضم مع تنبيه)، وإلا فمتشابهة صوتيًا */
+      if (hasAny(stems(gloss(r)), st0)) { fam.set(r.i, r); semAdd.add(r.i); } else homo.push({ r: r, why: 'ليست في جذر TLA ولا تشارك العائلة معناها' });
+    });
+    fam.forEach(function (r, id) { if (LOAN.test(gloss(r))) { fam.delete(id); homo.push({ r: r, why: 'دخيلة حسب المصدر' }); } });
+    A.roots = Array.from(roots).map(function (id) { return HD.byId(id); }).filter(Boolean);
+    A.fam = Array.from(fam.values()).filter(function (r) { return r.y !== 'root' || !(r.e || r.d || '').match(/^\s*\[?\s*$/); });
+    A.homo = homo; A.rootDoc = viaRoot.size > 0; A.semAdd = semAdd;
+
+    /* ٣. مجموعات المعنى: معانٍ تتشارك كلمات (ألماني/إنجليزي) تُجمع معًا */
+    var items = A.fam.filter(function (r) { return gloss(r).replace(/[\[\]()?\s]/g, '').length > 1; }).map(function (r) { return { r: r, st: stems(gloss(r)), att: ATTN[r.i] || 0 }; });
+    var par = items.map(function (_, i) { return i; });
+    function find(i) { while (par[i] !== i) { par[i] = par[par[i]]; i = par[i]; } return i; }
+    for (var i = 0; i < items.length; i++) for (var j = i + 1; j < items.length; j++) { if (hasAny(items[i].st, items[j].st)) par[find(i)] = find(j); }
+    var cm = new Map();
+    items.forEach(function (it, i) { var k = find(i); if (!cm.has(k)) cm.set(k, []); cm.get(k).push(it); });
+    A.clusters = Array.from(cm.values()).map(function (its) {
+      var st = {}; its.forEach(function (it) { for (var k in it.st) st[k] = (st[k] || 0) + 1; });
+      its.sort(function (x, y) { return (y.att - x.att) || ((x.r.y === 'verb' ? 0 : 1) - (y.r.y === 'verb' ? 0 : 1)); });
+      var lab = its.map(function (it) { return arOf(it.r); }).filter(Boolean)[0] || its[0].r.e || its[0].r.d;
+      return { items: its, stems: st, label: String(lab).split(/[؛;]/)[0].trim(), verb: its.some(function (it) { return it.r.y === 'verb'; }), att: its.reduce(function (s, it) { return s + it.att; }, 0), ctx: 0 };
+    });
+
+    /* ٤. اللفظ داخل الكلمات الأخرى (بحدود العناصر فقط) */
+    var pos = { start: [], mid: [], end: [], pref: [], cross: [] };
+    if (b.length >= 2) pool.forEach(function (r) {
+      if (simpleForm(r, b)) return;
+      var e = elems(r.t); if (!e.length) return;
+      var k = -1; for (var q = 0; q < e.length; q++) if (e[q] === b) { k = q; break; }
+      if (k === 0) pos.start.push(r); else if (k > 0 && k === e.length - 1) pos.end.push(r); else if (k > 0) pos.mid.push(r);
+      else if (b.length >= 3 && e.some(function (x) { return x === 's' + b || x === 'm' + b || x === 'n' + b; })) pos.pref.push(r);
+      else if (b.length >= 3 && skel(r.t).indexOf(b) >= 0) pos.cross.push(r);
+    });
+    var famSt = {}; A.clusters.forEach(function (c) { for (var k in c.stems) famSt[k] = 1; });
+    function inFam(r) { return hasAny(stems(gloss(r)), famSt); }
+    A.pos = pos; A.inFam = inFam;
+    return A;
+  }
+
+  /* ٦. الشواهد: عيّنة من جمل كلمات العائلة (تُحمَّل عند الحاجة) */
+  function loadContexts(A) {
+    var ATTN = HD.attCounts() || {};
+    var lems = A.fam.filter(function (r) { return ATTN[r.i]; }).sort(function (x, y) { return ATTN[y.i] - ATTN[x.i]; }).slice(0, 12);
+    if (!lems.length) return Promise.resolve({ total: 0, sample: [], lems: [] });
+    var total = lems.reduce(function (s, r) { return s + ATTN[r.i]; }, 0);
+    return Promise.all(lems.map(function (r) { return HD.attGet('att/i/' + ('0' + (parseInt(r.i, 10) % 64)).slice(-2) + '.json').then(function (ix) { return { r: r, list: (ix && ix[r.i]) || [] }; }); }))
+      .then(function (L) {
+        // عيّنة بحد أقصى ٢٤ ملف جمل و٤٠٠ جملة: الملفات التي فيها أكثر جمل أولًا
+        var byF = new Map();
+        L.forEach(function (o) { o.list.forEach(function (x) { var f = Math.floor(x[0] / 800); if (!byF.has(f)) byF.set(f, []); byF.get(f).push({ r: o.r, s: x[0], p: x[1] }); }); });
+        var files = Array.from(byF.keys()).sort(function (a, c) { return byF.get(c).length - byF.get(a).length; });
+        var pick = [], used = [];
+        for (var i = 0; i < files.length && used.length < 24 && pick.length < 400; i++) { used.push(files[i]); pick = pick.concat(byF.get(files[i])); }
+        return Promise.all(used.map(function (f) { return HD.attGet('att/t/' + ('00' + f).slice(-3) + '.json').then(function (rows) { return [f, rows]; }); })).then(function (fr) {
+          var M = new Map(fr); var sample = [];
+          pick.slice(0, 400).forEach(function (x) { var rows = M.get(Math.floor(x.s / 800)); var row = rows && rows[x.s % 800]; if (row && row[2]) sample.push({ r: x.r, row: row, p: x.p }); });
+          return { total: total, sample: sample, lems: lems };
+        });
+      });
+  }
+
+  function verdictSigns(A) {
+    /* ٨. العلامات: لكل علامة — في كم كلمة من كل مجموعة معنى تظهر، وفي المتشابهات صوتيًا، وفي الكتابات الأخرى */
+    var groups = A.clusters.map(function (c, i) { return { name: c.label, rs: c.items.map(function (it) { return it.r; }).filter(function (r) { return r.g; }) }; });
+    var homoR = A.homo.map(function (x) { return x.r; }).filter(function (r) { return r.g; });
+    var famIds = new Set(A.fam.map(function (r) { return r.i; }));
+    var spell = []; HD.all().forEach(function (r) { if (r.n === 5 && r.lm && famIds.has(String(r.lm)) && r.g) spell.push(r); });
+    function codes(r) { return String(r.g || '').split(/[-:*&\s()]+/).filter(Boolean).map(function (c) { return c.replace(/^AA(?=\d)/, 'Aa'); }); }   // مصادر تكتب AA1 وأخرى Aa1
+    var famR = A.fam.filter(function (r) { return r.g; });
+    var stat = new Map();
+    function add(c, key, last) { if (!stat.has(c)) stat.set(c, { fam: 0, last: 0, homo: 0, grp: groups.map(function () { return 0; }), sp: 0 }); var s = stat.get(c); if (key === 'fam') { s.fam++; if (last) s.last++; } else if (key === 'homo') s.homo++; else if (key === 'sp') s.sp++; return s; }
+    famR.forEach(function (r) { var cs = codes(r), seen = {}; cs.forEach(function (c, ix) { if (seen[c]) return; seen[c] = 1; add(c, 'fam', ix === cs.length - 1 && cs.length > 1); }); });
+    groups.forEach(function (g, gi) { g.rs.forEach(function (r) { var seen = {}; codes(r).forEach(function (c) { if (seen[c]) return; seen[c] = 1; if (stat.has(c)) stat.get(c).grp[gi]++; }); }); });
+    homoR.forEach(function (r) { var seen = {}; codes(r).forEach(function (c) { if (seen[c]) return; seen[c] = 1; add(c, 'homo'); }); });
+    spell.forEach(function (r) { var seen = {}; codes(r).forEach(function (c) { if (seen[c]) return; seen[c] = 1; if (stat.has(c)) stat.get(c).sp++; }); });
+    return { stat: stat, famN: famR.length, homoN: homoR.length, groups: groups, spellN: spell.length, codes: codes };
+  }
+
+  /* ---------- العرض ---------- */
+  function render(r0, CUR) {
+    var A = analyze(r0);
+    body.textContent = '';
+    title.textContent = 'تحليل اللفظ: ' + (A.base || r0.t);
+    body.append(h('div', { class: 'note', text: 'المحلل يبدأ من اللفظ، يجمع معانيه وشواهده، يقترح النواة الدلالية المشتركة، ثم يختبر هل العلامات المختارة مرتبطة بالمعنى أم بالصوت فقط. كل نتيجة معها درجة دليلها، والأرقام من بيانات القاموس نفسها (قائمة TLA/AED الأساسية).' }));
+    if (!A.base) { body.append(h('div', { class: 'anwarn', text: 'لا يوجد لهذه الكلمة نطق صوتي (ترانسليتريشن) يمكن تحليله.' })); return; }
+
+    /* ١ */
+    var s1 = step(1, 'اللفظ نفسه', 'نقطة البداية: الحروف الصوتية للّفظ وكتابته الهيروغليفية.');
+    var gl = HD.disp(r0);
+    s1.append(h('div', { class: 'anrow' }, h('span', { text: 'الكلمة المختارة' }), h('b', { class: 'anlat', text: r0.t })));
+    s1.append(h('div', { class: 'anrow' }, h('span', { text: 'اللفظ المدروس (الحروف الساكنة)' }), h('b', { class: 'anlat', text: A.base })));
+    if (gl && HD.hiero()) s1.append(h('div', { class: 'anhiw' }, HD.hieroEl('anhi', gl, 2.1, 300, r0.mdc)));
+    if (r0.g) s1.append(h('div', { class: 'anrow' }, h('span', { text: 'رموز العلامات' }), h('b', { class: 'anlat', text: r0.g })));
+    if (A.base.length < 3) s1.append(h('div', { class: 'anwarn', text: 'لفظ من أقل من ثلاثة حروف: يتكرر صدفةً في كلمات كثيرة، فنتائج المرحلة ٤ أضعف.' }));
+    if (elems(r0.t).length > 1) s1.append(h('div', { class: 'note', text: 'الكلمة المختارة مركّبة؛ يُدرس عنصرها الأول «' + A.base + '».' }));
+
+    /* ٢ */
+    var s2 = step(2, 'كل معاني اللفظ', 'كل الكلمات التي هي هذا اللفظ نفسه في القاموس، مع ما يربطها.');
+    if (A.rootDoc) s2.append(h('div', { class: 'note' }, document.createTextNode('هذه الكلمات يجمعها جذر واحد في قاعدة TLA'), grade('doc'), document.createTextNode(A.roots.length ? ' — الجذر: ' + A.roots.map(function (x) { return x.t; }).join('، ') : '')));
+    else s2.append(h('div', { class: 'note' }, document.createTextNode('لا يوجد جذر مسجّل في TLA لهذا اللفظ؛ جُمعت الكلمات المكتوبة بنفس اللفظ فقط، وقد يكون بينها كلمات متجانسة صوتيًا وليست قرابة.'), grade('weak')));
+    s2.append(wordList(A.fam.slice().sort(function (x, y) { return ((HD.attCounts() || {})[y.i] || 0) - ((HD.attCounts() || {})[x.i] || 0); }), 14, function (r) { var n = (HD.attCounts() || {})[r.i]; return (r.y === 'verb' ? 'فعل' : '') + (n ? ' · ' + nf(n) + ' جملة' : '') + (A.semAdd.has(r.i) ? ' · قريبة بالمعنى، ليست في جذر TLA' : ''); }));
+    if (A.homo.length) { s2.append(h('div', { class: 'lab', text: 'نفس الحروف لكن خارج العائلة (' + nf(A.homo.length) + ')' })); s2.append(wordList(A.homo.map(function (x) { return x.r; }), 8, function (r) { var x = A.homo.find(function (y) { return y.r === r; }); return x ? '(' + x.why + ')' : ''; })); }
+
+    /* ٣ */
+    var s3 = step(3, 'مجموعات المعنى (مرشحات النواة)', 'المعاني التي تتشارك كلمات في ترجمات القاموس (الألمانية والإنجليزية) تُجمع آليًا في مجموعة؛ كل مجموعة مرشحة لأن تكون النواة أو فرعًا منها.');
+    var s3box = h('div'); s3.append(s3box);
+
+    /* ٤ */
+    var P = A.pos;
+    var s4 = step(4, 'اللفظ داخل كلمات أخرى', 'يُبحث عن اللفظ كعنصر كامل داخل الكلمات المركبة فقط (بحدود الكلمات)، لتجنّب التشابه الصوتي العابر.');
+    [['start', 'في بداية الكلمة (غالبًا الفاعل أو صاحب الوظيفة)'], ['mid', 'في وسط الكلمة'], ['end', 'في نهاية الكلمة (غالبًا ما يقع عليه الفعل أو مجاله)'], ['pref', 'بسابقة s- أو m- أو n- (مشتقات محتملة)']].forEach(function (p) {
+      var arr = P[p[0]]; if (!arr.length) return;
+      var inF = arr.filter(A.inFam).length;
+      s4.append(h('div', { class: 'lab', text: p[1] + ': ' + nf(arr.length) }));
+      s4.append(h('div', { class: 'anmeta', text: nf(inF) + ' منها معناها من عائلة معاني اللفظ (تتشارك كلمات مع معانيه)' }));
+      s4.append(wordList(arr, 8));
+    });
+    if (P.cross.length) s4.append(h('div', { class: 'note', text: 'استُبعدت ' + nf(P.cross.length) + ' كلمة تحتوي نفس الحروف لكن عبر حدود الكلمات (مثل آخر كلمة وأول التي بعدها) — تشابه صوتي لا قيمة له.' }));
+    if (!P.start.length && !P.mid.length && !P.end.length) s4.append(h('div', { class: 'note', text: 'لا يظهر اللفظ كعنصر في كلمات مركبة في القائمة الأساسية.' }));
+
+    /* ٥ */
+    var s5 = step(5, 'مقارنة المعاني', 'هل تتكرر في الكلمات المركبة نفس العلاقة الدلالية؟');
+    var allP = P.start.concat(P.mid, P.end);
+    if (allP.length) {
+      var inF5 = allP.filter(A.inFam).length;
+      s5.append(h('div', { class: 'anrow' }, h('span', { text: 'كلمات مركبة فيها اللفظ' }), h('b', { text: nf(allP.length) })));
+      s5.append(h('div', { class: 'anrow' }, h('span', {}, document.createTextNode('معناها من نفس العائلة'), grade(allP.length >= 20 ? 'meas' : 'ind')), h('b', { text: nf(inF5) + ' (' + Math.round(100 * inF5 / allP.length) + '٪)' })));
+      var heads = {}; P.start.forEach(function (r) { var m = String(r.e || r.d || '').toLowerCase().match(/^([a-zäöü\-]+(?:\s+of)?)/); if (m) heads[m[1]] = (heads[m[1]] || 0) + 1; });
+      var hk = Object.keys(heads).sort(function (x, y) { return heads[y] - heads[x]; }).filter(function (k) { return heads[k] >= 3; }).slice(0, 6);
+      if (hk.length) { s5.append(h('div', { class: 'lab', text: 'أنماط متكررة في الكلمات التي تبدأ باللفظ' })); s5.append(h('div', { class: 'anchips' }, hk.map(function (k) { return h('span', { class: 'anchip', text: k + ' ×' + heads[k] }); }))); }
+    } else s5.append(h('div', { class: 'note', text: 'لا توجد كلمات مركبة كافية للمقارنة.' }));
+
+    /* ٦ + ٧ تعتمدان على الشواهد */
+    var s6 = step(6, 'الشواهد الفعلية', 'كيف ترجم الباحثون اللفظ في جمل النصوص؟ هذا يصحّح ترتيب المعاني.');
+    var s6box = h('div', { class: 'note', text: 'جاري تحميل الجمل…' }); s6.append(s6box);
+    var s7 = step(7, 'النواة الدلالية المقترحة', 'أكثر تصور مشترك تدعمه المعاني والشواهد، وكيف تتفرع منه المعاني الأخرى، مع البدائل.');
+    var s7box = h('div'); s7.append(s7box);
+    var s8 = step(8, 'اختبار العلامات المختارة', 'هل كل علامة تتبع الصوت (تظهر في كل كلمات اللفظ) أم تتبع المعنى (تظهر في عائلة معنى وتغيب عن المتشابهات صوتيًا) أم هي مخصص؟');
+    var s8box = h('div'); s8.append(s8box);
+
+    loadContexts(A).then(function (C) {
+      /* عدّ دعم الشواهد لكل مجموعة معنى ولكل كلمة من المعاني */
+      var sw = C.sample.map(function (x) { return words(x.row[2]).map(stem); });
+      var stemCount = {};
+      A.clusters.forEach(function (c) {
+        var n = 0; sw.forEach(function (ws) { for (var k in c.stems) if (sentHas(ws, k)) { n++; break; } }); c.ctx = n;
+        Object.keys(c.stems).forEach(function (k) { if (stemCount[k] === undefined) { var m = 0; sw.forEach(function (ws) { if (sentHas(ws, k)) m++; }); stemCount[k] = m; } });
+      });
+      /* كلمات تكررت في ترجمات الشواهد ولا ترد في معاني القاموس (معنى غير مسجّل محتمل) */
+      var freq = {}; sw.forEach(function (ws) { var seen = {}; ws.forEach(function (w) { if (w.length < 4 || seen[w]) return; seen[w] = 1; freq[w] = (freq[w] || 0) + 1; }); });
+      var famStems = {}; A.clusters.forEach(function (c) { for (var k in c.stems) famStems[k] = 1; });
+      var extra = Object.keys(freq).filter(function (w) { if (freq[w] < Math.max(4, sw.length * 0.04)) return false; for (var k in famStems) if (w.indexOf(k) >= 0 || k.indexOf(w) >= 0) return false; return true; })
+        .sort(function (x, y) { return freq[y] - freq[x]; }).slice(0, 10);
+
+      /* ٦ */
+      s6box.remove();
+      if (!C.sample.length) s6.append(h('div', { class: 'note', text: 'لا توجد جمل من النصوص لكلمات هذا اللفظ في بيانات القاموس؛ النتائج تعتمد على المعاجم فقط.' }));
+      else {
+        s6.append(h('div', { class: 'anrow' }, h('span', { text: 'جمل كلمات العائلة في نصوص TLA' }), h('b', { text: nf(C.total) })));
+        s6.append(h('div', { class: 'anrow' }, h('span', { text: 'العيّنة المحللة' }), h('b', { text: nf(C.sample.length) })));
+        var tops = Object.keys(stemCount).filter(function (k) { return stemCount[k] > 0; }).sort(function (x, y) { return stemCount[y] - stemCount[x]; }).slice(0, 10);
+        if (tops.length) {
+          s6.append(h('div', { class: 'lab', text: 'كلمات معاني القاموس كما ظهرت في ترجمات الجمل' }));
+          var mx = stemCount[tops[0]] || 1;
+          tops = tops.filter(function (k, i) { return tops.findIndex(function (x) { return showW(x) === showW(k); }) === i; });
+          tops.forEach(function (k) { s6.append(h('div', { class: 'anrow' }, h('span', { class: 'anlat', text: showW(k) }), h('div', { style: 'min-width:45%' }, h('b', { text: nf(stemCount[k]) + ' جملة' }), h('div', { class: 'anbar', style: 'width:' + Math.round(100 * stemCount[k] / mx) + '%' })))); });
+        }
+        if (extra.length) { s6.append(h('div', { class: 'lab', text: 'كلمات تكررت في ترجمات الجمل وليست في معاني القاموس (قد تكشف معنى غير مسجّل)' })); s6.append(h('div', { class: 'anchips' }, extra.map(function (w) { return h('span', { class: 'anchip', text: w + ' ×' + freq[w] }); }))); }
+        s6.append(h('div', { class: 'lab', text: 'أمثلة من الجمل' }));
+        C.sample.filter(function (x) { return x.row[5]; }).slice(0, 4).forEach(function (x) {
+          s6.append(h('div', { class: 'ansent' }, h('div', { text: x.row[5] }), h('div', { class: 'de', text: x.row[2] }), h('div', { class: 'anmeta', text: '— ' + x.r.t + ' (' + (arOf(x.r) || '') + ')' })));
+        });
+        s6.append(h('div', { class: 'note', text: 'الجمل: Thesaurus Linguae Aegyptiae (BBAW/SAW) عبر AED-TEI. العدّ يبحث عن كلمات معاني القاموس داخل الترجمة الألمانية/الإنجليزية للجملة كلها، فهو مؤشر لا محاذاة كلمة بكلمة.' }));
+      }
+
+      /* ٣ (بعد معرفة دعم الشواهد) */
+      var cl = A.clusters.slice().sort(function (x, y) { return (y.ctx - x.ctx) || (y.items.length - x.items.length) || (y.att - x.att); });
+      if (!cl.length) s3box.append(h('div', { class: 'note', text: 'لا توجد معانٍ كافية لتجميعها.' }));
+      cl.forEach(function (c) {
+        var st = Object.keys(c.stems).sort(function (x, y) { return c.stems[y] - c.stems[x]; }).map(showW).filter(function (x, i, a) { return a.indexOf(x) === i; }).slice(0, 6);
+        s3box.append(h('div', { class: 'ancand' }, h('div', { class: 'anlbl', text: c.label + (c.verb ? '  (فيها فعل)' : '') }),
+          h('div', { class: 'anmeta', text: nf(c.items.length) + ' كلمة · ' + (C.sample.length ? nf(c.ctx) + ' جملة في العيّنة' : 'بلا شواهد') }),
+          h('div', { class: 'anchips' }, st.map(function (k) { return h('span', { class: 'anchip', text: k }); })),
+          h('div', { class: 'anmeta', text: c.items.slice(0, 5).map(function (it) { return arOf(it.r) || it.r.e || it.r.d; }).join(' | ') })));
+      });
+
+      /* ٧ */
+      if (CUR) {
+        var cb = h('div', { class: 'ancand ancur' }, h('h3', {}, document.createTextNode('تحليل مراجَع لهذا اللفظ'), grade(CUR.grade || 'weak')));
+        (CUR.p || []).forEach(function (t) { cb.append(h('p', { text: t })); });
+        if (CUR.branches) { var ul = h('div', { class: 'anlist' }); CUR.branches.forEach(function (x) { ul.append(h('div', { class: 'anrow' }, h('span', { text: x[0] }), grade(x[1]))); }); cb.append(ul); }
+        if (CUR.alt) { cb.append(h('div', { class: 'lab', text: 'البدائل' })); CUR.alt.forEach(function (t) { cb.append(h('p', { class: 'anmeta', text: t })); }); }
+        if (CUR.open) cb.append(h('p', { class: 'anmeta', text: 'غير مفسَّر: ' + CUR.open }));
+        s7box.append(cb);
+      }
+      if (cl.length) {
+        var top = cl[0], second = cl[1];
+        var close = second && top.ctx && second.ctx >= top.ctx * 0.7;
+        var g7 = (C.sample.length && top.ctx >= 20) ? 'meas' : (C.sample.length && top.ctx >= 5) ? 'ind' : 'weak';
+        s7box.append(h('div', { class: 'ancand top' }, h('div', { class: 'anlbl' }, document.createTextNode('النواة المرشحة آليًا: «' + top.label + '»'), grade(g7)),
+          h('div', { class: 'anmeta', text: C.sample.length ? ('أكثر مجموعة معنى تدعمها الجمل: ' + nf(top.ctx) + ' من ' + nf(C.sample.length) + ' جملة في العيّنة، وتضم ' + nf(top.items.length) + ' كلمة.') : ('أكبر مجموعة معنى في القاموس (' + nf(top.items.length) + ' كلمة)؛ لا شواهد لتأكيدها.') })));
+        var dictTop = A.clusters.slice().sort(function (x, y) { return (y.items.length - x.items.length) || (y.att - x.att); })[0];
+        if (C.sample.length && dictTop && dictTop !== top) s7box.append(h('div', { class: 'note', text: 'الشواهد غيّرت الترتيب: في المعاجم أكبر مجموعة هي «' + dictTop.label + '»، لكن الجمل تستعمل «' + top.label + '» أكثر.' }));
+        if (close) s7box.append(h('div', { class: 'note', text: 'احتمالان متقاربان: «' + top.label + '» و«' + second.label + '» — الفرق في الشواهد صغير، فلا يُحسم بينهما.' }));
+        var rest = cl.slice(1);
+        if (rest.length) {
+          s7box.append(h('div', { class: 'lab', text: A.rootDoc ? 'فروع داخل نفس الجذر (القرابة موثّقة في TLA، وطريق الاشتقاق يحتاج تفسيرًا)' : 'مجموعات أخرى (قد تكون فروعًا أو كلمات متجانسة صوتيًا)' }));
+          rest.forEach(function (c) { s7box.append(h('div', { class: 'anrow' }, h('span', { text: c.label }), h('span', { class: 'anmeta', text: nf(c.items.length) + ' كلمة' + (C.sample.length ? ' · ' + nf(c.ctx) + ' جملة' : '') }))); });
+        }
+        if (extra.length) s7box.append(h('div', { class: 'note', text: 'كلمات متكررة في الشواهد خارج معاني القاموس قد تعدّل النواة: ' + extra.slice(0, 5).join('، ') + ' (راجع المرحلة ٦).' }));
+        if (!CUR) s7box.append(h('div', { class: 'note', text: 'صياغة «الفعل المشترك» وشرح طريق تفرع كل معنى منه تفسير بشري؛ هنا الترتيب والأدلة الآلية فقط. التحليل المراجَع متاح حاليًا لعدد من الألفاظ ويُزاد تدريجيًا.' }));
+      }
+
+      /* ٨ */
+      var V = verdictSigns(A);
+      if (!V.famN) { s8box.append(h('div', { class: 'note', text: 'لا توجد رموز علامات لكلمات هذا اللفظ في القائمة الأساسية.' })); return; }
+      s8box.append(h('div', { class: 'anmeta', text: 'كلمات العائلة المكتوبة برموز: ' + nf(V.famN) + ' · المتشابهات صوتيًا خارجها: ' + nf(V.homoN) + (V.spellN ? ' · كتابات أخرى من النصوص: ' + nf(V.spellN) : '') }));
+      var rc = (r0.g ? V.codes(r0) : []), seen = {};
+      var order = rc.filter(function (c) { if (seen[c]) return false; seen[c] = 1; return V.stat.has(c); });
+      HD.ensureSI().then(function () {
+        var SI = HD.si();
+        order.forEach(function (c, ix) {
+          var s = V.stat.get(c), sa = SI && SI.sa && SI.sa[c];
+          var desc = sa && sa.d ? sa.d : '', descAr = desc && SI.ar && SI.ar[desc] ? SI.ar[desc] : '';
+          var uk = SI && SI.ui && SI.ui[c] && SI.uk[SI.ui[c]], ukd = uk && uk.d ? uk.d : '', ukAr = ukd && SI.ar && SI.ar[ukd] ? SI.ar[ukd] : '';
+          var fns = sa && sa.f ? sa.f.map(function (f) { return f.k; }).filter(Boolean) : [];
+          var isDet = fns.some(function (k) { return /Det/.test(k); }), isPh = fns.some(function (k) { return /Phon/.test(k); });
+          var shareF = s.fam / V.famN, v, cls, g, compl = '';
+          var gi = -1, gMax = 0; s.grp.forEach(function (n, i) { if (n > gMax) { gMax = n; gi = i; } });
+          var otherGroups = s.grp.reduce(function (t, n, i) { return t + (i === gi ? 0 : n); }, 0);
+          var othersN = V.groups.reduce(function (t, gg, i) { return t + (i === gi ? 0 : gg.rs.length); }, 0) + V.homoN;
+          if (shareF >= 0.7 && (V.homoN === 0 || s.homo / V.homoN >= 0.5)) { v = 'صوتية: تكتب صوت اللفظ في كل كلماته تقريبًا — اختيارها يتبع الصوت لا المعنى'; cls = 'anv-ph'; g = V.famN >= 8 ? 'meas' : 'ind'; }
+          else if (V.homoN >= 2 && s.homo === 0 && s.fam >= 2) { v = 'تتبع المعنى: تظهر في ' + nf(s.fam) + ' من كلمات العائلة ولا تظهر في أي من ' + nf(V.homoN) + ' كلمات متشابهة صوتيًا خارجها'; cls = 'anv-sem'; g = (s.fam >= 8 && V.homoN >= 4) ? 'meas' : 'ind'; }
+          else if (gi >= 0 && gMax >= 2 && otherGroups === 0 && othersN >= 2) { v = 'مرتبطة بمجموعة معنى «' + V.groups[gi].name + '»: في ' + nf(gMax) + ' كلمات منها، ولا تظهر في مجموعات المعنى الأخرى'; cls = 'anv-sem'; g = gMax >= 6 ? 'meas' : 'ind'; }
+          else if (s.last >= Math.max(1, s.fam * 0.6) && (isDet || ix === rc.length - 1)) { v = 'مخصص في آخر الكلمة: يصنّف المعنى ويتغير بين كلمات العائلة (' + nf(s.fam) + ' من ' + nf(V.famN) + ')'; cls = 'anv-det'; g = 'ind'; }
+          else if ((function () { var M = { A: 'ꜣ', a: 'ꜥ', H: 'ḥ', x: 'ḫ', X: 'ẖ', S: 'š', T: 'ṯ', D: 'ḏ', i: 'j', z: 's' }; var vals = []; (sa && sa.f || []).forEach(function (f) { if (/Phon/.test(f.k || '')) (f.t || []).forEach(function (t) { var u = String(t).replace(/[=^]/g, '').split('').map(function (ch) { return M[ch] || ch; }).join(''); u = skel(u); if (u) vals.push(u); }); });
+              var hit = vals.filter(function (u) { return A.base.indexOf(u) >= 0 && u.length < A.base.length; })[0]; if (hit) { compl = hit; return true; } return false; })()) { v = 'مكمّل صوتي: يكرر «' + compl + '» من حروف اللفظ لتأكيد قراءته، لا علاقة له بالمعنى'; cls = 'anv-ph'; g = 'ind'; }
+          else if (isPh && shareF >= 0.4) { v = 'صوتية غالبًا (في ' + nf(s.fam) + ' من ' + nf(V.famN) + ' كلمة)'; cls = 'anv-ph'; g = 'ind'; }
+          else { v = 'غير محسوم: البيانات لا تكفي للحكم (في ' + nf(s.fam) + ' من ' + nf(V.famN) + ' كلمة، و' + nf(s.homo) + ' من المتشابهات)'; cls = 'anv-un'; g = 'weak'; }
+          var glyph = HD.glyphOf(c);
+          var row = h('div', { class: 'ansign' },
+            h('div', { class: 'ansg' }, (glyph && HD.hiero()) ? HD.hieroEl('anhi', glyph, 2.6) : HD.signEl(c, glyph, 54, 48), h('div', { class: 'code', text: c })),
+            h('div', {},
+              desc ? h('div', {}, h('span', { text: 'تصوّر (سانت أندروز): ' }), h('span', { text: descAr || desc }), descAr ? h('span', { class: 'anmeta anlat', text: '  (' + desc + ')' }) : null) : null,
+              ukd ? h('div', { class: desc ? 'anmeta' : '' }, h('span', { text: 'وصف Unicode: ' }), h('span', { text: ukAr || ukd })) : null,
+              (!desc && !ukd) ? h('div', { class: 'anmeta', text: 'لا وصف لها في المصادر' }) : null,
+              fns.length ? h('div', { class: 'anmeta', text: 'وظائفها العامة: ' + fns.filter(function (x, i, a) { return a.indexOf(x) === i; }).map(function (k) { return { 'Log.': 'رمز كلمة', 'Phon.': 'صوتية', 'Det.': 'مخصص', 'Log. or det.': 'رمز كلمة أو مخصص', 'Phon. det.': 'مكمّل صوتي/مخصص صوتي', 'Phon. or phon. det.': 'صوتية أو مخصص صوتي', 'Typ.': 'نمطية' }[k] || k; }).join('، ') }) : null,
+              h('div', { class: 'anverd ' + cls }, document.createTextNode(v), grade(g)),
+              V.spellN ? h('div', { class: 'anmeta', text: 'في الكتابات الأخرى من النصوص: ' + nf(s.sp) + ' من ' + nf(V.spellN) + (s.sp / V.spellN >= 0.9 ? ' — ثابتة لا تُحذف' : s.sp / V.spellN <= 0.5 ? ' — اختيارية (تُحذف كثيرًا)' : '') }) : null));
+          s8box.append(row);
+        });
+        if (V.homoN < 2) s8box.append(h('div', { class: 'note', text: 'لا توجد كلمات متشابهة صوتيًا كافية خارج العائلة، فاختبار «يتبع المعنى أم الصوت» محدود لهذا اللفظ.' }));
+        s8box.append(h('div', { class: 'note', text: 'الحكم يقارن ظهور العلامة في كلمات العائلة وفي الكلمات المتشابهة صوتيًا وفي الكتابات الأخرى للكلمة. «تتبع المعنى» يعني أن الكتابة المتعارف عليها تربطها بعائلة الكلمة، لا أن الكاتب قصد رمزًا في كل مرة. وصف العلامات ووظائفها: قائمة سانت أندروز (Nederhof).' }));
+      }).catch(function (e) { s8box.append(h('div', { class: 'anwarn', text: 'تعذّر إكمال اختبار العلامات.' })); console.error('analyzer s8', e); });
+    }).catch(function (e) { s6box.textContent = 'تعذّر تحميل الجمل الآن.'; console.error('analyzer', e); });
+  }
+
+  var CURD = null;
+  function curated(base) {
+    if (!CURD) CURD = fetch('analyses.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
+    return CURD.then(function (d) { return d && d[base] || null; });
+  }
+  window.__HDAN = {
+    open: function (id) {
+      var r = HD.byId(id); if (!r) return;
+      ensureUI();
+      wrap.classList.add('open'); wrap.scrollTop = 0;
+      try { history.pushState({ an: 1 }, ''); } catch (e) {}
+      body.textContent = ''; body.append(h('div', { class: 'note', text: 'جاري التحليل…' }));
+      var b = baseOf(r);
+      (HD.attCounts() ? Promise.resolve() : HD.attGet('att/lemmas.json').then(function (n) { HD.setAttCounts(n); })).then(function () { return curated(b); }).then(function (cur) {
+        setTimeout(function () { render(r, cur); }, 10);
+      });
+    }
+  };
+})();
