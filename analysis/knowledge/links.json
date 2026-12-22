@@ -2726,6 +2726,166 @@
    "status": "inf+",
    "era": "new",
    "from": "2026-12-22"
+  },
+  {
+   "id": "L270",
+   "a": "r872594",
+   "b": "r875189",
+   "type": "opposite",
+   "note": "اقبل إذا أعطاك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L271",
+   "a": "r872594",
+   "b": "r872228",
+   "type": "construction",
+   "note": "ينتزع ثم يعطي: 61 / 36",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L272",
+   "a": "r872594",
+   "b": "r867164",
+   "type": "contrast",
+   "note": "يضع ويترك ≠ يوصل",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L273",
+   "a": "r872594",
+   "b": "r864317",
+   "type": "contrast",
+   "note": "الخبز والهواء يُعطيان لا يُصنعان",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L274",
+   "a": "r872594",
+   "b": "r877331",
+   "type": "construction",
+   "note": "الهواء يُعطى: 115 / 44",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L275",
+   "a": "r872594",
+   "b": "r866909",
+   "type": "construction",
+   "note": "معطى الحياة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L276",
+   "a": "r872594",
+   "b": "r863897",
+   "type": "sign",
+   "note": "الذراع تمسك الرغيف",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L277",
+   "a": "r864410",
+   "b": "r865985",
+   "type": "opposite",
+   "note": "حركة واحدة من طرفين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L278",
+   "a": "r864410",
+   "b": "r870536",
+   "type": "construction",
+   "note": "المصيبة تُصدّ: 6 / 0.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L279",
+   "a": "r864410",
+   "b": "r871442",
+   "type": "contrast",
+   "note": "ذهبوا ولم يعودوا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L280",
+   "a": "r864410",
+   "b": "r864770",
+   "type": "construction",
+   "note": "يأتي يوم الرسوّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L281",
+   "a": "r875189",
+   "b": "r863897",
+   "type": "construction",
+   "note": "يمسك ذراعك: 80 / 19.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L282",
+   "a": "r875189",
+   "b": "r871646",
+   "type": "parallel",
+   "note": "تتلقّى ثم تلد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L283",
+   "a": "r875189",
+   "b": "r872228",
+   "type": "contrast",
+   "note": "يتسلّم ≠ ينتزع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L284",
+   "a": "r875189",
+   "b": "r873623",
+   "type": "construction",
+   "note": "القربان يُقبل ثم يُرضي",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L285",
+   "a": "r875189",
+   "b": "r867113",
+   "type": "construction",
+   "note": "يسلك الطريق: 40 / 12.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
   }
  ]
 }

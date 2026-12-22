@@ -1,0 +1,81 @@
+{
+ "uid": "r872594",
+ "t": "rḏi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الإيصال إلى يد أو مكان أو حال",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "يعطي/يضع/يجعل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ما يُحيي يُعطى: خبز وهواء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "264 / 85.6؛ 115 / 44",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "من الرغيف إلى الذراع التي تعطيه",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "X8 94% ← D37",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "السببية بـrḏi̯ توازي السين",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "sꜥnḫ / ḏi̯ ꜥnḫ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "rḏi̯ وḏi̯ جذر أم اثنان",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "open",
+     "why": "",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
