@@ -1,0 +1,126 @@
+{
+ "uid": "r872033",
+ "t": "nb (كل)",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الشمول التوزيعي «كل فرد بلا استثناء»",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "كل، جميع، أيّ مع النفي، أيّ أحد، كل يوم — كلها توزيعية",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "«أيّ» تحت النفي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "242 جملة (nn/bw/tm قبلها)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "«أيّ أحد» في الشرط والتحذير",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "z nb jr.t=f… من الدولة القديمة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "rꜥw-nb ظرف «يوميًّا»",
+   "status": "doc",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "doc",
+     "why": "93320، 1050 شاهدًا",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "«الجميع» = كل وجه / بطن / مكان",
+   "status": "doc",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "doc",
+     "why": "ḥr-nb 83، bw-nb 67، ẖ.t-nb.t 17",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "text": "nb «كل» فرع من nb «سيد»",
+   "status": "rej",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "rej",
+     "why": "قبطي ⲛⲓⲙ/ⲛⲏⲃ؛ موضع متعاكس؛ مخصص الشخص 1.7% مقابل 64%",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H7",
+   "text": "«كل» توزيعي، و«التمام» tm/r-ḏr جمعي",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "nb-r-ḏr «سيد الجميع»؛ «أيّ» مع النفي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H8",
+   "text": "ما بعد السلة مطابقة نحوية لا مخصص معنى",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "X1 856، G43 49، Z2/Z7؛ مخصص الشخص 17/1011",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
