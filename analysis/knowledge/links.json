@@ -2566,6 +2566,166 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-22"
+  },
+  {
+   "id": "L254",
+   "a": "r864809",
+   "b": "r867293",
+   "type": "opposite",
+   "note": "انضمّ إليك، لا ينفصل عنك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L255",
+   "a": "r864809",
+   "b": "r864770",
+   "type": "construction",
+   "note": "mr.yt × mjni̯: 13 / 0.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L256",
+   "a": "r864809",
+   "b": "r870755",
+   "type": "construction",
+   "note": "عبور القناة: 10 / 0.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L257",
+   "a": "r864809",
+   "b": "r871526",
+   "type": "pun",
+   "note": "يحبّ لك الأتباع",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L258",
+   "a": "r864809",
+   "b": "r871586",
+   "type": "construction",
+   "note": "القنوات تُغمر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L259",
+   "a": "r875903",
+   "b": "r867257",
+   "type": "contrast",
+   "note": "معزول ≠ طاهر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L260",
+   "a": "r875903",
+   "b": "r873914",
+   "type": "contrast",
+   "note": "معزول ≠ عسير البلوغ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L261",
+   "a": "r875903",
+   "b": "r867113",
+   "type": "construction",
+   "note": "إفساح الطريق: 38 / 2.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L262",
+   "a": "r875903",
+   "b": "r864704",
+   "type": "construction",
+   "note": "طرق المبجَّلين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L263",
+   "a": "r875903",
+   "b": "r867293",
+   "type": "parallel",
+   "note": "فصل السماء عن الأرض",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L264",
+   "a": "r871586",
+   "b": "r864035",
+   "type": "root",
+   "note": "يملأ/يغمر: لفظ وعلامة واحدة",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L265",
+   "a": "r871586",
+   "b": "r864770",
+   "type": "opposite",
+   "note": "يغرق ↔ يُرسى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L266",
+   "a": "r871586",
+   "b": "r877331",
+   "type": "contrast",
+   "note": "ريح الشمال أطيب الهواء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L267",
+   "a": "r871586",
+   "b": "r872840",
+   "type": "construction",
+   "note": "القلب الغارق ينسى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L268",
+   "a": "r871586",
+   "b": "r870533",
+   "type": "opposite",
+   "note": "الجنوب أولًا ثم الشمال",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L269",
+   "a": "r871586",
+   "b": "r864371",
+   "type": "contrast",
+   "note": "jꜣḫi̯ قرين mḥi̯: ماء لا ضوء",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
   }
  ]
 }

@@ -35,7 +35,7 @@
   {
    "id": "H3",
    "text": "الدلتا كلمة أخرى",
-   "status": "form",
+   "status": "open",
    "alt": null,
    "refs": [],
    "history": [
@@ -43,6 +43,12 @@
      "session": "2026-12-22-1",
      "grade": "form",
      "why": "M15/M16",
+     "evidence": "new"
+    },
+    {
+     "session": "2026-12-22-2",
+     "grade": "open",
+     "why": "V23 في 67% من Mḥ.w بالدولة القديمة، وV22 في كل mḥ.tj: دليل العلامة سقط",
      "evidence": "new"
     }
    ]
