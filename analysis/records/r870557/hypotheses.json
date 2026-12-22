@@ -1,0 +1,66 @@
+{
+ "uid": "r870557",
+ "t": "spr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: بلوغ وجهة مقصودة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "الرسالة، البوّابة، المقرّ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الالتماس وصول إلى صاحب سلطة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "spr n؛ الفلّاح الفصيح",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "المخصّص ينتقل من القدم إلى الفم",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "form",
+     "why": "D54 ← A2",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الضلع من الجذر؟",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "open",
+     "why": "F42 صوت",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

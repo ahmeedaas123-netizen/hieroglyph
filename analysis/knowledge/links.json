@@ -3356,6 +3356,166 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-22"
+  },
+  {
+   "id": "L333",
+   "a": "r870557",
+   "b": "r870242",
+   "type": "contrast",
+   "note": "عنوان ≠ نهاية",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L334",
+   "a": "r870557",
+   "b": "r864410",
+   "type": "construction",
+   "note": "جاء ليلتمس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L335",
+   "a": "r870557",
+   "b": "r864770",
+   "type": "construction",
+   "note": "السوء لا يصل المرسى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L336",
+   "a": "r870557",
+   "b": "r871442",
+   "type": "construction",
+   "note": "الموت يصل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L337",
+   "a": "r870557",
+   "b": "r870488",
+   "type": "parallel",
+   "note": "سدّ لا سيل",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L338",
+   "a": "r870557",
+   "b": "r870536",
+   "type": "construction",
+   "note": "لا يُصدّ عن الالتماس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L339",
+   "a": "r870692",
+   "b": "r866237",
+   "type": "contrast",
+   "note": "حطّ ≠ نزول",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L340",
+   "a": "r870692",
+   "b": "r873623",
+   "type": "contrast",
+   "note": "سكون الطائر ≠ سكون الراضي",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L341",
+   "a": "r870692",
+   "b": "r871646",
+   "type": "parallel",
+   "note": "موضع الولادة",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L342",
+   "a": "r870692",
+   "b": "r873698",
+   "type": "construction",
+   "note": "جُعلًا يحطّ",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L343",
+   "a": "r874730",
+   "b": "r864770",
+   "type": "parallel",
+   "note": "لقاء البرّ = الرسوّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L344",
+   "a": "r874730",
+   "b": "r871616",
+   "type": "contrast",
+   "note": "تلاقٍ ≠ حضن",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L345",
+   "a": "r874730",
+   "b": "r873818",
+   "type": "contrast",
+   "note": "جماعة ≠ مفصل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L346",
+   "a": "r874730",
+   "b": "r867293",
+   "type": "opposite",
+   "note": "السماء والأرض: لقاء وفصل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L347",
+   "a": "r874730",
+   "b": "r877331",
+   "type": "construction",
+   "note": "النَّفَس يصل الرئة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L348",
+   "a": "r874730",
+   "b": "r870755",
+   "type": "construction",
+   "note": "من لا معدّية له",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
   }
  ]
 }
