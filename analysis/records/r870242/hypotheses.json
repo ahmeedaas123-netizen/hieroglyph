@@ -35,7 +35,7 @@
   {
    "id": "H3",
    "text": "المستقبل في الخلف",
-   "status": "inf",
+   "status": "text",
    "alt": null,
    "refs": [],
    "history": [
@@ -43,6 +43,12 @@
      "session": "2026-12-22-1",
      "grade": "inf",
      "why": "تعليم أمنمحات",
+     "evidence": "new"
+    },
+    {
+     "session": "2026-12-22-2",
+     "grade": "text",
+     "why": "ثلاث صيغ مستقلة: ẖr-ḥꜣ.t، jm.jw-ḥꜣ.t، m-ḫt",
      "evidence": "new"
     }
    ]

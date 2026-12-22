@@ -1,0 +1,81 @@
+{
+ "uid": "r872840",
+ "t": "ḥꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: المقدّمة والصدر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "الأسد والسفينة والسنة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ḥꜣ.tj العضو وjb الشعور",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "يُنزع 12% مقابل 3%؛ شرح الطبيب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "القلب «الذي في المقدّمة»",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "F4 + F34",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الماضي أمام والآتي خلف",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "ẖr-ḥꜣ.t؛ jm.jw-ḥꜣ.t؛ m-ḫt",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "أحد القلبين يُورَث والآخر يصير",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "كتاب الموتى 30",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

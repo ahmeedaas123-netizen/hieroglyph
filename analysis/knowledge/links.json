@@ -1931,6 +1931,136 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-22"
+  },
+  {
+   "id": "L194",
+   "a": "r872840",
+   "b": "r870242",
+   "type": "opposite",
+   "note": "مقدّمة ↔ مؤخرة: 21؛ الماضي أمام والآتي خلف",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L195",
+   "a": "r872840",
+   "b": "r870533",
+   "type": "contrast",
+   "note": "صدر الشيء ↔ أول الصف",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L196",
+   "a": "r872840",
+   "b": "r866021",
+   "type": "construction",
+   "note": "šdi̯ ḥꜣ.tj يُنزع العضو",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L197",
+   "a": "r872840",
+   "b": "r873698",
+   "type": "construction",
+   "note": "ḥꜣ.tj n ḫpr.w=j: كتاب الموتى 30",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L198",
+   "a": "r872840",
+   "b": "r863897",
+   "type": "compound",
+   "note": "ḥꜣ.tj-ꜥ مقدّم الذراع",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L199",
+   "a": "r867257",
+   "b": "r866594",
+   "type": "condition",
+   "note": "الطهارة شرط الدخول",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L200",
+   "a": "r867257",
+   "b": "r864107",
+   "type": "construction",
+   "note": "الـꜣḫ طاهر: 33",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L201",
+   "a": "r867257",
+   "b": "r871442",
+   "type": "contrast",
+   "note": "0 جمل من 614",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L202",
+   "a": "r867257",
+   "b": "r870521",
+   "type": "ritual",
+   "note": "ماء الإله نفسه: 20",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L203",
+   "a": "r867257",
+   "b": "r866957",
+   "type": "construction",
+   "note": "قُم لتتطهّر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L204",
+   "a": "r871214",
+   "b": "r873698",
+   "type": "construction",
+   "note": "sḫpr ḫm jw rḫ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L205",
+   "a": "r871214",
+   "b": "r866594",
+   "type": "condition",
+   "note": "معرفة الاسم تفتح الباب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
+  },
+  {
+   "id": "L206",
+   "a": "r871214",
+   "b": "r864107",
+   "type": "construction",
+   "note": "ꜣḫ jqr rḫ rʾ=f",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-22"
   }
  ]
 }
