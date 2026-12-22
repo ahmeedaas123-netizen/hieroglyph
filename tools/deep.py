@@ -12,7 +12,11 @@ for uid in sorted(os.listdir(os.path.join(A, 'records'))):
     md = re.sub(r'^> آخر تحديث:.*\n+', '', md, flags=re.M)          # تفاصيل داخلية
     log = json.load(open(os.path.join(A, 'records', uid, 'log.json'))) if os.path.exists(os.path.join(A, 'records', uid, 'log.json')) else {'sessions': []}
     u = WL[uid]
-    out['units'][uid] = {'t': u['t'], 'h': u['h'], 'updated': (log['sessions'][-1]['date'] if log['sessions'] else ''), 'n': len(log['sessions']), 'md': md}
+    m = re.search(r'<!-- عرض -->(.*?)<!-- /عرض -->', md, flags=re.S)
+    reader = m.group(1).strip() if m else ''
+    detail = (md[:m.start()] + md[m.end():]) if m else md
+    detail = re.sub(r'^# .*\n', '', detail, count=1, flags=re.M)
+    out['units'][uid] = {'t': u['t'], 'h': u['h'], 'updated': (log['sessions'][-1]['date'] if log['sessions'] else ''), 'n': len(log['sessions']), 'reader': reader, 'md': detail}
     for m in u['members']: out['map'][m] = uid
 json.dump(out, open(os.path.join(H, 'deep.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 print(len(out['units']), 'وحدة،', len(out['map']), 'كلمة مربوطة')
