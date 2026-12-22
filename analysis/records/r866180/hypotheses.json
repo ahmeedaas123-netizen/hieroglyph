@@ -1,0 +1,192 @@
+{
+ "uid": "r866180",
+ "t": "ḥr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الوجه = جهة المواجهة؛ العلوّ فرع عبر «على»",
+   "status": "inf+",
+   "alt": "نواة مركّبة «وجه + علوّ»",
+   "refs": [],
+   "history": [
+    {
+     "session": "analyses.json (قديم)",
+     "grade": "weak",
+     "why": "التحليل المختصر القديم",
+     "evidence": "old"
+    },
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "كل كلمات العلوّ بصيغة النسبة ḥr.j «الذي على»؛ الصورة D2 تكتب الوجه والحرف",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الوجه ← الانتباه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "70% مضاف؛ rdi ḥr r (37)؛ Aufmerksamkeit",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الوجه ← حرف الجر «على»",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf+",
+     "why": "D2 للاثنين؛ نمط عضو ← حرف (tp، ḥꜣ.t)؛ جذر واحد في TLA",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "«على» + فعل = «بينما يفعل»",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "31% أفعال بعد الحرف؛ ḥr ḏd 411؛ TLA 107529",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "«على» ← بسبب/بخصوص",
+   "status": "doc",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "doc",
+     "why": "TLA 400092، 107530",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "text": "فوق ← الرئيس، والسماء: الرتبة = علوّ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "text",
+     "why": "N1 في 18/24 من كتابات الرئيس و23/31 من السماء",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H7",
+   "text": "فوق ← «عدا/فضلًا عن» ḥr.w",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "inf",
+     "why": "109000، الدولة الحديثة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H8",
+   "text": "الوجه ← الناس ḥr.w، ḥr-nb",
+   "status": "doc",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "doc",
+     "why": "107760؛ ḥr-nb 83",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H9",
+   "text": "ḥr + عضو جسد = ظروف (ḥr-tp، ḥr-ꜥ.wj، ḥr-sꜣ، ḥr-jb، ḥr-gs)",
+   "status": "doc",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "doc",
+     "why": "مداخل TLA",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H10",
+   "text": "الحبل، المقبرة، اللازورد، الكعك، النسيج: خارج النواة",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "لا رابط في السياقات؛ المقبرة ربما «العُلوية»",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H11",
+   "text": "حورس Ḥr.w من «الوجه» أو «العالي»",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "open",
+     "why": "TLA يفصله؛ يكتب بالصقر G5",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H12",
+   "text": "nḥr «يشبه» = «يكون وجهًا لوجه»",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-22-1",
+     "grade": "hyp",
+     "why": "5 شواهد من الدولة القديمة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
