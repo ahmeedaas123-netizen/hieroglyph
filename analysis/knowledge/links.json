@@ -3866,6 +3866,176 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L384",
+   "a": "r870728",
+   "b": "r870488",
+   "type": "opposite",
+   "note": "الكذب والماعت: 26 / 0.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L385",
+   "a": "r870728",
+   "b": "r864728",
+   "type": "contrast",
+   "note": "يؤسّس ≠ يثبّت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L386",
+   "a": "r870728",
+   "b": "r870593",
+   "type": "opposite",
+   "note": "المؤسَّس لا يُدمَّر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L387",
+   "a": "r870728",
+   "b": "r878120",
+   "type": "construction",
+   "note": "آمون أسّس البلاد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L388",
+   "a": "r870728",
+   "b": "r870692",
+   "type": "construction",
+   "note": "الشبكة والحطّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L389",
+   "a": "r870728",
+   "b": "r863291",
+   "type": "construction",
+   "note": "أكاذيب طويلة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L390",
+   "a": "r863999",
+   "b": "r873815",
+   "type": "contrast",
+   "note": "يحمل ≠ ينهض",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L391",
+   "a": "r863999",
+   "b": "r870488",
+   "type": "construction",
+   "note": "يزن الماعت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L392",
+   "a": "r863999",
+   "b": "r877331",
+   "type": "construction",
+   "note": "يحمل الريح",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L393",
+   "a": "r863999",
+   "b": "r863897",
+   "type": "construction",
+   "note": "الذراع تحمل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L394",
+   "a": "r863999",
+   "b": "r866180",
+   "type": "construction",
+   "note": "ارفع وجهك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L395",
+   "a": "r863999",
+   "b": "r871646",
+   "type": "construction",
+   "note": "حملتك فاحملها",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L396",
+   "a": "r863999",
+   "b": "r870665",
+   "type": "construction",
+   "note": "الكفّة تحمل",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L397",
+   "a": "r863999",
+   "b": "r863291",
+   "type": "parallel",
+   "note": "F40 في الهيبة",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L398",
+   "a": "r864503",
+   "b": "r872528",
+   "type": "contrast",
+   "note": "سند ≠ دوام",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L399",
+   "a": "r864503",
+   "b": "r871616",
+   "type": "construction",
+   "note": "اجتمعوا في أون",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L400",
+   "a": "r864503",
+   "b": "r867293",
+   "type": "construction",
+   "note": "القضاء في أون",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

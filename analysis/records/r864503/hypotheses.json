@@ -1,0 +1,66 @@
+{
+ "uid": "r864503",
+ "t": "jwn",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: القائم الذي يحمل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "السماء، الأنف، العائلة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الكاتب يجانس أون بـ«يجتمع»",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "jwn.n=ṯn … m Jwn.w",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "أون وحدها مدينة القضاء",
+   "status": "rej",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "rej",
+     "why": "أبيدوس 12 / 1.1؛ بوصير 17 / 1.4",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "يجتمع واللون من الجذر؟",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "كتابة أخرى",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
