@@ -9706,6 +9706,116 @@
    "status": "hyp",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L968",
+   "a": "r866183",
+   "b": "r870728",
+   "type": "construction",
+   "note": "ينصب الفخّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L969",
+   "a": "r866183",
+   "b": "r870611",
+   "type": "construction",
+   "note": "مفتوح البطن",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L970",
+   "a": "r866183",
+   "b": "r867224",
+   "type": "contrast",
+   "note": "يشقّ ≠ يفتح",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L971",
+   "a": "r868787",
+   "b": "r864881",
+   "type": "construction",
+   "note": "15 / 0.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L972",
+   "a": "r868787",
+   "b": "r874604",
+   "type": "construction",
+   "note": "10 / 3.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L973",
+   "a": "r868787",
+   "b": "r865772",
+   "type": "parallel",
+   "note": "ناصران للأب",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L974",
+   "a": "r868787",
+   "b": "r866186",
+   "type": "contrast",
+   "note": "29 / 11.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L975",
+   "a": "r868991",
+   "b": "r873854",
+   "type": "opposite",
+   "note": "الأسود والصافية",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L976",
+   "a": "r868991",
+   "b": "r866222",
+   "type": "construction",
+   "note": "27 / 3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L977",
+   "a": "r868991",
+   "b": "r871115",
+   "type": "construction",
+   "note": "لن يُبهر وجه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L978",
+   "a": "r868991",
+   "b": "r871811",
+   "type": "contrast",
+   "note": "صفاء ≠ بريق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
