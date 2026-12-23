@@ -1,0 +1,66 @@
+{
+ "uid": "r867041",
+ "t": "ꜥqꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: على الخطّ لا يميل",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الميزان واللسان",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "mꜣꜥ الحق وꜥqꜣ الأداة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "المقارنة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الحاجة تُميل الميزان",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "مريكارع",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الحبل والاستقامة",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "V1",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

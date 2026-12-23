@@ -8626,6 +8626,126 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L860",
+   "a": "r876464",
+   "b": "r875849",
+   "type": "parallel",
+   "note": "الأخ والاثنان",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L861",
+   "a": "r876464",
+   "b": "r871526",
+   "type": "construction",
+   "note": "24 / 11.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L862",
+   "a": "r876464",
+   "b": "r874604",
+   "type": "contrast",
+   "note": "بجانبك ≠ بعدك",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L863",
+   "a": "r876464",
+   "b": "r867293",
+   "type": "construction",
+   "note": "يفصل بين الاثنين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L864",
+   "a": "r867041",
+   "b": "r870488",
+   "type": "contrast",
+   "note": "أداة ≠ حقّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L865",
+   "a": "r867041",
+   "b": "r870530",
+   "type": "construction",
+   "note": "الشاقول",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L866",
+   "a": "r867041",
+   "b": "r873296",
+   "type": "construction",
+   "note": "يقوّم الخشب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L867",
+   "a": "r867041",
+   "b": "r870755",
+   "type": "construction",
+   "note": "معدّ مرتشٍ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L868",
+   "a": "r870479",
+   "b": "r871868",
+   "type": "contrast",
+   "note": "يُشرب ≠ يخرج منه",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L869",
+   "a": "r870479",
+   "b": "r866057",
+   "type": "construction",
+   "note": "8 / 2.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L870",
+   "a": "r870479",
+   "b": "r873893",
+   "type": "construction",
+   "note": "6 / 0.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L871",
+   "a": "r870479",
+   "b": "r867257",
+   "type": "construction",
+   "note": "44 / 9.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
