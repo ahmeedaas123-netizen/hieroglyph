@@ -1,0 +1,66 @@
+{
+ "uid": "r873284",
+ "t": "ḥʾm",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: امرأة من داخل بيت",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الأولاد 20 (1.7)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "وصايا بتاح حتب للزوج",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "تعليم من الوسطى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "لأُحيي اسمك على الأرض",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "رثاء أوزير",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "علامة البئر تحمل معنى",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "لا نصّ يشرح",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
