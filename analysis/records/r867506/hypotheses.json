@@ -1,0 +1,66 @@
+{
+ "uid": "r867506",
+ "t": "wḫꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: فراغ يمشي صاحبه ليملأه",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "يجد 6 (2.4) والساقان",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "أربع سنوات من أجل قلب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "قصّة الأخوين",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "أعمى يبحث عن عينيه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "رسالة إلى ابنه",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الرسالة طلب مكتوب",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "الحروف وحدها",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

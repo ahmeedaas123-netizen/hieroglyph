@@ -1,0 +1,66 @@
+{
+ "uid": "r864137",
+ "t": "ꜣs",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: اندفاع يصل قبل أن تستعدّ له",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "الماء والعطش والقلب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "العطش والشيخوخة أدركا سنوحي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "نسخ سنوحي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "لم أكن متسرّع القلب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "محاكمة الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "إسراع البول",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "وصفة واحدة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
