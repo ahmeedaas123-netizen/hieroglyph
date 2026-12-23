@@ -1,0 +1,66 @@
+{
+ "uid": "r877442",
+ "t": "ṯnw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: أن يصير للكثرة رقم",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "السنة 15 (0.9)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "معدود حتى إنك موجود",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "لا يُعرف عدده",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نعمة ومجزرة ورعب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "«كلّ» من عدّ الصفّ",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "كل سنة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

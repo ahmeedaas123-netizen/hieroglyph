@@ -16776,6 +16776,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1675",
+   "a": "r877442",
+   "b": "r864632",
+   "type": "contrast",
+   "note": "فعلان في جملة واحدة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1676",
+   "a": "r877442",
+   "b": "r873563",
+   "type": "contrast",
+   "note": "البقر / الدفتر",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1677",
+   "a": "r877442",
+   "b": "r877682",
+   "type": "construction",
+   "note": "عدّ الأصابع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1678",
+   "a": "r874985",
+   "b": "r870569",
+   "type": "construction",
+   "note": "قلب يتبع النوم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1679",
+   "a": "r874985",
+   "b": "r864341",
+   "type": "construction",
+   "note": "بدأت تشيخ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1680",
+   "a": "r874985",
+   "b": "r872357",
+   "type": "construction",
+   "note": "أول ملك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1681",
+   "a": "r874985",
+   "b": "r874694",
+   "type": "construction",
+   "note": "المرّة الأولى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1682",
+   "a": "r867176",
+   "b": "r868913",
+   "type": "construction",
+   "note": "29 / 0.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1683",
+   "a": "r867176",
+   "b": "r875876",
+   "type": "construction",
+   "note": "22 / 0.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1684",
+   "a": "r867176",
+   "b": "r873809",
+   "type": "contrast",
+   "note": "متمكّن 0 / 3.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1685",
+   "a": "r867176",
+   "b": "r874565",
+   "type": "construction",
+   "note": "أمير خاتي يبجّل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

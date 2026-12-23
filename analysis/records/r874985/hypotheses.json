@@ -1,0 +1,66 @@
+{
+ "uid": "r874985",
+ "t": "šꜣꜥ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: أول مرّة لفعل بعينه",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "يفعل 24 (7.5)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "رع بدأ الحكم قبل رفع شو",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "بدأ قلبي يتبع نومي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "تعليم أمنمحات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "«حتى» من «ابتداءً إلى»",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "المسافات",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
