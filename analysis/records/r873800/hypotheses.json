@@ -1,0 +1,66 @@
+{
+ "uid": "r873800",
+ "t": "ḏnd",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: غضب يخرج من صاحبه ويصيب",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "يُحمى منه ويُسلَّم إليه",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "قلبه يبتلعه الغضب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "كتاب طبّي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "عرف العبارات التي تُغضب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "سيرة من الوسطى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "لماذا الظبي",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "لا نصّ يشرح",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
