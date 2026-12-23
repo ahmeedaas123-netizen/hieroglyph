@@ -1,0 +1,66 @@
+{
+ "uid": "r864152",
+ "t": "jns",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: حمرة خرجت من جسد حيّ ثم لُبست",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "الأهرام والرقى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "عقدة قماش أحمر على الساق",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "رقية طبّية",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "dšr يهدّد وjns يُلبس",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "العين 10 / 1",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الدم أم الصبغة أولًا",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "الأهرام فيها الاثنان",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

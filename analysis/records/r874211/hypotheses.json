@@ -1,0 +1,66 @@
+{
+ "uid": "r874211",
+ "t": "ḫmn",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "المدينة سُمّيت من الثمانية",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "تفسير مصري صريح",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "كرة ولوتس وطفل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "كتاب الأساطير",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الآباء يعبدون الابن",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "التسبيح 6 (0.3)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "لماذا ثمانية",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "لا نصّ يذكر الجهات",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

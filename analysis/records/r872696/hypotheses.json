@@ -1,0 +1,66 @@
+{
+ "uid": "r872696",
+ "t": "hd",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يدفع بجسمه حتى يخلي المكان",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "المراعي والحدّ والصحراء",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الهرب اقتحم سنوحي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "سنوحي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "جياع المجا رُدّوا في يومهم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "رسالة حصن",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "مباراة طبل",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp-",
+     "why": "سياق لوحة إم حاب",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

@@ -18226,6 +18226,116 @@
    "status": "hyp",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1820",
+   "a": "r872696",
+   "b": "r864098",
+   "type": "contrast",
+   "note": "بلد أجنبي 17 (1.0) / 13 (6.0)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1821",
+   "a": "r872696",
+   "b": "r873782",
+   "type": "construction",
+   "note": "المجا رُدّوا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1822",
+   "a": "r872696",
+   "b": "r875828",
+   "type": "contrast",
+   "note": "يعبر الحدّ / يحرّكه",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1823",
+   "a": "r872696",
+   "b": "r871415",
+   "type": "construction",
+   "note": "وحده بلا جيش",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1824",
+   "a": "r864152",
+   "b": "r875894",
+   "type": "parallel",
+   "note": "أحمر إيزيس ودم نفتيس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1825",
+   "a": "r864152",
+   "b": "r873818",
+   "type": "construction",
+   "note": "عقدة على الساق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1826",
+   "a": "r864152",
+   "b": "r867395",
+   "type": "construction",
+   "note": "شريط قماش أحمر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1827",
+   "a": "r874211",
+   "b": "r870338",
+   "type": "contrast",
+   "note": "عائلة / أزواج",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1828",
+   "a": "r874211",
+   "b": "r873809",
+   "type": "construction",
+   "note": "يسبّحون رع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1829",
+   "a": "r874211",
+   "b": "r867257",
+   "type": "construction",
+   "note": "ثماني جرار",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1830",
+   "a": "r874211",
+   "b": "r872912",
+   "type": "form",
+   "note": "حوح وحوحت",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
