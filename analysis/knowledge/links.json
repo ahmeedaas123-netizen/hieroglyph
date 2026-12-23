@@ -7626,6 +7626,126 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L760",
+   "a": "r874808",
+   "b": "r866021",
+   "type": "construction",
+   "note": "13 / 2.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L761",
+   "a": "r874808",
+   "b": "r873914",
+   "type": "construction",
+   "note": "7 / 0.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L762",
+   "a": "r874808",
+   "b": "r871214",
+   "type": "construction",
+   "note": "24 / 6.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L763",
+   "a": "r874808",
+   "b": "r876239",
+   "type": "construction",
+   "note": "9 / 1.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L764",
+   "a": "r874808",
+   "b": "r864107",
+   "type": "construction",
+   "note": "لفافة أنفع من لوحة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L765",
+   "a": "r874808",
+   "b": "r877682",
+   "type": "construction",
+   "note": "8 / 1.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L766",
+   "a": "r868916",
+   "b": "r878120",
+   "type": "construction",
+   "note": "يعزق الأرض",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L767",
+   "a": "r871622",
+   "b": "r868913",
+   "type": "construction",
+   "note": "51 / 3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L768",
+   "a": "r871622",
+   "b": "r873935",
+   "type": "construction",
+   "note": "6 / 0.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L769",
+   "a": "r871622",
+   "b": "r864728",
+   "type": "construction",
+   "note": "10 / 1.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L770",
+   "a": "r871622",
+   "b": "r867194",
+   "type": "contrast",
+   "note": "نضارة ≠ دوام",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L771",
+   "a": "r871622",
+   "b": "r865883",
+   "type": "contrast",
+   "note": "يُخضع ≠ يُنعّم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
