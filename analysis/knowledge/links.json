@@ -7976,6 +7976,136 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L795",
+   "a": "r871325",
+   "b": "r870290",
+   "type": "contrast",
+   "note": "خلف ≠ سماء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L796",
+   "a": "r871325",
+   "b": "r875102",
+   "type": "contrast",
+   "note": "حركة ≠ طوق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L797",
+   "a": "r871325",
+   "b": "r870590",
+   "type": "construction",
+   "note": "22 / 0.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L798",
+   "a": "r871325",
+   "b": "r864548",
+   "type": "construction",
+   "note": "قلبك مثقال",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L799",
+   "a": "r866006",
+   "b": "r874808",
+   "type": "contrast",
+   "note": "تصل ≠ تُتلى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L800",
+   "a": "r866006",
+   "b": "r870557",
+   "type": "construction",
+   "note": "62 / 3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L801",
+   "a": "r866006",
+   "b": "r872006",
+   "type": "contrast",
+   "note": "تُرى ≠ تُحَسّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L802",
+   "a": "r866006",
+   "b": "r868856",
+   "type": "contrast",
+   "note": "يذبح ≠ يفصل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L803",
+   "a": "r875849",
+   "b": "r864548",
+   "type": "construction",
+   "note": "لم يكن رفيقي إلا قلبي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L804",
+   "a": "r875849",
+   "b": "r868856",
+   "type": "construction",
+   "note": "6 / 0.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L805",
+   "a": "r875849",
+   "b": "r867293",
+   "type": "construction",
+   "note": "10 / 0.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L806",
+   "a": "r875849",
+   "b": "r867248",
+   "type": "construction",
+   "note": "29 / 2.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L807",
+   "a": "r875849",
+   "b": "r871781",
+   "type": "opposite",
+   "note": "قرب ≠ مسافة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
