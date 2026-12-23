@@ -1,0 +1,36 @@
+{
+ "uid": "r875687",
+ "t": "kꜣp",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يلفّ بغطاء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الشجرة والكمين والسقف",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الدخان غطاء",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "لفظ وعلامة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
