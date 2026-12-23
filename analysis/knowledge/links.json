@@ -7506,6 +7506,126 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L748",
+   "a": "r865793",
+   "b": "r866216",
+   "type": "contrast",
+   "note": "bjn ضدّ nfr: 20 / 4.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L749",
+   "a": "r865793",
+   "b": "r872228",
+   "type": "construction",
+   "note": "31 / 2.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L750",
+   "a": "r865793",
+   "b": "r873665",
+   "type": "construction",
+   "note": "18 / 1.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L751",
+   "a": "r865793",
+   "b": "r864548",
+   "type": "construction",
+   "note": "قلب حزين",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L752",
+   "a": "r877643",
+   "b": "r866672",
+   "type": "contrast",
+   "note": "جسد ≠ بداية",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L753",
+   "a": "r877643",
+   "b": "r868856",
+   "type": "construction",
+   "note": "12 / 1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L754",
+   "a": "r877643",
+   "b": "r871442",
+   "type": "construction",
+   "note": "17 / 2.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L755",
+   "a": "r873296",
+   "b": "r873818",
+   "type": "construction",
+   "note": "رأس مقطوع يُلحق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L756",
+   "a": "r873296",
+   "b": "r871214",
+   "type": "construction",
+   "note": "10 / 2.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L757",
+   "a": "r873296",
+   "b": "r875804",
+   "type": "construction",
+   "note": "حدّ البراعة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L758",
+   "a": "r873296",
+   "b": "r866039",
+   "type": "contrast",
+   "note": "يُقيم ≠ يُتقن",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L759",
+   "a": "r865793",
+   "b": "r873296",
+   "type": "construction",
+   "note": "الفلّاح يصف الموظفين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
