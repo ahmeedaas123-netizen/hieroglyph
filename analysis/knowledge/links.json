@@ -13476,6 +13476,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1345",
+   "a": "r873953",
+   "b": "r870662",
+   "type": "contrast",
+   "note": "قوّة ≠ عهدة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1346",
+   "a": "r873953",
+   "b": "r871646",
+   "type": "contrast",
+   "note": "نسب ≠ إعالة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1347",
+   "a": "r873953",
+   "b": "r864515",
+   "type": "construction",
+   "note": "الحامل بثلاثة أطفال",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1348",
+   "a": "r871523",
+   "b": "r878225",
+   "type": "construction",
+   "note": "27 / 8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1349",
+   "a": "r871523",
+   "b": "r875870",
+   "type": "opposite",
+   "note": "شفاء مريض",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1350",
+   "a": "r871523",
+   "b": "r871442",
+   "type": "construction",
+   "note": "الموت شفاء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1351",
+   "a": "r871523",
+   "b": "r871004",
+   "type": "construction",
+   "note": "بكى من الألم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1352",
+   "a": "r866204",
+   "b": "r865805",
+   "type": "construction",
+   "note": "25 / 4.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1353",
+   "a": "r866204",
+   "b": "r866222",
+   "type": "construction",
+   "note": "68 / 16.5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1354",
+   "a": "r866204",
+   "b": "r871829",
+   "type": "construction",
+   "note": "مغموس في العسل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1355",
+   "a": "r866204",
+   "b": "r871526",
+   "type": "construction",
+   "note": "كالدهن بالعسل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
