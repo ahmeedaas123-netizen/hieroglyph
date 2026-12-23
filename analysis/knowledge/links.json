@@ -6476,6 +6476,156 @@
    "status": "inf+",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L645",
+   "a": "r869537",
+   "b": "r866222",
+   "type": "contrast",
+   "note": "حلاوة الشيء ≠ راحة القلب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L646",
+   "a": "r869537",
+   "b": "r871526",
+   "type": "construction",
+   "note": "bnj mrw.t: 14 / 0.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L647",
+   "a": "r869537",
+   "b": "r867194",
+   "type": "construction",
+   "note": "التمر الطازج: 25 / 2.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L648",
+   "a": "r871469",
+   "b": "r871442",
+   "type": "construction",
+   "note": "ينجو من الموت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L649",
+   "a": "r871469",
+   "b": "r877331",
+   "type": "construction",
+   "note": "الهواء من الجمّيزة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L650",
+   "a": "r871469",
+   "b": "r873893",
+   "type": "construction",
+   "note": "جمّيزة تبرّد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L651",
+   "a": "r871469",
+   "b": "r873665",
+   "type": "parallel",
+   "note": "يظلّل ≠ يحيط",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L652",
+   "a": "r871469",
+   "b": "r871616",
+   "type": "construction",
+   "note": "تحتضن الإله",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L653",
+   "a": "r876761",
+   "b": "r870482",
+   "type": "contrast",
+   "note": "55 / 17.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L654",
+   "a": "r876761",
+   "b": "r866186",
+   "type": "construction",
+   "note": "157 / 58.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L655",
+   "a": "r876761",
+   "b": "r874304",
+   "type": "construction",
+   "note": "61 / 3.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L656",
+   "a": "r876761",
+   "b": "r868856",
+   "type": "construction",
+   "note": "يسمع ثم يقطع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L657",
+   "a": "r876761",
+   "b": "r866594",
+   "type": "construction",
+   "note": "السمع يدخل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L658",
+   "a": "r876761",
+   "b": "r876239",
+   "type": "construction",
+   "note": "التعليم يُسمع: 11 / 1.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L659",
+   "a": "r869537",
+   "b": "r871469",
+   "type": "construction",
+   "note": "ملجأ عذب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

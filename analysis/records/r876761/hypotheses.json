@@ -1,0 +1,51 @@
+{
+ "uid": "r876761",
+ "t": "sḏm",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يدخل الكلام فيغيّر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "بتاح حتب والفلاح",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الخادم والقاضي لفظ واحد",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "يصير المطيع سامعًا",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الرسالة تُسمع",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf+",
+     "why": "hꜣb 62 / 13.4",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

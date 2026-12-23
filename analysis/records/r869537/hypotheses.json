@@ -1,0 +1,36 @@
+{
+ "uid": "r869537",
+ "t": "bnj",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: حلاوة الشيء نفسه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "bnj ≠ nḏm",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "التمر والحلو لفظ واحد",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "M30",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
