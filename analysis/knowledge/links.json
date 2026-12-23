@@ -9016,6 +9016,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L899",
+   "a": "r868874",
+   "b": "r872594",
+   "type": "contrast",
+   "note": "يدفع ≠ يعطي",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L900",
+   "a": "r868874",
+   "b": "r867164",
+   "type": "contrast",
+   "note": "يغلب ≠ يبقى",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L901",
+   "a": "r868874",
+   "b": "r872006",
+   "type": "construction",
+   "note": "أضع خوفي فيه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L902",
+   "a": "r865043",
+   "b": "r864632",
+   "type": "parallel",
+   "note": "عادّ القلوب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L903",
+   "a": "r865043",
+   "b": "r867188",
+   "type": "construction",
+   "note": "بين يدي أنوبيس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L904",
+   "a": "r865043",
+   "b": "r867257",
+   "type": "construction",
+   "note": "14 / 6.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L905",
+   "a": "r871196",
+   "b": "r864317",
+   "type": "construction",
+   "note": "من عيني",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L906",
+   "a": "r871196",
+   "b": "r870521",
+   "type": "construction",
+   "note": "183 / 44.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L907",
+   "a": "r871196",
+   "b": "r866039",
+   "type": "construction",
+   "note": "32 / 5.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L908",
+   "a": "r871196",
+   "b": "r871442",
+   "type": "construction",
+   "note": "40 / 7.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L909",
+   "a": "r871196",
+   "b": "r867386",
+   "type": "construction",
+   "note": "يأكل البشر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
