@@ -18336,6 +18336,116 @@
    "status": "hyp",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1831",
+   "a": "r863312",
+   "b": "r866090",
+   "type": "construction",
+   "note": "6 / 0.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1832",
+   "a": "r863312",
+   "b": "r865898",
+   "type": "contrast",
+   "note": "يسكن / يقف",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1833",
+   "a": "r863312",
+   "b": "r873836",
+   "type": "contrast",
+   "note": "تمّ / انقطع",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1834",
+   "a": "r863312",
+   "b": "r867386",
+   "type": "opposite",
+   "note": "أربعة أيام بلا خبز",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1835",
+   "a": "r871556",
+   "b": "r872036",
+   "type": "contrast",
+   "note": "يصوغ / ينهي",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1836",
+   "a": "r871556",
+   "b": "r870314",
+   "type": "contrast",
+   "note": "قدر / بطن الغاضب",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1837",
+   "a": "r871556",
+   "b": "r872870",
+   "type": "construction",
+   "note": "عيد الإيقاد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1838",
+   "a": "r867500",
+   "b": "r864503",
+   "type": "contrast",
+   "note": "قائم / صفّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1839",
+   "a": "r867500",
+   "b": "r868856",
+   "type": "construction",
+   "note": "مكتب الوزير يبتّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1840",
+   "a": "r867500",
+   "b": "r871829",
+   "type": "construction",
+   "note": "قاعة الحقيقة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1841",
+   "a": "r867500",
+   "b": "r864863",
+   "type": "construction",
+   "note": "6 / 0.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }

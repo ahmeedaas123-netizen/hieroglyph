@@ -1,0 +1,66 @@
+{
+ "uid": "r867500",
+ "t": "wḫꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: سقف على أعمدة",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "مكتب وعمود بلا نصّ يربطهما",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الوثيقة بين مكتبين",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "اللوحة القانونية",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "فتح المكاتب خراب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "إيبوير",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ḫꜣ وwḫꜣ",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "اللفظ فقط",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

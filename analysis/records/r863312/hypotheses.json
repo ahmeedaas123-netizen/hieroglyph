@@ -1,0 +1,66 @@
+{
+ "uid": "r863312",
+ "t": "jꜣb",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: فراغ ينفتح بين متّصلين",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "كفّ وفراق ومكث",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "كلمة تعيش في النفي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "nn 30 (3.3)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "صوم خدّام أبيس",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "لوحات السرابيوم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "يتوقّف ويشتاق",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "كتابة مختلطة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
