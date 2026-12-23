@@ -11496,6 +11496,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1147",
+   "a": "r864863",
+   "b": "r873629",
+   "type": "contrast",
+   "note": "خارج ≠ داخل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1148",
+   "a": "r864863",
+   "b": "r867281",
+   "type": "construction",
+   "note": "25 / 2.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1149",
+   "a": "r864863",
+   "b": "r864272",
+   "type": "contrast",
+   "note": "وصول ≠ أخذ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1150",
+   "a": "r876206",
+   "b": "r864107",
+   "type": "construction",
+   "note": "11 / 1.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1151",
+   "a": "r876206",
+   "b": "r873827",
+   "type": "parallel",
+   "note": "صورة كاملة، مومياء نبيلة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1152",
+   "a": "r876206",
+   "b": "r864704",
+   "type": "contrast",
+   "note": "علاقة ≠ شارة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1153",
+   "a": "r876206",
+   "b": "r867188",
+   "type": "construction",
+   "note": "لفّت النساء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1154",
+   "a": "r865976",
+   "b": "r865883",
+   "type": "contrast",
+   "note": "ضرب ≠ قتل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1155",
+   "a": "r865976",
+   "b": "r871676",
+   "type": "contrast",
+   "note": "أسير ≠ قتيل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1156",
+   "a": "r865976",
+   "b": "r871442",
+   "type": "construction",
+   "note": "ستموت بسببه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1157",
+   "a": "r865976",
+   "b": "r874052",
+   "type": "construction",
+   "note": "14 / 1.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
