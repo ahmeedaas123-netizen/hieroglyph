@@ -7746,6 +7746,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L772",
+   "a": "r878225",
+   "b": "r865793",
+   "type": "construction",
+   "note": "40 / 5.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L773",
+   "a": "r878225",
+   "b": "r870536",
+   "type": "contrast",
+   "note": "يُخرج ≠ يردّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L774",
+   "a": "r878225",
+   "b": "r871442",
+   "type": "construction",
+   "note": "29 / 7.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L775",
+   "a": "r878225",
+   "b": "r872702",
+   "type": "parallel",
+   "note": "sḥri̯ مع الشرّ: 9 / 0.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L776",
+   "a": "r871781",
+   "b": "r867257",
+   "type": "contrast",
+   "note": "يتجنّب ≠ يغسل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L777",
+   "a": "r871781",
+   "b": "r870521",
+   "type": "construction",
+   "note": "18 / 7.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L778",
+   "a": "r871781",
+   "b": "r872006",
+   "type": "contrast",
+   "note": "تُختار ≠ تقع عليك",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L779",
+   "a": "r873563",
+   "b": "r864632",
+   "type": "contrast",
+   "note": "القلوب ≠ العمل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L780",
+   "a": "r873563",
+   "b": "r870530",
+   "type": "construction",
+   "note": "7 / 0.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L781",
+   "a": "r873563",
+   "b": "r874808",
+   "type": "construction",
+   "note": "5 / 1.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L782",
+   "a": "r873563",
+   "b": "r868856",
+   "type": "parallel",
+   "note": "قطع ← عدل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
