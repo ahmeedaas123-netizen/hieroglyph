@@ -11936,6 +11936,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1191",
+   "a": "r875303",
+   "b": "r865772",
+   "type": "contrast",
+   "note": "مشورة ≠ تحقيق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1192",
+   "a": "r875303",
+   "b": "r875102",
+   "type": "parallel",
+   "note": "حبل الإحاطة",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1193",
+   "a": "r875303",
+   "b": "r873575",
+   "type": "construction",
+   "note": "سحرت بسحرها",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1194",
+   "a": "r875516",
+   "b": "r871214",
+   "type": "contrast",
+   "note": "اسم ≠ خبرة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1195",
+   "a": "r875516",
+   "b": "r873296",
+   "type": "contrast",
+   "note": "ذراع ≠ كاتب",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1196",
+   "a": "r875516",
+   "b": "r874808",
+   "type": "construction",
+   "note": "17 / 1.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1197",
+   "a": "r875516",
+   "b": "r866027",
+   "type": "contrast",
+   "note": "حكم ≠ تجربة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1198",
+   "a": "r870575",
+   "b": "r875867",
+   "type": "construction",
+   "note": "السكاكين حادة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1199",
+   "a": "r870575",
+   "b": "r866006",
+   "type": "construction",
+   "note": "يد مافدت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1200",
+   "a": "r870575",
+   "b": "r867170",
+   "type": "construction",
+   "note": "واهب الريح",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1201",
+   "a": "r870575",
+   "b": "r865883",
+   "type": "contrast",
+   "note": "ضرب ≠ قطع",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
