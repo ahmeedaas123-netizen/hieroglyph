@@ -1,0 +1,66 @@
+{
+ "uid": "r877037",
+ "t": "dm",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: حدّ ينفذ",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "السكين والاسم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "كلامك أحدّ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "بقصد أن تُنطق أسماؤهم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نصّ الحكماء",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "كلمة أم كلمتان",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "الجوار يفصل",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

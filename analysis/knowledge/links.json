@@ -15016,6 +15016,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1499",
+   "a": "r868946",
+   "b": "r867386",
+   "type": "construction",
+   "note": "23 / 1.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1500",
+   "a": "r868946",
+   "b": "r870728",
+   "type": "construction",
+   "note": "12 / 0.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1501",
+   "a": "r868946",
+   "b": "r866642",
+   "type": "contrast",
+   "note": "نجس / محرَّم",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1502",
+   "a": "r872129",
+   "b": "r864056",
+   "type": "contrast",
+   "note": "مظلوم / وحيد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1503",
+   "a": "r872129",
+   "b": "r871853",
+   "type": "construction",
+   "note": "وزير الفقير",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1504",
+   "a": "r872129",
+   "b": "r864059",
+   "type": "construction",
+   "note": "كل إنسان يتيم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1505",
+   "a": "r872129",
+   "b": "r872762",
+   "type": "opposite",
+   "note": "خادم / حرّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1506",
+   "a": "r877037",
+   "b": "r870698",
+   "type": "contrast",
+   "note": "قلب / فم",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1507",
+   "a": "r877037",
+   "b": "r870575",
+   "type": "construction",
+   "note": "9 / 0.1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1508",
+   "a": "r877037",
+   "b": "r874808",
+   "type": "construction",
+   "note": "يُنطق بسبب لفائفهم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1509",
+   "a": "r877037",
+   "b": "r866186",
+   "type": "contrast",
+   "note": "أي قول / الاسم",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
