@@ -1,0 +1,66 @@
+{
+ "uid": "r864275",
+ "t": "ꜥḏ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: كامل لم ينقص",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "السلامة والشحم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ما أسوأ أنك أتيت سالمًا معافى",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "رسالة من الوسطى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "سالمًا معافى لمن يبلغ الغرب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نشيد من الحديثة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ꜥḏ شحم وmrḥ.t زيت",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "البقر والدهن",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

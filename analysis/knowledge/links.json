@@ -15676,6 +15676,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1565",
+   "a": "r864275",
+   "b": "r868859",
+   "type": "construction",
+   "note": "42 / 1.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1566",
+   "a": "r864275",
+   "b": "r864410",
+   "type": "construction",
+   "note": "أتيت سالمًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1567",
+   "a": "r864275",
+   "b": "r867494",
+   "type": "contrast",
+   "note": "شحم / زيت",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1568",
+   "a": "r867566",
+   "b": "r864728",
+   "type": "construction",
+   "note": "يقتلعون الآثار",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1569",
+   "a": "r867566",
+   "b": "r873704",
+   "type": "construction",
+   "note": "نُفوا إلى الواحة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1570",
+   "a": "r867566",
+   "b": "r870488",
+   "type": "construction",
+   "note": "حُصدت الماعت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1571",
+   "a": "r867566",
+   "b": "r870314",
+   "type": "construction",
+   "note": "نار تحت القدور",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1572",
+   "a": "r874103",
+   "b": "r867005",
+   "type": "parallel",
+   "note": "لفظ واحد",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1573",
+   "a": "r874103",
+   "b": "r873914",
+   "type": "construction",
+   "note": "6 / 0.1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1574",
+   "a": "r874103",
+   "b": "r867257",
+   "type": "construction",
+   "note": "طاهر ابن طاهر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1575",
+   "a": "r874103",
+   "b": "r865796",
+   "type": "construction",
+   "note": "ليس له عينان",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

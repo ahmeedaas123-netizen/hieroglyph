@@ -1,0 +1,66 @@
+{
+ "uid": "r867566",
+ "t": "wḥꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: شيء يُنزع من منبته",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الثمر والحجر والشجر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "متمرّدون نُفوا إلى الواحة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نقش كاهن آمون",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "اقطع الحجر ولا تهدم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "تعليم لملك",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الواحة والمرجل من الجذر",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "لا شاهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
