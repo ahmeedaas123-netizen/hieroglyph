@@ -1,0 +1,66 @@
+{
+ "uid": "r864155",
+ "t": "sp",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الحدّ الذي يخرج منه الشيء أو يقع",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الشفة والضفّة والحافة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الإله يجلس على شفتيك",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "مدح ملك",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "عذبتان شفتاها المتكلّمتان",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "أغنية حبّ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "wḏb أرض وsp.t خطّ",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الحقل 7 (0.4)",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

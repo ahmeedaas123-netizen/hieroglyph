@@ -1,0 +1,66 @@
+{
+ "uid": "r864080",
+ "t": "ꜥrq",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: عقدة لا تُفكّ بلا ثمن",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الحبل في كتابة اليمين",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "يمين تصنع زوجًا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "رسالة من الحديثة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "نمتي يتبرّأ من الذهب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "صراع حورس وست",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "اليمين من الربط",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "القديمة ثم الوسطى",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

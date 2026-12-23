@@ -16006,6 +16006,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1598",
+   "a": "r864080",
+   "b": "r872762",
+   "type": "construction",
+   "note": "ارتبط بيمين بامرأتكم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1599",
+   "a": "r864080",
+   "b": "r865805",
+   "type": "construction",
+   "note": "تقسم على ترك الشدح",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1600",
+   "a": "r864080",
+   "b": "r873818",
+   "type": "contrast",
+   "note": "يصل / يلفّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1601",
+   "a": "r864080",
+   "b": "r871853",
+   "type": "construction",
+   "note": "يوم حلف اليمين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1602",
+   "a": "r873938",
+   "b": "r873296",
+   "type": "construction",
+   "note": "فنّ الطبيب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1603",
+   "a": "r873938",
+   "b": "r871727",
+   "type": "construction",
+   "note": "حورس لا يدعك تتألّم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1604",
+   "a": "r873938",
+   "b": "r871523",
+   "type": "contrast",
+   "note": "وجع / معاناة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1605",
+   "a": "r864155",
+   "b": "r870986",
+   "type": "construction",
+   "note": "11 / 3.2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1606",
+   "a": "r864155",
+   "b": "r868835",
+   "type": "contrast",
+   "note": "أرض / خطّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1607",
+   "a": "r864155",
+   "b": "r871829",
+   "type": "construction",
+   "note": "شفتاها المتكلّمتان",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1608",
+   "a": "r864155",
+   "b": "r870554",
+   "type": "construction",
+   "note": "العطش على شفتيه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
