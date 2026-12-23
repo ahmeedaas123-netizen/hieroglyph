@@ -12706,6 +12706,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1268",
+   "a": "r864236",
+   "b": "r872201",
+   "type": "contrast",
+   "note": "قلب ≠ صوت",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1269",
+   "a": "r864236",
+   "b": "r874304",
+   "type": "construction",
+   "note": "11 / 0.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1270",
+   "a": "r864236",
+   "b": "r871829",
+   "type": "opposite",
+   "note": "اصمت ليتكلّم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1271",
+   "a": "r864236",
+   "b": "r870488",
+   "type": "construction",
+   "note": "المتواضع حقًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1272",
+   "a": "r872468",
+   "b": "r867281",
+   "type": "opposite",
+   "note": "8 / 1.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1273",
+   "a": "r872468",
+   "b": "r866027",
+   "type": "construction",
+   "note": "جدي",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1274",
+   "a": "r872468",
+   "b": "r864341",
+   "type": "construction",
+   "note": "110 سنين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1275",
+   "a": "r873857",
+   "b": "r863984",
+   "type": "construction",
+   "note": "4 أشهر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1276",
+   "a": "r873857",
+   "b": "r871478",
+   "type": "contrast",
+   "note": "تمام لحظة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1277",
+   "a": "r873857",
+   "b": "r866087",
+   "type": "contrast",
+   "note": "صفة ≠ عدّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1278",
+   "a": "r873857",
+   "b": "r873563",
+   "type": "construction",
+   "note": "مدفوع بالكامل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
