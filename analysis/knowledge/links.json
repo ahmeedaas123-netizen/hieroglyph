@@ -13256,6 +13256,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1323",
+   "a": "r872198",
+   "b": "r873836",
+   "type": "opposite",
+   "note": "87 / 9.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1324",
+   "a": "r872198",
+   "b": "r872549",
+   "type": "contrast",
+   "note": "دور ≠ عهد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1325",
+   "a": "r872198",
+   "b": "r864098",
+   "type": "construction",
+   "note": "40 / 7.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1326",
+   "a": "r872198",
+   "b": "r863984",
+   "type": "construction",
+   "note": "47 / 7.2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1327",
+   "a": "r875147",
+   "b": "r873449",
+   "type": "construction",
+   "note": "المغرة في الهريس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1328",
+   "a": "r875147",
+   "b": "r877691",
+   "type": "contrast",
+   "note": "تعويض ≠ مقابل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1329",
+   "a": "r875147",
+   "b": "r870593",
+   "type": "parallel",
+   "note": "خلط الكلام وإفساد المزاج",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1330",
+   "a": "r870335",
+   "b": "r870338",
+   "type": "construction",
+   "note": "ظهر أمك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1331",
+   "a": "r870335",
+   "b": "r876239",
+   "type": "construction",
+   "note": "ضُرب ظهري",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1332",
+   "a": "r870335",
+   "b": "r870647",
+   "type": "construction",
+   "note": "لا يولّيك ظهره",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1333",
+   "a": "r870335",
+   "b": "r864548",
+   "type": "construction",
+   "note": "الحمل على القلب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

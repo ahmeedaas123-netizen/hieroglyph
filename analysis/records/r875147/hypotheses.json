@@ -1,0 +1,66 @@
+{
+ "uid": "r875147",
+ "t": "šbi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: شيء يدخل مكان شيء، أو يدخل فيه",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "الهريس والثمن",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "لا تفعله بآخر مقابلًا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "حِكَم متأخرة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "دون خلط الكلام",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نقش آي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الخلط والثمن",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "العلامة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
