@@ -1,0 +1,66 @@
+{
+ "uid": "r865856",
+ "t": "jḥ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: رأس يُعدّ ويُدفع",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الإحصاء والعقد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "بقرة تحذّر راعيها",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "قصة الأخوين",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "السنة باسم عدّ البقر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "وثائق القديمة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "kꜣ للتشبيه وjḥ للاستعمال",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "الشحم والحليب",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

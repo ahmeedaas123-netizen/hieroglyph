@@ -16116,6 +16116,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1609",
+   "a": "r873992",
+   "b": "r864035",
+   "type": "contrast",
+   "note": "قلب / بطن",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1610",
+   "a": "r873992",
+   "b": "r867386",
+   "type": "contrast",
+   "note": "يأكل / يكتفي",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1611",
+   "a": "r873992",
+   "b": "r871430",
+   "type": "construction",
+   "note": "لا تشبع وحدك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1612",
+   "a": "r873992",
+   "b": "r871004",
+   "type": "construction",
+   "note": "يشبع من البكاء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1613",
+   "a": "r876299",
+   "b": "r876239",
+   "type": "contrast",
+   "note": "يخرج 56 / 2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1614",
+   "a": "r876299",
+   "b": "r873914",
+   "type": "construction",
+   "note": "11 / 0.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1615",
+   "a": "r876299",
+   "b": "r866594",
+   "type": "construction",
+   "note": "12 / 2.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1616",
+   "a": "r876299",
+   "b": "r875780",
+   "type": "parallel",
+   "note": "ذراعان",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1617",
+   "a": "r865856",
+   "b": "r872417",
+   "type": "contrast",
+   "note": "تشبيه / استعمال",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1618",
+   "a": "r865856",
+   "b": "r871166",
+   "type": "construction",
+   "note": "عدّ الماشية",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1619",
+   "a": "r865856",
+   "b": "r871115",
+   "type": "construction",
+   "note": "على ظهر البقرة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

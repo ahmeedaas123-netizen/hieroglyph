@@ -1,0 +1,66 @@
+{
+ "uid": "r876299",
+ "t": "sbḫ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: جدار يضمّ أو يمنع",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الذراعان والبوّابات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "البوّابة الثامنة تقتل دون سؤال",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "يُدخل إليها ولا يُذكر الخروج",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "2 (6.0)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "البوّابة من ضمّ الذراعين",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "الترتيب الزمني",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

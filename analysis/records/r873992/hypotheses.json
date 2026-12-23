@@ -1,0 +1,66 @@
+{
+ "uid": "r873992",
+ "t": "sꜣi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: حدّ يُسأل المرء عنده عمّن حوله",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الأم والبيت والمائدة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "إذا شبعت، فامضغ تظاهرًا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "تعليم متأخر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "شبعان برؤيتك",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "أناشيد العمارنة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "القلب يمتلئ والبطن يشبع",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "mḥ وsꜣi̯",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
