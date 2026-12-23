@@ -1,0 +1,51 @@
+{
+ "uid": "r867188",
+ "t": "wt",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يلفّ ليبقى واحدًا ويصحّ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الجرح والمومياء",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "التحنيط علاج طويل",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf+",
+     "why": "فعل وعلامة ووعد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "wnḫ يرتخي ↔ wt يشدّ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الجرح المفكوك",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

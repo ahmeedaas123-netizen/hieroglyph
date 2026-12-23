@@ -1,0 +1,51 @@
+{
+ "uid": "r866039",
+ "t": "qd",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يعطي الشيء شكله",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "البيت والإنسان",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الإنسان طين وقشّ والإله بانيه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "أمنموبي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الخُلق شكل خرج به الإنسان",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf+",
+     "why": "W24 واللفظ",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

@@ -6346,6 +6346,136 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L632",
+   "a": "r867494",
+   "b": "r867395",
+   "type": "parallel",
+   "note": "الزيت والثوب: 8 / 0.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L633",
+   "a": "r867494",
+   "b": "r866672",
+   "type": "construction",
+   "note": "23 / 2.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L634",
+   "a": "r867494",
+   "b": "r871442",
+   "type": "construction",
+   "note": "طين الحزن",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L635",
+   "a": "r867188",
+   "b": "r867395",
+   "type": "opposite",
+   "note": "انفكّت خياطته فيُضمَّد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L636",
+   "a": "r867188",
+   "b": "r875870",
+   "type": "construction",
+   "note": "11 / 1.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L637",
+   "a": "r867188",
+   "b": "r866222",
+   "type": "construction",
+   "note": "حتى يحلو: 10 / 3.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L638",
+   "a": "r866039",
+   "b": "r871616",
+   "type": "construction",
+   "note": "خنوم: 15 / 0.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L639",
+   "a": "r866039",
+   "b": "r871646",
+   "type": "contrast",
+   "note": "يلد ≠ يبني",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L640",
+   "a": "r866039",
+   "b": "r875753",
+   "type": "contrast",
+   "note": "يخلق ≠ يبني",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L641",
+   "a": "r866039",
+   "b": "r865940",
+   "type": "construction",
+   "note": "9 / 0.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L642",
+   "a": "r866039",
+   "b": "r871214",
+   "type": "construction",
+   "note": "13 / 2.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L643",
+   "a": "r866039",
+   "b": "r863936",
+   "type": "contrast",
+   "note": "خُلق يُعجب ≠ طبع يُختبر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L644",
+   "a": "r866039",
+   "b": "r872036",
+   "type": "contrast",
+   "note": "صائغ ≠ فخّاري",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
