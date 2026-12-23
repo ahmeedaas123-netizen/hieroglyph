@@ -1,0 +1,66 @@
+{
+ "uid": "r872924",
+ "t": "ḫti̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: كتابة لها عمق",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "المواد الصلبة والقلب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "تعاليم محفورة في القلب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "رسالة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "القدر منقوش في الطبع: قول مرفوض",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "تعليم من الحديثة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "بارز أم غائر",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "الجمل لا تفرّق",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

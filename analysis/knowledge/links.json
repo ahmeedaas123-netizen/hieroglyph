@@ -16666,6 +16666,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1664",
+   "a": "r876065",
+   "b": "r871214",
+   "type": "contrast",
+   "note": "الجهل / الطفل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1665",
+   "a": "r876065",
+   "b": "r876239",
+   "type": "construction",
+   "note": "بتاح حتب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1666",
+   "a": "r876065",
+   "b": "r871646",
+   "type": "construction",
+   "note": "وُلد حكيمًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1667",
+   "a": "r876065",
+   "b": "r867386",
+   "type": "construction",
+   "note": "رئات الحكماء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1668",
+   "a": "r872924",
+   "b": "r874808",
+   "type": "contrast",
+   "note": "الرسّام ثم النحّات",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1669",
+   "a": "r872924",
+   "b": "r864548",
+   "type": "construction",
+   "note": "محفورة في القلب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1670",
+   "a": "r872924",
+   "b": "r872960",
+   "type": "construction",
+   "note": "أنفع من النقوش",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1671",
+   "a": "r872423",
+   "b": "r871523",
+   "type": "contrast",
+   "note": "يُحسّ / يُحدَث",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1672",
+   "a": "r872423",
+   "b": "r876950",
+   "type": "construction",
+   "note": "جرح وتشويه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1673",
+   "a": "r872423",
+   "b": "r878225",
+   "type": "construction",
+   "note": "10 / 0.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1674",
+   "a": "r872423",
+   "b": "r865796",
+   "type": "construction",
+   "note": "عين مجروحة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
