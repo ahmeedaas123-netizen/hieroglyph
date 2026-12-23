@@ -12156,6 +12156,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1213",
+   "a": "r873449",
+   "b": "r870554",
+   "type": "construction",
+   "note": "يمدّ لك يده",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1214",
+   "a": "r873449",
+   "b": "r866222",
+   "type": "construction",
+   "note": "151 / 10.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1215",
+   "a": "r873449",
+   "b": "r869537",
+   "type": "construction",
+   "note": "79 / 9.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1216",
+   "a": "r863984",
+   "b": "r871646",
+   "type": "construction",
+   "note": "ستولد في أشهرك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1217",
+   "a": "r863984",
+   "b": "r864632",
+   "type": "construction",
+   "note": "تعداد الشهور",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1218",
+   "a": "r863984",
+   "b": "r867257",
+   "type": "construction",
+   "note": "خدمة الشهر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1219",
+   "a": "r863984",
+   "b": "r864035",
+   "type": "construction",
+   "note": "امتلاء الشهر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1220",
+   "a": "r871505",
+   "b": "r870590",
+   "type": "construction",
+   "note": "9 / 0.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1221",
+   "a": "r871505",
+   "b": "r870488",
+   "type": "construction",
+   "note": "مركبا ماعت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1222",
+   "a": "r871505",
+   "b": "r870755",
+   "type": "construction",
+   "note": "عبور النهر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1223",
+   "a": "r871505",
+   "b": "r874052",
+   "type": "construction",
+   "note": "أعداؤك تحت نعليك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
