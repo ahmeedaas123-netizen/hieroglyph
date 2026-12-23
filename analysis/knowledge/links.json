@@ -8366,6 +8366,136 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L834",
+   "a": "r871661",
+   "b": "r873623",
+   "type": "construction",
+   "note": "هكذا نشأ حقل القرابين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L835",
+   "a": "r871661",
+   "b": "r870482",
+   "type": "construction",
+   "note": "31 / 5.5 صيغة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L836",
+   "a": "r871661",
+   "b": "r867194",
+   "type": "construction",
+   "note": "6 / 1.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L837",
+   "a": "r871661",
+   "b": "r874808",
+   "type": "opposite",
+   "note": "تركت الكتابة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L838",
+   "a": "r871661",
+   "b": "r868763",
+   "type": "parallel",
+   "note": "W10 للعرض",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L839",
+   "a": "r866027",
+   "b": "r864107",
+   "type": "construction",
+   "note": "39 / 2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L840",
+   "a": "r866027",
+   "b": "r871478",
+   "type": "contrast",
+   "note": "قدير ≠ متقَن",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L841",
+   "a": "r866027",
+   "b": "r866216",
+   "type": "contrast",
+   "note": "قدير ≠ جميل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L842",
+   "a": "r866027",
+   "b": "r877682",
+   "type": "construction",
+   "note": "ماهر الأصابع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L843",
+   "a": "r863954",
+   "b": "r874316",
+   "type": "construction",
+   "note": "14 / 0.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L844",
+   "a": "r863954",
+   "b": "r865883",
+   "type": "construction",
+   "note": "9 / 0.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L845",
+   "a": "r863954",
+   "b": "r875876",
+   "type": "parallel",
+   "note": "S42 نفسه",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L846",
+   "a": "r863954",
+   "b": "r868883",
+   "type": "construction",
+   "note": "المائدة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
