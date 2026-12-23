@@ -15456,6 +15456,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1543",
+   "a": "r878186",
+   "b": "r870986",
+   "type": "construction",
+   "note": "سيّئ طعم فمه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1544",
+   "a": "r878186",
+   "b": "r864341",
+   "type": "construction",
+   "note": "كل ذوق قد زال",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1545",
+   "a": "r878186",
+   "b": "r871214",
+   "type": "parallel",
+   "note": "ذوق ومعرفة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1546",
+   "a": "r866591",
+   "b": "r868787",
+   "type": "construction",
+   "note": "8 / 0.5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1547",
+   "a": "r866591",
+   "b": "r876761",
+   "type": "construction",
+   "note": "15 / 3.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1548",
+   "a": "r866591",
+   "b": "r866021",
+   "type": "contrast",
+   "note": "ينادي / يُخرج",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1549",
+   "a": "r866591",
+   "b": "r868763",
+   "type": "construction",
+   "note": "رحب مجلس من يُدعى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1550",
+   "a": "r868733",
+   "b": "r864548",
+   "type": "construction",
+   "note": "6 / 0.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1551",
+   "a": "r868733",
+   "b": "r878225",
+   "type": "construction",
+   "note": "27 / 3.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1552",
+   "a": "r868733",
+   "b": "r871523",
+   "type": "contrast",
+   "note": "مادّة / وجع",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1553",
+   "a": "r868733",
+   "b": "r871526",
+   "type": "construction",
+   "note": "تتألّم حبًّا لك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

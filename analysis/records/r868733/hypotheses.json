@@ -1,0 +1,66 @@
+{
+ "uid": "r868733",
+ "t": "wḫd",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: شيء ثقيل يبقى في الداخل",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "القلب والبطن",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "حقّانخت لا يحتمل اتهام زوجته",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "رسائله",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "العضو يقرّر: صبر أم مرض",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "6 (0.7) و16 (2.0)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ماهية wḫd.w",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "الترجمة بعلامة استفهام",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
