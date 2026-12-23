@@ -15786,6 +15786,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1576",
+   "a": "r872960",
+   "b": "r864059",
+   "type": "contrast",
+   "note": "يأتي 30 / 2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1577",
+   "a": "r872960",
+   "b": "r870479",
+   "type": "contrast",
+   "note": "مادّة / موعد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1578",
+   "a": "r872960",
+   "b": "r869498",
+   "type": "construction",
+   "note": "الضفاف ستُغمر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1579",
+   "a": "r872960",
+   "b": "r878120",
+   "type": "construction",
+   "note": "25 / 7.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1580",
+   "a": "r876083",
+   "b": "r871214",
+   "type": "contrast",
+   "note": "يحفظ / يدرك",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1581",
+   "a": "r876083",
+   "b": "r871196",
+   "type": "construction",
+   "note": "لم تتعرّف على البشر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1582",
+   "a": "r876083",
+   "b": "r871115",
+   "type": "construction",
+   "note": "17 / 3.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1583",
+   "a": "r876950",
+   "b": "r876464",
+   "type": "construction",
+   "note": "28 / 10.0",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1584",
+   "a": "r876950",
+   "b": "r871493",
+   "type": "construction",
+   "note": "يرعد وست بجانبه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1585",
+   "a": "r876950",
+   "b": "r876293",
+   "type": "construction",
+   "note": "10 / 2.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1586",
+   "a": "r876950",
+   "b": "r872357",
+   "type": "construction",
+   "note": "أبوفيس الهكسوس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
