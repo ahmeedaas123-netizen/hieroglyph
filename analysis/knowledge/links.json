@@ -12926,6 +12926,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1290",
+   "a": "r870224",
+   "b": "r870482",
+   "type": "contrast",
+   "note": "57 / 17.5 ≠ 10 / 8.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1291",
+   "a": "r870224",
+   "b": "r866957",
+   "type": "construction",
+   "note": "22 / 7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1292",
+   "a": "r870224",
+   "b": "r866216",
+   "type": "construction",
+   "note": "32 / 16",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1293",
+   "a": "r870224",
+   "b": "r866090",
+   "type": "construction",
+   "note": "آتون يوميًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1294",
+   "a": "r866663",
+   "b": "r864107",
+   "type": "construction",
+   "note": "38 / 3.2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1295",
+   "a": "r866663",
+   "b": "r870728",
+   "type": "contrast",
+   "note": "مكان ≠ صاحب",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1296",
+   "a": "r866663",
+   "b": "r873575",
+   "type": "construction",
+   "note": "يجهّز الملايين بسحره",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1297",
+   "a": "r866663",
+   "b": "r864035",
+   "type": "construction",
+   "note": "يملأ ويجهّز",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1298",
+   "a": "r865847",
+   "b": "r878120",
+   "type": "construction",
+   "note": "7 / 1.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1299",
+   "a": "r865847",
+   "b": "r874289",
+   "type": "contrast",
+   "note": "قدم ≠ أرض",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1300",
+   "a": "r865847",
+   "b": "r875774",
+   "type": "construction",
+   "note": "بسبب جريمته",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
