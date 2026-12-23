@@ -1,0 +1,66 @@
+{
+ "uid": "r865781",
+ "t": "nḏ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: تكسير الشيء حتى يقبل أن يختلط",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الدواء والدقيق",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "يسحق هذه المغرة الحمراء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "إنقاذ البشر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "جسدك كله مسحوقًا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "رسالة ساخرة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "يطحن وينصر بعلامة واحدة",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "Aa27",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

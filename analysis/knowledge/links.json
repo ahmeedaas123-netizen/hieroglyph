@@ -14136,6 +14136,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1411",
+   "a": "r875696",
+   "b": "r873041",
+   "type": "opposite",
+   "note": "غطاء وكشف",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1412",
+   "a": "r875696",
+   "b": "r871184",
+   "type": "construction",
+   "note": "6 / 0.1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1413",
+   "a": "r875696",
+   "b": "r867224",
+   "type": "contrast",
+   "note": "يفتح / يكشف",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1414",
+   "a": "r865781",
+   "b": "r870314",
+   "type": "construction",
+   "note": "7 / 1.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1415",
+   "a": "r865781",
+   "b": "r867188",
+   "type": "construction",
+   "note": "8 / 1.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1416",
+   "a": "r865781",
+   "b": "r865772",
+   "type": "contrast",
+   "note": "لفظ وعلامة",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1417",
+   "a": "r865781",
+   "b": "r873449",
+   "type": "construction",
+   "note": "المغرة والشعير",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1418",
+   "a": "r872762",
+   "b": "r868997",
+   "type": "contrast",
+   "note": "سيد / بيت",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1419",
+   "a": "r872762",
+   "b": "r866186",
+   "type": "construction",
+   "note": "الكلام عند الرحى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1420",
+   "a": "r872762",
+   "b": "r870488",
+   "type": "construction",
+   "note": "الحقّ وخادماه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1421",
+   "a": "r872762",
+   "b": "r872045",
+   "type": "construction",
+   "note": "نافع لسيده",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
