@@ -11386,6 +11386,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1136",
+   "a": "r868871",
+   "b": "r871184",
+   "type": "contrast",
+   "note": "كتف ≠ علوّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1137",
+   "a": "r868871",
+   "b": "r864548",
+   "type": "construction",
+   "note": "16 / 3.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1138",
+   "a": "r868871",
+   "b": "r874604",
+   "type": "construction",
+   "note": "ابن يحمل أباه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1139",
+   "a": "r873836",
+   "b": "r870569",
+   "type": "construction",
+   "note": "27 / 1.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1140",
+   "a": "r873836",
+   "b": "r872534",
+   "type": "construction",
+   "note": "16 / 0.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1141",
+   "a": "r873836",
+   "b": "r867296",
+   "type": "opposite",
+   "note": "تكفّ بعد أن تغرب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1142",
+   "a": "r873836",
+   "b": "r866087",
+   "type": "contrast",
+   "note": "اكتمال ≠ توقّف",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1143",
+   "a": "r870338",
+   "b": "r868856",
+   "type": "construction",
+   "note": "11 / 2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1144",
+   "a": "r870338",
+   "b": "r870521",
+   "type": "contrast",
+   "note": "فاعل ≠ شاهد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1145",
+   "a": "r870338",
+   "b": "r870704",
+   "type": "construction",
+   "note": "ملكًا للتاسوع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1146",
+   "a": "r870338",
+   "b": "r871115",
+   "type": "construction",
+   "note": "تاسوعه خلفه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
