@@ -13696,6 +13696,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1367",
+   "a": "r863951",
+   "b": "r866216",
+   "type": "opposite",
+   "note": "20 / 5.2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1368",
+   "a": "r863951",
+   "b": "r865793",
+   "type": "contrast",
+   "note": "قوّة ≠ رأي",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1369",
+   "a": "r863951",
+   "b": "r870755",
+   "type": "construction",
+   "note": "نعبر بالشرير",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1370",
+   "a": "r870326",
+   "b": "r867293",
+   "type": "contrast",
+   "note": "نزاع ≠ حصّة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1371",
+   "a": "r870326",
+   "b": "r868856",
+   "type": "contrast",
+   "note": "قضاء ≠ معاش",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1372",
+   "a": "r870326",
+   "b": "r876464",
+   "type": "construction",
+   "note": "قسمة مع أخيك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1373",
+   "a": "r870326",
+   "b": "r878120",
+   "type": "construction",
+   "note": "مقاسمًا البلاد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1374",
+   "a": "r866615",
+   "b": "r872228",
+   "type": "opposite",
+   "note": "تنقذ المسلوب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1375",
+   "a": "r866615",
+   "b": "r864272",
+   "type": "contrast",
+   "note": "حقّ ≠ قهر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1376",
+   "a": "r866615",
+   "b": "r873563",
+   "type": "construction",
+   "note": "محاسبة اللص",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1377",
+   "a": "r866615",
+   "b": "r867239",
+   "type": "construction",
+   "note": "يأمر بالسلب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
