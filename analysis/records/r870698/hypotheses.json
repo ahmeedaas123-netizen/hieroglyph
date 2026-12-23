@@ -1,0 +1,66 @@
+{
+ "uid": "r870698",
+ "t": "sḫꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: أن يعود الغائب إلى الفم",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الاسم والتعويذة والكتابة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الكتابة هي التي تجعله يُذكر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نصّ الحكماء",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "لإعطاء الرجل الذاكرة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "sḫꜣ وzẖꜣ",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "تقارب السمع",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
