@@ -13916,6 +13916,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1389",
+   "a": "r872564",
+   "b": "r865985",
+   "type": "construction",
+   "note": "35 / 5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1390",
+   "a": "r872564",
+   "b": "r866957",
+   "type": "construction",
+   "note": "15 / 5.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1391",
+   "a": "r872564",
+   "b": "r871505",
+   "type": "construction",
+   "note": "نعلان تحت القدمين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1392",
+   "a": "r872564",
+   "b": "r878120",
+   "type": "construction",
+   "note": "43 / 20.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1393",
+   "a": "r867521",
+   "b": "r872198",
+   "type": "construction",
+   "note": "12 / 2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1394",
+   "a": "r867521",
+   "b": "r873836",
+   "type": "construction",
+   "note": "8 / 0.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1395",
+   "a": "r867521",
+   "b": "r873941",
+   "type": "contrast",
+   "note": "فعل ومدّة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1396",
+   "a": "r867521",
+   "b": "r872534",
+   "type": "contrast",
+   "note": "لحظة ومدّة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1397",
+   "a": "r871493",
+   "b": "r871115",
+   "type": "construction",
+   "note": "عين رع في غضبها",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1398",
+   "a": "r871493",
+   "b": "r872201",
+   "type": "opposite",
+   "note": "هياج وهدوء",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1399",
+   "a": "r871493",
+   "b": "r866615",
+   "type": "parallel",
+   "note": "الهائج والمسلوب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
