@@ -11276,6 +11276,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1125",
+   "a": "r868844",
+   "b": "r870710",
+   "type": "contrast",
+   "note": "29 / 2.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1126",
+   "a": "r868844",
+   "b": "r868883",
+   "type": "construction",
+   "note": "تقديم ومائدة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1127",
+   "a": "r868844",
+   "b": "r872036",
+   "type": "contrast",
+   "note": "صهر وصبّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1128",
+   "a": "r873908",
+   "b": "r864881",
+   "type": "contrast",
+   "note": "وجه ≠ جسد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1129",
+   "a": "r873908",
+   "b": "r870290",
+   "type": "contrast",
+   "note": "حول ≠ داخل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1130",
+   "a": "r873908",
+   "b": "r866252",
+   "type": "contrast",
+   "note": "كبير ≠ مضاعف",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1131",
+   "a": "r873908",
+   "b": "r873563",
+   "type": "construction",
+   "note": "مرتين وثلاثًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1132",
+   "a": "r876032",
+   "b": "r873041",
+   "type": "construction",
+   "note": "اكسُ ظهرها",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1133",
+   "a": "r876032",
+   "b": "r870488",
+   "type": "construction",
+   "note": "الكذب أرضًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1134",
+   "a": "r876032",
+   "b": "r870728",
+   "type": "construction",
+   "note": "ظهر الكذب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1135",
+   "a": "r876032",
+   "b": "r872840",
+   "type": "opposite",
+   "note": "أمام وظهر",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
