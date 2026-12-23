@@ -12816,6 +12816,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1279",
+   "a": "r867287",
+   "b": "r867224",
+   "type": "contrast",
+   "note": "143 / 18 ≠ 8 / 4.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1280",
+   "a": "r867287",
+   "b": "r867293",
+   "type": "contrast",
+   "note": "فم ≠ عمق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1281",
+   "a": "r867287",
+   "b": "r870986",
+   "type": "construction",
+   "note": "يفتح المسموع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1282",
+   "a": "r867287",
+   "b": "r864548",
+   "type": "construction",
+   "note": "15 / 5.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1283",
+   "a": "r871916",
+   "b": "r871868",
+   "type": "construction",
+   "note": "الماء الأزلي في سكونه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1284",
+   "a": "r871916",
+   "b": "r870560",
+   "type": "construction",
+   "note": "يصطادون المتعبين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1285",
+   "a": "r871916",
+   "b": "r870479",
+   "type": "construction",
+   "note": "عالٍ ومنخفض",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1286",
+   "a": "r871916",
+   "b": "r868997",
+   "type": "contrast",
+   "note": "لا يتعبون",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1287",
+   "a": "r875651",
+   "b": "r877577",
+   "type": "construction",
+   "note": "يد منحنية",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1288",
+   "a": "r875651",
+   "b": "r863897",
+   "type": "construction",
+   "note": "7 / 1.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1289",
+   "a": "r875651",
+   "b": "r871127",
+   "type": "construction",
+   "note": "على كتفه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
