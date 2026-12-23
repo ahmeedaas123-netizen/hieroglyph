@@ -1,0 +1,36 @@
+{
+ "uid": "r870359",
+ "t": "pḏ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يفتح إلى أقصى طوله",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "القوس والخطوة والحبل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ممدود ضدّ واقف",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نيت وعدوّها",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
