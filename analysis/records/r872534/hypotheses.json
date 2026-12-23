@@ -1,0 +1,81 @@
+{
+ "uid": "r872534",
+ "t": "rs",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: عين مفتوحة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "يستيقظ ويسهر ويحلم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الحلم يقظة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "rs.wt",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "البعث: العين ثم القدم ثم القوة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الأهرام",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "من عصا إلى عين",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "form",
+     "why": "T13 ← D6",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "ماذا ترسم T13",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

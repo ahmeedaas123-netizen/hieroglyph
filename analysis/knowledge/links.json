@@ -9476,6 +9476,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L945",
+   "a": "r876104",
+   "b": "r871646",
+   "type": "construction",
+   "note": "ساحورع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L946",
+   "a": "r876104",
+   "b": "r864770",
+   "type": "construction",
+   "note": "سفينة الكذب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L947",
+   "a": "r876104",
+   "b": "r876239",
+   "type": "construction",
+   "note": "6 / 0.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L948",
+   "a": "r876104",
+   "b": "r870242",
+   "type": "contrast",
+   "note": "يلمس ≠ يبلغ الغاية",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L949",
+   "a": "r870554",
+   "b": "r870479",
+   "type": "construction",
+   "note": "71 / 7.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L950",
+   "a": "r870554",
+   "b": "r867386",
+   "type": "contrast",
+   "note": "34 / 2.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L951",
+   "a": "r870554",
+   "b": "r870986",
+   "type": "construction",
+   "note": "34 / 7.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L952",
+   "a": "r872534",
+   "b": "r870569",
+   "type": "opposite",
+   "note": "23 / 0.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L953",
+   "a": "r872534",
+   "b": "r870482",
+   "type": "construction",
+   "note": "5 / 0.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L954",
+   "a": "r872534",
+   "b": "r866957",
+   "type": "construction",
+   "note": "13 / 3.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L955",
+   "a": "r872534",
+   "b": "r873941",
+   "type": "contrast",
+   "note": "ليل ≠ كل وقت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
