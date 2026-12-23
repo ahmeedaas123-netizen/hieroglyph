@@ -1,0 +1,66 @@
+{
+ "uid": "r871940",
+ "t": "nꜥꜥ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: لا شيء يخدش اليد",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الدواء والخشب والقلب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الإصغاء تنعيم للقلب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "بتاح حتب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "لكي يكون جسدك أملس",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نصوص التلميذ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "يشفق من ناعم",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "nꜥi̯",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

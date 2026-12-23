@@ -14356,6 +14356,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1433",
+   "a": "r871853",
+   "b": "r876761",
+   "type": "construction",
+   "note": "8 / 1.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1434",
+   "a": "r871853",
+   "b": "r868856",
+   "type": "parallel",
+   "note": "يُفصل بينهما",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1435",
+   "a": "r871853",
+   "b": "r864098",
+   "type": "construction",
+   "note": "يهدّد ثم يقسم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1436",
+   "a": "r871940",
+   "b": "r865781",
+   "type": "construction",
+   "note": "41 / 1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1437",
+   "a": "r871940",
+   "b": "r864416",
+   "type": "parallel",
+   "note": "يغسل / ينعّم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1438",
+   "a": "r871940",
+   "b": "r874808",
+   "type": "construction",
+   "note": "كن كاتبًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1439",
+   "a": "r871940",
+   "b": "r873842",
+   "type": "contrast",
+   "note": "ليّن / أملس",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1440",
+   "a": "r873014",
+   "b": "r872468",
+   "type": "contrast",
+   "note": "صغير / بائس",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1441",
+   "a": "r873014",
+   "b": "r864056",
+   "type": "contrast",
+   "note": "منصور / منكسر",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1442",
+   "a": "r873014",
+   "b": "r868754",
+   "type": "opposite",
+   "note": "البائس يكدّس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1443",
+   "a": "r873014",
+   "b": "r872045",
+   "type": "construction",
+   "note": "بسبب سيده",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
