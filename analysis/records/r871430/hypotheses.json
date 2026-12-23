@@ -1,0 +1,66 @@
+{
+ "uid": "r871430",
+ "t": "mʾw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: من يحمل ثم يبقى خلفك",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الحمل والرضاع والنسب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "خُلُق ناب عن أم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نقش كاهن من الوسطى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "قلبك من أمك",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "حوض التابوت أم تحمل",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "اللفظ وصورة نوت",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

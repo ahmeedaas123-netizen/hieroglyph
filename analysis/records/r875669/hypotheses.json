@@ -1,0 +1,66 @@
+{
+ "uid": "r875669",
+ "t": "gs",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يد تُدخل الدواء من الجلد",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "85% من جمله طبية",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "gs للطبيب وwrḥ للطقس والزينة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "مقارنة كتب الطبّ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "دهان لطرد ظل إله",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "وصفة طبية",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "gs يدهن وgs جانب",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "لا شاهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

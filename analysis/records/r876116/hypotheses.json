@@ -1,0 +1,66 @@
+{
+ "uid": "r876116",
+ "t": "sꜣq",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: لمّ ما كاد يتفرّق",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "العظام والقلب والرحم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "اجمع قلبك",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نقوش وتعاليم الوسطى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "sꜣq بنفسك وjꜥb بغيرك",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "أوزير والقلب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "المصيدة والحصير من الجذر",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "لفظ قريب",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

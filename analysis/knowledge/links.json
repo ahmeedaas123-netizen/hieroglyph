@@ -15346,6 +15346,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1532",
+   "a": "r871430",
+   "b": "r874604",
+   "type": "construction",
+   "note": "كالابن خلف أمه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1533",
+   "a": "r871430",
+   "b": "r871526",
+   "type": "construction",
+   "note": "محبوب أبيه، ممدوح أمه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1534",
+   "a": "r871430",
+   "b": "r872129",
+   "type": "construction",
+   "note": "سلوكه حلّ محلّ أم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1535",
+   "a": "r871430",
+   "b": "r864020",
+   "type": "construction",
+   "note": "ألطف به من أمه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1536",
+   "a": "r875669",
+   "b": "r867494",
+   "type": "contrast",
+   "note": "85% / 34%",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1537",
+   "a": "r875669",
+   "b": "r870986",
+   "type": "construction",
+   "note": "فتح الفم والدهن",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1538",
+   "a": "r875669",
+   "b": "r878225",
+   "type": "construction",
+   "note": "لطرد ظل إله",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1539",
+   "a": "r876116",
+   "b": "r864431",
+   "type": "contrast",
+   "note": "بنفسك / بغيرك",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1540",
+   "a": "r876116",
+   "b": "r878195",
+   "type": "contrast",
+   "note": "يوم الاجتماع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1541",
+   "a": "r876116",
+   "b": "r870755",
+   "type": "construction",
+   "note": "جامع العظماء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1542",
+   "a": "r876116",
+   "b": "r866228",
+   "type": "construction",
+   "note": "جمع أعضاءه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
