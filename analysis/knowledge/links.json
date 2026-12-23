@@ -10146,6 +10146,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1012",
+   "a": "r876185",
+   "b": "r873563",
+   "type": "contrast",
+   "note": "8 / 0.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1013",
+   "a": "r876185",
+   "b": "r875894",
+   "type": "construction",
+   "note": "9 / 0.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1014",
+   "a": "r876185",
+   "b": "r867224",
+   "type": "contrast",
+   "note": "باب ≠ ما لا باب له",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1015",
+   "a": "r876185",
+   "b": "r864548",
+   "type": "construction",
+   "note": "8 / 2.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1016",
+   "a": "r875243",
+   "b": "r871526",
+   "type": "parallel",
+   "note": "قلب للمحبّة وقلب للهيبة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1017",
+   "a": "r875243",
+   "b": "r872006",
+   "type": "contrast",
+   "note": "نسر ≠ كبش",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1018",
+   "a": "r866918",
+   "b": "r867029",
+   "type": "opposite",
+   "note": "كثير الصوت قليل الأتباع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1019",
+   "a": "r866918",
+   "b": "r870593",
+   "type": "contrast",
+   "note": "ينقص ≠ يُنقص",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1020",
+   "a": "r866918",
+   "b": "r867296",
+   "type": "contrast",
+   "note": "فجر ≠ شروق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1021",
+   "a": "r866918",
+   "b": "r868883",
+   "type": "construction",
+   "note": "نيل ثقيل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1022",
+   "a": "r866918",
+   "b": "r866252",
+   "type": "opposite",
+   "note": "يكبّر ↔ يصغّر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
