@@ -1,0 +1,66 @@
+{
+ "uid": "r870695",
+ "t": "snṯi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: خطّ يُرسم قبل الشيء",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "المخطّط والقلب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "خلقت بقلبي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "كتاب متأخر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الملك رأى المخطّط",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "رسالة من القديمة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "بيتي تأسّس grg على مخطّطه snṯ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نقش من الوسطى",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

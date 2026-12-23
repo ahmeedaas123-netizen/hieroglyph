@@ -16226,6 +16226,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1620",
+   "a": "r875681",
+   "b": "r878120",
+   "type": "contrast",
+   "note": "يتكلّم 15 / 1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1621",
+   "a": "r875681",
+   "b": "r864494",
+   "type": "construction",
+   "note": "5 / 0.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1622",
+   "a": "r875681",
+   "b": "r871829",
+   "type": "construction",
+   "note": "15 / 2.5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1623",
+   "a": "r875681",
+   "b": "r872357",
+   "type": "construction",
+   "note": "ملك جب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1624",
+   "a": "r870695",
+   "b": "r870728",
+   "type": "construction",
+   "note": "بيتي على تخطيطه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1625",
+   "a": "r870695",
+   "b": "r866039",
+   "type": "contrast",
+   "note": "رسم / بناء",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1626",
+   "a": "r870695",
+   "b": "r864548",
+   "type": "construction",
+   "note": "خلقت بقلبي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1627",
+   "a": "r870695",
+   "b": "r876464",
+   "type": "construction",
+   "note": "فرّق الأخ والأخت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1628",
+   "a": "r865910",
+   "b": "r870593",
+   "type": "contrast",
+   "note": "يُنقص / يُسقط",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1629",
+   "a": "r865910",
+   "b": "r873941",
+   "type": "construction",
+   "note": "الحرّاس لن يهاجموه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1630",
+   "a": "r865910",
+   "b": "r868835",
+   "type": "parallel",
+   "note": "الضفّة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
