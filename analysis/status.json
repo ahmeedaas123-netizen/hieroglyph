@@ -86,8 +86,8 @@
    "st": "studied",
    "note": "تحليل سابق مختصر (قبل المنهج المتعمق)",
    "at": "2026-12-23",
-   "session": "2026-12-23-8",
-   "sessions": 8,
+   "session": "2026-12-23-9",
+   "sessions": 9,
    "last": "2026-12-23",
    "record": "records/r866186/current.md"
   },
@@ -167,8 +167,8 @@
    "st": "studied",
    "note": "تحليل سابق مختصر (قبل المنهج المتعمق)",
    "at": "2026-12-23",
-   "session": "2026-12-23-12",
-   "sessions": 12,
+   "session": "2026-12-23-13",
+   "sessions": 13,
    "last": "2026-12-23",
    "record": "records/r871526/current.md"
   },
@@ -185,8 +185,8 @@
    "st": "studied",
    "note": "تحليل سابق مختصر (قبل المنهج المتعمق)",
    "at": "2026-12-23",
-   "session": "2026-12-23-16",
-   "sessions": 16,
+   "session": "2026-12-23-17",
+   "sessions": 17,
    "last": "2026-12-23",
    "record": "records/r866957/current.md"
   },
@@ -517,8 +517,8 @@
    "st": "studied",
    "note": "تحليل سابق مختصر (قبل المنهج المتعمق)",
    "at": "2026-12-23",
-   "session": "2026-12-23-4",
-   "sessions": 4,
+   "session": "2026-12-23-5",
+   "sessions": 5,
    "last": "2026-12-23",
    "record": "records/r875189/current.md"
   },
@@ -571,8 +571,8 @@
    "st": "studied",
    "note": "تحليل سابق مختصر (قبل المنهج المتعمق)",
    "at": "2026-12-23",
-   "session": "2026-12-23-9",
-   "sessions": 9,
+   "session": "2026-12-23-10",
+   "sessions": 10,
    "last": "2026-12-23",
    "record": "records/r867224/current.md"
   },
@@ -580,8 +580,8 @@
    "st": "studied",
    "note": "تحليل سابق مختصر (قبل المنهج المتعمق)",
    "at": "2026-12-23",
-   "session": "2026-12-23-9",
-   "sessions": 9,
+   "session": "2026-12-23-10",
+   "sessions": 10,
    "last": "2026-12-23",
    "record": "records/r867386/current.md"
   },
@@ -607,8 +607,8 @@
    "st": "studied",
    "note": "تحليل سابق مختصر (قبل المنهج المتعمق)",
    "at": "2026-12-23",
-   "session": "2026-12-23-6",
-   "sessions": 6,
+   "session": "2026-12-23-7",
+   "sessions": 7,
    "last": "2026-12-23",
    "record": "records/r871166/current.md"
   },
@@ -645,9 +645,13 @@
    "at": "2026-12-22"
   },
   "r864272": {
-   "st": "review",
+   "st": "studied",
    "note": "تحليل سابق مختصر (قبل المنهج المتعمق)",
-   "at": "2026-12-22"
+   "at": "2026-12-23",
+   "session": "2026-12-23-1",
+   "sessions": 1,
+   "last": "2026-12-23",
+   "record": "records/r864272/current.md"
   },
   "r865898": {
    "st": "studied",
@@ -1087,9 +1091,13 @@
    "record": "records/r872528/current.md"
   },
   "r863870": {
-   "st": "review",
+   "st": "studied",
    "note": "تحليل سابق مختصر (قبل المنهج المتعمق)",
-   "at": "2026-12-22"
+   "at": "2026-12-23",
+   "session": "2026-12-23-1",
+   "sessions": 1,
+   "last": "2026-12-23",
+   "record": "records/r863870/current.md"
   },
   "r873893": {
    "st": "studied",
@@ -1140,8 +1148,8 @@
    "st": "studied",
    "note": "تحليل سابق مختصر (قبل المنهج المتعمق)",
    "at": "2026-12-23",
-   "session": "2026-12-23-8",
-   "sessions": 8,
+   "session": "2026-12-23-9",
+   "sessions": 9,
    "last": "2026-12-23",
    "record": "records/r872228/current.md"
   },
@@ -1696,8 +1704,8 @@
   "r874604": {
    "st": "studied",
    "at": "2026-12-23",
-   "session": "2026-12-23-5",
-   "sessions": 5,
+   "session": "2026-12-23-6",
+   "sessions": 6,
    "last": "2026-12-23",
    "record": "records/r874604/current.md"
   },
@@ -1960,8 +1968,8 @@
   "r875840": {
    "st": "studied",
    "at": "2026-12-23",
-   "session": "2026-12-23-1",
-   "sessions": 1,
+   "session": "2026-12-23-2",
+   "sessions": 2,
    "last": "2026-12-23",
    "record": "records/r875840/current.md"
   },
@@ -2016,8 +2024,8 @@
   "r868721": {
    "st": "studied",
    "at": "2026-12-23",
-   "session": "2026-12-23-2",
-   "sessions": 2,
+   "session": "2026-12-23-3",
+   "sessions": 3,
    "last": "2026-12-23",
    "record": "records/r868721/current.md"
   },
@@ -2236,6 +2244,14 @@
    "sessions": 1,
    "last": "2026-12-23",
    "record": "records/r876248/current.md"
+  },
+  "r869582": {
+   "st": "studied",
+   "at": "2026-12-23",
+   "session": "2026-12-23-1",
+   "sessions": 1,
+   "last": "2026-12-23",
+   "record": "records/r869582/current.md"
   }
  }
 }

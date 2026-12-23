@@ -10486,6 +10486,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1046",
+   "a": "r869582",
+   "b": "r871166",
+   "type": "construction",
+   "note": "15 / 0.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1047",
+   "a": "r869582",
+   "b": "r868721",
+   "type": "opposite",
+   "note": "جديد ↔ مكرّر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1048",
+   "a": "r869582",
+   "b": "r874604",
+   "type": "construction",
+   "note": "ابن يجدّد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1049",
+   "a": "r863870",
+   "b": "r867386",
+   "type": "construction",
+   "note": "نصف ثور",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1050",
+   "a": "r863870",
+   "b": "r866957",
+   "type": "construction",
+   "note": "نهض الثور",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1051",
+   "a": "r863870",
+   "b": "r867224",
+   "type": "construction",
+   "note": "رشوة الباب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1052",
+   "a": "r864272",
+   "b": "r871526",
+   "type": "construction",
+   "note": "بالحب انتصر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1053",
+   "a": "r864272",
+   "b": "r875189",
+   "type": "contrast",
+   "note": "23 ≠ 7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1054",
+   "a": "r864272",
+   "b": "r872228",
+   "type": "contrast",
+   "note": "من يد ≠ لنفسه",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1055",
+   "a": "r864272",
+   "b": "r866186",
+   "type": "construction",
+   "note": "كلمة تُؤخذ وتُعاد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1056",
+   "a": "r864272",
+   "b": "r875840",
+   "type": "contrast",
+   "note": "يحمل ≠ يملك",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
