@@ -17216,6 +17216,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1719",
+   "a": "r865961",
+   "b": "r866591",
+   "type": "contrast",
+   "note": "جواب / قدوم",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1720",
+   "a": "r865961",
+   "b": "r874304",
+   "type": "construction",
+   "note": "حساب بلا صوت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1721",
+   "a": "r865961",
+   "b": "r876761",
+   "type": "construction",
+   "note": "8 / 2.0",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1722",
+   "a": "r865961",
+   "b": "r864410",
+   "type": "construction",
+   "note": "23 / 6.5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1723",
+   "a": "r877670",
+   "b": "r873782",
+   "type": "contrast",
+   "note": "السماء / كالمتوقّع",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1724",
+   "a": "r877670",
+   "b": "r867296",
+   "type": "construction",
+   "note": "5 / 2.2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1725",
+   "a": "r877670",
+   "b": "r873623",
+   "type": "construction",
+   "note": "10 / 3.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1726",
+   "a": "r877670",
+   "b": "r870728",
+   "type": "construction",
+   "note": "الحقّ والكذب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1727",
+   "a": "r873845",
+   "b": "r870482",
+   "type": "contrast",
+   "note": "الجميل / لا يأتي",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1728",
+   "a": "r873845",
+   "b": "r870224",
+   "type": "contrast",
+   "note": "شاهد / مراقب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1729",
+   "a": "r873845",
+   "b": "r872447",
+   "type": "parallel",
+   "note": "الطائر نفسه",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

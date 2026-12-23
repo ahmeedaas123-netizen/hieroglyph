@@ -1,0 +1,66 @@
+{
+ "uid": "r873845",
+ "t": "gmḥ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: عين تلتقط شيئًا بعيدًا أو عابرًا",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "المارّ والصيّاد والملك",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "من كانت تلمح وجهها في الماء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "حِكَم خراب البلاد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "عندئذ أبصرهم جلالته",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نقوش قادش",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "يلمح = يجد بعينه",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "طائر gm في الكتابة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

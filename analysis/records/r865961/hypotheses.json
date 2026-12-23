@@ -1,0 +1,66 @@
+{
+ "uid": "r865961",
+ "t": "njs",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: نداء يعطي حقّ المجيء",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "يأتي 23 (6.5)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "من يُنادى هو من يأتي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "قصّة خوفو",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "تنادي الحسابات وأنت صامت",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نصّ مدرسي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ꜥš ينتظر جوابًا وnjs قدومًا",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "الأرقام والجمل",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

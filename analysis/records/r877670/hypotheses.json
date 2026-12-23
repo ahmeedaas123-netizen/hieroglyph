@@ -1,0 +1,66 @@
+{
+ "uid": "r877670",
+ "t": "ḏwi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: حدّ العالم المأهول",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "يغرب 10 (3.7)، السماء 20 (5.0)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ثعبان على جبل الشرق",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "ثور على جبلين ونصل بحجم جبل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "قصّة الحقّ والكذب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "جبل وشرّ من أصل واحد",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "الحروف وحدها",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
