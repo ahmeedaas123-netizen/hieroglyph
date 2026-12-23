@@ -11166,6 +11166,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1114",
+   "a": "r873830",
+   "b": "r863999",
+   "type": "contrast",
+   "note": "يحمل ≠ يسند",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1115",
+   "a": "r873830",
+   "b": "r873815",
+   "type": "contrast",
+   "note": "يرفع ≠ يسند",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1116",
+   "a": "r873830",
+   "b": "r872315",
+   "type": "contrast",
+   "note": "الحليم والقويّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1117",
+   "a": "r873830",
+   "b": "r872399",
+   "type": "construction",
+   "note": "نوت ارتجفت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1118",
+   "a": "r871871",
+   "b": "r870728",
+   "type": "construction",
+   "note": "اسمان لنوت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1119",
+   "a": "r871871",
+   "b": "r871442",
+   "type": "construction",
+   "note": "ستموت في مدينتك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1120",
+   "a": "r871871",
+   "b": "r870611",
+   "type": "parallel",
+   "note": "ذلك هو الجسد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1121",
+   "a": "r871871",
+   "b": "r873509",
+   "type": "construction",
+   "note": "15 / 2.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1122",
+   "a": "r873803",
+   "b": "r872417",
+   "type": "construction",
+   "note": "60 / 5.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1123",
+   "a": "r873803",
+   "b": "r875288",
+   "type": "construction",
+   "note": "لمن في حاشيته",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1124",
+   "a": "r873803",
+   "b": "r871661",
+   "type": "construction",
+   "note": "6 / 0.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
