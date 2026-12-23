@@ -1,0 +1,66 @@
+{
+ "uid": "r864569",
+ "t": "jbꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: فرح لا يستطيع الجسد أن يمسكه",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "القلب والريشة والخلق",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ليلة حاكر: عدّ الموتى والرقص",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "عين حورس التي رقص فيها",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "لعبة لفظ في الأهرام",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الملذّات والرقص",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "كتابة الحديثة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

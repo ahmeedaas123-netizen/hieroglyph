@@ -18116,6 +18116,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1809",
+   "a": "r864569",
+   "b": "r873554",
+   "type": "contrast",
+   "note": "6 / 0.1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1810",
+   "a": "r864569",
+   "b": "r871679",
+   "type": "construction",
+   "note": "ليلة حاكر في ثيس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1811",
+   "a": "r864569",
+   "b": "r877442",
+   "type": "construction",
+   "note": "ليلة الرقص وعدّ الموتى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1812",
+   "a": "r875843",
+   "b": "r870482",
+   "type": "contrast",
+   "note": "الكتف 8 (0.2) / الجمال 57 (4.8)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1813",
+   "a": "r875843",
+   "b": "r873845",
+   "type": "contrast",
+   "note": "يلتقط / يلتفت",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1814",
+   "a": "r875843",
+   "b": "r864248",
+   "type": "construction",
+   "note": "لم يعد يرى أباه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1815",
+   "a": "r875843",
+   "b": "r873854",
+   "type": "construction",
+   "note": "الخنزير الأسود",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1816",
+   "a": "r878237",
+   "b": "r877670",
+   "type": "parallel",
+   "note": "جبين الجبل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1817",
+   "a": "r878237",
+   "b": "r876950",
+   "type": "construction",
+   "note": "قمّة جبل وسفينة حجر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1818",
+   "a": "r878237",
+   "b": "r875852",
+   "type": "contrast",
+   "note": "تقبيل الأرض ثم السجود",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1819",
+   "a": "r878237",
+   "b": "r866672",
+   "type": "contrast",
+   "note": "أعلى / واجهة",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }

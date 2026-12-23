@@ -1,0 +1,66 @@
+{
+ "uid": "r875843",
+ "t": "dgi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: عين تُرسل إلى شيء بعينه",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "الكتف 8 (0.2)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "نظر إلى الخنزير فتألّمت عينه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "مومياء من تراب ليراها حورس",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "نصّ متأخر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "dg يخفي وdgi̯ ينظر",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "الحروف",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
