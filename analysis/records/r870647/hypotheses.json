@@ -1,0 +1,66 @@
+{
+ "uid": "r870647",
+ "t": "nḏri̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يشدّ يده فلا يُفلت",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "اليد والعدوّ والجرح والحقّ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "سيمسك لك يدك ويقودك",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الأهرام",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "تمسّك بالماعت",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "بتاح حتب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ماذا يمسك إله اللوتس",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "نسخ مختلفة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

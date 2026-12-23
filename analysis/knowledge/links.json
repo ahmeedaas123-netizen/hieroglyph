@@ -13146,6 +13146,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1312",
+   "a": "r870647",
+   "b": "r863897",
+   "type": "construction",
+   "note": "69 / 8.1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1313",
+   "a": "r870647",
+   "b": "r864272",
+   "type": "contrast",
+   "note": "ينقل ≠ يثبّت",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1314",
+   "a": "r870647",
+   "b": "r875189",
+   "type": "contrast",
+   "note": "يمسك ثم يتلقّى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1315",
+   "a": "r870647",
+   "b": "r870488",
+   "type": "construction",
+   "note": "تمسّك بالماعت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1316",
+   "a": "r869552",
+   "b": "r872711",
+   "type": "contrast",
+   "note": "قلب ≠ بلاد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1317",
+   "a": "r869552",
+   "b": "r878120",
+   "type": "construction",
+   "note": "22 / 8.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1318",
+   "a": "r869552",
+   "b": "r875873",
+   "type": "construction",
+   "note": "خوفًا من زئيرها",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1319",
+   "a": "r871877",
+   "b": "r870755",
+   "type": "contrast",
+   "note": "ضفّة ≠ طول",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1320",
+   "a": "r871877",
+   "b": "r871634",
+   "type": "construction",
+   "note": "nꜥi̯ m-ḫd",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1321",
+   "a": "r871877",
+   "b": "r865985",
+   "type": "contrast",
+   "note": "خطوات ≠ انزلاق",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1322",
+   "a": "r871877",
+   "b": "r870545",
+   "type": "contrast",
+   "note": "مجدّف ≠ مركب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
