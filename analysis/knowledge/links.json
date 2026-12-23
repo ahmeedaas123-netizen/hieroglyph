@@ -10596,6 +10596,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1057",
+   "a": "r873782",
+   "b": "r871196",
+   "type": "parallel",
+   "note": "إنسان من مصر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1058",
+   "a": "r873782",
+   "b": "r875894",
+   "type": "contrast",
+   "note": "لون ≠ ارتفاع",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1059",
+   "a": "r873782",
+   "b": "r876239",
+   "type": "construction",
+   "note": "يُعلَّم النوبي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1060",
+   "a": "r872447",
+   "b": "r877682",
+   "type": "construction",
+   "note": "25 / 4.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1061",
+   "a": "r872447",
+   "b": "r875849",
+   "type": "construction",
+   "note": "16 / 3.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1062",
+   "a": "r872447",
+   "b": "r870482",
+   "type": "contrast",
+   "note": "عين ≠ يد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1063",
+   "a": "r872447",
+   "b": "r871622",
+   "type": "construction",
+   "note": "كومة جثث",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1064",
+   "a": "r872447",
+   "b": "r873818",
+   "type": "construction",
+   "note": "18 / 4.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1065",
+   "a": "r870545",
+   "b": "r873878",
+   "type": "contrast",
+   "note": "رحلة ≠ تعب",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1066",
+   "a": "r870545",
+   "b": "r870755",
+   "type": "construction",
+   "note": "16 / 0.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1067",
+   "a": "r870545",
+   "b": "r869582",
+   "type": "construction",
+   "note": "تميمة السمكة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
