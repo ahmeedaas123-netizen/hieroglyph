@@ -1,0 +1,66 @@
+{
+ "uid": "r872489",
+ "t": "db",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: كتلة تدفعك برأسها",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "القرن والحيوان والفعل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "لا تدع النوم يأتي إليّ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "قصة أبوفيس",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "قرنان على جبلين",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الحقّ والكذب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "القرن وفرس النهر",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "لفظ واحد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

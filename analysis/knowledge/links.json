@@ -14796,6 +14796,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1477",
+   "a": "r872489",
+   "b": "r872417",
+   "type": "construction",
+   "note": "ثور قرناه على جبلين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1478",
+   "a": "r872489",
+   "b": "r870569",
+   "type": "construction",
+   "note": "لا تدع النوم يأتي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1479",
+   "a": "r872489",
+   "b": "r873698",
+   "type": "construction",
+   "note": "ست يصير فرس نهر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1480",
+   "a": "r871307",
+   "b": "r865898",
+   "type": "construction",
+   "note": "7 / 0.5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1481",
+   "a": "r871307",
+   "b": "r866672",
+   "type": "construction",
+   "note": "7 / 1.2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1482",
+   "a": "r871307",
+   "b": "r864548",
+   "type": "construction",
+   "note": "القلب يجثو",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1483",
+   "a": "r871307",
+   "b": "r875696",
+   "type": "construction",
+   "note": "سأكشف ركبتيّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1484",
+   "a": "r871028",
+   "b": "r870536",
+   "type": "contrast",
+   "note": "وجه / ماء",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1485",
+   "a": "r871028",
+   "b": "r870326",
+   "type": "parallel",
+   "note": "قسمة الدين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1486",
+   "a": "r871028",
+   "b": "r864059",
+   "type": "construction",
+   "note": "يحجز النهر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1487",
+   "a": "r871028",
+   "b": "r870488",
+   "type": "construction",
+   "note": "الماعت هي السدّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
