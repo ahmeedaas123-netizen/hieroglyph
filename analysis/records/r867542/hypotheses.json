@@ -1,0 +1,66 @@
+{
+ "uid": "r867542",
+ "t": "wrḏ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: قلب استنفد ما عنده",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "القلب 26 (2.8)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "خنوم ينوح بسبب تعبه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "إيبوور",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "متعب هو أن أكلّمك",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "قصّة الملّاح",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "wrr «كبير» وwrḏ",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "الصوت وحده",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

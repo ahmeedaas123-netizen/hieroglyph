@@ -1,0 +1,66 @@
+{
+ "uid": "r869405",
+ "t": "bꜣgi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ما كان يتحرّك فتثاقل",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "يتخثّر، يتهاون، ينام",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الإله المتعب يصحو",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "نصوص الأهرام",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الفتور ثغرة للعدوّ",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "أمنمحات وكتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "التخثّر أصل الفتور",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "خمسة شواهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

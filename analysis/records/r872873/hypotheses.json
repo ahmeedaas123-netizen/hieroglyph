@@ -1,0 +1,66 @@
+{
+ "uid": "r872873",
+ "t": "ḥꜣp",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: غطاء يحمي ما تحته",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "البطن 19 (0.8)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "صانع يعاتب إلهًا محجوبًا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "رسالة من الحديثة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "جدرانه ستستره",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "تعليم آني",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "المستطلع من الستر",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "الحروف والكتابة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

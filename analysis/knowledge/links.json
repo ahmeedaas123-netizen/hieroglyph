@@ -17656,6 +17656,136 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1763",
+   "a": "r867542",
+   "b": "r864548",
+   "type": "construction",
+   "note": "26 / 2.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1764",
+   "a": "r867542",
+   "b": "r870545",
+   "type": "construction",
+   "note": "لا يتعب في مركب رع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1765",
+   "a": "r867542",
+   "b": "r871916",
+   "type": "contrast",
+   "note": "قلب / حركة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1766",
+   "a": "r867542",
+   "b": "r871616",
+   "type": "construction",
+   "note": "خنوم ينوح",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1767",
+   "a": "r869405",
+   "b": "r872534",
+   "type": "construction",
+   "note": "6 / 0.2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1768",
+   "a": "r869405",
+   "b": "r873842",
+   "type": "contrast",
+   "note": "لان / ثقل",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1769",
+   "a": "r869405",
+   "b": "r873041",
+   "type": "construction",
+   "note": "12 / 0.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1770",
+   "a": "r867542",
+   "b": "r869405",
+   "type": "contrast",
+   "note": "فرغ / تثاقل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1771",
+   "a": "r872873",
+   "b": "r870611",
+   "type": "construction",
+   "note": "19 / 0.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1772",
+   "a": "r872873",
+   "b": "r864716",
+   "type": "contrast",
+   "note": "يغيب / يُغطّى",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1773",
+   "a": "r872873",
+   "b": "r875696",
+   "type": "opposite",
+   "note": "يكشف ضعفي الخفيّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1774",
+   "a": "r872873",
+   "b": "r871526",
+   "type": "construction",
+   "note": "شجرة كتومة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1775",
+   "a": "r872873",
+   "b": "r869405",
+   "type": "construction",
+   "note": "5 / 0.1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
