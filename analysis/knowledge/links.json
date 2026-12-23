@@ -13036,6 +13036,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1301",
+   "a": "r864059",
+   "b": "r870755",
+   "type": "construction",
+   "note": "12 / 1.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1302",
+   "a": "r864059",
+   "b": "r870479",
+   "type": "contrast",
+   "note": "يُشرب ≠ يأكل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1303",
+   "a": "r864059",
+   "b": "r864035",
+   "type": "construction",
+   "note": "10 / 1.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1304",
+   "a": "r864059",
+   "b": "r871634",
+   "type": "construction",
+   "note": "النهر كالطريق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1305",
+   "a": "r874973",
+   "b": "r871127",
+   "type": "parallel",
+   "note": "شاي ورننوتت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1306",
+   "a": "r874973",
+   "b": "r867239",
+   "type": "contrast",
+   "note": "لوحة ≠ حصّة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1307",
+   "a": "r874973",
+   "b": "r864341",
+   "type": "construction",
+   "note": "مُشبَع بقدره",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1308",
+   "a": "r873956",
+   "b": "r870488",
+   "type": "opposite",
+   "note": "لم يُعبث بها",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1309",
+   "a": "r873956",
+   "b": "r873623",
+   "type": "opposite",
+   "note": "استرضى جلالته",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1310",
+   "a": "r873956",
+   "b": "r864098",
+   "type": "contrast",
+   "note": "صفّان ≠ صفّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1311",
+   "a": "r873956",
+   "b": "r876176",
+   "type": "opposite",
+   "note": "خطط الآلهة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
