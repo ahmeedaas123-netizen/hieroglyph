@@ -15126,6 +15126,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1510",
+   "a": "r878075",
+   "b": "r870326",
+   "type": "construction",
+   "note": "6 / 0.2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1511",
+   "a": "r878075",
+   "b": "r871184",
+   "type": "contrast",
+   "note": "نصف يُقسم / نصف يحمل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1512",
+   "a": "r878075",
+   "b": "r869780",
+   "type": "construction",
+   "note": "82 / 16.2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1513",
+   "a": "r878075",
+   "b": "r871442",
+   "type": "construction",
+   "note": "نصف حياة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1514",
+   "a": "r872267",
+   "b": "r873953",
+   "type": "contrast",
+   "note": "نسب / حال",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1515",
+   "a": "r872267",
+   "b": "r864341",
+   "type": "opposite",
+   "note": "الطفل والشيخ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1516",
+   "a": "r872267",
+   "b": "r871646",
+   "type": "construction",
+   "note": "أخذت هذا الطفل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1517",
+   "a": "r864074",
+   "b": "r865805",
+   "type": "construction",
+   "note": "10 / 0.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1518",
+   "a": "r864074",
+   "b": "r873854",
+   "type": "construction",
+   "note": "أشدّ سوادًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1519",
+   "a": "r864074",
+   "b": "r873836",
+   "type": "construction",
+   "note": "سواد الليل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1520",
+   "a": "r864074",
+   "b": "r866204",
+   "type": "construction",
+   "note": "12 / 2.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
