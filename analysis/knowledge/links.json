@@ -10376,6 +10376,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1035",
+   "a": "r871685",
+   "b": "r866918",
+   "type": "contrast",
+   "note": "عدد ≠ مجرى",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1036",
+   "a": "r871685",
+   "b": "r877331",
+   "type": "construction",
+   "note": "5 / 0.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1037",
+   "a": "r871685",
+   "b": "r866909",
+   "type": "construction",
+   "note": "الحياة عند حلقك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1038",
+   "a": "r871727",
+   "b": "r865772",
+   "type": "contrast",
+   "note": "يمنع ≠ يردّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1039",
+   "a": "r871727",
+   "b": "r873941",
+   "type": "contrast",
+   "note": "ذراع ≠ عين",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1040",
+   "a": "r871727",
+   "b": "r874808",
+   "type": "construction",
+   "note": "القلم يحمي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1041",
+   "a": "r871727",
+   "b": "r873665",
+   "type": "contrast",
+   "note": "عدوّ ≠ زوال",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1042",
+   "a": "r876248",
+   "b": "r865940",
+   "type": "contrast",
+   "note": "باب ≠ زمن",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1043",
+   "a": "r876248",
+   "b": "r876185",
+   "type": "parallel",
+   "note": "Z9 مشتركة",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1044",
+   "a": "r876248",
+   "b": "r864146",
+   "type": "construction",
+   "note": "14 / 0.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1045",
+   "a": "r876248",
+   "b": "r865985",
+   "type": "contrast",
+   "note": "على ≠ إلى",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
