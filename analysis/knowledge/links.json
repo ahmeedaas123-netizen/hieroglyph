@@ -10706,6 +10706,126 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1068",
+   "a": "r867269",
+   "b": "r865985",
+   "type": "contrast",
+   "note": "إرادة ≠ دفع",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1069",
+   "a": "r867269",
+   "b": "r873782",
+   "type": "construction",
+   "note": "فرّوا إلى الغربة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1070",
+   "a": "r867269",
+   "b": "r872840",
+   "type": "construction",
+   "note": "قلب غاب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1071",
+   "a": "r867269",
+   "b": "r871646",
+   "type": "construction",
+   "note": "اندفع الطفل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1072",
+   "a": "r867269",
+   "b": "r875873",
+   "type": "construction",
+   "note": "بسبب الخوف منك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1073",
+   "a": "r875873",
+   "b": "r875243",
+   "type": "contrast",
+   "note": "26 / 0.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1074",
+   "a": "r875873",
+   "b": "r872006",
+   "type": "parallel",
+   "note": "إوزّة ونسر",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1075",
+   "a": "r875873",
+   "b": "r871214",
+   "type": "construction",
+   "note": "بالمعرفة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1076",
+   "a": "r872711",
+   "b": "r870482",
+   "type": "construction",
+   "note": "49 / 6.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1077",
+   "a": "r872711",
+   "b": "r867296",
+   "type": "construction",
+   "note": "10 / 1.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1078",
+   "a": "r872711",
+   "b": "r864098",
+   "type": "construction",
+   "note": "ابتهج عند خوض القتال",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1079",
+   "a": "r872711",
+   "b": "r873698",
+   "type": "construction",
+   "note": "لم يحدث بعد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
