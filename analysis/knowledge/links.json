@@ -9126,6 +9126,126 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L910",
+   "a": "r870611",
+   "b": "r864548",
+   "type": "contrast",
+   "note": "يُتبع ≠ يُسمع له",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L911",
+   "a": "r870611",
+   "b": "r876761",
+   "type": "construction",
+   "note": "يصغي إلى بطنه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L912",
+   "a": "r870611",
+   "b": "r874604",
+   "type": "construction",
+   "note": "90 / 20.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L913",
+   "a": "r870611",
+   "b": "r864035",
+   "type": "construction",
+   "note": "22 / 6.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L914",
+   "a": "r873812",
+   "b": "r870557",
+   "type": "contrast",
+   "note": "طلب ≠ شكوى",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L915",
+   "a": "r873812",
+   "b": "r871469",
+   "type": "contrast",
+   "note": "طلب ≠ دعاء",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L916",
+   "a": "r873812",
+   "b": "r866957",
+   "type": "construction",
+   "note": "9 / 0.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L917",
+   "a": "r875288",
+   "b": "r872417",
+   "type": "construction",
+   "note": "23 / 6.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L918",
+   "a": "r875288",
+   "b": "r873974",
+   "type": "contrast",
+   "note": "خلف أحد ≠ في طريق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L919",
+   "a": "r875288",
+   "b": "r864704",
+   "type": "construction",
+   "note": "خدمة ← تبجيل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L920",
+   "a": "r875288",
+   "b": "r874607",
+   "type": "construction",
+   "note": "أسرى قادش",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L921",
+   "a": "r875288",
+   "b": "r864548",
+   "type": "construction",
+   "note": "22 / 7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
