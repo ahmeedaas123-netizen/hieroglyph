@@ -19326,6 +19326,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1930",
+   "a": "r871256",
+   "b": "r866672",
+   "type": "opposite",
+   "note": "أنفه وذيله",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1931",
+   "a": "r871256",
+   "b": "r872840",
+   "type": "opposite",
+   "note": "يُمسك من آخره",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1932",
+   "a": "r871256",
+   "b": "r870290",
+   "type": "construction",
+   "note": "ذيل في فم",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1933",
+   "a": "r871256",
+   "b": "r870728",
+   "type": "construction",
+   "note": "ثور الصدق والكذب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1934",
+   "a": "r869513",
+   "b": "r866957",
+   "type": "construction",
+   "note": "11 / 0.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1935",
+   "a": "r869513",
+   "b": "r877682",
+   "type": "construction",
+   "note": "مختوم بإصبعه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1936",
+   "a": "r869513",
+   "b": "r870521",
+   "type": "construction",
+   "note": "الذنب للإله",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1937",
+   "a": "r867230",
+   "b": "r876176",
+   "type": "contrast",
+   "note": "thi̯ 6 (1.9)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1938",
+   "a": "r867230",
+   "b": "r875828",
+   "type": "contrast",
+   "note": "zp 7 (0.6)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1939",
+   "a": "r867230",
+   "b": "r871478",
+   "type": "opposite",
+   "note": "خادم ممتاز وابن فاسد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1940",
+   "a": "r867230",
+   "b": "r874694",
+   "type": "construction",
+   "note": "7 / 0.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }

@@ -1,0 +1,66 @@
+{
+ "uid": "r871256",
+ "t": "sd",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: آخر الجسد ومنه يُمسك",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "نصوص الأهرام",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ذيلك في فمك",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "ثعبان الأهرام وأبوفيس",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الحلقة تحرس أيضًا",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "أربع حيّات حول أوزير",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "يلبس من ذيل",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp-",
+     "why": "اللفظ وحده",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
