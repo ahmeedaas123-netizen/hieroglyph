@@ -18776,6 +18776,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1875",
+   "a": "r864254",
+   "b": "r863999",
+   "type": "contrast",
+   "note": "الظهر 5 (0.6) / 1 (1.6)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1876",
+   "a": "r864254",
+   "b": "r868883",
+   "type": "contrast",
+   "note": "صفة / علاقة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1877",
+   "a": "r864254",
+   "b": "r871430",
+   "type": "construction",
+   "note": "محمّلة بك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1878",
+   "a": "r864254",
+   "b": "r864035",
+   "type": "parallel",
+   "note": "جوفي مملوء وقلبي مثقل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1879",
+   "a": "r872138",
+   "b": "r865985",
+   "type": "construction",
+   "note": "يمشي وفق خطوته",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1880",
+   "a": "r872138",
+   "b": "r872564",
+   "type": "parallel",
+   "note": "لا ساقان ولا خطوة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1881",
+   "a": "r872138",
+   "b": "r868763",
+   "type": "construction",
+   "note": "28 / 0.5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1882",
+   "a": "r872138",
+   "b": "r870536",
+   "type": "contrast",
+   "note": "يصدّ / يكبح",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1883",
+   "a": "r864044",
+   "b": "r870542",
+   "type": "contrast",
+   "note": "حصن مغلق وأسوار مملوءة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1884",
+   "a": "r864044",
+   "b": "r870290",
+   "type": "construction",
+   "note": "دار حول أسواره",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1885",
+   "a": "r864044",
+   "b": "r876239",
+   "type": "construction",
+   "note": "تلميذ وسور",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
