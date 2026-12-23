@@ -18886,6 +18886,116 @@
    "status": "hyp",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1886",
+   "a": "r864284",
+   "b": "r873800",
+   "type": "construction",
+   "note": "صامت مع الغاضب لأمنع الهجوم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1887",
+   "a": "r864284",
+   "b": "r871493",
+   "type": "contrast",
+   "note": "تمساح / ست",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1888",
+   "a": "r864284",
+   "b": "r865979",
+   "type": "opposite",
+   "note": "الهجوم والتراجع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1889",
+   "a": "r872210",
+   "b": "r873812",
+   "type": "contrast",
+   "note": "العمر 9 (0.7) / 0",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1890",
+   "a": "r872210",
+   "b": "r863315",
+   "type": "contrast",
+   "note": "يرى / الإله",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1891",
+   "a": "r872210",
+   "b": "r875870",
+   "type": "construction",
+   "note": "4 / 0.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1892",
+   "a": "r872210",
+   "b": "r867113",
+   "type": "construction",
+   "note": "دعاء البعيد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1893",
+   "a": "r864047",
+   "b": "r870755",
+   "type": "contrast",
+   "note": "البحيرة 11 (0.3)",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1894",
+   "a": "r864047",
+   "b": "r871634",
+   "type": "contrast",
+   "note": "يبحر / يجتاز",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1895",
+   "a": "r864047",
+   "b": "r874730",
+   "type": "construction",
+   "note": "عبرت ثم رسوت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1896",
+   "a": "r864047",
+   "b": "r866909",
+   "type": "construction",
+   "note": "تحيا وتتحرّك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
