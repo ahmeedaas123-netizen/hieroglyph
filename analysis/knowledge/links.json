@@ -10256,6 +10256,126 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1023",
+   "a": "r873878",
+   "b": "r870290",
+   "type": "contrast",
+   "note": "داخل ≠ حول",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1024",
+   "a": "r873878",
+   "b": "r877331",
+   "type": "construction",
+   "note": "11 / 1.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1025",
+   "a": "r873878",
+   "b": "r870755",
+   "type": "contrast",
+   "note": "جولة ≠ ضفّتان",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1026",
+   "a": "r873878",
+   "b": "r870488",
+   "type": "construction",
+   "note": "بحيرة الحقّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1027",
+   "a": "r871796",
+   "b": "r876239",
+   "type": "contrast",
+   "note": "يفتح ≠ يشهد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1028",
+   "a": "r871796",
+   "b": "r866957",
+   "type": "parallel",
+   "note": "اسمان للظهيرة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1029",
+   "a": "r871796",
+   "b": "r864248",
+   "type": "construction",
+   "note": "12 / 3.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1030",
+   "a": "r871796",
+   "b": "r866186",
+   "type": "contrast",
+   "note": "يقول ≠ يشهد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1031",
+   "a": "r871757",
+   "b": "r867041",
+   "type": "construction",
+   "note": "13 / 0.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1032",
+   "a": "r871757",
+   "b": "r871013",
+   "type": "parallel",
+   "note": "وتر ← خُلق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1033",
+   "a": "r871757",
+   "b": "r872417",
+   "type": "construction",
+   "note": "كا موثوق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1034",
+   "a": "r871757",
+   "b": "r871796",
+   "type": "parallel",
+   "note": "تتبادلان",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
