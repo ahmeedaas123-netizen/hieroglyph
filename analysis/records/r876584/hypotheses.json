@@ -1,0 +1,66 @@
+{
+ "uid": "r876584",
+ "t": "sr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: كلام يصل قبل صاحبه",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "يأتي 16 (2.9)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "أعلنوا العاصفة قبل أن تأتي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الملّاح الناجي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "أعلنوا ما سيأتي وحدث",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "مديح الكتّاب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الزرافة لأنها ترى من بعيد",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "لا نصّ يشرح",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

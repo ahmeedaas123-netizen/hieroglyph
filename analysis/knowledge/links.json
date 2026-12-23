@@ -16886,6 +16886,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1686",
+   "a": "r876584",
+   "b": "r876404",
+   "type": "contrast",
+   "note": "وقع / آتٍ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1687",
+   "a": "r876584",
+   "b": "r876299",
+   "type": "construction",
+   "note": "اسم البوّابة الأولى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1688",
+   "a": "r876584",
+   "b": "r864410",
+   "type": "construction",
+   "note": "16 / 2.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1689",
+   "a": "r876584",
+   "b": "r874808",
+   "type": "construction",
+   "note": "اسمهم ثابت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1690",
+   "a": "r868862",
+   "b": "r865985",
+   "type": "contrast",
+   "note": "الجلالة 38 / 4.2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1691",
+   "a": "r868862",
+   "b": "r873935",
+   "type": "contrast",
+   "note": "الأفق / الكا",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1692",
+   "a": "r868862",
+   "b": "r868859",
+   "type": "parallel",
+   "note": "الحروف نفسها",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1693",
+   "a": "r873587",
+   "b": "r873509",
+   "type": "contrast",
+   "note": "ينزل / يعلو",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1694",
+   "a": "r873587",
+   "b": "r872711",
+   "type": "parallel",
+   "note": "قلب وفم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1695",
+   "a": "r873587",
+   "b": "r869552",
+   "type": "parallel",
+   "note": "هتافان",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1696",
+   "a": "r873587",
+   "b": "r873809",
+   "type": "contrast",
+   "note": "الإله / رع",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

@@ -1,0 +1,66 @@
+{
+ "uid": "r873587",
+ "t": "ḥkn",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: فرح يخرج صوتًا",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "يبتهج ويسبّح بفعل واحد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ابتهج باسمه زيت حكنو",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الأهرام",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "وعد الملّاح بزيت ودفع تسبيحًا",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "قصّة الملّاح الناجي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الزيت أم الفرح أولًا",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "لعب بالحروف",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
