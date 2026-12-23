@@ -11826,6 +11826,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1180",
+   "a": "r871004",
+   "b": "r876761",
+   "type": "construction",
+   "note": "لو بكوا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1181",
+   "a": "r871004",
+   "b": "r872711",
+   "type": "opposite",
+   "note": "بكاء وبهجة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1182",
+   "a": "r871004",
+   "b": "r871196",
+   "type": "construction",
+   "note": "دموع عيني",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1183",
+   "a": "r874064",
+   "b": "r870569",
+   "type": "construction",
+   "note": "8 / 0.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1184",
+   "a": "r874064",
+   "b": "r867296",
+   "type": "contrast",
+   "note": "طلوع ≠ شقّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1185",
+   "a": "r874064",
+   "b": "r873836",
+   "type": "opposite",
+   "note": "الليل حتى الضوء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1186",
+   "a": "r874064",
+   "b": "r870590",
+   "type": "parallel",
+   "note": "البيضاء، المضيئة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1187",
+   "a": "r873575",
+   "b": "r864107",
+   "type": "contrast",
+   "note": "قول ≠ جسد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1188",
+   "a": "r873575",
+   "b": "r870986",
+   "type": "construction",
+   "note": "عن أفواههم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1189",
+   "a": "r873575",
+   "b": "r867386",
+   "type": "construction",
+   "note": "يأكل قوتهم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1190",
+   "a": "r873575",
+   "b": "r870611",
+   "type": "construction",
+   "note": "20 / 2.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
