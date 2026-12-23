@@ -10826,6 +10826,126 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1080",
+   "a": "r876581",
+   "b": "r871829",
+   "type": "construction",
+   "note": "10 / 1.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1081",
+   "a": "r876581",
+   "b": "r876761",
+   "type": "construction",
+   "note": "22 / 6.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1082",
+   "a": "r876581",
+   "b": "r867281",
+   "type": "contrast",
+   "note": "قدر ≠ دور",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1083",
+   "a": "r876446",
+   "b": "r874604",
+   "type": "construction",
+   "note": "229 / 13.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1084",
+   "a": "r876446",
+   "b": "r871868",
+   "type": "construction",
+   "note": "أقدم إله",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1085",
+   "a": "r876446",
+   "b": "r875288",
+   "type": "opposite",
+   "note": "سابق ↔ لاحق",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1086",
+   "a": "r876446",
+   "b": "r866252",
+   "type": "contrast",
+   "note": "حجم ≠ ترتيب",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1087",
+   "a": "r876446",
+   "b": "r876581",
+   "type": "parallel",
+   "note": "عصوان",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1088",
+   "a": "r866642",
+   "b": "r867257",
+   "type": "contrast",
+   "note": "وجه ≠ وجهان",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1089",
+   "a": "r866642",
+   "b": "r875894",
+   "type": "construction",
+   "note": "نهار أحمر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1090",
+   "a": "r866642",
+   "b": "r864146",
+   "type": "construction",
+   "note": "m ꜥb.w",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1091",
+   "a": "r866642",
+   "b": "r871781",
+   "type": "contrast",
+   "note": "مكان ≠ نفس",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
