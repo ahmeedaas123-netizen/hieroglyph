@@ -7856,6 +7856,126 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L783",
+   "a": "r873974",
+   "b": "r865985",
+   "type": "contrast",
+   "note": "يُتمنّى ≠ يُفعل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L784",
+   "a": "r873974",
+   "b": "r873935",
+   "type": "contrast",
+   "note": "طريق ≠ وصول",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L785",
+   "a": "r873974",
+   "b": "r864719",
+   "type": "construction",
+   "note": "طرق الغرب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L786",
+   "a": "r873974",
+   "b": "r864704",
+   "type": "construction",
+   "note": "يسير عليها المبجَّلون",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L787",
+   "a": "r873974",
+   "b": "r867113",
+   "type": "construction",
+   "note": "122 / 2.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L788",
+   "a": "r864494",
+   "b": "r874604",
+   "type": "contrast",
+   "note": "يولد ≠ يقوم",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L789",
+   "a": "r864494",
+   "b": "r874808",
+   "type": "construction",
+   "note": "قلم البوص هو ابنهم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L790",
+   "a": "r864494",
+   "b": "r867164",
+   "type": "construction",
+   "note": "6 / 0.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L791",
+   "a": "r864494",
+   "b": "r870614",
+   "type": "construction",
+   "note": "10 / 0.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L792",
+   "a": "r864494",
+   "b": "r870581",
+   "type": "construction",
+   "note": "80 / 0.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L793",
+   "a": "r868922",
+   "b": "r867002",
+   "type": "construction",
+   "note": "فقدت القوة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L794",
+   "a": "r868922",
+   "b": "r870488",
+   "type": "construction",
+   "note": "رغيف المستقيم القلب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
