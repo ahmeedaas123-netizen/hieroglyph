@@ -1,0 +1,66 @@
+{
+ "uid": "r870602",
+ "t": "ktt",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: القليل الذي له وزن",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "اللحظة والبنت والشعير",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ذروة قصيرة، تشبه الحلم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "بتاح حتب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "قليل هو الشعير",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نبوءة خراب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "nkt من ktt",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "لفظ قريب",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

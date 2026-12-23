@@ -1,0 +1,66 @@
+{
+ "uid": "r870515",
+ "t": "fkꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: لون السماء حجرًا",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "النجوم والجمّيزتان",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "غرانيت لمن ينهبه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نصّ متأخر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "تميمة سمكة سقطت في الماء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "حكاية من الحديثة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "أي حجر هو؟",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "ترجمات مختلفة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

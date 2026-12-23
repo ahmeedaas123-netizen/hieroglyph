@@ -16336,6 +16336,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1631",
+   "a": "r864737",
+   "b": "r865856",
+   "type": "contrast",
+   "note": "رأس / جماعة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1632",
+   "a": "r864737",
+   "b": "r871196",
+   "type": "construction",
+   "note": "22 / 1.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1633",
+   "a": "r864737",
+   "b": "r878120",
+   "type": "construction",
+   "note": "6 / 1.1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1634",
+   "a": "r864737",
+   "b": "r871004",
+   "type": "construction",
+   "note": "القطعان تبكي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1635",
+   "a": "r870515",
+   "b": "r867194",
+   "type": "contrast",
+   "note": "ينمو / يلمع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1636",
+   "a": "r870515",
+   "b": "r871811",
+   "type": "parallel",
+   "note": "فيروز وفيانس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1637",
+   "a": "r870515",
+   "b": "r876239",
+   "type": "construction",
+   "note": "7 / 0.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1638",
+   "a": "r870602",
+   "b": "r866015",
+   "type": "contrast",
+   "note": "سنّ / مقدار",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1639",
+   "a": "r870602",
+   "b": "r872468",
+   "type": "contrast",
+   "note": "مقام / مقدار",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1640",
+   "a": "r870602",
+   "b": "r873953",
+   "type": "construction",
+   "note": "الأطفال الصغار",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1641",
+   "a": "r870602",
+   "b": "r876116",
+   "type": "construction",
+   "note": "لحظة قصيرة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
