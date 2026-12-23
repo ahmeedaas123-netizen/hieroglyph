@@ -10036,6 +10036,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1001",
+   "a": "r871724",
+   "b": "r873914",
+   "type": "parallel",
+   "note": "سرًّا أو سلحفاة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1002",
+   "a": "r871724",
+   "b": "r873041",
+   "type": "contrast",
+   "note": "موكب ≠ ستر",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1003",
+   "a": "r871724",
+   "b": "r870560",
+   "type": "parallel",
+   "note": "شبكة العروق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1004",
+   "a": "r864146",
+   "b": "r868913",
+   "type": "construction",
+   "note": "6 / 0.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1005",
+   "a": "r864146",
+   "b": "r867257",
+   "type": "construction",
+   "note": "12 / 2.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1006",
+   "a": "r864146",
+   "b": "r866039",
+   "type": "construction",
+   "note": "لا تبنِ بهدم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1007",
+   "a": "r864146",
+   "b": "r866594",
+   "type": "construction",
+   "note": "17 / 1.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1008",
+   "a": "r864110",
+   "b": "r867194",
+   "type": "contrast",
+   "note": "صفة ≠ فعل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1009",
+   "a": "r864110",
+   "b": "r873320",
+   "type": "opposite",
+   "note": "شجرتا أمنمؤبي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1010",
+   "a": "r864110",
+   "b": "r870479",
+   "type": "construction",
+   "note": "خرج من أوزير",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1011",
+   "a": "r864110",
+   "b": "r872870",
+   "type": "construction",
+   "note": "7 / 0.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
