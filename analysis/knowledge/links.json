@@ -9246,6 +9246,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L922",
+   "a": "r872219",
+   "b": "r873629",
+   "type": "parallel",
+   "note": "نير ← ضريبة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L923",
+   "a": "r872219",
+   "b": "r872417",
+   "type": "construction",
+   "note": "9 / 1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L924",
+   "a": "r872219",
+   "b": "r873818",
+   "type": "construction",
+   "note": "31 / 0.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L925",
+   "a": "r872219",
+   "b": "r866672",
+   "type": "construction",
+   "note": "22 / 2.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L926",
+   "a": "r878195",
+   "b": "r864431",
+   "type": "parallel",
+   "note": "في جملة واحدة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L927",
+   "a": "r878195",
+   "b": "r874730",
+   "type": "contrast",
+   "note": "حشد ≠ كيان",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L928",
+   "a": "r878195",
+   "b": "r867248",
+   "type": "construction",
+   "note": "26 / 3.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L929",
+   "a": "r878195",
+   "b": "r876464",
+   "type": "construction",
+   "note": "ضُمّ إلى أخيه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L930",
+   "a": "r868721",
+   "b": "r866909",
+   "type": "construction",
+   "note": "25 / 10",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L931",
+   "a": "r868721",
+   "b": "r871166",
+   "type": "construction",
+   "note": "5 / 0.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L932",
+   "a": "r868721",
+   "b": "r876761",
+   "type": "construction",
+   "note": "14 / 3.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
