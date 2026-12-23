@@ -9816,6 +9816,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L979",
+   "a": "r874694",
+   "b": "r868721",
+   "type": "construction",
+   "note": "9 / 2.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L980",
+   "a": "r874694",
+   "b": "r864317",
+   "type": "construction",
+   "note": "134 / 83.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L981",
+   "a": "r874694",
+   "b": "r873698",
+   "type": "construction",
+   "note": "خطأ وقع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L982",
+   "a": "r874694",
+   "b": "r871442",
+   "type": "construction",
+   "note": "أعماله كومة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L983",
+   "a": "r875267",
+   "b": "r868763",
+   "type": "opposite",
+   "note": "واسع ≠ ضيّق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L984",
+   "a": "r875267",
+   "b": "r866216",
+   "type": "construction",
+   "note": "42 / 9.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L985",
+   "a": "r875267",
+   "b": "r872357",
+   "type": "contrast",
+   "note": "Km.t لا Šmꜥ.w",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L986",
+   "a": "r873320",
+   "b": "r866057",
+   "type": "opposite",
+   "note": "بئر سيتي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L987",
+   "a": "r873320",
+   "b": "r873893",
+   "type": "contrast",
+   "note": "ماء لا يكفي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L988",
+   "a": "r873320",
+   "b": "r873041",
+   "type": "parallel",
+   "note": "ثوب ودفء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L989",
+   "a": "r873320",
+   "b": "r868787",
+   "type": "construction",
+   "note": "لا تجب الحارّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
