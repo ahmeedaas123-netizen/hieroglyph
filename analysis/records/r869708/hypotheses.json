@@ -1,0 +1,66 @@
+{
+ "uid": "r869708",
+ "t": "qs",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الصلب الذي يبقى",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "جمع وحرق ومولود",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "رأس بعظام وعظام برأس",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "متون الأهرام",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الحربة والعظم كلمة واحدة",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "form",
+     "why": "العلامة T19",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الفضّة لأنها بيضاء",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "لا نصّ",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "uid": "r872279",
+ "t": "nḫi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: من يقطع الزمن ولا ينقطع",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "تجمع الشيخ والطفل بلا نصّ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "جملة واحدة: شابّ أو أشيخ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "فصل البيضة في نسختين",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "يتجدّد ويشيخ كل يوم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "نشيد متأخر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "جذر أم جذران",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "الصور فقط",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

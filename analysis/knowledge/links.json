@@ -18556,6 +18556,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1853",
+   "a": "r869708",
+   "b": "r864431",
+   "type": "construction",
+   "note": "7 / 0.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1854",
+   "a": "r869708",
+   "b": "r871523",
+   "type": "construction",
+   "note": "11 / 2.0",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1855",
+   "a": "r869708",
+   "b": "r870590",
+   "type": "construction",
+   "note": "7 / 1.2",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1856",
+   "a": "r869708",
+   "b": "r871013",
+   "type": "construction",
+   "note": "عظامه صلبة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1857",
+   "a": "r872279",
+   "b": "r871166",
+   "type": "contrast",
+   "note": "تتجدّد وتشيخ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1858",
+   "a": "r872279",
+   "b": "r873953",
+   "type": "parallel",
+   "note": "A17 وA19",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1859",
+   "a": "r872279",
+   "b": "r867164",
+   "type": "contrast",
+   "note": "يضع / يدوم",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1860",
+   "a": "r872279",
+   "b": "r864728",
+   "type": "contrast",
+   "note": "الاسم 48 / 3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1861",
+   "a": "r870527",
+   "b": "r870557",
+   "type": "construction",
+   "note": "يُلتفت إلى قوله",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1862",
+   "a": "r870527",
+   "b": "r876761",
+   "type": "contrast",
+   "note": "داخل / ظاهر",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1863",
+   "a": "r870527",
+   "b": "r871796",
+   "type": "construction",
+   "note": "صادق على ذلك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
