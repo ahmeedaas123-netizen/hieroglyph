@@ -9356,6 +9356,126 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L933",
+   "a": "r871115",
+   "b": "r867296",
+   "type": "construction",
+   "note": "80 / 13",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L934",
+   "a": "r871115",
+   "b": "r868913",
+   "type": "construction",
+   "note": "عناق في منديس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L935",
+   "a": "r871115",
+   "b": "r866909",
+   "type": "construction",
+   "note": "يحيا رع وتموت السلحفاة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L936",
+   "a": "r871115",
+   "b": "r871646",
+   "type": "construction",
+   "note": "وُلد أمس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L937",
+   "a": "r864056",
+   "b": "r868754",
+   "type": "opposite",
+   "note": "6 / 0.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L938",
+   "a": "r864056",
+   "b": "r872228",
+   "type": "construction",
+   "note": "6 / 0.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L939",
+   "a": "r864056",
+   "b": "r870557",
+   "type": "construction",
+   "note": "شكوى لا تُسمع",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L940",
+   "a": "r864056",
+   "b": "r878225",
+   "type": "construction",
+   "note": "يطرد الضيق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L941",
+   "a": "r873959",
+   "b": "r865979",
+   "type": "parallel",
+   "note": "12 / 0.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L942",
+   "a": "r873959",
+   "b": "r878120",
+   "type": "construction",
+   "note": "25 / 2.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L943",
+   "a": "r873959",
+   "b": "r864098",
+   "type": "construction",
+   "note": "لوحة الحدود",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L944",
+   "a": "r873959",
+   "b": "r868913",
+   "type": "construction",
+   "note": "الجعة والبا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
