@@ -16446,6 +16446,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1642",
+   "a": "r877046",
+   "b": "r870326",
+   "type": "construction",
+   "note": "خبز القسمة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1643",
+   "a": "r877046",
+   "b": "r873449",
+   "type": "construction",
+   "note": "686 / 24.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1644",
+   "a": "r877046",
+   "b": "r867386",
+   "type": "construction",
+   "note": "52 / 4.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1645",
+   "a": "r865808",
+   "b": "r865796",
+   "type": "construction",
+   "note": "الحليب في العينين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1646",
+   "a": "r865808",
+   "b": "r871430",
+   "type": "construction",
+   "note": "5 / 1.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1647",
+   "a": "r865808",
+   "b": "r871646",
+   "type": "construction",
+   "note": "ولدت ذكرًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1648",
+   "a": "r865808",
+   "b": "r865856",
+   "type": "construction",
+   "note": "23 / 2.0",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1649",
+   "a": "r874565",
+   "b": "r873884",
+   "type": "opposite",
+   "note": "هجوم / تراجع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1650",
+   "a": "r874565",
+   "b": "r873014",
+   "type": "contrast",
+   "note": "داخل / خارج",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1651",
+   "a": "r874565",
+   "b": "r864548",
+   "type": "construction",
+   "note": "16 / 5.2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1652",
+   "a": "r874565",
+   "b": "r873782",
+   "type": "construction",
+   "note": "19 / 3.0",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

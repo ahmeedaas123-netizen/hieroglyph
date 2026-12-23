@@ -1,0 +1,66 @@
+{
+ "uid": "r865808",
+ "t": "jrṯ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: أول ما يأخذه الحيّ من غيره",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الرضيع والميت",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "حليب في عيني حورس",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "صراع حورس وست",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "حليب من ولدت ذكرًا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "وصفات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ممّن الحليب",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "بعض الوصفات",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
