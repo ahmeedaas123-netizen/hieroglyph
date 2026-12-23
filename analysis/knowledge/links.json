@@ -14906,6 +14906,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1488",
+   "a": "r869780",
+   "b": "r878120",
+   "type": "opposite",
+   "note": "376 / 73.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1489",
+   "a": "r869780",
+   "b": "r867224",
+   "type": "construction",
+   "note": "119 / 27.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1490",
+   "a": "r869780",
+   "b": "r866039",
+   "type": "parallel",
+   "note": "طبع يحمي",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1491",
+   "a": "r869780",
+   "b": "r870755",
+   "type": "construction",
+   "note": "110 / 21.5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1492",
+   "a": "r874889",
+   "b": "r870479",
+   "type": "construction",
+   "note": "11 / 2.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1493",
+   "a": "r874889",
+   "b": "r867257",
+   "type": "construction",
+   "note": "17 / 3.1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1494",
+   "a": "r874889",
+   "b": "r866021",
+   "type": "construction",
+   "note": "بحيرة لتحفرها",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1495",
+   "a": "r872774",
+   "b": "r874973",
+   "type": "construction",
+   "note": "خلف قدره",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1496",
+   "a": "r872774",
+   "b": "r865985",
+   "type": "contrast",
+   "note": "ذهبوا ونمضي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1497",
+   "a": "r872774",
+   "b": "r871442",
+   "type": "parallel",
+   "note": "موت بلفظ آخر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1498",
+   "a": "r872774",
+   "b": "r867269",
+   "type": "contrast",
+   "note": "هرب / موعد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
