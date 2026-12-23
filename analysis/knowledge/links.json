@@ -14576,6 +14576,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1455",
+   "a": "r877565",
+   "b": "r866228",
+   "type": "contrast",
+   "note": "لحم / ذات",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1456",
+   "a": "r877565",
+   "b": "r871622",
+   "type": "contrast",
+   "note": "جثة / ذات",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1457",
+   "a": "r877565",
+   "b": "r872417",
+   "type": "parallel",
+   "note": "لك وللكا ولنفسه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1458",
+   "a": "r877565",
+   "b": "r871214",
+   "type": "construction",
+   "note": "لا يعرف جسده",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1459",
+   "a": "r867197",
+   "b": "r870536",
+   "type": "contrast",
+   "note": "سلاح / كفّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1460",
+   "a": "r867197",
+   "b": "r864881",
+   "type": "parallel",
+   "note": "استدر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1461",
+   "a": "r867197",
+   "b": "r864515",
+   "type": "construction",
+   "note": "نبض يمانع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1462",
+   "a": "r866210",
+   "b": "r864410",
+   "type": "contrast",
+   "note": "خبر / أمر",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1463",
+   "a": "r866210",
+   "b": "r864548",
+   "type": "construction",
+   "note": "تعال يا قلبي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1464",
+   "a": "r866210",
+   "b": "r870698",
+   "type": "construction",
+   "note": "تذكّر يوم تعال",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1465",
+   "a": "r866210",
+   "b": "r871442",
+   "type": "construction",
+   "note": "تعال إلى الغرب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
