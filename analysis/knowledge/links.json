@@ -16556,6 +16556,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1653",
+   "a": "r873821",
+   "b": "r863279",
+   "type": "parallel",
+   "note": "فعلان في شرح واحد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1654",
+   "a": "r873821",
+   "b": "r870557",
+   "type": "contrast",
+   "note": "أداة النفي",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1655",
+   "a": "r873821",
+   "b": "r870242",
+   "type": "contrast",
+   "note": "كاد / بلغ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1656",
+   "a": "r873821",
+   "b": "r867257",
+   "type": "construction",
+   "note": "شرط الطهارة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1657",
+   "a": "r863315",
+   "b": "r871526",
+   "type": "contrast",
+   "note": "الحياة / الرؤية",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1658",
+   "a": "r863315",
+   "b": "r870482",
+   "type": "construction",
+   "note": "11 / 2.1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1659",
+   "a": "r863315",
+   "b": "r872960",
+   "type": "construction",
+   "note": "تمنّي الفيضان",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1660",
+   "a": "r875891",
+   "b": "r870359",
+   "type": "contrast",
+   "note": "القلب / القدم",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1661",
+   "a": "r875891",
+   "b": "r872564",
+   "type": "construction",
+   "note": "9 / 0.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1662",
+   "a": "r875891",
+   "b": "r866957",
+   "type": "contrast",
+   "note": "لحظة / وضع",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1663",
+   "a": "r875891",
+   "b": "r863897",
+   "type": "construction",
+   "note": "ذراعا الكا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

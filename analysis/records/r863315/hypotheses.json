@@ -1,0 +1,66 @@
+{
+ "uid": "r863315",
+ "t": "ꜣbi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: رغبة فيما ليس أمامك",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "يرى 11 (2.1)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "رجل يشتاق أن يرى بيته",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "حوار الرجل وروحه",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "رأته فاشتهته",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "قصّة من الحديثة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ꜣb.wt هيئة من الشوق",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "لا جملة تجمعهما",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
