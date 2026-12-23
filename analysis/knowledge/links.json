@@ -14466,6 +14466,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1444",
+   "a": "r874697",
+   "b": "r864728",
+   "type": "contrast",
+   "note": "ثابت / ناجٍ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1445",
+   "a": "r874697",
+   "b": "r874694",
+   "type": "construction",
+   "note": "يبقى وأعماله كومة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1446",
+   "a": "r874697",
+   "b": "r870563",
+   "type": "opposite",
+   "note": "فناء بلا بقيّة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1447",
+   "a": "r874697",
+   "b": "r866087",
+   "type": "contrast",
+   "note": "تمام / استثناء",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1448",
+   "a": "r864521",
+   "b": "r870710",
+   "type": "contrast",
+   "note": "الماء 30 / 5.8 و1 / 0.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1449",
+   "a": "r864521",
+   "b": "r869498",
+   "type": "parallel",
+   "note": "يجري ويغمر ويروي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1450",
+   "a": "r864521",
+   "b": "r864146",
+   "type": "construction",
+   "note": "بجوار قبرك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1451",
+   "a": "r872444",
+   "b": "r871853",
+   "type": "construction",
+   "note": "المحكمة تُنقصه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1452",
+   "a": "r872444",
+   "b": "r871415",
+   "type": "construction",
+   "note": "منهك من المسير",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1453",
+   "a": "r872444",
+   "b": "r872228",
+   "type": "parallel",
+   "note": "أُضارّ ويُنتزع مني",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1454",
+   "a": "r872444",
+   "b": "r876104",
+   "type": "construction",
+   "note": "جيرانك في الضيق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
