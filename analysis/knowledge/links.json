@@ -8886,6 +8886,136 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L886",
+   "a": "r875840",
+   "b": "r875189",
+   "type": "contrast",
+   "note": "يأخذ ≠ يتلقّى",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L887",
+   "a": "r875840",
+   "b": "r872228",
+   "type": "contrast",
+   "note": "يأخذ ≠ ينتزع",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L888",
+   "a": "r875840",
+   "b": "r864098",
+   "type": "construction",
+   "note": "7 / 1.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L889",
+   "a": "r873629",
+   "b": "r867029",
+   "type": "construction",
+   "note": "15 / 1.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L890",
+   "a": "r873629",
+   "b": "r863999",
+   "type": "construction",
+   "note": "5 / 0.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L891",
+   "a": "r873629",
+   "b": "r874808",
+   "type": "opposite",
+   "note": "الكاتب غير مربوط",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L892",
+   "a": "r873629",
+   "b": "r868997",
+   "type": "parallel",
+   "note": "ضريبة وعمل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L893",
+   "a": "r867005",
+   "b": "r871214",
+   "type": "opposite",
+   "note": "47 / 5.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L894",
+   "a": "r867005",
+   "b": "r870563",
+   "type": "construction",
+   "note": "17 / 0.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L895",
+   "a": "r867005",
+   "b": "r876239",
+   "type": "construction",
+   "note": "لا يوجد جاهل قد علّمته",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L896",
+   "a": "r867005",
+   "b": "r870479",
+   "type": "construction",
+   "note": "7 / 1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L897",
+   "a": "r867005",
+   "b": "r875867",
+   "type": "construction",
+   "note": "5 / 0.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L898",
+   "a": "r867005",
+   "b": "r864248",
+   "type": "construction",
+   "note": "هل نسي أب ابنه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
