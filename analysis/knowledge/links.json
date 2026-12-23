@@ -13806,6 +13806,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1378",
+   "a": "r864416",
+   "b": "r867257",
+   "type": "contrast",
+   "note": "عمل ≠ حال",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1379",
+   "a": "r864416",
+   "b": "r864548",
+   "type": "construction",
+   "note": "28 / 3.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1380",
+   "a": "r864416",
+   "b": "r866180",
+   "type": "construction",
+   "note": "50 / 20.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1381",
+   "a": "r863993",
+   "b": "r870560",
+   "type": "construction",
+   "note": "18 / 0.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1382",
+   "a": "r863993",
+   "b": "r868913",
+   "type": "parallel",
+   "note": "يطير كالطيور",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1383",
+   "a": "r863993",
+   "b": "r871526",
+   "type": "construction",
+   "note": "حبّ طائر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1384",
+   "a": "r863993",
+   "b": "r872417",
+   "type": "construction",
+   "note": "205 / 19.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1385",
+   "a": "r870314",
+   "b": "r867386",
+   "type": "construction",
+   "note": "يطبخ ثم يأكل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1386",
+   "a": "r870314",
+   "b": "r867194",
+   "type": "opposite",
+   "note": "نيء ومطبوخ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1387",
+   "a": "r870314",
+   "b": "r873320",
+   "type": "parallel",
+   "note": "تدفئ وتطبخ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1388",
+   "a": "r870314",
+   "b": "r870479",
+   "type": "construction",
+   "note": "15 / 6.1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

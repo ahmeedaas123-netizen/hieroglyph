@@ -1,0 +1,66 @@
+{
+ "uid": "r864416",
+ "t": "jꜥi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الماء يحمل شيئًا ويمضي",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الثوب والقلب والنقش",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "غسل القلب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "بتاح حتب والفلاح",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "وغسلت غسيلي القذر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الفلاح",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "لم أغسل إلهًا",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
