@@ -1,0 +1,51 @@
+{
+ "uid": "r867569",
+ "t": "wḥꜥ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يفكّ المعقود",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "خمسة سياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الفهم فكّ عقدة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "ṯꜣz",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الصيّاد حلّال الشبكة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "P4",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

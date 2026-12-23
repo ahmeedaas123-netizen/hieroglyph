@@ -1,0 +1,51 @@
+{
+ "uid": "r873854",
+ "t": "kmm",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "مصر السوداء من الطين",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "المقابلة بالحمراء",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "أوزير أسود وأخضر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الأهرام",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "اسمان لمصر بحسب السؤال",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "المقارنة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

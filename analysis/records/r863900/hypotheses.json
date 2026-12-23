@@ -1,0 +1,51 @@
+{
+ "uid": "r863900",
+ "t": "jꜣb",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "اليسار والشرق لفظ واحد",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "form",
+     "why": "jꜣb",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الشرق يلد والغرب يستقبل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "المقارنة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "من اليسار إلى اليمين",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf+",
+     "why": "صيغة الأهرام",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

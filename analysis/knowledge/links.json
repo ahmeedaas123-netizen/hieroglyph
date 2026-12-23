@@ -6886,6 +6886,146 @@
    "status": "inf+",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L686",
+   "a": "r867569",
+   "b": "r873818",
+   "type": "opposite",
+   "note": "العقدة: 8 / 0.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L687",
+   "a": "r867569",
+   "b": "r868856",
+   "type": "contrast",
+   "note": "يحلّ ≠ يقطع",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L688",
+   "a": "r867569",
+   "b": "r867224",
+   "type": "contrast",
+   "note": "عقدة ≠ باب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L689",
+   "a": "r867569",
+   "b": "r867188",
+   "type": "opposite",
+   "note": "يُلفّ ثم يُحلّ",
+   "status": "inf+",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L690",
+   "a": "r867569",
+   "b": "r875867",
+   "type": "construction",
+   "note": "حادّ الوجه حلّال القلب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L691",
+   "a": "r863900",
+   "b": "r867386",
+   "type": "opposite",
+   "note": "يسار ↔ يمين: 39 / 0.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L692",
+   "a": "r863900",
+   "b": "r864719",
+   "type": "opposite",
+   "note": "شرق ↔ غرب: 56 / 4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L693",
+   "a": "r863900",
+   "b": "r867296",
+   "type": "construction",
+   "note": "24 / 2.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L694",
+   "a": "r863900",
+   "b": "r870755",
+   "type": "construction",
+   "note": "40 / 5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L695",
+   "a": "r873854",
+   "b": "r875894",
+   "type": "opposite",
+   "note": "7 / 0.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L696",
+   "a": "r873854",
+   "b": "r867194",
+   "type": "construction",
+   "note": "أسود ثم أخضر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L697",
+   "a": "r873854",
+   "b": "r870590",
+   "type": "construction",
+   "note": "8 / 0.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L698",
+   "a": "r873854",
+   "b": "r878120",
+   "type": "contrast",
+   "note": "يُسافَر ≠ تُحكم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L699",
+   "a": "r873854",
+   "b": "r871631",
+   "type": "construction",
+   "note": "في داخل مصر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
