@@ -1,0 +1,66 @@
+{
+ "uid": "r873335",
+ "t": "ḥmt",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: حجر تعلّم الطاعة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "الدبن 15 (0.3) والرمح",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "نحاس يسمع القرابة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "قصّة حورس وست",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "لم يبنوا أهرامًا من نحاس",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "مدح الكتّاب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "النطق ḥmt أم bjꜣ",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "العلامة بلا حروف",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

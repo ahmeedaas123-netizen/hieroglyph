@@ -18006,6 +18006,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1798",
+   "a": "r876296",
+   "b": "r866591",
+   "type": "contrast",
+   "note": "نداء / صرخة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1799",
+   "a": "r876296",
+   "b": "r871004",
+   "type": "contrast",
+   "note": "دمع / صوت",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1800",
+   "a": "r876296",
+   "b": "r874304",
+   "type": "construction",
+   "note": "10 / 0.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1801",
+   "a": "r876296",
+   "b": "r864236",
+   "type": "opposite",
+   "note": "الصياح مقته",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1802",
+   "a": "r873335",
+   "b": "r863936",
+   "type": "contrast",
+   "note": "رع / الدبن",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1803",
+   "a": "r873335",
+   "b": "r877070",
+   "type": "construction",
+   "note": "7 / 0.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1804",
+   "a": "r873335",
+   "b": "r871646",
+   "type": "construction",
+   "note": "مولود من نحاس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1805",
+   "a": "r873335",
+   "b": "r871430",
+   "type": "construction",
+   "note": "أخ من الأمّ نفسها",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1806",
+   "a": "r873287",
+   "b": "r872762",
+   "type": "form",
+   "note": "U36 للاثنين",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1807",
+   "a": "r873287",
+   "b": "r872357",
+   "type": "contrast",
+   "note": "يجلس / يأمر",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1808",
+   "a": "r873287",
+   "b": "r867239",
+   "type": "construction",
+   "note": "66 / 18.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }

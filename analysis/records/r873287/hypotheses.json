@@ -1,0 +1,66 @@
+{
+ "uid": "r873287",
+ "t": "ḥm",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الشخص الذي يفعل باسم المنصب",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "يأمر 66 (18.4)، يجلس 9 (6.5)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "إسيسي: أحبّك حقًا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "رسالة منقوشة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "ذاق جلالة ست",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "قصّة حورس وست",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الخادم والجلالة: شخص يُستعمل",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "العلامة نفسها",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
