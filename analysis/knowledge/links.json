@@ -15236,6 +15236,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1521",
+   "a": "r866639",
+   "b": "r872489",
+   "type": "parallel",
+   "note": "قرن بلفظين",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1522",
+   "a": "r866639",
+   "b": "r872417",
+   "type": "construction",
+   "note": "5 / 1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1523",
+   "a": "r866639",
+   "b": "r867293",
+   "type": "contrast",
+   "note": "يفصل / يحيط",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1524",
+   "a": "r872897",
+   "b": "r872774",
+   "type": "contrast",
+   "note": "خطّ / حاجة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1525",
+   "a": "r872897",
+   "b": "r870755",
+   "type": "construction",
+   "note": "عبور النهر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1526",
+   "a": "r872897",
+   "b": "r870488",
+   "type": "construction",
+   "note": "الحق يسرع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1527",
+   "a": "r872897",
+   "b": "r868913",
+   "type": "construction",
+   "note": "بفخذيهما",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1528",
+   "a": "r874226",
+   "b": "r871004",
+   "type": "construction",
+   "note": "غناء بسبب النواح",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1529",
+   "a": "r874226",
+   "b": "r871646",
+   "type": "construction",
+   "note": "عازفات عند المخاض",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1530",
+   "a": "r874226",
+   "b": "r871415",
+   "type": "construction",
+   "note": "غنّى جيش",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1531",
+   "a": "r874226",
+   "b": "r873698",
+   "type": "construction",
+   "note": "اتّخذوا تجلّياتهم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
