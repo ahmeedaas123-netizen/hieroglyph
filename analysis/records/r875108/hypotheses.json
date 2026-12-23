@@ -1,0 +1,66 @@
+{
+ "uid": "r875108",
+ "t": "šw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: جزء من صاحبه يقع خارجه",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "يُسرق ويُؤكل ويحمي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "دهان لطرد ظلّ ميت",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "كتاب طبّي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "رسل كظلّ الجسد",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "أسطورة البقرة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ضوء وظلّ وجهان",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "الحروف",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

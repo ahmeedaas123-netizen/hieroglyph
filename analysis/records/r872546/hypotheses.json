@@ -1,0 +1,66 @@
+{
+ "uid": "r872546",
+ "t": "ršu̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: فرح يصل ويقيم",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "يستلم 7 (1.9)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "فرح يأتي من السمع",
+   "status": "rej",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "rej",
+     "why": "يسمع 3 (3.0)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "ما أسعد من يحكي ما ذاقه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "الملّاح الغريق",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "لماذا الأنف",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "العلامة D19",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

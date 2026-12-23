@@ -18666,6 +18666,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1864",
+   "a": "r875108",
+   "b": "r868913",
+   "type": "construction",
+   "note": "31 / 2.0",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1865",
+   "a": "r875108",
+   "b": "r873575",
+   "type": "construction",
+   "note": "أسرع من الظلّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1866",
+   "a": "r875108",
+   "b": "r875105",
+   "type": "opposite",
+   "note": "الظلّ / شو في روايتين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1867",
+   "a": "r875108",
+   "b": "r875687",
+   "type": "construction",
+   "note": "مخبأ شجرة وظلّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1868",
+   "a": "r864386",
+   "b": "r870593",
+   "type": "contrast",
+   "note": "يختلّ / يُبتر",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1869",
+   "a": "r864386",
+   "b": "r870530",
+   "type": "construction",
+   "note": "كيّال يُنقص لنفسه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1870",
+   "a": "r864386",
+   "b": "r870728",
+   "type": "contrast",
+   "note": "يُقال / يُكال",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1871",
+   "a": "r864386",
+   "b": "r866615",
+   "type": "contrast",
+   "note": "ظاهر / خفيّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1872",
+   "a": "r872546",
+   "b": "r872711",
+   "type": "contrast",
+   "note": "يرى 5 (3.1) / 33 (4.1)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1873",
+   "a": "r872546",
+   "b": "r866222",
+   "type": "parallel",
+   "note": "يفرح مركبك وقلبك حلو",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1874",
+   "a": "r872546",
+   "b": "r863291",
+   "type": "parallel",
+   "note": "استلم الفرح والقصر في فرح",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
