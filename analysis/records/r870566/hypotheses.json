@@ -1,0 +1,66 @@
+{
+ "uid": "r870566",
+ "t": "sdm",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ما يجعل العين ترى وتُرى",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الأهرام والطبّ والحبّ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "كحل لا مثيل له يطرد الظلام",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نشيد للشمس",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "لكي تستطيع أن ترى بها",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الأهرام",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "دواء أم زينة أولًا",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "القوائم",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

@@ -13366,6 +13366,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1334",
+   "a": "r866603",
+   "b": "r866216",
+   "type": "contrast",
+   "note": "اكتمال ≠ أثر",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1335",
+   "a": "r866603",
+   "b": "r870704",
+   "type": "construction",
+   "note": "10 / 0.5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1336",
+   "a": "r866603",
+   "b": "r865796",
+   "type": "construction",
+   "note": "ودودتان عيناها",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1337",
+   "a": "r873833",
+   "b": "r866057",
+   "type": "opposite",
+   "note": "إزالة حرارة وتبريد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1338",
+   "a": "r873833",
+   "b": "r873320",
+   "type": "parallel",
+   "note": "حادّ الطبع بلفظين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1339",
+   "a": "r873833",
+   "b": "r864548",
+   "type": "construction",
+   "note": "12 / 2.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1340",
+   "a": "r873833",
+   "b": "r864236",
+   "type": "opposite",
+   "note": "المجلس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1341",
+   "a": "r870566",
+   "b": "r867194",
+   "type": "construction",
+   "note": "27 / 3.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1342",
+   "a": "r870566",
+   "b": "r867287",
+   "type": "construction",
+   "note": "كحل لفتح البصر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1343",
+   "a": "r870566",
+   "b": "r871526",
+   "type": "construction",
+   "note": "لا كحل للعاشقة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1344",
+   "a": "r870566",
+   "b": "r868859",
+   "type": "construction",
+   "note": "عينك سليمة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
