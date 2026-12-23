@@ -8746,6 +8746,146 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L872",
+   "a": "r870560",
+   "b": "r867569",
+   "type": "parallel",
+   "note": "صيد بالشبكة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L873",
+   "a": "r870560",
+   "b": "r871661",
+   "type": "construction",
+   "note": "الصيد في الحقل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L874",
+   "a": "r870560",
+   "b": "r870728",
+   "type": "construction",
+   "note": "يمين كاذبة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L875",
+   "a": "r877124",
+   "b": "r875849",
+   "type": "contrast",
+   "note": "غريب ≠ رفيق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L876",
+   "a": "r877124",
+   "b": "r878225",
+   "type": "construction",
+   "note": "151 / 24.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L877",
+   "a": "r877124",
+   "b": "r876464",
+   "type": "contrast",
+   "note": "غريب ≠ أخ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L878",
+   "a": "r864248",
+   "b": "r865772",
+   "type": "construction",
+   "note": "69 / 19.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L879",
+   "a": "r864248",
+   "b": "r873509",
+   "type": "construction",
+   "note": "30 / 7.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L880",
+   "a": "r864248",
+   "b": "r876239",
+   "type": "construction",
+   "note": "20 / 10.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L881",
+   "a": "r864248",
+   "b": "r871646",
+   "type": "contrast",
+   "note": "الأم 54 / 9.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L882",
+   "a": "r864248",
+   "b": "r872549",
+   "type": "construction",
+   "note": "12 / 1.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L883",
+   "a": "r864248",
+   "b": "r864494",
+   "type": "construction",
+   "note": "الإرث",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L884",
+   "a": "r864248",
+   "b": "r873572",
+   "type": "parallel",
+   "note": "jty حاكم",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L885",
+   "a": "r864248",
+   "b": "r874604",
+   "type": "opposite",
+   "note": "أب ≠ ابن",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
