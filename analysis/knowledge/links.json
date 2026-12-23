@@ -14686,6 +14686,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1466",
+   "a": "r873536",
+   "b": "r867257",
+   "type": "contrast",
+   "note": "حال / مادّة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1467",
+   "a": "r873536",
+   "b": "r864416",
+   "type": "parallel",
+   "note": "ماء / نطرون",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1468",
+   "a": "r873536",
+   "b": "r866204",
+   "type": "construction",
+   "note": "24 / 4.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1469",
+   "a": "r872648",
+   "b": "r864863",
+   "type": "contrast",
+   "note": "يُخرج / يُدخل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1470",
+   "a": "r872648",
+   "b": "r876761",
+   "type": "construction",
+   "note": "63 / 14.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1471",
+   "a": "r872648",
+   "b": "r873935",
+   "type": "contrast",
+   "note": "ناس / آلهة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1472",
+   "a": "r872648",
+   "b": "r871526",
+   "type": "construction",
+   "note": "لم يرسل إلى أمي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1473",
+   "a": "r866012",
+   "b": "r864098",
+   "type": "contrast",
+   "note": "فم / سلاح",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1474",
+   "a": "r866012",
+   "b": "r866057",
+   "type": "opposite",
+   "note": "بطن بارد / فارغ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1475",
+   "a": "r866012",
+   "b": "r874052",
+   "type": "contrast",
+   "note": "مشاكس / عدو",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1476",
+   "a": "r866012",
+   "b": "r873014",
+   "type": "contrast",
+   "note": "تعيير / خصام",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
