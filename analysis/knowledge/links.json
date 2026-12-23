@@ -11716,6 +11716,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1169",
+   "a": "r874967",
+   "b": "r871661",
+   "type": "contrast",
+   "note": "صيد ≠ حرث",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1170",
+   "a": "r874967",
+   "b": "r875873",
+   "type": "construction",
+   "note": "مرعوبًا من الأسود",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1171",
+   "a": "r874967",
+   "b": "r867194",
+   "type": "construction",
+   "note": "المستنقعات تخضرّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1172",
+   "a": "r873842",
+   "b": "r872315",
+   "type": "opposite",
+   "note": "تضعف يداه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1173",
+   "a": "r873842",
+   "b": "r871013",
+   "type": "opposite",
+   "note": "شدّ وارتخاء",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1174",
+   "a": "r873842",
+   "b": "r867494",
+   "type": "contrast",
+   "note": "طيب ≠ تليين",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1175",
+   "a": "r873842",
+   "b": "r866222",
+   "type": "contrast",
+   "note": "قلب ≠ مفصل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1176",
+   "a": "r869498",
+   "b": "r864035",
+   "type": "contrast",
+   "note": "حافّة ≠ تجاوز",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1177",
+   "a": "r869498",
+   "b": "r870479",
+   "type": "construction",
+   "note": "11 / 0.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1178",
+   "a": "r869498",
+   "b": "r867296",
+   "type": "construction",
+   "note": "فائضًا على القلوب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1179",
+   "a": "r869498",
+   "b": "r873803",
+   "type": "construction",
+   "note": "يفيض بالطعام",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
