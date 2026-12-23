@@ -8106,6 +8106,136 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L808",
+   "a": "r868763",
+   "b": "r863291",
+   "type": "contrast",
+   "note": "الطول فرح ≠ العرض قوّة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L809",
+   "a": "r868763",
+   "b": "r865898",
+   "type": "construction",
+   "note": "58 / 1.4 صيغة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L810",
+   "a": "r868763",
+   "b": "r864431",
+   "type": "parallel",
+   "note": "W10 نفسه",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L811",
+   "a": "r871829",
+   "b": "r866186",
+   "type": "contrast",
+   "note": "تكلّم ≠ قال",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L812",
+   "a": "r871829",
+   "b": "r876761",
+   "type": "construction",
+   "note": "57 / 3.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L813",
+   "a": "r871829",
+   "b": "r867239",
+   "type": "construction",
+   "note": "69 / 3.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L814",
+   "a": "r871829",
+   "b": "r868856",
+   "type": "construction",
+   "note": "19 / 1.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L815",
+   "a": "r871829",
+   "b": "r870986",
+   "type": "construction",
+   "note": "41 / 8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L816",
+   "a": "r871829",
+   "b": "r867029",
+   "type": "construction",
+   "note": "7 / 1.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L817",
+   "a": "r871829",
+   "b": "r873818",
+   "type": "contrast",
+   "note": "جارٍ ≠ معقود",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L818",
+   "a": "r864431",
+   "b": "r874730",
+   "type": "contrast",
+   "note": "قطع ≠ طرفان",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L819",
+   "a": "r864431",
+   "b": "r871616",
+   "type": "contrast",
+   "note": "لمّ ≠ لقاء",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L820",
+   "a": "r864431",
+   "b": "r866672",
+   "type": "construction",
+   "note": "11 / 1.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
