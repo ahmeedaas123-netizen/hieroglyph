@@ -17546,6 +17546,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1752",
+   "a": "r866570",
+   "b": "r866615",
+   "type": "construction",
+   "note": "أعجبت قلبه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1753",
+   "a": "r866570",
+   "b": "r872417",
+   "type": "construction",
+   "note": "8 / 2.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1754",
+   "a": "r866570",
+   "b": "r873623",
+   "type": "contrast",
+   "note": "الثيران / الكا",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1755",
+   "a": "r866570",
+   "b": "r876950",
+   "type": "construction",
+   "note": "قربان ليتوقّف الثلج",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1756",
+   "a": "r871679",
+   "b": "r869552",
+   "type": "contrast",
+   "note": "دويّ / هتاف منتظر",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1757",
+   "a": "r871679",
+   "b": "r876761",
+   "type": "construction",
+   "note": "10 / 0.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1758",
+   "a": "r871679",
+   "b": "r869789",
+   "type": "construction",
+   "note": "اهتفوا لقد طار",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1759",
+   "a": "r866948",
+   "b": "r864080",
+   "type": "form",
+   "note": "V12 ونشيد العربة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1760",
+   "a": "r866948",
+   "b": "r873857",
+   "type": "contrast",
+   "note": "عدد / سلوك",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1761",
+   "a": "r866948",
+   "b": "r863984",
+   "type": "construction",
+   "note": "22 / 0.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1762",
+   "a": "r866948",
+   "b": "r876065",
+   "type": "contrast",
+   "note": "نضج / خبرة / اكتمال",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }

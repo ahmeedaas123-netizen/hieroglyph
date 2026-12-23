@@ -1,0 +1,66 @@
+{
+ "uid": "r866948",
+ "t": "ꜥrq",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: لفّة وصلت إلى طرفها",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "الحبل V12 في الكتابة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الحكيم من أتمّ معرفة الناس",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "تعليم كاجمني",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "شريط العربة والحكمة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "نشيد العربة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ꜥrq يتمّ من ꜥrq يلفّ",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "لا نصّ صريح",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
