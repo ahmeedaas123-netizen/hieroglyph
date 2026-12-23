@@ -7386,6 +7386,126 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L736",
+   "a": "r868997",
+   "b": "r870488",
+   "type": "construction",
+   "note": "20 / 1.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L737",
+   "a": "r864548",
+   "b": "r867257",
+   "type": "parallel",
+   "note": "27 / 3.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L738",
+   "a": "r868997",
+   "b": "r872036",
+   "type": "construction",
+   "note": "8 / 0.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L739",
+   "a": "r864548",
+   "b": "r872840",
+   "type": "contrast",
+   "note": "يشعر ≠ يُنتزع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L740",
+   "a": "r864548",
+   "b": "r866222",
+   "type": "construction",
+   "note": "71 / 11.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L741",
+   "a": "r864548",
+   "b": "r863291",
+   "type": "construction",
+   "note": "59 / 4.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L742",
+   "a": "r864548",
+   "b": "r876761",
+   "type": "construction",
+   "note": "60 / 31.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L743",
+   "a": "r864548",
+   "b": "r864632",
+   "type": "construction",
+   "note": "24 / 4.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L744",
+   "a": "r864548",
+   "b": "r872030",
+   "type": "construction",
+   "note": "القلب وصاحبه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L745",
+   "a": "r864020",
+   "b": "r871526",
+   "type": "construction",
+   "note": "10 / 0.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L746",
+   "a": "r864020",
+   "b": "r869537",
+   "type": "contrast",
+   "note": "أنف ≠ ذوق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L747",
+   "a": "r864020",
+   "b": "r866222",
+   "type": "contrast",
+   "note": "ما تشعر به ≠ ما يجده الآخر فيك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
