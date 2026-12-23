@@ -1,0 +1,1 @@
+cd /home/claude/hieroglyph; rm -rf tools/__pycache__; python3 -c "import json;json.load(open('deep.json'))" && git add -A && git commit -qm "تحليل متعمق: $1" && git push -q origin HEAD:main; git status --short | wc -l; git log --oneline -1
