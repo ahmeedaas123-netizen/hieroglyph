@@ -1,0 +1,66 @@
+{
+ "uid": "r866018",
+ "t": "jšd",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: تُؤكل ثمرتها ويُكتب عليها",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "القوائم والنقش الملكي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الشقّ يُفسَّر إصلاحًا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الملك مدوَّن على الشجرة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "نقش من الحديثة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "أيّ شجرة هي",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "ترجمات مختلفة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

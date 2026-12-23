@@ -1,0 +1,66 @@
+{
+ "uid": "r872990",
+ "t": "ḥwꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: متماسك يسيل من داخله",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "جثّة وجرح وقلب ونبيذ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الجرح يُضمَّد حتى يتعفّن",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "بردية طبّية",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "قلبي يتعفّن = يحزن",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "رسالة من منف",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ḥwꜣ وjmk",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "جملة واحدة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

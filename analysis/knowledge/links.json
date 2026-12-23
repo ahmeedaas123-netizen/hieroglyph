@@ -18446,6 +18446,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1842",
+   "a": "r876266",
+   "b": "r871646",
+   "type": "construction",
+   "note": "8 / 1.2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1843",
+   "a": "r876266",
+   "b": "r876185",
+   "type": "construction",
+   "note": "11 / 0.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1844",
+   "a": "r876266",
+   "b": "r873941",
+   "type": "construction",
+   "note": "إن حييت فهي تحيا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1845",
+   "a": "r876266",
+   "b": "r864515",
+   "type": "construction",
+   "note": "تقوية الجنين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1846",
+   "a": "r866018",
+   "b": "r870326",
+   "type": "construction",
+   "note": "9 / 0.0",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1847",
+   "a": "r866018",
+   "b": "r876293",
+   "type": "construction",
+   "note": "أبناء المتعَبين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1848",
+   "a": "r872990",
+   "b": "r867194",
+   "type": "opposite",
+   "note": "لا يتحلّل بل يبقى نضرًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1849",
+   "a": "r872990",
+   "b": "r867188",
+   "type": "construction",
+   "note": "يُضمَّد حتى يتعفّن",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1850",
+   "a": "r872990",
+   "b": "r870419",
+   "type": "construction",
+   "note": "نبيذ منتن",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1851",
+   "a": "r872990",
+   "b": "r871442",
+   "type": "contrast",
+   "note": "لحظة / طريق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1852",
+   "a": "r872990",
+   "b": "r864548",
+   "type": "construction",
+   "note": "قلبي يتعفّن",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
