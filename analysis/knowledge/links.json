@@ -9586,6 +9586,126 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L956",
+   "a": "r873884",
+   "b": "r872315",
+   "type": "parallel",
+   "note": "6 / 0.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L957",
+   "a": "r873884",
+   "b": "r864098",
+   "type": "construction",
+   "note": "10 / 2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L958",
+   "a": "r873884",
+   "b": "r864035",
+   "type": "construction",
+   "note": "تملأ حضنك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L959",
+   "a": "r873884",
+   "b": "r864548",
+   "type": "construction",
+   "note": "قلبك ثابت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L960",
+   "a": "r873344",
+   "b": "r875804",
+   "type": "contrast",
+   "note": "الأبد ≠ السماء",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L961",
+   "a": "r873344",
+   "b": "r867293",
+   "type": "construction",
+   "note": "5 / 0.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L962",
+   "a": "r873344",
+   "b": "r874304",
+   "type": "construction",
+   "note": "صوت أفراس النهر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L963",
+   "a": "r871502",
+   "b": "r864548",
+   "type": "construction",
+   "note": "من القلب إلى الذراع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L964",
+   "a": "r871502",
+   "b": "r874316",
+   "type": "construction",
+   "note": "14 / 0.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L965",
+   "a": "r871502",
+   "b": "r871196",
+   "type": "construction",
+   "note": "مؤامرة البشر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L966",
+   "a": "r871502",
+   "b": "r871478",
+   "type": "construction",
+   "note": "10 / 0.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L967",
+   "a": "r871502",
+   "b": "r872417",
+   "type": "contrast",
+   "note": "صوت واحد",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
