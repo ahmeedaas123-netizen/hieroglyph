@@ -1,0 +1,66 @@
+{
+ "uid": "r864734",
+ "t": "mn",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ألم له موضع",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "العنق 19 (0.8)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الفعل يُفحص والاسم يُطرد",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "يُشفى 10 (0.3)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "لا تعاني من طبعه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "بتاح حتب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "mn يتألّم = يبقى",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp-",
+     "why": "العلامة وحدها",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

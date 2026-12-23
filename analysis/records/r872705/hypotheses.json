@@ -1,0 +1,66 @@
+{
+ "uid": "r872705",
+ "t": "ḥꜣq",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: تسوق ما يمشي",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "القطيع 9 (0.1)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ما دبّره لي فعلته به",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "سنوحي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "شجرة تين غنيمة للحبيبة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "أغنية حبّ من الحديثة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "السالب مع أبناء حورس",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

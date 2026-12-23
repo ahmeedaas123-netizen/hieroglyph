@@ -19216,6 +19216,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1919",
+   "a": "r864734",
+   "b": "r868733",
+   "type": "contrast",
+   "note": "موضع / ثقل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1920",
+   "a": "r864734",
+   "b": "r875879",
+   "type": "contrast",
+   "note": "الشيء وصاحبه",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1921",
+   "a": "r864734",
+   "b": "r875870",
+   "type": "construction",
+   "note": "الاسم 10 (0.3)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1922",
+   "a": "r873578",
+   "b": "r873992",
+   "type": "opposite",
+   "note": "جاع أو شبع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1923",
+   "a": "r873578",
+   "b": "r867386",
+   "type": "construction",
+   "note": "لا تأكل جوعك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1924",
+   "a": "r873578",
+   "b": "r865796",
+   "type": "construction",
+   "note": "عيناي بقدر منف",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1925",
+   "a": "r873578",
+   "b": "r877046",
+   "type": "construction",
+   "note": "23 / 0.9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1926",
+   "a": "r872705",
+   "b": "r866615",
+   "type": "contrast",
+   "note": "شخص / بلد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1927",
+   "a": "r872705",
+   "b": "r872228",
+   "type": "contrast",
+   "note": "مريكارع: الفعلان معًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1928",
+   "a": "r872705",
+   "b": "r864272",
+   "type": "contrast",
+   "note": "0 مع القطيع",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1929",
+   "a": "r872705",
+   "b": "r864737",
+   "type": "construction",
+   "note": "9 / 0.1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
