@@ -12266,6 +12266,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1224",
+   "a": "r874289",
+   "b": "r865985",
+   "type": "contrast",
+   "note": "طريق ≠ لمسة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1225",
+   "a": "r874289",
+   "b": "r866594",
+   "type": "construction",
+   "note": "لن أسمح لك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1226",
+   "a": "r874289",
+   "b": "r871214",
+   "type": "construction",
+   "note": "اسم قدميك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1227",
+   "a": "r871634",
+   "b": "r870545",
+   "type": "contrast",
+   "note": "جهد ≠ جهة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1228",
+   "a": "r871634",
+   "b": "r877331",
+   "type": "opposite",
+   "note": "المصبّ والمنبع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1229",
+   "a": "r871634",
+   "b": "r871586",
+   "type": "parallel",
+   "note": "اسمان للشمال",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1230",
+   "a": "r871634",
+   "b": "r871442",
+   "type": "construction",
+   "note": "المشي منكوسًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1231",
+   "a": "r876176",
+   "b": "r864548",
+   "type": "construction",
+   "note": "قلبك عن لسانك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1232",
+   "a": "r876176",
+   "b": "r871478",
+   "type": "construction",
+   "note": "23 / 2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1233",
+   "a": "r876176",
+   "b": "r866039",
+   "type": "contrast",
+   "note": "هيئة ≠ طريقة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1234",
+   "a": "r876176",
+   "b": "r873698",
+   "type": "construction",
+   "note": "تنجح كل خططك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
