@@ -1,0 +1,66 @@
+{
+ "uid": "r877577",
+ "t": "ḏr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: العضو الذي يجعل الشيء ملكك",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الحروف والحفنة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "خالق وحيد بيده",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نشيد متأخر ومريكارع",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "ꜥ وḏr.t وḏbꜥ",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "يمسك ويكتب ويجد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "يد وحدّ",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

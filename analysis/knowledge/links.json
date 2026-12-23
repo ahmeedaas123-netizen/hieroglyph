@@ -12376,6 +12376,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1235",
+   "a": "r865805",
+   "b": "r873449",
+   "type": "contrast",
+   "note": "28 ضعفًا ≠ 5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1236",
+   "a": "r865805",
+   "b": "r870554",
+   "type": "construction",
+   "note": "ماء أوناس نبيذ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1237",
+   "a": "r865805",
+   "b": "r867296",
+   "type": "construction",
+   "note": "السماء حبلى",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1238",
+   "a": "r875774",
+   "b": "r865883",
+   "type": "contrast",
+   "note": "ضربة ≠ ضربات",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1239",
+   "a": "r875774",
+   "b": "r871676",
+   "type": "contrast",
+   "note": "أسر ≠ استنطاق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1240",
+   "a": "r875774",
+   "b": "r876239",
+   "type": "construction",
+   "note": "الضرب في المدرسة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1241",
+   "a": "r875774",
+   "b": "r865796",
+   "type": "construction",
+   "note": "عينَي حورس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1242",
+   "a": "r877577",
+   "b": "r863897",
+   "type": "contrast",
+   "note": "تمسك ≠ تملك",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1243",
+   "a": "r877577",
+   "b": "r877682",
+   "type": "contrast",
+   "note": "6 أضعاف ≠ 2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1244",
+   "a": "r877577",
+   "b": "r875189",
+   "type": "construction",
+   "note": "26 / 6.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1245",
+   "a": "r877577",
+   "b": "r875753",
+   "type": "construction",
+   "note": "شكّلت يدي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
