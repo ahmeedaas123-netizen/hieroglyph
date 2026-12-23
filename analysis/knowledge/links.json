@@ -11606,6 +11606,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1158",
+   "a": "r870668",
+   "b": "r877331",
+   "type": "construction",
+   "note": "الهواء يُتنفّس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1159",
+   "a": "r870668",
+   "b": "r866222",
+   "type": "construction",
+   "note": "نفحة قبلتك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1160",
+   "a": "r870668",
+   "b": "r864548",
+   "type": "construction",
+   "note": "ما يُحيي قلبي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1161",
+   "a": "r874598",
+   "b": "r871196",
+   "type": "contrast",
+   "note": "نوع ≠ فرد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1162",
+   "a": "r874598",
+   "b": "r870986",
+   "type": "construction",
+   "note": "فم الرجل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1163",
+   "a": "r874598",
+   "b": "r867386",
+   "type": "construction",
+   "note": "34 / 6.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1164",
+   "a": "r874598",
+   "b": "r871646",
+   "type": "contrast",
+   "note": "0 / 11.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1165",
+   "a": "r870623",
+   "b": "r873809",
+   "type": "contrast",
+   "note": "تسبيح ≠ قيام",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1166",
+   "a": "r870623",
+   "b": "r867002",
+   "type": "contrast",
+   "note": "إطلاق ≠ وثبة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1167",
+   "a": "r870623",
+   "b": "r871103",
+   "type": "contrast",
+   "note": "مكان ≠ يد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1168",
+   "a": "r870623",
+   "b": "r865796",
+   "type": "construction",
+   "note": "أفلتت من ست",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
