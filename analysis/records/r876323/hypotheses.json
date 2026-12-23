@@ -1,0 +1,66 @@
+{
+ "uid": "r876323",
+ "t": "spꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: أرض تُسأل عنها",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الماعت 12 (0.8)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "لم أدع إقليمي يجوع",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "سيرة من الوسطى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "خريطة مصر جسد أوزير",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "يجمع 7 (0.5)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ضيعة الفلاح كلمة أخرى",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "النقل الصوتي",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

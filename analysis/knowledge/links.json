@@ -17436,6 +17436,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1741",
+   "a": "r864302",
+   "b": "r868916",
+   "type": "contrast",
+   "note": "أرض / سماء",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1742",
+   "a": "r864302",
+   "b": "r869780",
+   "type": "construction",
+   "note": "8 / 0.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1743",
+   "a": "r864302",
+   "b": "r872960",
+   "type": "construction",
+   "note": "عازق السماء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1744",
+   "a": "r864302",
+   "b": "r870479",
+   "type": "construction",
+   "note": "ماء يحفر الأرض",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1745",
+   "a": "r870608",
+   "b": "r866204",
+   "type": "construction",
+   "note": "8 / 2.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1746",
+   "a": "r870608",
+   "b": "r873992",
+   "type": "construction",
+   "note": "هينان من الجعة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1747",
+   "a": "r870608",
+   "b": "r874808",
+   "type": "construction",
+   "note": "صندوق الكتب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1748",
+   "a": "r870608",
+   "b": "r864548",
+   "type": "construction",
+   "note": "القلب في صندوقه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1749",
+   "a": "r876323",
+   "b": "r871871",
+   "type": "contrast",
+   "note": "46 / 1.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1750",
+   "a": "r876323",
+   "b": "r878195",
+   "type": "construction",
+   "note": "7 / 0.5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1751",
+   "a": "r876323",
+   "b": "r870728",
+   "type": "construction",
+   "note": "قرى مدمّرة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
