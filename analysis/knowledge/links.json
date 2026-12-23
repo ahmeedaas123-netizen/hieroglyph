@@ -12596,6 +12596,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1257",
+   "a": "r875960",
+   "b": "r866216",
+   "type": "construction",
+   "note": "300 / 24.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1258",
+   "a": "r875960",
+   "b": "r874730",
+   "type": "construction",
+   "note": "يُدفن وتتّحد الأرض به",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1259",
+   "a": "r875960",
+   "b": "r871442",
+   "type": "contrast",
+   "note": "الموت ≠ الدفن",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1260",
+   "a": "r864515",
+   "b": "r871646",
+   "type": "construction",
+   "note": "47 / 1.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1261",
+   "a": "r864515",
+   "b": "r873836",
+   "type": "construction",
+   "note": "في الليل حُمل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1262",
+   "a": "r864515",
+   "b": "r870569",
+   "type": "construction",
+   "note": "sḏr jwr",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1263",
+   "a": "r864515",
+   "b": "r863984",
+   "type": "construction",
+   "note": "اليوم الخامس عشر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1264",
+   "a": "r870662",
+   "b": "r865796",
+   "type": "construction",
+   "note": "حدقة عين حورس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1265",
+   "a": "r870662",
+   "b": "r871166",
+   "type": "contrast",
+   "note": "حال ≠ فعل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1266",
+   "a": "r870662",
+   "b": "r864341",
+   "type": "opposite",
+   "note": "شباب وشيخوخة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1267",
+   "a": "r870662",
+   "b": "r866909",
+   "type": "construction",
+   "note": "نَفَس الحياة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
