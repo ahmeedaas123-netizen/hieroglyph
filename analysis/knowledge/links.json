@@ -15566,6 +15566,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1554",
+   "a": "r871643",
+   "b": "r863993",
+   "type": "construction",
+   "note": "6 / 0.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1555",
+   "a": "r871643",
+   "b": "r872267",
+   "type": "construction",
+   "note": "حورس الطفل في عشّه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1556",
+   "a": "r871643",
+   "b": "r870482",
+   "type": "construction",
+   "note": "11 / 1.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1557",
+   "a": "r871643",
+   "b": "r870560",
+   "type": "construction",
+   "note": "صيد الطير في المستنقع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1558",
+   "a": "r876353",
+   "b": "r866057",
+   "type": "opposite",
+   "note": "بارد الحرارة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1559",
+   "a": "r876353",
+   "b": "r864236",
+   "type": "construction",
+   "note": "صامت يقهر الحرارة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1560",
+   "a": "r876353",
+   "b": "r877682",
+   "type": "construction",
+   "note": "دفء الإصبع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1561",
+   "a": "r876353",
+   "b": "r873320",
+   "type": "contrast",
+   "note": "دافئ / حارّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1562",
+   "a": "r872537",
+   "b": "r871586",
+   "type": "opposite",
+   "note": "109 / 10",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1563",
+   "a": "r872537",
+   "b": "r864719",
+   "type": "parallel",
+   "note": "ترتيب الجهات",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1564",
+   "a": "r872537",
+   "b": "r875267",
+   "type": "contrast",
+   "note": "جهة / بلد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
