@@ -13586,6 +13586,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1356",
+   "a": "r868835",
+   "b": "r864881",
+   "type": "contrast",
+   "note": "إرادة ≠ حدّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1357",
+   "a": "r868835",
+   "b": "r870290",
+   "type": "contrast",
+   "note": "دائرة ≠ ثنية",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1358",
+   "a": "r868835",
+   "b": "r869498",
+   "type": "construction",
+   "note": "الضفاف ستُغمر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1359",
+   "a": "r875879",
+   "b": "r866222",
+   "type": "opposite",
+   "note": "أصعّب وأحلّي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1360",
+   "a": "r875879",
+   "b": "r871646",
+   "type": "construction",
+   "note": "ولادتها عسيرة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1361",
+   "a": "r875879",
+   "b": "r871829",
+   "type": "construction",
+   "note": "الكلام أصعب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1362",
+   "a": "r875879",
+   "b": "r864548",
+   "type": "construction",
+   "note": "11 / 3.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1363",
+   "a": "r868829",
+   "b": "r875804",
+   "type": "construction",
+   "note": "9 / 0.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1364",
+   "a": "r868829",
+   "b": "r873698",
+   "type": "construction",
+   "note": "نشأ النشوء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1365",
+   "a": "r868829",
+   "b": "r869582",
+   "type": "opposite",
+   "note": "رأينا شيئًا جديدًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1366",
+   "a": "r868829",
+   "b": "r870521",
+   "type": "construction",
+   "note": "الأزليون",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
