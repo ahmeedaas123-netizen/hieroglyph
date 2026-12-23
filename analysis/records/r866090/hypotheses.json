@@ -1,0 +1,66 @@
+{
+ "uid": "r866090",
+ "t": "jtn",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الدائرة المضيئة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الشمس والقمر والمرآة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "من ثوب إلى صاحب الثوب",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "كتاب الموتى والأناشيد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "فرخ يتكلّم في الحجر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "النشيد الكبير",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "المرآة",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

@@ -9926,6 +9926,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L990",
+   "a": "r866090",
+   "b": "r866909",
+   "type": "construction",
+   "note": "190 / 31.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L991",
+   "a": "r866090",
+   "b": "r864716",
+   "type": "opposite",
+   "note": "خفيّ ≠ مرئيّ",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L992",
+   "a": "r866090",
+   "b": "r878195",
+   "type": "construction",
+   "note": "أجل الفرخ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L993",
+   "a": "r866090",
+   "b": "r875102",
+   "type": "construction",
+   "note": "11 / 0.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L994",
+   "a": "r865796",
+   "b": "r870482",
+   "type": "construction",
+   "note": "87 / 14.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L995",
+   "a": "r865796",
+   "b": "r864035",
+   "type": "construction",
+   "note": "28 / 5.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L996",
+   "a": "r865796",
+   "b": "r866699",
+   "type": "construction",
+   "note": "8 / 1.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L997",
+   "a": "r873266",
+   "b": "r868916",
+   "type": "construction",
+   "note": "من جحرها",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L998",
+   "a": "r873266",
+   "b": "r870986",
+   "type": "construction",
+   "note": "14 / 3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L999",
+   "a": "r873266",
+   "b": "r868913",
+   "type": "construction",
+   "note": "با كل إله",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1000",
+   "a": "r873266",
+   "b": "r870554",
+   "type": "construction",
+   "note": "شربت فسكرت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
