@@ -1,0 +1,66 @@
+{
+ "uid": "r869843",
+ "t": "pꜣqi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: رقّة تحمي وتنكسر",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "قماش ودرع وجمجمة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "جمجمة مشقوقة = رقاقة عن رقاقة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "بردية الجراحة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "قشرة تعالج قشرة",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "بيضة النعام للجبهة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "القماش أم الخبز",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "القديمة فيها الاثنان",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

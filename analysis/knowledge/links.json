@@ -19106,6 +19106,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1908",
+   "a": "r872372",
+   "b": "r871556",
+   "type": "contrast",
+   "note": "النَّفَس 17 (0.3)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1909",
+   "a": "r872372",
+   "b": "r870986",
+   "type": "construction",
+   "note": "الردّ بنار",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1910",
+   "a": "r872372",
+   "b": "r864059",
+   "type": "construction",
+   "note": "نهر يحترق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1911",
+   "a": "r869843",
+   "b": "r873041",
+   "type": "contrast",
+   "note": "عراة لبسوا الرقيق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1912",
+   "a": "r869843",
+   "b": "r876266",
+   "type": "construction",
+   "note": "بيضة نعام للجبهة",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1913",
+   "a": "r869843",
+   "b": "r869708",
+   "type": "contrast",
+   "note": "عظم يحمل / يغطّي",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1914",
+   "a": "r869843",
+   "b": "r866216",
+   "type": "construction",
+   "note": "5 / 1.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1915",
+   "a": "r870680",
+   "b": "r864863",
+   "type": "construction",
+   "note": "قدّم ما جلب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1916",
+   "a": "r870680",
+   "b": "r870665",
+   "type": "contrast",
+   "note": "إكرام / حضور",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1917",
+   "a": "r870680",
+   "b": "r874607",
+   "type": "contrast",
+   "note": "يُجرّ / يتقدّم",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1918",
+   "a": "r870680",
+   "b": "r873821",
+   "type": "construction",
+   "note": "يتوجّه ليقترب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
