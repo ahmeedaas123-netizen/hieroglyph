@@ -12046,6 +12046,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1202",
+   "a": "r864095",
+   "b": "r871661",
+   "type": "contrast",
+   "note": "محراث ≠ قرابين",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1203",
+   "a": "r864095",
+   "b": "r864107",
+   "type": "parallel",
+   "note": "ꜣḥ.t pw ꜣḫ.t",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1204",
+   "a": "r864095",
+   "b": "r874967",
+   "type": "contrast",
+   "note": "يُحرث ≠ لا يُحرث",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1205",
+   "a": "r864341",
+   "b": "r871166",
+   "type": "opposite",
+   "note": "الشيخ شابًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1206",
+   "a": "r864341",
+   "b": "r864704",
+   "type": "construction",
+   "note": "يشيخ ويبلغ مقام الوقار",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1207",
+   "a": "r864341",
+   "b": "r866216",
+   "type": "construction",
+   "note": "241 / 12.3",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1208",
+   "a": "r864341",
+   "b": "r871442",
+   "type": "construction",
+   "note": "كما الذي قد شاخ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1209",
+   "a": "r865871",
+   "b": "r873878",
+   "type": "construction",
+   "note": "22 / 1.5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1210",
+   "a": "r865871",
+   "b": "r868913",
+   "type": "construction",
+   "note": "يدخل ويخرج",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1211",
+   "a": "r865871",
+   "b": "r865877",
+   "type": "contrast",
+   "note": "حيّ ≠ ميت",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1212",
+   "a": "r865871",
+   "b": "r874808",
+   "type": "construction",
+   "note": "المقطع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
