@@ -1,0 +1,66 @@
+{
+ "uid": "r873041",
+ "t": "ḥbs",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يُوضع فوق فيستر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "العاري والوجه",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ḥbs لفظ الإحسان",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "ḥqr 21 / 0.5",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "غطاء الوجه خيانة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الفلّاح الفصيح",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "المكسوّة امرأة الرجل",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp-",
+     "why": "حقا نخت",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

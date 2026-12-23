@@ -8496,6 +8496,136 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L847",
+   "a": "r865979",
+   "b": "r870536",
+   "type": "contrast",
+   "note": "ينسحب ≠ يصدّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L848",
+   "a": "r865979",
+   "b": "r878225",
+   "type": "contrast",
+   "note": "يُرجع ≠ يزيل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L849",
+   "a": "r865979",
+   "b": "r872840",
+   "type": "construction",
+   "note": "7 / 0.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L850",
+   "a": "r865979",
+   "b": "r875318",
+   "type": "contrast",
+   "note": "يرتدّ ≠ يُمنع",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L851",
+   "a": "r873041",
+   "b": "r867395",
+   "type": "contrast",
+   "note": "رحمة ≠ طقس",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L852",
+   "a": "r869651",
+   "b": "r876371",
+   "type": "construction",
+   "note": "كاهن سم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L853",
+   "a": "r873041",
+   "b": "r877691",
+   "type": "contrast",
+   "note": "العاري ≠ الأرض",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L854",
+   "a": "r873041",
+   "b": "r867494",
+   "type": "construction",
+   "note": "10 / 0.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L855",
+   "a": "r873041",
+   "b": "r870569",
+   "type": "construction",
+   "note": "6 / 1.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L856",
+   "a": "r869651",
+   "b": "r867257",
+   "type": "construction",
+   "note": "8 / 1.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L857",
+   "a": "r869651",
+   "b": "r873914",
+   "type": "parallel",
+   "note": "بابه ≠ ستره",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L858",
+   "a": "r869651",
+   "b": "r866594",
+   "type": "contrast",
+   "note": "يُدخَل ≠ يدخل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L859",
+   "a": "r869651",
+   "b": "r867194",
+   "type": "construction",
+   "note": "9 / 0.2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
