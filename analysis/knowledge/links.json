@@ -10946,6 +10946,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1092",
+   "a": "r865877",
+   "b": "r870560",
+   "type": "parallel",
+   "note": "عين تُصطاد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1093",
+   "a": "r865877",
+   "b": "r872357",
+   "type": "construction",
+   "note": "19 / 2.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1094",
+   "a": "r865877",
+   "b": "r873914",
+   "type": "construction",
+   "note": "8 / 0.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1095",
+   "a": "r865877",
+   "b": "r864110",
+   "type": "parallel",
+   "note": "الفلّاح",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1096",
+   "a": "r866228",
+   "b": "r871166",
+   "type": "construction",
+   "note": "13 / 0.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1097",
+   "a": "r866228",
+   "b": "r871622",
+   "type": "contrast",
+   "note": "شفاء ≠ انتظار",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1098",
+   "a": "r866228",
+   "b": "r872711",
+   "type": "parallel",
+   "note": "لفظ متقارب",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1099",
+   "a": "r875105",
+   "b": "r873920",
+   "type": "parallel",
+   "note": "ريشة واحدة",
+   "status": "hyp",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1100",
+   "a": "r875105",
+   "b": "r866090",
+   "type": "contrast",
+   "note": "يُرى ≠ يُستعمل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1101",
+   "a": "r875105",
+   "b": "r867296",
+   "type": "construction",
+   "note": "13 / 0.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1102",
+   "a": "r875105",
+   "b": "r867194",
+   "type": "opposite",
+   "note": "يابس ↔ طازج",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
