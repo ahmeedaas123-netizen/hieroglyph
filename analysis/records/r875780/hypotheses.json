@@ -1,0 +1,66 @@
+{
+ "uid": "r875780",
+ "t": "qnj",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: فراغ بين ذراعين يُملأ",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "يملأ الحضن في 39 جملة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "وقد احتضنت الظل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "الملّاح الناجي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "ست يعانق أمير خاتي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "وصف ختم المعاهدة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الحضن والحزمة من أصل",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "ربط الشعير",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "uid": "r873950",
+ "t": "ẖkr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ما يُلبس فيغيّر صاحبه",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الدرع والتاج والعقد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "لا تزيين لأبناء النبلاء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نشيد حعبي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "نظيف اليد في تزيين الإله",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نقش من الوسطى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الزينة أو السلاح أولًا",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "open",
+     "why": "توزيع العصور",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

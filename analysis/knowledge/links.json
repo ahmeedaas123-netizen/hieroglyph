@@ -15896,6 +15896,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1587",
+   "a": "r875780",
+   "b": "r871616",
+   "type": "contrast",
+   "note": "يحفظ / يُملأ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1588",
+   "a": "r875780",
+   "b": "r874793",
+   "type": "contrast",
+   "note": "وجد / يتمنّى",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1589",
+   "a": "r875780",
+   "b": "r864035",
+   "type": "construction",
+   "note": "يملأ الحضن 39 جملة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1590",
+   "a": "r875780",
+   "b": "r871415",
+   "type": "construction",
+   "note": "من حضن أمه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1591",
+   "a": "r873950",
+   "b": "r867395",
+   "type": "contrast",
+   "note": "يستر / يعلن",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1592",
+   "a": "r873950",
+   "b": "r870566",
+   "type": "construction",
+   "note": "لا كحل لوجوههم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1593",
+   "a": "r873950",
+   "b": "r864098",
+   "type": "construction",
+   "note": "عدّة الحرب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1594",
+   "a": "r869468",
+   "b": "r869789",
+   "type": "construction",
+   "note": "8 / 0.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1595",
+   "a": "r869468",
+   "b": "r863993",
+   "type": "contrast",
+   "note": "قربان / إله",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1596",
+   "a": "r869468",
+   "b": "r870704",
+   "type": "construction",
+   "note": "8 / 1.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1597",
+   "a": "r869468",
+   "b": "r874604",
+   "type": "construction",
+   "note": "فوق من أنجبني",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
