@@ -17106,6 +17106,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1708",
+   "a": "r874421",
+   "b": "r870515",
+   "type": "contrast",
+   "note": "السماء / الشعر",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1709",
+   "a": "r874421",
+   "b": "r870590",
+   "type": "construction",
+   "note": "20 / 0.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1710",
+   "a": "r874421",
+   "b": "r872558",
+   "type": "construction",
+   "note": "يُنبت اللازورد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1711",
+   "a": "r874421",
+   "b": "r872960",
+   "type": "construction",
+   "note": "لا يُؤكل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1712",
+   "a": "r876893",
+   "b": "r873992",
+   "type": "construction",
+   "note": "لا تشبع أمامهم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1713",
+   "a": "r876893",
+   "b": "r873698",
+   "type": "construction",
+   "note": "لا ينشأ من نفسه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1714",
+   "a": "r876893",
+   "b": "r864095",
+   "type": "construction",
+   "note": "23 / 0.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1715",
+   "a": "r873554",
+   "b": "r870557",
+   "type": "construction",
+   "note": "الشاكي والمغنّون",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1716",
+   "a": "r873554",
+   "b": "r873587",
+   "type": "contrast",
+   "note": "آلة / بلا آلة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1717",
+   "a": "r873554",
+   "b": "r876950",
+   "type": "construction",
+   "note": "ضفدعة تغنّي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1718",
+   "a": "r873554",
+   "b": "r875960",
+   "type": "construction",
+   "note": "دفن جميل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }

@@ -1,0 +1,66 @@
+{
+ "uid": "r874421",
+ "t": "ḫsbḏ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: لون شعر من لا يشيخ",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "inf",
+     "why": "الشعر 7 (0.2)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ذهب للأعضاء ولازورد للرأس",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "ثلاث قصص",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "لا يمكن أكل اللازورد",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "نشيد النيل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الشعر أزرق لأنه لون السماء",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "hyp",
+     "why": "لا نصّ يشرح",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
