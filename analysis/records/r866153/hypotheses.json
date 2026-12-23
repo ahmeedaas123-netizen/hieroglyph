@@ -1,0 +1,66 @@
+{
+ "uid": "r866153",
+ "t": "jdb",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: حافة لا معنى لها دون ما تحدّه",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "الضفّتان = مصر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "أوزير وُجد على الضفّة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "نصوص الأهرام",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "زاوية الفم jdb",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "وصفة طبّية",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "jdb وwḏb لفظ واحد",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "الحروف متشابهة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

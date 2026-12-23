@@ -1,0 +1,66 @@
+{
+ "uid": "r865784",
+ "t": "nḏ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: تفتح مكانًا لكلام غيرك",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "يستشير، يحيّي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "يستشير ليُستشار",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "لوحتا أنتف من الوسطى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "ترك التحية إهانة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "رسالة خصام",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "يسأل ويحمي من أصل واحد",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "العلامة والتحية",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
