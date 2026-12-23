@@ -1,0 +1,66 @@
+{
+ "uid": "r868772",
+ "t": "wš",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: مكان ما كان فيه شيء، فسقط",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "شعر واسم وسماء",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "أحييت أسماء وجدتها ممحوّة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "خنوم حتب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "شعر الجميع تساقط",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "إيبوير ونشيد النيل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الشعر أم الفراغ أولًا",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "العلامة ضدّ التاريخ",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

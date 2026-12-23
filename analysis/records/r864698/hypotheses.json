@@ -1,0 +1,66 @@
+{
+ "uid": "r864698",
+ "t": "jmi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يد تُرفع قبل أن يقع الفعل",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "نهي لا خبر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "لا تضع قلبك خلفي = لا تقلق",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "رسائل الحديثة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "القلب أكثر ما يُنهى",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "63 (19.9)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "m «لا» وm «في»",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "البومة نفسها",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

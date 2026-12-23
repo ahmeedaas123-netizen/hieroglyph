@@ -18996,6 +18996,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1897",
+   "a": "r868772",
+   "b": "r873920",
+   "type": "contrast",
+   "note": "الشعر 5 (0.1) / 0",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1898",
+   "a": "r868772",
+   "b": "r867002",
+   "type": "contrast",
+   "note": "إفلات / أثر",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1899",
+   "a": "r868772",
+   "b": "r872447",
+   "type": "construction",
+   "note": "وجدتها ممحوّة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1900",
+   "a": "r866174",
+   "b": "r878075",
+   "type": "construction",
+   "note": "نصف الجسد وتحت جنبه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1901",
+   "a": "r866174",
+   "b": "r875651",
+   "type": "parallel",
+   "note": "أدب الذراع والطريق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1902",
+   "a": "r866174",
+   "b": "r870335",
+   "type": "parallel",
+   "note": "جنباك وفقراتك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1903",
+   "a": "r864698",
+   "b": "r866087",
+   "type": "contrast",
+   "note": "يموت 24 (6.2) / 2 (4.9)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1904",
+   "a": "r864698",
+   "b": "r867542",
+   "type": "construction",
+   "note": "8 / 0.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1905",
+   "a": "r864698",
+   "b": "r867239",
+   "type": "opposite",
+   "note": "أمر / نهي",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1906",
+   "a": "r864698",
+   "b": "r864548",
+   "type": "construction",
+   "note": "لا تضع قلبك خلفي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1907",
+   "a": "r864698",
+   "b": "r875873",
+   "type": "construction",
+   "note": "4 / 3.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
