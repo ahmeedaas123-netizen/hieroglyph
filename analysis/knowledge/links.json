@@ -11056,6 +11056,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1103",
+   "a": "r864707",
+   "b": "r872594",
+   "type": "contrast",
+   "note": "أمر ≠ بقيّة الأزمنة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1104",
+   "a": "r864707",
+   "b": "r866180",
+   "type": "construction",
+   "note": "أعطِ وجهك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1105",
+   "a": "r864707",
+   "b": "r863897",
+   "type": "construction",
+   "note": "38 / 18",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1106",
+   "a": "r872201",
+   "b": "r873623",
+   "type": "contrast",
+   "note": "واحد ≠ اثنان",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1107",
+   "a": "r872201",
+   "b": "r866057",
+   "type": "parallel",
+   "note": "باردة وهادئ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1108",
+   "a": "r872201",
+   "b": "r874304",
+   "type": "construction",
+   "note": "5 / 0.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1109",
+   "a": "r872201",
+   "b": "r870557",
+   "type": "construction",
+   "note": "صاحب الالتماس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1110",
+   "a": "r872558",
+   "b": "r871013",
+   "type": "parallel",
+   "note": "وتر القوس",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1111",
+   "a": "r872558",
+   "b": "r865796",
+   "type": "construction",
+   "note": "ماء من عينه نبت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1112",
+   "a": "r872558",
+   "b": "r871646",
+   "type": "construction",
+   "note": "الشعير والولادة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1113",
+   "a": "r872558",
+   "b": "r871526",
+   "type": "construction",
+   "note": "المحبّة تنمو",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
