@@ -12486,6 +12486,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L1246",
+   "a": "r875852",
+   "b": "r870668",
+   "type": "contrast",
+   "note": "رائحة ≠ وجه",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1247",
+   "a": "r875852",
+   "b": "r877331",
+   "type": "construction",
+   "note": "40 / 1.1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1248",
+   "a": "r875852",
+   "b": "r873809",
+   "type": "contrast",
+   "note": "الإله ≠ الأرض",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1249",
+   "a": "r875852",
+   "b": "r871526",
+   "type": "construction",
+   "note": "سأقبّلها",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1250",
+   "a": "r876404",
+   "b": "r866186",
+   "type": "contrast",
+   "note": "12 ضعفًا ≠ لا ميل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1251",
+   "a": "r876404",
+   "b": "r876761",
+   "type": "construction",
+   "note": "يعلم ذلك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1252",
+   "a": "r876404",
+   "b": "r868721",
+   "type": "contrast",
+   "note": "صدى ≠ تقرير",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1253",
+   "a": "r876404",
+   "b": "r870557",
+   "type": "construction",
+   "note": "حارسين بالسياط",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1254",
+   "a": "r871415",
+   "b": "r864098",
+   "type": "construction",
+   "note": "42 / 7.1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1255",
+   "a": "r871415",
+   "b": "r875288",
+   "type": "construction",
+   "note": "تسير خلفه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L1256",
+   "a": "r871415",
+   "b": "r865985",
+   "type": "contrast",
+   "note": "فرد ≠ جماعة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
