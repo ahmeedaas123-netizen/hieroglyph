@@ -1,0 +1,51 @@
+{
+ "uid": "r875867",
+ "t": "spd",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: طرف يخترق",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "القرن واللسان واللهب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الشعرى «الحادّة»",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "اشتقاق المصري",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "سوبدو «الحادّ»",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-23-1",
+     "grade": "text",
+     "why": "في اسمك هذا سوبدو",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

@@ -6626,6 +6626,136 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-23"
+  },
+  {
+   "id": "L660",
+   "a": "r873827",
+   "b": "r871646",
+   "type": "construction",
+   "note": "يُولد: 7 / 2",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L661",
+   "a": "r873827",
+   "b": "r867248",
+   "type": "construction",
+   "note": "واحد: 13 / 2.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L662",
+   "a": "r873827",
+   "b": "r866909",
+   "type": "construction",
+   "note": "الصورة الحيّة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L663",
+   "a": "r873827",
+   "b": "r870986",
+   "type": "construction",
+   "note": "كامل فمك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L664",
+   "a": "r873827",
+   "b": "r866039",
+   "type": "construction",
+   "note": "يُشكّل: 5 / 0.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L665",
+   "a": "r874052",
+   "b": "r868856",
+   "type": "construction",
+   "note": "10 / 1.8",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L666",
+   "a": "r874052",
+   "b": "r871442",
+   "type": "construction",
+   "note": "47 / 6.9",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L667",
+   "a": "r874052",
+   "b": "r870593",
+   "type": "construction",
+   "note": "14 / 0.7",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L668",
+   "a": "r874052",
+   "b": "r874304",
+   "type": "construction",
+   "note": "يُبرَّأ عليه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L669",
+   "a": "r875867",
+   "b": "r868913",
+   "type": "construction",
+   "note": "11 / 1.4",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L670",
+   "a": "r875867",
+   "b": "r875876",
+   "type": "construction",
+   "note": "9 / 1.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L671",
+   "a": "r875867",
+   "b": "r871478",
+   "type": "contrast",
+   "note": "الداخل ≠ الخارج",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
+  },
+  {
+   "id": "L672",
+   "a": "r875867",
+   "b": "r866180",
+   "type": "construction",
+   "note": "spd ḥr",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-23"
   }
  ]
 }
