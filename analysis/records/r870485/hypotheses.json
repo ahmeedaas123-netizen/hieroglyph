@@ -1,0 +1,66 @@
+{
+ "uid": "r870485",
+ "t": "mꜣj",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: قوّة لا تخدم أحدًا",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "المثل والساحر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "لا يُرسل أسد برسالة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "تعليم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "يجعل أسدًا يمشي خلفه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "قصّة خوفو والسحرة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "mꜣj وrw",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "سطر واحد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

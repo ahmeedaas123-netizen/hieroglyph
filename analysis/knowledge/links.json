@@ -19906,6 +19906,46 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1988",
+   "a": "r877769",
+   "b": "r869468",
+   "type": "contrast",
+   "note": "6 (0.2) / 16 (0.4)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1989",
+   "a": "r877769",
+   "b": "r868913",
+   "type": "construction",
+   "note": "البا القويّ الذي فيهم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1990",
+   "a": "r877769",
+   "b": "r874286",
+   "type": "construction",
+   "note": "غصن السنط والحدأة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1991",
+   "a": "r870485",
+   "b": "r876239",
+   "type": "construction",
+   "note": "يمكن تعليم الأسد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
