@@ -1,0 +1,66 @@
+{
+ "uid": "r874286",
+ "t": "šnḏ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "إيزيس على سنطة تستدرج ست",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "خصام حورس وست",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "لعنتا ست فنشأت سنطتان",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "كتاب الأقاليم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الدواء في الورقة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "الورق 56 (0.9)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "شجرة إيزيس",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "نصّان",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

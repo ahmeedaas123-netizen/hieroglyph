@@ -19806,6 +19806,36 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1978",
+   "a": "r874724",
+   "b": "r865976",
+   "type": "contrast",
+   "note": "ثور / عدوّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1979",
+   "a": "r874286",
+   "b": "r875303",
+   "type": "construction",
+   "note": "لعنتا ست فنشأت سنطتان",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1980",
+   "a": "r865727",
+   "b": "r864341",
+   "type": "construction",
+   "note": "الحجر قد شاخ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
