@@ -1,0 +1,66 @@
+{
+ "uid": "r866093",
+ "t": "jtn",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ما يصل إليه كل ما يسقط",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "الدم والبذر والجثّة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "أرض البلد وأرض القدم",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf+",
+     "why": "عيّنة صغيرة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "أحبّ تراب مكانك",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "مديح طيبة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "أرض وقرص شمس",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "صوت واحد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

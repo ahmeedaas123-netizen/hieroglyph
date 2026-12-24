@@ -21396,6 +21396,86 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2137",
+   "a": "r872684",
+   "b": "r872348",
+   "type": "parallel",
+   "note": "لسان الإنسان دفّة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2138",
+   "a": "r872684",
+   "b": "r864548",
+   "type": "parallel",
+   "note": "القلب دفّة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2139",
+   "a": "r872684",
+   "b": "r867209",
+   "type": "construction",
+   "note": "الدفّة في المركب العظيم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2140",
+   "a": "r874619",
+   "b": "r870485",
+   "type": "construction",
+   "note": "وجه وذيل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2141",
+   "a": "r874619",
+   "b": "r866180",
+   "type": "construction",
+   "note": "31 / 5.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2142",
+   "a": "r874619",
+   "b": "r872600",
+   "type": "construction",
+   "note": "تقيّأ ما ابتلعه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2143",
+   "a": "r866093",
+   "b": "r878120",
+   "type": "contrast",
+   "note": "السماء 3 / 376",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2144",
+   "a": "r866093",
+   "b": "r864095",
+   "type": "contrast",
+   "note": "حقل وتراب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
