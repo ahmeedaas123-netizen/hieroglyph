@@ -1,0 +1,66 @@
+{
+ "uid": "r874757",
+ "t": "znf",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يغيّر ما سقط عليه",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "الشجرتان وحو وسيا",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "جعة كدم البشر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "أسطورة الإنقاذ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الإله يعاقب على الدم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "مريكارع",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "دم إيزيس",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "تعويذة التميمة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

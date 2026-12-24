@@ -1,0 +1,66 @@
+{
+ "uid": "r871268",
+ "t": "rn",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ما يبقى منك في فم غيرك",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "ينطق 26 (1.6) ويذكر 27 (3.3)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "قل لي اسمي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "أمّه لا تعرف اسمه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "الأهرام وسخرية المهن",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "لماذا الخرطوش",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "لا شرح",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

@@ -20376,6 +20376,76 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2035",
+   "a": "r871268",
+   "b": "r872417",
+   "type": "contrast",
+   "note": "يعيش 150 / 64",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2036",
+   "a": "r871268",
+   "b": "r877037",
+   "type": "construction",
+   "note": "ينطق 26 (1.6)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2037",
+   "a": "r871268",
+   "b": "r870698",
+   "type": "construction",
+   "note": "يذكر 27 (3.3)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2038",
+   "a": "r872348",
+   "b": "r870986",
+   "type": "contrast",
+   "note": "باب ودفّة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2039",
+   "a": "r872348",
+   "b": "r874691",
+   "type": "construction",
+   "note": "الدفّة لا تحيد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2040",
+   "a": "r874757",
+   "b": "r865808",
+   "type": "contrast",
+   "note": "يطهّر 3 / 7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2041",
+   "a": "r874757",
+   "b": "r866018",
+   "type": "construction",
+   "note": "شجرتان من قطرتين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
