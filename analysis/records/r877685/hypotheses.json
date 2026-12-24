@@ -1,0 +1,66 @@
+{
+ "uid": "r877685",
+ "t": "ḏbb",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "الاسم للشكل لا للمادّة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "نحاس وفضّة ودهن وقماش",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "لبنة لا تعانق أختها",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "نقش أبيدوس",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "طوبة تُنزل سلّمًا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "حكاية نفر كا رع",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الطبع كالطوبة",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "نصّ مضطرب",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

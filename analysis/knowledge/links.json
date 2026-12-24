@@ -19996,6 +19996,76 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1997",
+   "a": "r877685",
+   "b": "r864044",
+   "type": "construction",
+   "note": "لبنة تعانق أختها",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1998",
+   "a": "r877685",
+   "b": "r865727",
+   "type": "contrast",
+   "note": "البناء 7 (0.6) / 2 (0.3)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1999",
+   "a": "r877685",
+   "b": "r864380",
+   "type": "construction",
+   "note": "رمى لبنة فأُنزل سلّم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2000",
+   "a": "r864380",
+   "b": "r870221",
+   "type": "construction",
+   "note": "16 / 4.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2001",
+   "a": "r864380",
+   "b": "r873818",
+   "type": "construction",
+   "note": "9 / 1.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2002",
+   "a": "r876428",
+   "b": "r874262",
+   "type": "contrast",
+   "note": "القصر 7 (0.3) / 0",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2003",
+   "a": "r876428",
+   "b": "r871214",
+   "type": "construction",
+   "note": "10 / 1.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
