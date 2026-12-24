@@ -19546,6 +19546,116 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1952",
+   "a": "r873851",
+   "b": "r870527",
+   "type": "contrast",
+   "note": "ظهر / رأس",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1953",
+   "a": "r873851",
+   "b": "r878237",
+   "type": "contrast",
+   "note": "يأتي 36 (4.0)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1954",
+   "a": "r873851",
+   "b": "r864341",
+   "type": "construction",
+   "note": "عجوز محنيّة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1955",
+   "a": "r870743",
+   "b": "r873284",
+   "type": "opposite",
+   "note": "38 / 0.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1956",
+   "a": "r870743",
+   "b": "r865808",
+   "type": "construction",
+   "note": "18 / 0.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1957",
+   "a": "r870743",
+   "b": "r874604",
+   "type": "construction",
+   "note": "صنعت من نفسي رجلًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1958",
+   "a": "r870743",
+   "b": "r871196",
+   "type": "contrast",
+   "note": "ثلاث كلمات",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1959",
+   "a": "r874844",
+   "b": "r870419",
+   "type": "construction",
+   "note": "10 / 0.2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1960",
+   "a": "r874844",
+   "b": "r870668",
+   "type": "construction",
+   "note": "عبير اللوتس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1961",
+   "a": "r874844",
+   "b": "r871442",
+   "type": "construction",
+   "note": "الموت كعبير اللوتس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1962",
+   "a": "r874844",
+   "b": "r867257",
+   "type": "construction",
+   "note": "تتطهّر حين تراها",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
