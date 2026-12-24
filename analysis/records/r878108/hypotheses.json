@@ -1,0 +1,66 @@
+{
+ "uid": "r878108",
+ "t": "dqr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ما ثبت حتى حُمل منه",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "كتابة واحدة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الجمّيزة التي غرستها بيدها",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "أغنية",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "أنا ثمرة كل إله",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "ثلاث نسخ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ثمرة الكلام",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "نصّ مكسور",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

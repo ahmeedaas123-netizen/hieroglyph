@@ -20066,6 +20066,86 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2004",
+   "a": "r865733",
+   "b": "r875102",
+   "type": "contrast",
+   "note": "14 / 2.1 ضد 7 / 6.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2005",
+   "a": "r865733",
+   "b": "r865796",
+   "type": "construction",
+   "note": "حافّة العين",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2006",
+   "a": "r878108",
+   "b": "r870221",
+   "type": "contrast",
+   "note": "pr.t وdqr",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2007",
+   "a": "r878108",
+   "b": "r870488",
+   "type": "construction",
+   "note": "الصامت شجرة ثمرها حلو",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2008",
+   "a": "r869810",
+   "b": "r874286",
+   "type": "construction",
+   "note": "صمغ السنط",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2009",
+   "a": "r869810",
+   "b": "r875147",
+   "type": "construction",
+   "note": "حبّ خُلط به الراتنج",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2010",
+   "a": "r869810",
+   "b": "r865808",
+   "type": "construction",
+   "note": "8 / 1.0",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2011",
+   "a": "r869810",
+   "b": "r878108",
+   "type": "construction",
+   "note": "يُلصق dgꜣ بالصمغ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
