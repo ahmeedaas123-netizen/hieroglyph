@@ -20696,6 +20696,76 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2067",
+   "a": "r874589",
+   "b": "r865976",
+   "type": "contrast",
+   "note": "العدوّ 11 / 1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2068",
+   "a": "r871217",
+   "b": "r871196",
+   "type": "contrast",
+   "note": "يعبد 6 (0.9)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2069",
+   "a": "r871217",
+   "b": "r871214",
+   "type": "form",
+   "note": "الرخيت العارفون بحرفة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2070",
+   "a": "r871217",
+   "b": "r866261",
+   "type": "construction",
+   "note": "12 / 3.0",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2071",
+   "a": "r866579",
+   "b": "r873782",
+   "type": "construction",
+   "note": "عاد من الغربة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2072",
+   "a": "r866579",
+   "b": "r871640",
+   "type": "parallel",
+   "note": "تمساح على ضفّته",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2073",
+   "a": "r866579",
+   "b": "r874589",
+   "type": "construction",
+   "note": "عند قادش",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
