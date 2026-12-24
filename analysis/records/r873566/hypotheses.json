@@ -1,0 +1,66 @@
+{
+ "uid": "r873566",
+ "t": "ḥsq",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يفصل ما به تكون أنت",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "الرأس 31 (1.7)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الرأس الذي يعود",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "جدي والفلّاح",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "رأسي لم يُقطع",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الشعر أم الرؤوس",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "قراءة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

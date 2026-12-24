@@ -21066,6 +21066,96 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2104",
+   "a": "r873566",
+   "b": "r866672",
+   "type": "construction",
+   "note": "31 / 1.7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2105",
+   "a": "r873566",
+   "b": "r873818",
+   "type": "opposite",
+   "note": "يعقد رأسًا مقطوعًا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2106",
+   "a": "r873566",
+   "b": "r874376",
+   "type": "contrast",
+   "note": "عنق يُزيّن وعنق يُقطع",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2107",
+   "a": "r875642",
+   "b": "r867209",
+   "type": "construction",
+   "note": "6 / 0.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2108",
+   "a": "r875642",
+   "b": "r874103",
+   "type": "contrast",
+   "note": "رع 16 / 8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2109",
+   "a": "r875642",
+   "b": "r871004",
+   "type": "construction",
+   "note": "لو بكوا لاستمع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2110",
+   "a": "r864848",
+   "b": "r877670",
+   "type": "construction",
+   "note": "10 / 0.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2111",
+   "a": "r864848",
+   "b": "r867023",
+   "type": "construction",
+   "note": "13 / 0.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2112",
+   "a": "r864848",
+   "b": "r874733",
+   "type": "contrast",
+   "note": "الدفن 0 / 216",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
