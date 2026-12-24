@@ -21326,6 +21326,76 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2130",
+   "a": "r872471",
+   "b": "r872129",
+   "type": "construction",
+   "note": "وزير الفقير",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2131",
+   "a": "r872471",
+   "b": "r872357",
+   "type": "parallel",
+   "note": "نائب في مكانه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2132",
+   "a": "r864260",
+   "b": "r874607",
+   "type": "contrast",
+   "note": "المركب 0 / 7",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2133",
+   "a": "r864260",
+   "b": "r877331",
+   "type": "construction",
+   "note": "5 / 0.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2134",
+   "a": "r864260",
+   "b": "r870359",
+   "type": "construction",
+   "note": "لا أحد يشدّ قوسه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2135",
+   "a": "r874274",
+   "b": "r864047",
+   "type": "contrast",
+   "note": "المستنقع 9 / 0",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2136",
+   "a": "r874274",
+   "b": "r870755",
+   "type": "contrast",
+   "note": "العدوّ 0 / 5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
