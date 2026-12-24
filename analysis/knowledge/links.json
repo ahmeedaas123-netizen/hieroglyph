@@ -20146,6 +20146,76 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2012",
+   "a": "r870371",
+   "b": "r873296",
+   "type": "construction",
+   "note": "خالق الحِرف",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2013",
+   "a": "r870371",
+   "b": "r867293",
+   "type": "construction",
+   "note": "بتاح يفتح الفم بإزميله",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2014",
+   "a": "r870371",
+   "b": "r870986",
+   "type": "construction",
+   "note": "فم الآلهة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2015",
+   "a": "r870194",
+   "b": "r870290",
+   "type": "contrast",
+   "note": "السفينة 0 / 11",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2016",
+   "a": "r870194",
+   "b": "r873818",
+   "type": "opposite",
+   "note": "مقلوب وغير معقود",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2017",
+   "a": "r871808",
+   "b": "r865727",
+   "type": "construction",
+   "note": "لا ينجر من حجر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2018",
+   "a": "r871808",
+   "b": "r874442",
+   "type": "construction",
+   "note": "5 / 0.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
