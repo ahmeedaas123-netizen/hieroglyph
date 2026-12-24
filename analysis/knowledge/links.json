@@ -19656,6 +19656,86 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1963",
+   "a": "r874055",
+   "b": "r865883",
+   "type": "construction",
+   "note": "27 / 0.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1964",
+   "a": "r874055",
+   "b": "r878225",
+   "type": "construction",
+   "note": "18 / 0.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1965",
+   "a": "r874055",
+   "b": "r872702",
+   "type": "contrast",
+   "note": "يُرسل / يعلق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1966",
+   "a": "r874055",
+   "b": "r875873",
+   "type": "parallel",
+   "note": "الضمير للمرسل",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1967",
+   "a": "r874055",
+   "b": "r869513",
+   "type": "contrast",
+   "note": "يُضرب / يُقام",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1968",
+   "a": "r874055",
+   "b": "r865937",
+   "type": "contrast",
+   "note": "يُضرب / يملأ مكانًا",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1969",
+   "a": "r875873",
+   "b": "r871526",
+   "type": "parallel",
+   "note": "خوف نيت وحبّها في دعاء واحد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1970",
+   "a": "r875873",
+   "b": "r873800",
+   "type": "contrast",
+   "note": "للمُخيف / للغاضب",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
