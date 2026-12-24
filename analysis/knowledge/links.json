@@ -20546,6 +20546,86 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2052",
+   "a": "r878144",
+   "b": "r864044",
+   "type": "contrast",
+   "note": "يصنع 49 / 12",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2053",
+   "a": "r878144",
+   "b": "r875804",
+   "type": "contrast",
+   "note": "يوسّع 17 / 2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2054",
+   "a": "r878144",
+   "b": "r872960",
+   "type": "construction",
+   "note": "لا حدّ لحابي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2055",
+   "a": "r866261",
+   "b": "r876239",
+   "type": "contrast",
+   "note": "الاسم 8 / 60",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2056",
+   "a": "r866261",
+   "b": "r871268",
+   "type": "construction",
+   "note": "اذكر اسمي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2057",
+   "a": "r876926",
+   "b": "r870668",
+   "type": "construction",
+   "note": "الأنف 13 / 5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2058",
+   "a": "r876926",
+   "b": "r871268",
+   "type": "construction",
+   "note": "اسمي كريه الرائحة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2059",
+   "a": "r876926",
+   "b": "r867023",
+   "type": "construction",
+   "note": "خصلة الشعر والأرزة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }

@@ -1,0 +1,66 @@
+{
+ "uid": "r866261",
+ "t": "ꜥꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: لوح يقرّر من أنت",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "يصدّ الرخيت",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "لن تجتازني حتى تذكر اسمي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "ليتني بوّابها",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "أغنية",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ꜥꜣ عظيم",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp-",
+     "why": "الصوت فقط",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

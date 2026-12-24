@@ -1,0 +1,66 @@
+{
+ "uid": "r878144",
+ "t": "tꜣš",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: خطّ يوجد بمن يقف عليه",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "يصنع ويثبّت 49 (15.4)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "من يحفظ الحدّ هو ابني",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "لوحة سمنة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "لا حدّ لحابي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "نشيد النيل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "ḏr.w حدّ بلا حارس",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "المقارنة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
