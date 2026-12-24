@@ -20496,6 +20496,56 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2047",
+   "a": "r864422",
+   "b": "r864254",
+   "type": "construction",
+   "note": "حمل حمار",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2048",
+   "a": "r864422",
+   "b": "r871640",
+   "type": "contrast",
+   "note": "يُؤخذ ويأخذ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2049",
+   "a": "r871640",
+   "b": "r874691",
+   "type": "parallel",
+   "note": "الثعبان يُدار والتمساح يُصدّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2050",
+   "a": "r876740",
+   "b": "r873629",
+   "type": "contrast",
+   "note": "زوج مربوط",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2051",
+   "a": "r876740",
+   "b": "r873578",
+   "type": "construction",
+   "note": "خيل بعنخي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
