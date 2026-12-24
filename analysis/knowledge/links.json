@@ -21156,6 +21156,96 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2113",
+   "a": "r864143",
+   "b": "r871430",
+   "type": "construction",
+   "note": "49 / 5.5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2114",
+   "a": "r864143",
+   "b": "r873566",
+   "type": "construction",
+   "note": "رأسها يُقطع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2115",
+   "a": "r864143",
+   "b": "r864461",
+   "type": "construction",
+   "note": "الجزيرة الوسطى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2116",
+   "a": "r864143",
+   "b": "r871004",
+   "type": "construction",
+   "note": "16 / 2.5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2117",
+   "a": "r872600",
+   "b": "r872990",
+   "type": "construction",
+   "note": "خرج من عفن أوزير",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2118",
+   "a": "r872600",
+   "b": "r869498",
+   "type": "construction",
+   "note": "كالفيضان بالسيل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2119",
+   "a": "r872600",
+   "b": "r864143",
+   "type": "construction",
+   "note": "إيزيس جمعته",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2120",
+   "a": "r871178",
+   "b": "r863993",
+   "type": "contrast",
+   "note": "القربان 2 / 372",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2121",
+   "a": "r871178",
+   "b": "r867257",
+   "type": "opposite",
+   "note": "طاهر ولا يأكل السمك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
