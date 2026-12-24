@@ -1,0 +1,66 @@
+{
+ "uid": "r874265",
+ "t": "ḫnr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: قطع طريق بين اثنين",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "البا 18 (0.8)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "حرّاس أعضاء أوزير",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "جدي يرفض السجين",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "قصّة خوفو والسحرة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "يحبس وفرقة الغناء",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "علامة واحدة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

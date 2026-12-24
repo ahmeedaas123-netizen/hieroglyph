@@ -1,0 +1,66 @@
+{
+ "uid": "r872921",
+ "t": "ḥj",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: تفتيش متكرّر بلا نوم",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "النافع 13 (2.3)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "لا ينبغي أن يُبحث عنه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "لوحات أخناتون",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "بحث بالقلب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "كاهن هليوبوليس",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "التكرار صورة الفعل",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "اللفظ",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

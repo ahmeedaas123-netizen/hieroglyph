@@ -1,0 +1,66 @@
+{
+ "uid": "r866009",
+ "t": "šfu̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: جسد يكبر أكثر من حدّه",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "العضو 6 (0.7)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "هيبة ← ورم ← بركة ← حريشف",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "كتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "لم أنتفخ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "اعتراف الميت",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الهيبة من الانتفاخ",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "حكاية واحدة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

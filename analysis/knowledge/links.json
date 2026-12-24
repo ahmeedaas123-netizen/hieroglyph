@@ -19836,6 +19836,76 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1981",
+   "a": "r872921",
+   "b": "r867506",
+   "type": "contrast",
+   "note": "النافع 13 (2.3) / 1 (2.1)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1982",
+   "a": "r872921",
+   "b": "r872447",
+   "type": "contrast",
+   "note": "يفتّش / يجد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1983",
+   "a": "r874265",
+   "b": "r868913",
+   "type": "construction",
+   "note": "18 / 0.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1984",
+   "a": "r874265",
+   "b": "r874226",
+   "type": "form",
+   "note": "U31",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1985",
+   "a": "r874265",
+   "b": "r870536",
+   "type": "contrast",
+   "note": "البا 18 (0.8) / 7 (7.2)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1986",
+   "a": "r866009",
+   "b": "r875243",
+   "type": "construction",
+   "note": "حكاية أوزير وحريشف",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1987",
+   "a": "r866009",
+   "b": "r864734",
+   "type": "construction",
+   "note": "تاج يؤلم ثم ينفخ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
