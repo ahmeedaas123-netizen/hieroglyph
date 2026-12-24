@@ -1,0 +1,66 @@
+{
+ "uid": "r864500",
+ "t": "jwf",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يُؤكل ويفسد",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "القربان والأهرام",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ثلاثة أسماء للجسد",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf+",
+     "why": "العظم 21؛ الإله 47؛ العظم 0",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "العدوّ يُؤكل لحمه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "نصوص أبوفيس",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "يأكل من لحمه",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "تعبير ملتبس",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

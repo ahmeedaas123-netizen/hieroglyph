@@ -20836,6 +20836,86 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2081",
+   "a": "r867209",
+   "b": "r870755",
+   "type": "parallel",
+   "note": "عبور بلا وصول",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2082",
+   "a": "r867209",
+   "b": "r866237",
+   "type": "construction",
+   "note": "43 / 2.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2083",
+   "a": "r867209",
+   "b": "r870545",
+   "type": "construction",
+   "note": "20 / 2.0",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2084",
+   "a": "r867101",
+   "b": "r873953",
+   "type": "contrast",
+   "note": "الأمّ 10 / 2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2085",
+   "a": "r867101",
+   "b": "r872129",
+   "type": "construction",
+   "note": "يتيم يربّيه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2086",
+   "a": "r864500",
+   "b": "r869708",
+   "type": "construction",
+   "note": "21 / 1.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2087",
+   "a": "r864500",
+   "b": "r877046",
+   "type": "construction",
+   "note": "30 / 5.1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2088",
+   "a": "r864500",
+   "b": "r874757",
+   "type": "parallel",
+   "note": "لحم ودم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
