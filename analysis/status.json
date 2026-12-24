@@ -708,8 +708,8 @@
    "st": "studied",
    "note": "تحليل سابق مختصر (قبل المنهج المتعمق)",
    "at": "2026-12-24",
-   "session": "2026-12-24-2",
-   "sessions": 2,
+   "session": "2026-12-24-3",
+   "sessions": 3,
    "last": "2026-12-24",
    "record": "records/r872648/current.md"
   },
@@ -1403,10 +1403,10 @@
   },
   "r864770": {
    "st": "studied",
-   "at": "2026-12-23",
-   "session": "2026-12-23-10",
-   "sessions": 10,
-   "last": "2026-12-23",
+   "at": "2026-12-24",
+   "session": "2026-12-24-11",
+   "sessions": 11,
+   "last": "2026-12-24",
    "record": "records/r864770/current.md"
   },
   "r870593": {
@@ -2860,8 +2860,8 @@
   "r873953": {
    "st": "studied",
    "at": "2026-12-24",
-   "session": "2026-12-24-5",
-   "sessions": 5,
+   "session": "2026-12-24-6",
+   "sessions": 6,
    "last": "2026-12-24",
    "record": "records/r873953/current.md"
   },
@@ -3988,8 +3988,8 @@
   "r872138": {
    "st": "studied",
    "at": "2026-12-24",
-   "session": "2026-12-24-1",
-   "sessions": 1,
+   "session": "2026-12-24-2",
+   "sessions": 2,
    "last": "2026-12-24",
    "record": "records/r872138/current.md"
   },
@@ -4168,6 +4168,30 @@
    "sessions": 1,
    "last": "2026-12-24",
    "record": "records/r874055/current.md"
+  },
+  "r867215": {
+   "st": "studied",
+   "at": "2026-12-24",
+   "session": "2026-12-24-1",
+   "sessions": 1,
+   "last": "2026-12-24",
+   "record": "records/r867215/current.md"
+  },
+  "r875036": {
+   "st": "studied",
+   "at": "2026-12-24",
+   "session": "2026-12-24-1",
+   "sessions": 1,
+   "last": "2026-12-24",
+   "record": "records/r875036/current.md"
+  },
+  "r877052": {
+   "st": "studied",
+   "at": "2026-12-24",
+   "session": "2026-12-24-1",
+   "sessions": 1,
+   "last": "2026-12-24",
+   "record": "records/r877052/current.md"
   }
  }
 }

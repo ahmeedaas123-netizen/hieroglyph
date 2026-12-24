@@ -1,0 +1,66 @@
+{
+ "uid": "r867215",
+ "t": "wḏi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: مغادرة بنفسه أو مُطلَقًا",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "يرسو 5 (0.6)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "hꜣb مهمّة / wḏi̯ مغادرة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "45 (3.7) / 1 (0.7)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "تُطلق هلاكك",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "لعن أبوفيس",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "من wḏ يأمر",
+   "status": "hyp-",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp-",
+     "why": "صوت فقط",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
