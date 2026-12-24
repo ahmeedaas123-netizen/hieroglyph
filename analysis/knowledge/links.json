@@ -20766,6 +20766,76 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2074",
+   "a": "r877751",
+   "b": "r870755",
+   "type": "construction",
+   "note": "10 / 1.0",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2075",
+   "a": "r877751",
+   "b": "r875060",
+   "type": "contrast",
+   "note": "تحوت 18 / 2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2076",
+   "a": "r877751",
+   "b": "r869789",
+   "type": "opposite",
+   "note": "لا يجد كيف يطير",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2077",
+   "a": "r877751",
+   "b": "r869468",
+   "type": "construction",
+   "note": "16 / 0.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2078",
+   "a": "r874376",
+   "b": "r864692",
+   "type": "construction",
+   "note": "خرز نوت جزية للبحر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2079",
+   "a": "r877391",
+   "b": "r875924",
+   "type": "contrast",
+   "note": "حابي 12 / 2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2080",
+   "a": "r877391",
+   "b": "r874376",
+   "type": "parallel",
+   "note": "بئر سيتي وعطش الحلق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }

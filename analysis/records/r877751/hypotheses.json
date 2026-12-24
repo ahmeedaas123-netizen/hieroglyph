@@ -1,0 +1,66 @@
+{
+ "uid": "r877751",
+ "t": "ḏnḥ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ما يحملك ويحمل غيرك",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "جناح تحوت",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "يكتّف من الجناح",
+   "status": "form",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "form",
+     "why": "المفردتان ḏnḥ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "المال يطير بأجنحة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "أمنمؤبي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "الاسم أسبق من الفعل",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf+",
+     "why": "الأهرام",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
