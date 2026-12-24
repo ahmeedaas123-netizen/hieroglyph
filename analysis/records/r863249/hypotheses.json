@@ -1,0 +1,66 @@
+{
+ "uid": "r863249",
+ "t": "ꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: أعلى نقطة في الموجة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "الجدال والجراحة والقتال",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "منتو في لحظته",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "نقوش قادش",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "علاج الغضب كعلاج الصدمة: انتظار",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "بتاح حتب والجرّاح",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "اللحظة والضربة كلمة",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "النصوص",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

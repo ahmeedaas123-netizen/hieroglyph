@@ -20446,6 +20446,56 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2042",
+   "a": "r873848",
+   "b": "r873836",
+   "type": "contrast",
+   "note": "الخوف 6 / 1، النوم 3 / 27",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2043",
+   "a": "r876344",
+   "b": "r870698",
+   "type": "construction",
+   "note": "لا يتذكّر الأمس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2044",
+   "a": "r876344",
+   "b": "r866102",
+   "type": "contrast",
+   "note": "رصيد وأوان",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2045",
+   "a": "r863249",
+   "b": "r864284",
+   "type": "contrast",
+   "note": "يُنتظر ويُصدّ",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2046",
+   "a": "r863249",
+   "b": "r863879",
+   "type": "construction",
+   "note": "ذروة الألم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }

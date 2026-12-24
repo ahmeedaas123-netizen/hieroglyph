@@ -1,0 +1,66 @@
+{
+ "uid": "r873848",
+ "t": "kki̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: لا ترى ولا تُرى",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "الرحم والموت والغضب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الليل للنوم والظلام للخوف",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "27 (1.9) / 6 (0.6)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "ظلام من الغضب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "تفسير الطبيب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "المظلم في النهار",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "نشيد النيل",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
