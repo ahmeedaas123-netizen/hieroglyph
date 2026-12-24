@@ -21476,6 +21476,86 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2145",
+   "a": "r871955",
+   "b": "r870482",
+   "type": "contrast",
+   "note": "الإله 1 / 150",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2146",
+   "a": "r871955",
+   "b": "r873845",
+   "type": "contrast",
+   "note": "يلمح ويراقب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2147",
+   "a": "r874343",
+   "b": "r873848",
+   "type": "construction",
+   "note": "5 / 0.1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2148",
+   "a": "r874343",
+   "b": "r878225",
+   "type": "contrast",
+   "note": "الألم 0 / 22",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2149",
+   "a": "r874343",
+   "b": "r870536",
+   "type": "contrast",
+   "note": "السحر 0 / 11",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2150",
+   "a": "r875099",
+   "b": "r873566",
+   "type": "contrast",
+   "note": "الشجر 12 / 2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2151",
+   "a": "r875099",
+   "b": "r867023",
+   "type": "construction",
+   "note": "قطع الأرز",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2152",
+   "a": "r875099",
+   "b": "r864143",
+   "type": "construction",
+   "note": "سكّين إيزيس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }

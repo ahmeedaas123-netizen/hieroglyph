@@ -1,0 +1,66 @@
+{
+ "uid": "r875099",
+ "t": "šꜥḏ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "أول قطع في الحياة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "بردية وستكار وكتاب الموتى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "النواة: فصل عن الأصل",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "السرّة والأرز",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "ḥsq للعنق وšꜥd للشجر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "7 (0.4) / 12 (1)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "رمل وقطع",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "صوت",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
