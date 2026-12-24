@@ -20916,6 +20916,76 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2089",
+   "a": "r873668",
+   "b": "r871556",
+   "type": "contrast",
+   "note": "تُطفأ / لا تُطفأ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2090",
+   "a": "r873668",
+   "b": "r872642",
+   "type": "contrast",
+   "note": "الفم 5 / 19",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2091",
+   "a": "r873668",
+   "b": "r870479",
+   "type": "opposite",
+   "note": "ماء يطفئ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2092",
+   "a": "r873668",
+   "b": "r874232",
+   "type": "parallel",
+   "note": "الكلام في القلب كالنار",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2093",
+   "a": "r872642",
+   "b": "r870986",
+   "type": "construction",
+   "note": "19 / 2.6",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2094",
+   "a": "r874232",
+   "b": "r873818",
+   "type": "contrast",
+   "note": "أقوال مجهولة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2095",
+   "a": "r874232",
+   "b": "r876761",
+   "type": "contrast",
+   "note": "السمع 57 / 2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
