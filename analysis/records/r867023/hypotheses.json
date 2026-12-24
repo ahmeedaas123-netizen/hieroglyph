@@ -1,0 +1,66 @@
+{
+ "uid": "r867023",
+ "t": "ꜥš",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ليست هنا ولا يُستغنى عنها",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "يقطع 6 (0.2)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "قلب على قمّة الأرزة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "قصّة الأخوين",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "كيف نحنّط بلا جبيل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "إيبوير",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "أي نوع",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "المترجمون",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

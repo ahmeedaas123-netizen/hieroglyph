@@ -20216,6 +20216,76 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2019",
+   "a": "r874691",
+   "b": "r865916",
+   "type": "contrast",
+   "note": "18 / 1.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2020",
+   "a": "r874691",
+   "b": "r870194",
+   "type": "contrast",
+   "note": "بإرادة وبلا إرادة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2021",
+   "a": "r867023",
+   "b": "r874442",
+   "type": "construction",
+   "note": "قلب باتا",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2022",
+   "a": "r867023",
+   "b": "r864548",
+   "type": "construction",
+   "note": "قلب على قمّة الأرزة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2023",
+   "a": "r867023",
+   "b": "r874286",
+   "type": "contrast",
+   "note": "يقطع 6 / 0",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2024",
+   "a": "r863879",
+   "b": "r871430",
+   "type": "parallel",
+   "note": "أب حزين وأم غيرها أرضى",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2025",
+   "a": "r863879",
+   "b": "r871523",
+   "type": "contrast",
+   "note": "العلاج 21 / 0",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
