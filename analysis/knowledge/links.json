@@ -19946,6 +19946,56 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1992",
+   "a": "r875924",
+   "b": "r872960",
+   "type": "construction",
+   "note": "الفيضان من الكهفين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1993",
+   "a": "r874442",
+   "b": "r865727",
+   "type": "contrast",
+   "note": "ينجر 7 (0.1) / 2 (0.1)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1994",
+   "a": "r874442",
+   "b": "r871757",
+   "type": "construction",
+   "note": "الخشب المعوجّ يُقوَّم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1995",
+   "a": "r871511",
+   "b": "r871430",
+   "type": "construction",
+   "note": "19 / 1.2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1996",
+   "a": "r871511",
+   "b": "r865808",
+   "type": "construction",
+   "note": "5 / 0.5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
