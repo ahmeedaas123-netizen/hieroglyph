@@ -1,0 +1,66 @@
+{
+ "uid": "r866915",
+ "t": "ꜥnt",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: عطر يلتصق",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "الجلد 9 (0.9)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "البخور للنار والمرّ للجلد",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "151 (4.7) / 3 (1.4)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "المرّ من دمعة حورس",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "نصّ متأخّر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "نوع الشجرة",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "open",
+     "why": "بونت",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

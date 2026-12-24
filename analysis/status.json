@@ -2548,8 +2548,8 @@
   "r871004": {
    "st": "studied",
    "at": "2026-12-24",
-   "session": "2026-12-24-8",
-   "sessions": 8,
+   "session": "2026-12-24-9",
+   "sessions": 9,
    "last": "2026-12-24",
    "record": "records/r871004/current.md"
   },
@@ -4508,8 +4508,8 @@
   "r876926": {
    "st": "studied",
    "at": "2026-12-24",
-   "session": "2026-12-24-1",
-   "sessions": 1,
+   "session": "2026-12-24-2",
+   "sessions": 2,
    "last": "2026-12-24",
    "record": "records/r876926/current.md"
   },
@@ -4588,8 +4588,8 @@
   "r867209": {
    "st": "studied",
    "at": "2026-12-24",
-   "session": "2026-12-24-1",
-   "sessions": 1,
+   "session": "2026-12-24-2",
+   "sessions": 2,
    "last": "2026-12-24",
    "record": "records/r867209/current.md"
   },
@@ -4800,6 +4800,30 @@
    "sessions": 1,
    "last": "2026-12-24",
    "record": "records/r875099/current.md"
+  },
+  "r866915": {
+   "st": "studied",
+   "at": "2026-12-24",
+   "session": "2026-12-24-1",
+   "sessions": 1,
+   "last": "2026-12-24",
+   "record": "records/r866915/current.md"
+  },
+  "r875660": {
+   "st": "studied",
+   "at": "2026-12-24",
+   "session": "2026-12-24-1",
+   "sessions": 1,
+   "last": "2026-12-24",
+   "record": "records/r875660/current.md"
+  },
+  "r878189": {
+   "st": "studied",
+   "at": "2026-12-24",
+   "session": "2026-12-24-1",
+   "sessions": 1,
+   "last": "2026-12-24",
+   "record": "records/r878189/current.md"
   }
  }
 }

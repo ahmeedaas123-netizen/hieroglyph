@@ -1,0 +1,66 @@
+{
+ "uid": "r875660",
+ "t": "qj",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: كيف هو لمن لم يره",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "المدن والجنديّ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "أعرف طبعك",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "ثلاث رسائل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "يُوصف ولا يُخفى",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf+",
+     "why": "مثل 10 (2.5)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "qꜣj عالٍ",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "صوت",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

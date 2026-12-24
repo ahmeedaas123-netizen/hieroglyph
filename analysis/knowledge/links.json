@@ -21556,6 +21556,86 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2153",
+   "a": "r866915",
+   "b": "r876926",
+   "type": "construction",
+   "note": "6 / 0.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2154",
+   "a": "r866915",
+   "b": "r871004",
+   "type": "construction",
+   "note": "بكى حورس فنبت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2155",
+   "a": "r866915",
+   "b": "r874376",
+   "type": "construction",
+   "note": "حبر المرّ على العنق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2156",
+   "a": "r875660",
+   "b": "r873698",
+   "type": "contrast",
+   "note": "الخفاء 0 / 9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2157",
+   "a": "r878189",
+   "b": "r867209",
+   "type": "contrast",
+   "note": "الحِمل 7 / 1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2158",
+   "a": "r878189",
+   "b": "r872684",
+   "type": "construction",
+   "note": "السفينة ودفّتها",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2159",
+   "a": "r878189",
+   "b": "r864188",
+   "type": "construction",
+   "note": "حمولتها تهلك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2160",
+   "a": "r878189",
+   "b": "r864461",
+   "type": "construction",
+   "note": "غرقت عند الجزيرة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
