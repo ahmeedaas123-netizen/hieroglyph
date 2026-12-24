@@ -20626,6 +20626,76 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2060",
+   "a": "r864692",
+   "b": "r867194",
+   "type": "contrast",
+   "note": "الأخضر العظيم يُعبر",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2061",
+   "a": "r864692",
+   "b": "r867023",
+   "type": "construction",
+   "note": "البحر ينادي الأرزة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2062",
+   "a": "r874733",
+   "b": "r873782",
+   "type": "contrast",
+   "note": "الدفن 216 / 5",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2063",
+   "a": "r874733",
+   "b": "r864719",
+   "type": "construction",
+   "note": "247 / 6.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2064",
+   "a": "r864461",
+   "b": "r870755",
+   "type": "construction",
+   "note": "6 / 0.3",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2065",
+   "a": "r864461",
+   "b": "r874733",
+   "type": "construction",
+   "note": "جزيرة في صحراء أبيدوس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2066",
+   "a": "r874733",
+   "b": "r873848",
+   "type": "construction",
+   "note": "عميقة ومظلمة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }

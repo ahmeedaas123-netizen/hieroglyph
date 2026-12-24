@@ -1,0 +1,66 @@
+{
+ "uid": "r874733",
+ "t": "zmy",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: تستقبل بذراعين",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "نقوش القديمة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ليس فيها ماء ولا هواء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "حوار أتوم وأوزير",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "جبل للموتى وجبل للغرباء",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "216 (7.1) / 5 (3.8)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "من zmꜣ يتّحد",
+   "status": "hyp",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "hyp",
+     "why": "صوت ومشهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
