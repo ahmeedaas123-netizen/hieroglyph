@@ -19436,6 +19436,116 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L1941",
+   "a": "r871697",
+   "b": "r871526",
+   "type": "opposite",
+   "note": "اكره ما تحبّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1942",
+   "a": "r871697",
+   "b": "r871646",
+   "type": "form",
+   "note": "F31",
+   "status": "form",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1943",
+   "a": "r871697",
+   "b": "r866909",
+   "type": "construction",
+   "note": "تحبّون الحياة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1944",
+   "a": "r871697",
+   "b": "r870569",
+   "type": "construction",
+   "note": "يكره النوم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1945",
+   "a": "r865937",
+   "b": "r870488",
+   "type": "opposite",
+   "note": "ماعت مكان الظلم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1946",
+   "a": "r865937",
+   "b": "r878225",
+   "type": "construction",
+   "note": "16 / 0.8",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1947",
+   "a": "r865937",
+   "b": "r866699",
+   "type": "construction",
+   "note": "مبتلع الظلم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1948",
+   "a": "r866000",
+   "b": "r875873",
+   "type": "contrast",
+   "note": "قلب / عضو",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1949",
+   "a": "r866000",
+   "b": "r878120",
+   "type": "construction",
+   "note": "24 / 3.2",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1950",
+   "a": "r866000",
+   "b": "r872399",
+   "type": "construction",
+   "note": "نوت من العلوّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L1951",
+   "a": "r866000",
+   "b": "r874304",
+   "type": "construction",
+   "note": "صوت القربان",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
