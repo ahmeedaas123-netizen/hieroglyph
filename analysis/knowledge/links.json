@@ -20336,6 +20336,46 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2031",
+   "a": "r874037",
+   "b": "r874730",
+   "type": "contrast",
+   "note": "واحد أو كثير",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2032",
+   "a": "r874037",
+   "b": "r875147",
+   "type": "contrast",
+   "note": "بديل أو جوار",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2033",
+   "a": "r868784",
+   "b": "r867386",
+   "type": "contrast",
+   "note": "الإله 11 (1.6) / 34 (30.5)",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2034",
+   "a": "r868784",
+   "b": "r876065",
+   "type": "construction",
+   "note": "رئات الحكماء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
