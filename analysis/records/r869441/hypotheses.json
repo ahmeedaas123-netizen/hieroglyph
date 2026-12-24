@@ -1,0 +1,66 @@
+{
+ "uid": "r869441",
+ "t": "bw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: حيث يوجد أحد",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "bw n.tj",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "مكان ومقعد",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf",
+     "why": "يعرف 30 (7.1) / خفيّ 35 (6)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "البا يعود إلى ما عرفه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "text",
+     "why": "مريكارع",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "text": "bw nfr ما هو جميل",
+   "status": "inf+",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-24-1",
+     "grade": "inf+",
+     "why": "تركيب",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

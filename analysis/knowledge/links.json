@@ -21246,6 +21246,86 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2122",
+   "a": "r871967",
+   "b": "r866102",
+   "type": "contrast",
+   "note": "عرفه tr وتذكّره nw",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2123",
+   "a": "r871967",
+   "b": "r863249",
+   "type": "contrast",
+   "note": "يمضي 2 / 9",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2124",
+   "a": "r869441",
+   "b": "r870614",
+   "type": "contrast",
+   "note": "خفيّ 4 / 35",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2125",
+   "a": "r869441",
+   "b": "r871214",
+   "type": "construction",
+   "note": "30 / 7.1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2126",
+   "a": "r869441",
+   "b": "r866579",
+   "type": "construction",
+   "note": "بسبب المكان الذي هو فيه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2127",
+   "a": "r872111",
+   "b": "r874724",
+   "type": "contrast",
+   "note": "فعل ومكان",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2128",
+   "a": "r872111",
+   "b": "r864500",
+   "type": "construction",
+   "note": "لحم المذبح",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2129",
+   "a": "r872111",
+   "b": "r874730",
+   "type": "construction",
+   "note": "تتّحدوا بالمسلخ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
