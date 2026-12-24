@@ -20286,6 +20286,56 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-24"
+  },
+  {
+   "id": "L2026",
+   "a": "r866102",
+   "b": "r872960",
+   "type": "construction",
+   "note": "5 / 0.4",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2027",
+   "a": "r866102",
+   "b": "r872198",
+   "type": "contrast",
+   "note": "الفيضان 5 / 1",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2028",
+   "a": "r875060",
+   "b": "r875105",
+   "type": "form",
+   "note": "شو في هيئة ريشة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2029",
+   "a": "r863309",
+   "b": "r875924",
+   "type": "construction",
+   "note": "فتحتا المنبع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
+  },
+  {
+   "id": "L2030",
+   "a": "r863309",
+   "b": "r873893",
+   "type": "construction",
+   "note": "سكيبة تبرّد القلب",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-24"
   }
  ]
 }
