@@ -94,7 +94,7 @@
     }
     'أ إ ا ى ب پ ت ث ج چ ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك گ ل م ن ه و ي'.split(' ').forEach(function (c) { keys.append(h('button', { text: c, 'aria-label': 'حرف ' + c, onclick: function () { type(c); } })); });
     keys.append(h('button', { text: '⌫', 'aria-label': 'حذف', onclick: function () { type('\b'); } }));
-    b.append(h('div', { class: 'labhead' }, h('div', { class: 'labtitle' }, h('b', { text: 'الجذور' }), h('span', { text: 'شرح رشيد أبوزيد وقائمتك' })), h('div', { class: 'searchbox' }, inp, clr), keys), h('div', { id: 'rtres' }));
+    b.append(h('div', { class: 'labhead' }, h('div', { class: 'labtitle' }, h('b', { text: 'الجذور' })), h('div', { class: 'searchbox' }, inp, clr), keys), h('div', { id: 'rtres' }));
     results();
   }
   function open() {
