@@ -2696,7 +2696,7 @@
     setNav('study');
   }
   var STUDY_PREV = 'search';
-  function studyBack() { setNav(STUDY_PREV || 'search'); if (STUDY_PREV === 'lab' && window.HDLab) window.HDLab.open(); }
+  function studyBack() { setNav(STUDY_PREV || 'search'); if (STUDY_PREV === 'lab' && window.HDLab) window.HDLab.open(); if (STUDY_PREV === 'roots' && window.HDRoots) window.HDRoots.open(); }
   // self-check used by the tests: one word answered in each written form
   window.__typedTest = function () {
     var r = BROWSE.find(function (x) { return x.t === 'ḥtp' && x._pl; }) || BROWSE.find(function (x) { return x._pl && x._pa && /[ḥḫšḏṯ]/.test(x.t || ''); });
@@ -2710,7 +2710,15 @@
     $('q').value = text; query = text; shown = PAGE; $('btnClear').style.display = 'block'; render(); window.scrollTo(0, 0);
   }
   function setTab(t) {
-    var LAB = window.HDLab;
+    var LAB = window.HDLab, RT = window.HDRoots;
+    if (RT && RT.isOpen() && t !== 'roots') RT.close();
+    if (t === 'roots') {
+      if (!RT) return;
+      if (LAB && LAB.isOpen()) LAB.close();
+      if ($('sheet').classList.contains('study')) { $('sheet').classList.remove('study'); }
+      if ($('sheet').classList.contains('open')) { LISTPOS = null; closeDetail(); }
+      sect = 'roots'; setNav('roots'); RT.open(); return;
+    }
     if (t === 'lab') {
       if (!LAB) return;
       if ($('sheet').classList.contains('study')) { $('sheet').classList.remove('study'); }
