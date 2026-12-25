@@ -1,10 +1,11 @@
 /* «الجذور»: a separate section with the roots explained by Rashid Abu Zayd and the user's own list (rashid_roots.json).
-   A card is only the root, its meaning beside it, and its drawing when the source has one. The search is on the ROOT only,
+   A card is only the root, its meaning beside it, and its drawing: the source's own image, or (d) the signs of the
+   dictionary entry that clearly agrees with it in both sound and meaning. The search is on the ROOT only,
    by consecutive letters like the dictionary's (whole root first, then starts with, then contains), never on the meaning.
    Nothing here is mixed into the dictionary's entries, search or counts. */
 (function (root) {
   'use strict';
-  var D = null, LOADP = null, Q = '', N = 40, OBS = null;
+  var D = null, LOADP = null, Q = '', N = 40, OBS = null, DRAWN = false;
   function H() { return root.__HD; }
   function el() { return document.getElementById('roots'); }
   function ar(n) { return n.toLocaleString('ar-EG'); }
@@ -35,18 +36,25 @@
     });
     return sc.sort(function (a, b) { return b[0] - a[0] || a[1] - b[1]; }).map(function (z) { return z[2]; });
   }
+  function draw1(id) {
+    var hd = H(), r = hd.byId(id); if (!r || !hd.hiero()) return null;
+    var g = hd.disp(r), n = Array.from(g || '').length; if (!g) return null;
+    return hd.hieroEl('hi', g, n <= 3 ? 3.2 : n <= 6 ? 2.6 : 2.1, 290, r.h ? r.mdc : null);
+  }
   function card(x) {
     var h = H().h, c = h('article', { class: 'rtc', 'data-k': x.k });
     c.append(h('div', { class: 'rttop' },
       h('div', { class: 'rtr' }, h('b', { text: x.r.replace(/\s*\(\d+\)$/, '') }), x.v ? h('span', { text: x.v.join('، ') }) : null),
       h('div', { class: 'rtm' }, h('div', { text: x.m || '—' }), x.e ? h('span', { class: 'rte', dir: 'ltr', text: x.e }) : null)));
     if (x.p) c.append(h('div', { class: 'rtp' }, h('img', { src: x.p, width: x.w, height: x.h, loading: 'lazy', alt: 'رسم ' + x.r })));
+    else if (x.d && H().ready()) { var ge = draw1(x.d); if (ge) c.append(h('div', { class: 'rtp rtp2' }, ge)); }
     return c;
   }
   function results() {
     var h = H().h, box = document.getElementById('rtres'); if (!box) return; box.textContent = '';
     if (OBS) { OBS.disconnect(); OBS = null; }
     if (!D) { box.append(h('div', { class: 'rtsum', text: 'جارٍ التحميل…' })); return; }
+    DRAWN = H().ready(); if (!DRAWN) setTimeout(late, 500);
     var L = found();
     if (!L.length) { box.append(h('div', { class: 'rtsum', text: 'لا يوجد جذر يحتوي هذه الأحرف.' })); return; }
     box.append(h('div', { class: 'rtsum', text: ar(L.length) + ' جذر' }));
@@ -58,6 +66,13 @@
     // the next page is added on its own near the end of the list, like the dictionary
     if (typeof IntersectionObserver !== 'undefined') OBS = new IntersectionObserver(function (en) { if (en.some(function (e) { return e.isIntersecting; })) next(); }, { root: el(), rootMargin: '600px' });
     next();
+  }
+  // the dictionary's words can finish loading after this page opens: add their drawings then, without moving the list
+  function late() {
+    if (DRAWN || !D) return; if (!H().ready()) { setTimeout(late, 500); return; }
+    DRAWN = true; if (!isOpen()) { results(); return; }
+    var by = {}; D.forEach(function (x) { by[x.k] = x; });
+    document.querySelectorAll('#rtres .rtc').forEach(function (c) { var x = by[c.getAttribute('data-k')]; if (x && x.d && !x.p && !c.querySelector('.rtp')) { var ge = draw1(x.d); if (ge) c.append(H().h('div', { class: 'rtp rtp2' }, ge)); } });
   }
   function draw() {
     var h = H().h, b = el(), t; b.textContent = '';
