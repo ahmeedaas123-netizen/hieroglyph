@@ -38,6 +38,8 @@ L+=json.load(open('/home/claude/hieroglyph/tools/session/roots_video.json'))   #
 V=dict(t9='9975322',t12='9401931',t32='9921042',t33='9400752',t42='172010',t72='161170',t75='9410817',t76='9977701',t77='9987787',t78='9919330',t81='9404477',t82='9404073',t87='9910363',
        t38='9973281',v3='9404073',v10='42350',v12='9408674',v13='9980441')
 # the user asked (2026-12-28) for the dictionary's own drawing instead of the hand-drawn picture
+# (28/12/2026) second pass over every undrawn root: sound (with the user's interchange table) and meaning both agree, each read one by one
+V.update(json.load(open('/home/claude/hieroglyph/tools/session/roots_match2.json')))
 IMG2D={'a':'9410773'}
 for y in L:
     if y['k'] in V: y['d']=V[y['k']]
