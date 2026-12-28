@@ -48,6 +48,15 @@ for y in L:
         q=[z for z in L if z['k']=='dha'][0]; y.update(p=q['p'],w=q['w'],h=q['h'])
     if y['k']=='v66':  # قتورا: the same word as Rashid's own image
         q=[z for z in L if z['k']=='qtwra'][0]; y.update(p=q['p'],w=q['w'],h=q['h'])
-print('drawn',sum('d' in y or 'p' in y for y in L),'of',len(L))
+# (28/12/2026, the user) clear drawings instead of the old pictures: s = exactly the same signs, checked one by one against each picture
+import re,unicodedata
+def _ch(c):
+    m=re.fullmatch(r'([A-Z][a-z]?)(\d+)([A-Z]?)',c); return unicodedata.lookup('EGYPTIAN HIEROGLYPH %s%03d%s'%(m[1].upper(),int(m[2]),m[3]))
+SG=json.load(open('/home/claude/hieroglyph/tools/session/roots_signs.json'))
+for y in L:
+    if y['k'] in SG and 'p' in y:
+        for z in('p','w','h','g','gs'): y.pop(z,None)
+        y['s']=''.join(_ch(c) for c in SG[y['k']].split('-'))
+print('drawn',sum('d' in y or 'p' in y or 's' in y for y in L),'of',len(L),'pictures left',[y['k'] for y in L if 'p' in y])
 assert len({x['k'] for x in L})==len(L)
 json.dump(dict(src=['رشيد أبوزيد','قائمة المستخدم'],roots=L),open('rashid_roots.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))

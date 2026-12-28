@@ -23,7 +23,7 @@
         x._a = [norm(p[0])].concat(p.slice(1).join('/').split('/').concat(x.v || []).map(norm)).filter(Boolean);   // whole roots / readings
         x._w = []; x._a.forEach(function (w) { x._w.push(noAl(w)); w.split(' ').forEach(function (z) { if (x._w.indexOf(z) < 0) x._w.push(z); }); });   // their parts
       });
-      D = j.roots.sort(function (a, b) { return (a._a[0] || '').localeCompare(b._a[0] || '', 'ar') || (a.u || 0) - (b.u || 0) || (b.p ? 1 : 0) - (a.p ? 1 : 0) || (a.u ? a.k.slice(1) - b.k.slice(1) : 0); });
+      D = j.roots.sort(function (a, b) { return (a._a[0] || '').localeCompare(b._a[0] || '', 'ar') || (a.u || 0) - (b.u || 0) || (b.p || b.s ? 1 : 0) - (a.p || a.s ? 1 : 0) || (a.u ? a.k.slice(1) - b.k.slice(1) : 0); });
     }).catch(function (e) { LOADP = null; throw e; });
     return LOADP;
   }
@@ -36,9 +36,9 @@
     });
     return sc.sort(function (a, b) { return b[0] - a[0] || a[1] - b[1]; }).map(function (z) { return z[2]; });
   }
-  function draw1(id) {
-    var hd = H(), r = hd.byId(id); if (!r || !hd.hiero()) return null;
-    var g = hd.disp(r), n = Array.from(g || '').length; if (!g) return null;
+  function draw1(x) {   // x.s: the signs themselves; x.d: the dictionary entry whose spelling is drawn
+    var hd = H(), r = x.s ? {} : hd.byId(x.d); if (!r || !hd.hiero()) return null;
+    var g = x.s || hd.disp(r), n = Array.from(g || '').length; if (!g) return null;
     return hd.hieroEl('hi', g, n <= 3 ? 3.2 : n <= 6 ? 2.6 : 2.1, 290, r.h ? r.mdc : null);
   }
   function card(x) {
@@ -47,7 +47,7 @@
       h('div', { class: 'rtr' }, h('b', { text: x.r.replace(/\s*\(\d+\)$/, '') }), x.v ? h('span', { text: x.v.join('، ') }) : null),
       h('div', { class: 'rtm' }, h('div', { text: x.m || '—' }), x.e ? h('span', { class: 'rte', dir: 'ltr', text: x.e }) : null)));
     if (x.p) c.append(h('div', { class: 'rtp' }, h('img', { src: x.p, width: x.w, height: x.h, loading: 'lazy', alt: 'رسم ' + x.r })));
-    else if (x.d && H().ready()) { var ge = draw1(x.d); if (ge) c.append(h('div', { class: 'rtp rtp2' }, ge)); }
+    else if ((x.d || x.s) && H().ready()) { var ge = draw1(x); if (ge) c.append(h('div', { class: 'rtp rtp2' }, ge)); }
     return c;
   }
   function results() {
@@ -72,7 +72,7 @@
     if (DRAWN || !D) return; if (!H().ready()) { setTimeout(late, 500); return; }
     DRAWN = true; if (!isOpen()) { results(); return; }
     var by = {}; D.forEach(function (x) { by[x.k] = x; });
-    document.querySelectorAll('#rtres .rtc').forEach(function (c) { var x = by[c.getAttribute('data-k')]; if (x && x.d && !x.p && !c.querySelector('.rtp')) { var ge = draw1(x.d); if (ge) c.append(H().h('div', { class: 'rtp rtp2' }, ge)); } });
+    document.querySelectorAll('#rtres .rtc').forEach(function (c) { var x = by[c.getAttribute('data-k')]; if (x && (x.d || x.s) && !x.p && !c.querySelector('.rtp')) { var ge = draw1(x); if (ge) c.append(H().h('div', { class: 'rtp rtp2' }, ge)); } });
   }
   function draw() {
     var h = H().h, b = el(), t; b.textContent = '';
