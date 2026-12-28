@@ -37,8 +37,13 @@ print(len(U),sum('d' in y for y in L))
 L+=json.load(open('/home/claude/hieroglyph/tools/session/roots_video.json'))   # roots taken from the video lessons
 V=dict(t9='9975322',t12='9401931',t32='9921042',t33='9400752',t42='172010',t72='161170',t75='9410817',t76='9977701',t77='9987787',t78='9919330',t81='9404477',t82='9404073',t87='9910363',
        t38='9973281',v3='9404073',v10='42350',v12='9408674',v13='9980441')
+# the user asked (2026-12-28) for the dictionary's own drawing instead of the hand-drawn picture
+IMG2D={'a':'9410773'}
 for y in L:
     if y['k'] in V: y['d']=V[y['k']]
+    if y['k'] in IMG2D:
+        for z in('p','w','h'): y.pop(z,None)
+        y['d']=IMG2D[y['k']]
     if y['k']=='v7':   # the same root and the same drawing as Rashid's own image of ذا
         q=[z for z in L if z['k']=='dha'][0]; y.update(p=q['p'],w=q['w'],h=q['h'])
     if y['k']=='v66':  # قتورا: the same word as Rashid's own image
