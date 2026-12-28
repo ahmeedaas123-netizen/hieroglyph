@@ -57,6 +57,10 @@ for y in L:
     if y['k'] in SG and 'p' in y:
         for z in('p','w','h','g','gs'): y.pop(z,None)
         y['s']=''.join(_ch(c) for c in SG[y['k']].split('-'))
+for y in L:   # the dictionary draws this whole word itself (O51A)
+    if y['k']=='prskhrw1':
+        for z in('p','w','h','g','gs'): y.pop(z,None)
+        y['d']='9916636'; y['o']=1   # o: lesson drawing, keeps its place before the later spellings
 print('drawn',sum('d' in y or 'p' in y or 's' in y for y in L),'of',len(L),'pictures left',[y['k'] for y in L if 'p' in y])
 assert len({x['k'] for x in L})==len(L)
 json.dump(dict(src=['رشيد أبوزيد','قائمة المستخدم'],roots=L),open('rashid_roots.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))

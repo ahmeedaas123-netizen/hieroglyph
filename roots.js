@@ -23,7 +23,7 @@
         x._a = [norm(p[0])].concat(p.slice(1).join('/').split('/').concat(x.v || []).map(norm)).filter(Boolean);   // whole roots / readings
         x._w = []; x._a.forEach(function (w) { x._w.push(noAl(w)); w.split(' ').forEach(function (z) { if (x._w.indexOf(z) < 0) x._w.push(z); }); });   // their parts
       });
-      D = j.roots.sort(function (a, b) { return (a._a[0] || '').localeCompare(b._a[0] || '', 'ar') || (a.u || 0) - (b.u || 0) || (b.p || b.s ? 1 : 0) - (a.p || a.s ? 1 : 0) || (a.u ? a.k.slice(1) - b.k.slice(1) : 0); });
+      D = j.roots.sort(function (a, b) { return (a._a[0] || '').localeCompare(b._a[0] || '', 'ar') || (a.u || 0) - (b.u || 0) || (b.p || b.s || b.o ? 1 : 0) - (a.p || a.s || a.o ? 1 : 0) || (a.u ? a.k.slice(1) - b.k.slice(1) : 0); });
     }).catch(function (e) { LOADP = null; throw e; });
     return LOADP;
   }
