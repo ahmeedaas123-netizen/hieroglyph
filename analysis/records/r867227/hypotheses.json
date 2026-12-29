@@ -1,0 +1,51 @@
+{
+ "uid": "r867227",
+ "t": "wni̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: حركة لا تقف",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "الإسراع والإهمال والذهاب والإياب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "المعنى يتحدد بالمفعول",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "نفسك أو كلام غيرك",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "swnwn من «يحوم حوله»",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "الصيغة فقط",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
