@@ -1,0 +1,51 @@
+{
+ "uid": "r874076",
+ "t": "ḫpš",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الطرف الأمامي القوي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "اللحم والذراع والسيف والنجوم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "القربان من الفخذ يعود للناس",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "tp ḫpš لموظفين بأسمائهم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "مخزن السلاح مشتق من السيف",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "inf",
+     "why": "الاسم",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

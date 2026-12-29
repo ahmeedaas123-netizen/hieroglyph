@@ -15,4 +15,6 @@ print('occ',len(o),'uniq',len(rows),dict(P_),dict(G))
 print('prev',prev.most_common(25)); print('next',nxt.most_common(25))
 if len(sys.argv)>2: print(dated(D,sys.argv[2:]))
 order={'OK':0,'MK':1,'NK':2,'LP':3,'?':4}
-for x in sorted(rows,key=lambda x:order[x[0]]): print(x[0],x[1][:2],'|',x[2],'|',x[3])
+L_=sorted(rows,key=lambda x:order[x[0]]); step=max(1,len(L_)/150)
+for i in range(min(150,len(L_))):
+    x=L_[int(i*step)]; print(x[0],x[1][:2],'|',x[2][:70],'|',x[3][:90])
