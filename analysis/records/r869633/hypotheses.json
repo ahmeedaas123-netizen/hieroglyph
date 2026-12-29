@@ -1,0 +1,36 @@
+{
+ "uid": "r869633",
+ "t": "ḥd",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "مقر وعرش",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "صوت وشاهدين",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "القرص المجنّح حامٍ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "يبسط ذراعيه",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
