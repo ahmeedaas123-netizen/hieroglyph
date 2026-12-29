@@ -1,0 +1,51 @@
+{
+ "uid": "r870332",
+ "t": "psḏ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: نور يطلع من جسم ويوصل لغيره",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "m + قرص/قمر/نجم 13/114",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "يطلع ثم يلمع: ترتيب بين wbn وpsḏ",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "inf",
+     "why": "31 (0.9)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الصلة بتسعة وظهر",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "اللفظ فقط",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
