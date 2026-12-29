@@ -1,0 +1,36 @@
+{
+ "uid": "r864050",
+ "t": "jnm",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "الغلاف واللون",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "jm نفس الكلمة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "المعنى",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
