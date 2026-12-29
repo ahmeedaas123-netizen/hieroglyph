@@ -1,0 +1,36 @@
+{
+ "uid": "r869618",
+ "t": "bḥni̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "القطع عقوبة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "معنى خنوم",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "غامض",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
