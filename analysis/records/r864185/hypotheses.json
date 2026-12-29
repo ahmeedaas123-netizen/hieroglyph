@@ -1,0 +1,51 @@
+{
+ "uid": "r864185",
+ "t": "ꜣšr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: تحميص بالنار",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "الفعل والمشوي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "sꜣšr.t = المحمّص",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "inf",
+     "why": "الصيغة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "قطعة ꜣšr.t",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "ما تتحدد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
