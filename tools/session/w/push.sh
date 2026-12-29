@@ -1,1 +1,2 @@
-cd /home/claude/hieroglyph; rm -rf tools/__pycache__; python3 -c "import json;json.load(open('deep.json'))" && git add -A && git commit -qm "تحليل متعمق: $1" && git push -q origin HEAD:main; git status --short | wc -l; git log --oneline -1
+cd /home/claude/hieroglyph && python3 tools/datav.py; rm -rf tools/__pycache__; git add index.html lab.js roots.js rashid_roots.json tools/session analysis/RASHID_METHOD.md && git commit -qm "$1" && git push -q origin HEAD:main; git status -sb | head -2
+for i in $(seq 1 30); do sleep 15; ok=1; for f in index.html lab.js roots.js rashid_roots.json; do curl -s "https://ahmeedaas123-netizen.github.io/hieroglyph/$f?x=$i$RANDOM" | cmp -s - $f || ok=0; done; [ $ok = 1 ] && { echo LIVE_MATCH; break; }; done
