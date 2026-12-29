@@ -1,0 +1,51 @@
+{
+ "uid": "r876221",
+ "t": "sw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: يوم محدد",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "التاريخ والموعد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "فتح الشهر وربطه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "wp و ꜥrq",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "أصل الكلمة",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "لا شاهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
