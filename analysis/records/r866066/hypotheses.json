@@ -1,0 +1,51 @@
+{
+ "uid": "r866066",
+ "t": "jt",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: حبّ المعاش",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "الحقل والكيل والأكل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الكتابة انتقلت للمكيال",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "الإحصاء المؤرخ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "wtjw",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "شاهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
