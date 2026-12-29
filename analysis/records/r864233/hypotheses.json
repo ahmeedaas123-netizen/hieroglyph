@@ -1,0 +1,36 @@
+{
+ "uid": "r864233",
+ "t": "jꜣkb",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "ناح، الحداد",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ترتيب علاقة الشعر",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "جملتين",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
