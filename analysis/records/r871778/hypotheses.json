@@ -1,0 +1,36 @@
+{
+ "uid": "r871778",
+ "t": "mtw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "سائل فعّال يخلق ويقتل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الأصل",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "الأقدم فيه الاثنين",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
