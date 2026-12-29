@@ -1,0 +1,36 @@
+{
+ "uid": "r869678",
+ "t": "bs",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "nbs من القرابين والدواء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "الشواهد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "صلة nbs و bsbs",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "تشابه صوت بس",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
