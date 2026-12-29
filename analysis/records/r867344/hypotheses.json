@@ -1,0 +1,51 @@
+{
+ "uid": "r867344",
+ "t": "wn",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: حضور على حال أو مكان",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "m ومع وما دمت",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الفناء نفي الوجود",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "اللعنات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الطائر الصغير",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "لا رابط",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

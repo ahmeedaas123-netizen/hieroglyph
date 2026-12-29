@@ -250,9 +250,13 @@
    "record": "records/r866252/current.md"
   },
   "r867344": {
-   "st": "review",
+   "st": "studied",
    "note": "تحليل سابق مختصر (قبل المنهج المتعمق)",
-   "at": "2026-12-22"
+   "at": "2026-12-29",
+   "session": "2026-12-29-1",
+   "sessions": 1,
+   "last": "2026-12-29",
+   "record": "records/r867344/current.md"
   },
   "r870482": {
    "st": "studied",
