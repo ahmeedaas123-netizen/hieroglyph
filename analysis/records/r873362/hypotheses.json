@@ -1,0 +1,51 @@
+{
+ "uid": "r873362",
+ "t": "ḥnn",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "العضو، المعزقة، يعزق",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "آلة تشقّ",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "اشتراك اللفظ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الأصل الواحد",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "ما في شاهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
