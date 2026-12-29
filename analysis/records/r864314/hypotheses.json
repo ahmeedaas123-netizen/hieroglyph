@@ -1,0 +1,36 @@
+{
+ "uid": "r864314",
+ "t": "j",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "j.n تسمّي القائل بعد الكلام",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "الترتيب في الجمل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "jj تعويذة من القول",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "شاهدين",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
