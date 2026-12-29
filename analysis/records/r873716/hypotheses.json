@@ -1,0 +1,51 @@
+{
+ "uid": "r873716",
+ "t": "ḫꜣw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: سطح يوضع عليه العطاء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "ḥr ḫꜣw.t 41 جملة، ومع اللحم 22 (1.9)",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "محطة تسليم: يطلع للإله وينزل للناس",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "inf",
+     "why": "pr ḥr ḫꜣw.t",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الصلة بـ«ألف»",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "اللفظ والعلامة فقط",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

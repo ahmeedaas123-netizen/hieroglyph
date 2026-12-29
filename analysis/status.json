@@ -4840,6 +4840,14 @@
    "sessions": 1,
    "last": "2026-12-29",
    "record": "records/r877880/current.md"
+  },
+  "r873716": {
+   "st": "studied",
+   "at": "2026-12-29",
+   "session": "2026-12-29-1",
+   "sessions": 1,
+   "last": "2026-12-29",
+   "record": "records/r873716/current.md"
   }
  }
 }
