@@ -1,16 +1,18 @@
-# bash go.sh NN MM قديم جديد "رسالة" "المرشّح التالي" : يحدّث CONTINUE وينسخ أدوات الجلسة ثم يشغّل rnd.sh
-cd /home/claude/w
-python3 - "$@" <<'P'
-import sys,re,json,glob
-n,m,o,b,msg,nx=sys.argv[1:7]
-p='/home/claude/hieroglyph/tools/session/CONTINUE.md';s=open(p).read()
-nb=str(int(b)+100);k=len(json.load(open('/home/claude/hieroglyph/deep.json'))['units'])+3
-s=re.sub(r'^- \d+ وحدة مدروسة.*$',f'- {k} وحدة مدروسة، بناء `{b}`، آخر ملفات: content{n} / rethink{m} / ev{m}. التالي: **content{int(n)+1} / rethink{int(m)+1} / ev{int(m)+1}**، والبناء {b} → {nb} (زد 100 كل جولة).',s,flags=re.M)
-s=re.sub(r'^- المرشّح التالي:.*$',f'- المرشّح التالي: {nx}. البقية من `python3 -W ignore tools/priority.py | tail -30`.',s,flags=re.M)
-s=re.sub(r'آخر نسخة `[^`]*` \(','(',s)
+# go.sh content rethink ev oldBuild newBuild "msg"
+set -e
+cd /home/claude/w; bash fin.sh $1 $2 $3 $4 $5 >/tmp/fin.log 2>&1 || { tail -15 /tmp/fin.log; exit 1; }
+grep -E "وحدة|RESTORED" /tmp/fin.log
+bash shot.sh $1 $2 2>&1 | tail -3
+cd /home/claude/hieroglyph; cp /home/claude/w/content$1.py /home/claude/w/rethink$2.py /home/claude/w/ev$3.py /home/claude/w/words.py tools/session/w/; rm -rf tools/__pycache__
+git add deep.json index.html analysis tools/session; git commit -qm "$6"; git push -q origin HEAD:main; git status -sb | head -1
+python3 - "$1" "$5" <<'P'
+import re,sys
+c,b=sys.argv[1:3];c=int(c);p='CONTINUE.md';p='/home/claude/hieroglyph/tools/session/'+p;s=open(p).read()
+n=len(__import__('json').load(open('/home/claude/hieroglyph/deep.json'))['units'])
+i=s.find('- [الحالة الآن]')
+line=f"- [الحالة الآن] المستخدم (29/12): «كمل ولا توقف لين أوقفك» — تحليل متعمق كلمة كلمة بترتيب tools/priority.py. {n} وحدة، بناء {b}. التالي content{c+1} / rethink{c+3} / ev{c+3}. بعد كل كلمة: go.sh ثم تحديث نسخة Claude (index.html وdeep.json) ورسالة قصيرة."
+if i>=0: s=s[:i]+line+s[s.index('\n',i):]
+else: s=s.replace('\n','\n'+line+'\n',1)
 open(p,'w').write(s)
 P
-S=/home/claude/hieroglyph/tools/session/w
-rm -f $S/content1[0-9][0-9].py $S/rethink1[0-9][0-9].py $S/ev1[0-9][0-9].py
-for i in $1 $(($1-1)); do cp content$i.py $S/; done; for i in $2 $(($2-1)); do cp rethink$i.py ev$i.py $S/; done; cp go.sh $S/
-timeout 590 bash rnd.sh $1 $2 $3 $4 "$5" 2>&1 | tail -4 | cut -c1-560
+cp /home/claude/w/go.sh tools/session/w/; git commit -qam "Update continue notes"; git push -q origin HEAD:main
