@@ -1,0 +1,51 @@
+{
+ "uid": "r869471",
+ "t": "bd",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: ينقّي الفم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "الفعل والقوائم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الفطور = غسل الفم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "jꜥw-rʾ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "اللمعان والنكهة",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "شاهد واحد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
