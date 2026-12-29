@@ -1,0 +1,2 @@
+from hdr import *
+R={}
