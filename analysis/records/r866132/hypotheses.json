@@ -1,0 +1,36 @@
+{
+ "uid": "r866132",
+ "t": "dꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "حركة لا تُمسك",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "inf",
+     "why": "الرجفة والإفلات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الخبز من نفس الأصل",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "لا دليل",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
