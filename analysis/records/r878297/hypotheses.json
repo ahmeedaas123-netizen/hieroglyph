@@ -1,0 +1,36 @@
+{
+ "uid": "r878297",
+ "t": "tkꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "نار تنير وتنشال",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "المشعل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "صلة kꜣ",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "صوت بس",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
