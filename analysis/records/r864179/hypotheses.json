@@ -1,0 +1,36 @@
+{
+ "uid": "r864179",
+ "t": "ꜥḫi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "ꜥḫ مجمرة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "المرض من الحرارة",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "شاهدين",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
