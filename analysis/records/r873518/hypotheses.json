@@ -1,0 +1,51 @@
+{
+ "uid": "r873518",
+ "t": "ḥzꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: قوام لزج",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "المخبز والدواء والمخاط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ḥzꜣ رجالي",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "ما ينعرف",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "ماء السماء",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "قليل",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
