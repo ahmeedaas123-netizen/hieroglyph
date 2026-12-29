@@ -1,0 +1,36 @@
+{
+ "uid": "r864650",
+ "t": "pj",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "لا نواة جامعة",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "تفرّق",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "عجن وحبّة عائلة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "inf",
+     "why": "صنع من معجون",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
