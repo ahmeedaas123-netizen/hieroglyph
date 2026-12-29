@@ -1,0 +1,36 @@
+{
+ "uid": "r873590",
+ "t": "ḥkn",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "زيت المسح",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "القوائم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "التهليل أصل",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "جناس بس",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
