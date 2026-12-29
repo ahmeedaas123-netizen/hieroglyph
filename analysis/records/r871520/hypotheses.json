@@ -1,0 +1,51 @@
+{
+ "uid": "r871520",
+ "t": "mr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: قبر مبني يبقي الاسم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "يدوم 27 (0.5)، اسم 26 (1.6)، ونص «حتى تذكر أسماؤهم»",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "اتسع إلى كل ما يخلّد",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "تعاليمهم هي أهرامهم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "أصل اللفظ mr",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "لا دليل",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
