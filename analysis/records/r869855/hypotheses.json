@@ -1,0 +1,36 @@
+{
+ "uid": "r869855",
+ "t": "pꜣḏ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "المدور أصل الرضفة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "inf",
+     "why": "الشكل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "صلة pḏ بالركض",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "قرب لفظ",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
