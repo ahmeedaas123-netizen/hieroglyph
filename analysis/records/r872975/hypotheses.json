@@ -1,0 +1,36 @@
+{
+ "uid": "r872975",
+ "t": "ḥww",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "القول النافذ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "لعبة الطعام",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "ما ثبتت",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
