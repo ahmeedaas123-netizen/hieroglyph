@@ -1,0 +1,51 @@
+{
+ "uid": "r877880",
+ "t": "ḏs",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: الشيء بعينه لا غيره ولا معه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "388 من 391 ورودًا مع ضمير أو ما يقوم مقامه",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "تفصل أصل الشيء عن توابعه",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "قوائم العدّ: الصندوق نفسه ثم غطاؤه",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "أصلها الحسي",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "لا دليل",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
