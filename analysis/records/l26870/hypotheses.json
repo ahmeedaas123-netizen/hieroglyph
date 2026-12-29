@@ -1,0 +1,51 @@
+{
+ "uid": "l26870",
+ "t": "jni̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: إحضار موجّه لأحد",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "n=k / n=j",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الرسالة تُجاب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "الخطابات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الشراء من السياق",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "inf",
+     "why": "jsw",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
