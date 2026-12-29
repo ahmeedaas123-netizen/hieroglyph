@@ -1,0 +1,51 @@
+{
+ "uid": "r873917",
+ "t": "šwi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "يرتفع ويرفع",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "التحميل من الرفع",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "جملة واحدة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "صلة «يفرغ»",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "الصوت والعلامة فقط",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
