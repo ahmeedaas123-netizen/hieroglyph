@@ -1,0 +1,36 @@
+{
+ "uid": "r874787",
+ "t": "zḥ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "مكان المجلس ثم الرأي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "القارب",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "شاهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
