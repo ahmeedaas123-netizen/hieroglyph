@@ -1,0 +1,36 @@
+{
+ "uid": "r872378",
+ "t": "zḫi̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "يضرب والضربة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الربط والعجن",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "جمل مفردة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
