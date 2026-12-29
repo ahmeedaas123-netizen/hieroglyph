@@ -1,0 +1,36 @@
+{
+ "uid": "r864701",
+ "t": "jm",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "jm.tj نبيذ من مكان",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "قوائم النبيذ",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "صلة الطفل",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "شاهدين",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
