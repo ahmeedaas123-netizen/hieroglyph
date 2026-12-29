@@ -1,0 +1,51 @@
+{
+ "uid": "r878348",
+ "t": "tfn",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النص يربط تفنوت بالبصق",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "tfn.n=k m Tfn.t",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "اليتيمان",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "شاهد واحد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الانبعاج",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "لا رابط",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
