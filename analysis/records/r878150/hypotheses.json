@@ -1,0 +1,36 @@
+{
+ "uid": "r878150",
+ "t": "tj",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "صورة تقوم مقام الأصل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "التمثال والحرف",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "صلة tjw",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "ما فيه نص",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
