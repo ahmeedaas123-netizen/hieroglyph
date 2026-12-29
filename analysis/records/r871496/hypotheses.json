@@ -1,0 +1,36 @@
+{
+ "uid": "r871496",
+ "t": "mnš",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "الثلاثة متجانسة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "ما فيه سياق يربط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "مغرة للوسم",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "ما لها شاهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
