@@ -1,0 +1,51 @@
+{
+ "uid": "r870551",
+ "t": "zw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النواة: حب قمح",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "text",
+     "why": "المخزن والكيل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "mzw.t مشتقة بالميم",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "inf",
+     "why": "الشكل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الصنف",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-29-1",
+     "grade": "open",
+     "why": "ما يُعرف",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
