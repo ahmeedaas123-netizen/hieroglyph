@@ -23086,6 +23086,46 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-30"
+  },
+  {
+   "id": "L2306",
+   "a": "l400048",
+   "b": "r873509",
+   "type": "construction",
+   "note": "ḥzi 16 / 1.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2307",
+   "a": "l400048",
+   "b": "l850238",
+   "type": "construction",
+   "note": "قربان الاستدعاء 13 / 2.0",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2308",
+   "a": "l400048",
+   "b": "r872870",
+   "type": "construction",
+   "note": "الأعياد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2309",
+   "a": "l400048",
+   "b": "r868997",
+   "type": "construction",
+   "note": "الخادم الحقيقي",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
   }
  ]
 }
