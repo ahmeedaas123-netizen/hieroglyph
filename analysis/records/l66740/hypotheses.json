@@ -1,0 +1,36 @@
+{
+ "uid": "l66740",
+ "t": "mꜣꜥ-ḫrw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "التبرئة والنصر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "أصل الاستعمال",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "لا نص",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
