@@ -1,0 +1,36 @@
+{
+ "uid": "r864029",
+ "t": "jms",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "إمستي وشبت",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الرابط بينهما",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "ما في شاهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
