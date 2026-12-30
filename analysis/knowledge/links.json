@@ -22776,6 +22776,26 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-30"
+  },
+  {
+   "id": "L2275",
+   "a": "r874496",
+   "b": "r872645",
+   "type": "construction",
+   "note": "hj 6 / 0.0",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2276",
+   "a": "r874496",
+   "b": "r872129",
+   "type": "construction",
+   "note": "nmḥ 6 / 0.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
   }
  ]
 }
