@@ -1,0 +1,51 @@
+{
+ "uid": "r868982",
+ "t": "bꜣs",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "الإناء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "استقلال المعنيين",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "العنوان",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الفعل",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
