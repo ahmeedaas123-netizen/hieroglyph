@@ -1,0 +1,36 @@
+{
+ "uid": "r864224",
+ "t": "ꜣkr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "إله الأرض",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "القاموس والشواهد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "يفتح ويمسك",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "الجوار",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
