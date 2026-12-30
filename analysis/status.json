@@ -6704,6 +6704,14 @@
    "sessions": 1,
    "last": "2026-12-30",
    "record": "records/r865766/current.md"
+  },
+  "r873824": {
+   "st": "studied",
+   "at": "2026-12-30",
+   "session": "2026-12-30-1",
+   "sessions": 1,
+   "last": "2026-12-30",
+   "record": "records/r873824/current.md"
   }
  }
 }
