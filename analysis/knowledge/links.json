@@ -28236,6 +28236,466 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-30"
+  },
+  {
+   "id": "L2821",
+   "a": "r871241",
+   "b": "r864809",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2822",
+   "a": "r871241",
+   "b": "r874226",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2823",
+   "a": "r871250",
+   "b": "r871757",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2824",
+   "a": "r871250",
+   "b": "r865793",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2825",
+   "a": "r871283",
+   "b": "r864548",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2826",
+   "a": "r871283",
+   "b": "r866180",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2827",
+   "a": "r871361",
+   "b": "l28410",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2828",
+   "a": "r871361",
+   "b": "r868754",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2829",
+   "a": "r871376",
+   "b": "r866204",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2830",
+   "a": "r871376",
+   "b": "r875648",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2831",
+   "a": "r871403",
+   "b": "r873284",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2832",
+   "a": "r871403",
+   "b": "r864278",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2833",
+   "a": "r871406",
+   "b": "r876176",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2834",
+   "a": "r871406",
+   "b": "r874694",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2835",
+   "a": "r871427",
+   "b": "r873815",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2836",
+   "a": "r871427",
+   "b": "r867302",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2837",
+   "a": "r871484",
+   "b": "r875102",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2838",
+   "a": "r871484",
+   "b": "r866066",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2839",
+   "a": "r871496",
+   "b": "r870566",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2840",
+   "a": "r871496",
+   "b": "r866204",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2841",
+   "a": "r871499",
+   "b": "r874844",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2842",
+   "a": "r871499",
+   "b": "r870668",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2843",
+   "a": "r871520",
+   "b": "r871013",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2844",
+   "a": "r871520",
+   "b": "r871502",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2845",
+   "a": "r871577",
+   "b": "r871520",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2846",
+   "a": "r871577",
+   "b": "r873623",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2847",
+   "a": "r871595",
+   "b": "r865883",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2848",
+   "a": "r871595",
+   "b": "r864134",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2849",
+   "a": "r871598",
+   "b": "l25350",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2850",
+   "a": "r871598",
+   "b": "r863978",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2851",
+   "a": "r871607",
+   "b": "r873953",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2852",
+   "a": "r871607",
+   "b": "r864035",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2853",
+   "a": "r871664",
+   "b": "r878189",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2854",
+   "a": "r871664",
+   "b": "r870545",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2855",
+   "a": "r871688",
+   "b": "r876464",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2856",
+   "a": "r871688",
+   "b": "r875867",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2857",
+   "a": "r871736",
+   "b": "r875804",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2858",
+   "a": "r871736",
+   "b": "r866015",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2859",
+   "a": "r871745",
+   "b": "r866180",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2860",
+   "a": "r871745",
+   "b": "r864548",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2861",
+   "a": "r871763",
+   "b": "r863870",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2862",
+   "a": "r871763",
+   "b": "r871127",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2863",
+   "a": "r871784",
+   "b": "r872840",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2864",
+   "a": "r871784",
+   "b": "r871886",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2865",
+   "a": "r871823",
+   "b": "r864257",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2866",
+   "a": "r871823",
+   "b": "r877421",
+   "type": "construction",
+   "note": "جمل مشتركة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
   }
  ]
 }
