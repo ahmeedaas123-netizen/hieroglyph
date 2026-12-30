@@ -1,0 +1,36 @@
+{
+ "uid": "r872414",
+ "t": "nk",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "الجماع",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "القاموس والسياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "لفظ غير مستهجن في الديني",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "وروده في المتون",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
