@@ -9278,6 +9278,30 @@
    "sessions": 1,
    "last": "2026-12-30",
    "record": "records/r873431/current.md"
+  },
+  "r873485": {
+   "st": "studied",
+   "at": "2026-12-30",
+   "session": "2026-12-30-1",
+   "sessions": 1,
+   "last": "2026-12-30",
+   "record": "records/r873485/current.md"
+  },
+  "r872114": {
+   "st": "studied",
+   "at": "2026-12-30",
+   "session": "2026-12-30-1",
+   "sessions": 1,
+   "last": "2026-12-30",
+   "record": "records/r872114/current.md"
+  },
+  "r866249": {
+   "st": "studied",
+   "at": "2026-12-30",
+   "session": "2026-12-30-1",
+   "sessions": 1,
+   "last": "2026-12-30",
+   "record": "records/r866249/current.md"
   }
  }
 }
