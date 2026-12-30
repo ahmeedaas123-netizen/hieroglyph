@@ -1,0 +1,21 @@
+{
+ "uid": "r872243",
+ "t": "nḥr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "صنف خبز",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "القوائم",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
