@@ -1,0 +1,36 @@
+{
+ "uid": "l134670",
+ "t": "smꜣꜥ-ḫrw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "التبرئة أمام المحكمة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "الشواهد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "سببية من mꜣꜥ-ḫrw",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "البنية",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
