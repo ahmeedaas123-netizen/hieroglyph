@@ -1,0 +1,36 @@
+{
+ "uid": "r870239",
+ "t": "pzḥ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "عض ولدغ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "اللقمة من العض",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "تعليم وذوق",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
