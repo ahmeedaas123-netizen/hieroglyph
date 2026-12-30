@@ -22096,6 +22096,266 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-30"
+  },
+  {
+   "id": "L2207",
+   "a": "r878231",
+   "b": "r877046",
+   "type": "construction",
+   "note": "الخبز في صيغة القربان",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2208",
+   "a": "r878231",
+   "b": "r871502",
+   "type": "construction",
+   "note": "المقدَّم عمل لا طعام",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2209",
+   "a": "r878234",
+   "b": "r874808",
+   "type": "construction",
+   "note": "الكاتب وقصبته",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2210",
+   "a": "r878234",
+   "b": "r871829",
+   "type": "construction",
+   "note": "الكتابة تتكلم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2211",
+   "a": "r878234",
+   "b": "r872750",
+   "type": "construction",
+   "note": "قوانين وفق الكتابة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2212",
+   "a": "r878243",
+   "b": "r865727",
+   "type": "construction",
+   "note": "مسلات من حجر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2213",
+   "a": "r878243",
+   "b": "r865796",
+   "type": "construction",
+   "note": "إصابة في العين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2214",
+   "a": "r878243",
+   "b": "r872924",
+   "type": "construction",
+   "note": "مسلة منقوشة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2215",
+   "a": "r878246",
+   "b": "r873449",
+   "type": "construction",
+   "note": "جرة جعة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2216",
+   "a": "r878246",
+   "b": "r870296",
+   "type": "construction",
+   "note": "pzn 28 / 0.6",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2217",
+   "a": "r878246",
+   "b": "r875342",
+   "type": "construction",
+   "note": "šns 30 / 0.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2218",
+   "a": "r878252",
+   "b": "r873296",
+   "type": "construction",
+   "note": "مسحوق الزجاج",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2219",
+   "a": "r878252",
+   "b": "r867194",
+   "type": "construction",
+   "note": "الزجاج الأخضر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2220",
+   "a": "r878297",
+   "b": "r872057",
+   "type": "construction",
+   "note": "نور ونار",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2221",
+   "a": "r878297",
+   "b": "r870710",
+   "type": "construction",
+   "note": "الأشعة والإشعال",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2222",
+   "a": "r878297",
+   "b": "r870986",
+   "type": "construction",
+   "note": "تعويذة الإيقاد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2223",
+   "a": "r878300",
+   "b": "r876365",
+   "type": "construction",
+   "note": "قائمة الزيوت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2224",
+   "a": "r878300",
+   "b": "r873590",
+   "type": "construction",
+   "note": "قائمة الزيوت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2225",
+   "a": "r878300",
+   "b": "l149100",
+   "type": "construction",
+   "note": "قائمة الزيوت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2226",
+   "a": "r878333",
+   "b": "r871805",
+   "type": "construction",
+   "note": "جرح الرأس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2227",
+   "a": "r878333",
+   "b": "r867296",
+   "type": "construction",
+   "note": "الجرح الفاغر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2228",
+   "a": "r878339",
+   "b": "r867266",
+   "type": "construction",
+   "note": "العرعر",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2229",
+   "a": "r878339",
+   "b": "r878165",
+   "type": "construction",
+   "note": "التين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2230",
+   "a": "r878348",
+   "b": "r872462",
+   "type": "construction",
+   "note": "البصق واسم تفنوت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2231",
+   "a": "r878348",
+   "b": "r873920",
+   "type": "construction",
+   "note": "شو وتفنوت",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2232",
+   "a": "r878348",
+   "b": "r875681",
+   "type": "construction",
+   "note": "قائمة التاسوع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
   }
  ]
 }
