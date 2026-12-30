@@ -1,0 +1,51 @@
+{
+ "uid": "r877664",
+ "t": "ḏꜥr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "بحث وفحص وعناية",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "التقصّي هو الجامع",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "المعاني الثلاثة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "أيها أقدم",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "ما تحدده الشواهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
