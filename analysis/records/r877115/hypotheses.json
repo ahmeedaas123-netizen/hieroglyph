@@ -1,0 +1,51 @@
+{
+ "uid": "r877115",
+ "t": "qjd",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "وزن",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "text",
+     "why": "الأوقاف",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "العدل",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "inf",
+     "why": "التعاليم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "النسبة",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
