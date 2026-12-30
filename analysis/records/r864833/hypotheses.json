@@ -1,0 +1,51 @@
+{
+ "uid": "r864833",
+ "t": "mḏri̯",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "الالتفات",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "الوجه",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الصدّ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "العاصفة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الإحاطة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "السور",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
