@@ -1,0 +1,36 @@
+{
+ "uid": "r864797",
+ "t": "mnḥ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "الشمع",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "الشواهد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "صلته بـ(متقن)",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "لم تُختبر",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
