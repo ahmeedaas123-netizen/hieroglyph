@@ -1,0 +1,51 @@
+{
+ "uid": "r877106",
+ "t": "kt",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "الارتعاش",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "اليدان والقدمان",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "رجفة السماء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "المُلك",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "يضرب / سريع",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "بلا شاهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
