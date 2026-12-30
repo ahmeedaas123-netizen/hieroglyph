@@ -1,0 +1,51 @@
+{
+ "uid": "r867065",
+ "t": "ꜥtḫ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "صفّى وعصر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "الجعة والطب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "المصفاة هي الأصل",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "القماش والجعة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الغربلة الجافة",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "قليلة الشواهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
