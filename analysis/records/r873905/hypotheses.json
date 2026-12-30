@@ -1,0 +1,51 @@
+{
+ "uid": "r873905",
+ "t": "qꜣs",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "الربط والحبل",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "القهر من ربط الأسير",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "كثرة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "وصلات السفينة",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "شاهد واحد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
