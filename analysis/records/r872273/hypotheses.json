@@ -1,0 +1,36 @@
+{
+ "uid": "r872273",
+ "t": "ḫꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "مرض، عفاريت",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "علاقة السكين",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "جملتين",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
