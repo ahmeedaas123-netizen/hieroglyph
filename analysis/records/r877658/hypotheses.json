@@ -1,0 +1,51 @@
+{
+ "uid": "r877658",
+ "t": "ḏꜥm",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "ذهب أبيض ثمين",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "اللمعان",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "تشبيه آتون",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "التركيبة",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "ما عليها شاهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
