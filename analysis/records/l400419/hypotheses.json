@@ -1,0 +1,36 @@
+{
+ "uid": "l400419",
+ "t": "pr-nswt",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "القصر والإدارة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "التمييز بينهما",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "السياق",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
