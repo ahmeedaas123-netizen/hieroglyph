@@ -1,0 +1,51 @@
+{
+ "uid": "l28730",
+ "t": "jr.j-ꜥꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "منع العبور",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "العالم الآخر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الأجر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "رؤية النهار",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "وظيفة العاجز",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
