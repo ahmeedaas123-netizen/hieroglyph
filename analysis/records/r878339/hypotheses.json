@@ -14,6 +14,12 @@
      "grade": "text",
      "why": "الشواهد",
      "evidence": "new"
+    },
+    {
+     "session": "2026-12-30-2",
+     "grade": "text",
+     "why": "الشواهد",
+     "evidence": "new"
     }
    ]
   },
@@ -26,6 +32,12 @@
    "history": [
     {
      "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "لا دليل",
+     "evidence": "new"
+    },
+    {
+     "session": "2026-12-30-2",
      "grade": "open",
      "why": "لا دليل",
      "evidence": "new"
