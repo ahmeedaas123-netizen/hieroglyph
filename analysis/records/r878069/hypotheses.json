@@ -1,0 +1,36 @@
+{
+ "uid": "r878069",
+ "t": "gḥs",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "غزال",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "القاموس والسياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "صلة جحست",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "ما تحققت منها",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
