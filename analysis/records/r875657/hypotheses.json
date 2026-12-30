@@ -1,0 +1,51 @@
+{
+ "uid": "r875657",
+ "t": "qꜣd",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "النبات الزاحف",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "الطب",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الثعبان",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "اسم العشبة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الحرارة",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
