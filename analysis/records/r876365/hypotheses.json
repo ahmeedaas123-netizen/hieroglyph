@@ -1,0 +1,51 @@
+{
+ "uid": "r876365",
+ "t": "sfṯ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "زيت مقدس",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "راتنج شجر",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "نصوص متأخرة",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "لونه وتركيبه",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "ما في شاهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
