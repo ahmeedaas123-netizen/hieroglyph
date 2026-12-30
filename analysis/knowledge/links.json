@@ -22066,6 +22066,36 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-30"
+  },
+  {
+   "id": "L2204",
+   "a": "r871790",
+   "b": "r864302",
+   "type": "parallel",
+   "note": "قطع وذبح",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2205",
+   "a": "r871790",
+   "b": "r865976",
+   "type": "parallel",
+   "note": "ذبح",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2206",
+   "a": "r872171",
+   "b": "r864881",
+   "type": "parallel",
+   "note": "التفات ورجوع، وفي اللفظين nn",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-30"
   }
  ]
 }
