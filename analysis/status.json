@@ -11930,16 +11930,16 @@
   "l125920": {
    "st": "studied",
    "at": "2026-12-31",
-   "session": "2026-12-31-1",
-   "sessions": 1,
+   "session": "2026-12-31-2",
+   "sessions": 2,
    "last": "2026-12-31",
    "record": "records/l125920/current.md"
   },
   "l400868": {
    "st": "studied",
    "at": "2026-12-31",
-   "session": "2026-12-31-1",
-   "sessions": 1,
+   "session": "2026-12-31-2",
+   "sessions": 2,
    "last": "2026-12-31",
    "record": "records/l400868/current.md"
   }
