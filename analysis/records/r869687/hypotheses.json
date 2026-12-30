@@ -1,0 +1,36 @@
+{
+ "uid": "r869687",
+ "t": "bšꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "شعير منبَّت",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "القاموس مع علامة استفهام",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "حبّ للجعة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "التمر والبطاقات",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
