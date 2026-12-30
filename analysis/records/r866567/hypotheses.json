@@ -1,0 +1,51 @@
+{
+ "uid": "r866567",
+ "t": "ꜥꜣꜥ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "القذف والسم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "الشواهد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الماء من نفس الصورة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "المعنى",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "السلّم",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
