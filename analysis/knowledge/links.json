@@ -22366,6 +22366,66 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-30"
+  },
+  {
+   "id": "L2234",
+   "a": "r867116",
+   "b": "r868814",
+   "type": "construction",
+   "note": "رباط الفك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2235",
+   "a": "r867116",
+   "b": "r873629",
+   "type": "construction",
+   "note": "ḥtr: ربط/شدّ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2236",
+   "a": "r867116",
+   "b": "r871757",
+   "type": "construction",
+   "note": "الأوتار (mt.w)",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2237",
+   "a": "r867116",
+   "b": "r876878",
+   "type": "construction",
+   "note": "الضفر والحبل في اللباس",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2238",
+   "a": "r877139",
+   "b": "r872444",
+   "type": "construction",
+   "note": "الأعمى والأعرج في وصية واحدة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2239",
+   "a": "r877139",
+   "b": "r873932",
+   "type": "construction",
+   "note": "النهي عن السخرية",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
   }
  ]
 }
