@@ -1,0 +1,21 @@
+{
+ "uid": "r868898",
+ "t": "dwḏw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "دقيق",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "القاموس والشواهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
