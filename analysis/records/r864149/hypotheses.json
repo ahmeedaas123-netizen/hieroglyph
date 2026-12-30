@@ -1,0 +1,51 @@
+{
+ "uid": "r864149",
+ "t": "jzj",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "الطيش",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "التعاليم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الوزن",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "الحجر",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الماء",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
