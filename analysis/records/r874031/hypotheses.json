@@ -1,0 +1,36 @@
+{
+ "uid": "r874031",
+ "t": "ḫbꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "هدم ونقص",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "أصله العزق",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "المخصص",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
