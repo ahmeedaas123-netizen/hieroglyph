@@ -1,0 +1,36 @@
+{
+ "uid": "r870296",
+ "t": "pzn",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "خبز قربان وطعام",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "القوائم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الشكل",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "ما عليه شاهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
