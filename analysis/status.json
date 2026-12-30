@@ -10886,6 +10886,22 @@
    "sessions": 1,
    "last": "2026-12-30",
    "record": "records/l400334/current.md"
+  },
+  "l852154": {
+   "st": "studied",
+   "at": "2026-12-30",
+   "session": "2026-12-30-1",
+   "sessions": 1,
+   "last": "2026-12-30",
+   "record": "records/l852154/current.md"
+  },
+  "r874469": {
+   "st": "studied",
+   "at": "2026-12-30",
+   "session": "2026-12-30-1",
+   "sessions": 1,
+   "last": "2026-12-30",
+   "record": "records/r874469/current.md"
   }
  }
 }
