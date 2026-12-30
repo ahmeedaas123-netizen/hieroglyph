@@ -11942,6 +11942,22 @@
    "sessions": 2,
    "last": "2026-12-31",
    "record": "records/l400868/current.md"
+  },
+  "l112630": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/l112630/current.md"
+  },
+  "r864587": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/r864587/current.md"
   }
  }
 }
