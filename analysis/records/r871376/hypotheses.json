@@ -1,0 +1,36 @@
+{
+ "uid": "r871376",
+ "t": "mj",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "حبوب تزرع",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "الرسائل والتعليم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "صلة الثلاثة",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "ما عليه شاهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
