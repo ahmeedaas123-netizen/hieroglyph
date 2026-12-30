@@ -21646,6 +21646,226 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-29"
+  },
+  {
+   "id": "L2162",
+   "a": "r870203",
+   "b": "r866594",
+   "type": "contrast",
+   "note": "الدخل يدخل البيت ويُنزح على أهله",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2163",
+   "a": "r870203",
+   "b": "r872462",
+   "type": "contrast",
+   "note": "الغرف بأداة أو يد ≠ دفع السائل دفعة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2164",
+   "a": "r870203",
+   "b": "r877577",
+   "type": "construction",
+   "note": "يد إيزيس عند غرف الدم",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2165",
+   "a": "r877409",
+   "b": "r874868",
+   "type": "parallel",
+   "note": "اسم قوم/أرض ولفظ المغرة",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2166",
+   "a": "r877409",
+   "b": "r871415",
+   "type": "construction",
+   "note": "mšꜥ 6 / 0.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2167",
+   "a": "r874538",
+   "b": "r868781",
+   "type": "contrast",
+   "note": "مضغ دواء ≠ نهش للأكل",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2168",
+   "a": "r874538",
+   "b": "r868814",
+   "type": "contrast",
+   "note": "دواء في الفم ≠ طحن بالفكين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2169",
+   "a": "r874538",
+   "b": "r870329",
+   "type": "construction",
+   "note": "يُمضغ ثم يُبصق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2170",
+   "a": "r868961",
+   "b": "r864296",
+   "type": "construction",
+   "note": "المنع: أخذ الناس للسخرة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2171",
+   "a": "r868961",
+   "b": "r866615",
+   "type": "construction",
+   "note": "السلب والسخرة في نص المنع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2172",
+   "a": "r868961",
+   "b": "r876893",
+   "type": "construction",
+   "note": "سخرة الحرث والحصاد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2173",
+   "a": "r877043",
+   "b": "r876239",
+   "type": "construction",
+   "note": "ربيب وتلميذ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2174",
+   "a": "r873479",
+   "b": "r867023",
+   "type": "construction",
+   "note": "القلب على قمة الأرزة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2175",
+   "a": "r873479",
+   "b": "r877577",
+   "type": "construction",
+   "note": "ملء اليد بالأزهار",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2176",
+   "a": "r873479",
+   "b": "r873845",
+   "type": "construction",
+   "note": "ما تبصره العين",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2177",
+   "a": "l450512",
+   "b": "r875342",
+   "type": "construction",
+   "note": "69 / 1.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2178",
+   "a": "l450512",
+   "b": "r874250",
+   "type": "construction",
+   "note": "73 / 1.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2179",
+   "a": "l450512",
+   "b": "r866504",
+   "type": "construction",
+   "note": "69 / 1.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2180",
+   "a": "l450512",
+   "b": "r870296",
+   "type": "construction",
+   "note": "64 / 1.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2181",
+   "a": "r877283",
+   "b": "r864698",
+   "type": "construction",
+   "note": "لا تقل ولا تجلس: m 7 / 0.3",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2182",
+   "a": "r877283",
+   "b": "r865898",
+   "type": "construction",
+   "note": "مجالسة العنيد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2183",
+   "a": "r877283",
+   "b": "r878144",
+   "type": "parallel",
+   "note": "لا يُعاند ولا يوضع له حد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-30"
   }
  ]
 }
