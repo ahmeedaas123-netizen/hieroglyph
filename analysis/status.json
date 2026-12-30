@@ -747,10 +747,10 @@
   "r873698": {
    "st": "studied",
    "note": "تحليل سابق مختصر (قبل المنهج المتعمق)",
-   "at": "2026-12-23",
-   "session": "2026-12-23-14",
-   "sessions": 14,
-   "last": "2026-12-23",
+   "at": "2026-12-30",
+   "session": "2026-12-30-15",
+   "sessions": 15,
+   "last": "2026-12-30",
    "record": "records/r873698/current.md"
   },
   "r866021": {
@@ -6712,6 +6712,12 @@
    "sessions": 1,
    "last": "2026-12-30",
    "record": "records/r873824/current.md"
+  },
+  "l858535": {
+   "st": "studied",
+   "at": "2026-12-30",
+   "last": "2026-12-30",
+   "record": "records/r873698/current.md"
   }
  }
 }
