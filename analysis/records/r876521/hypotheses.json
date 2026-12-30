@@ -1,0 +1,36 @@
+{
+ "uid": "r876521",
+ "t": "snw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "نبيذ بيلوزيوم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "القاموس والقوائم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "أصل اسم المدينة",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "لا شاهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
