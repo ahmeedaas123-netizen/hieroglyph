@@ -1,0 +1,51 @@
+{
+ "uid": "r866654",
+ "t": "ꜥbš",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "جرة نبيذ",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "القوائم",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الغمر",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "ربط معنوي",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الإغراق",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "ترجمته غير مؤكدة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
