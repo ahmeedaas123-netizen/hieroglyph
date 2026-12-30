@@ -11254,6 +11254,22 @@
    "sessions": 1,
    "last": "2026-12-30",
    "record": "records/l851592/current.md"
+  },
+  "r872816": {
+   "st": "studied",
+   "at": "2026-12-30",
+   "session": "2026-12-30-1",
+   "sessions": 1,
+   "last": "2026-12-30",
+   "record": "records/r872816/current.md"
+  },
+  "r870752": {
+   "st": "studied",
+   "at": "2026-12-30",
+   "session": "2026-12-30-1",
+   "sessions": 1,
+   "last": "2026-12-30",
+   "record": "records/r870752/current.md"
   }
  }
 }
