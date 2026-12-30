@@ -1,0 +1,36 @@
+{
+ "uid": "l66730",
+ "t": "mꜣꜥ-ḫrw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "التبرئة والغلبة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "أصلها قضائي",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "المحكمة والخصوم",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
