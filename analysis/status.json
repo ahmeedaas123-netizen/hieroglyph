@@ -8790,6 +8790,30 @@
    "sessions": 1,
    "last": "2026-12-30",
    "record": "records/r876500/current.md"
+  },
+  "l500002": {
+   "st": "studied",
+   "at": "2026-12-30",
+   "session": "2026-12-30-1",
+   "sessions": 1,
+   "last": "2026-12-30",
+   "record": "records/l500002/current.md"
+  },
+  "r876251": {
+   "st": "studied",
+   "at": "2026-12-30",
+   "session": "2026-12-30-1",
+   "sessions": 1,
+   "last": "2026-12-30",
+   "record": "records/r876251/current.md"
+  },
+  "r877253": {
+   "st": "studied",
+   "at": "2026-12-30",
+   "session": "2026-12-30-1",
+   "sessions": 1,
+   "last": "2026-12-30",
+   "record": "records/r877253/current.md"
   }
  }
 }
