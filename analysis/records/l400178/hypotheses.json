@@ -1,0 +1,36 @@
+{
+ "uid": "l400178",
+ "t": "mꜣꜥ.t-ḫrw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "لقب المتوفاة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "استعماله للأحياء",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "ما عليه شاهد هنا",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
