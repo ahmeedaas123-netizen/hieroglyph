@@ -8150,6 +8150,14 @@
    "sessions": 1,
    "last": "2026-12-30",
    "record": "records/r872120/current.md"
+  },
+  "r866138": {
+   "st": "studied",
+   "at": "2026-12-30",
+   "session": "2026-12-30-1",
+   "sessions": 1,
+   "last": "2026-12-30",
+   "record": "records/r866138/current.md"
   }
  }
 }
