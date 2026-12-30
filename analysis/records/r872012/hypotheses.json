@@ -1,0 +1,36 @@
+{
+ "uid": "r872012",
+ "t": "nwḫ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "تسخين وحرق",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "السين للتعدية",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "الصيغتان",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
