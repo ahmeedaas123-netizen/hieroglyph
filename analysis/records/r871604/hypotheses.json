@@ -1,0 +1,51 @@
+{
+ "uid": "r871604",
+ "t": "ḥs",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "الغائط والروث",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "المكروه",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "اقترانه بالمقت",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "mḥs وmḥsḥs",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "ما في دليل",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
