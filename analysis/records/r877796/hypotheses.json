@@ -1,0 +1,36 @@
+{
+ "uid": "r877796",
+ "t": "ḏrḏ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "ورق الشجر",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "السياقات",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "سبب علامة الأذن",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "open",
+     "why": "ما عليه شاهد",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
