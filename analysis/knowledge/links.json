@@ -23066,6 +23066,26 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-30"
+  },
+  {
+   "id": "L2304",
+   "a": "r864032",
+   "b": "r867116",
+   "type": "construction",
+   "note": "رباط الفك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2305",
+   "a": "r864032",
+   "b": "r868814",
+   "type": "construction",
+   "note": "الفك",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
   }
  ]
 }
