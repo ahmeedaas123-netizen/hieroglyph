@@ -28,6 +28,9 @@ for uid in sorted(os.listdir(os.path.join(A, 'records'))):
     detail = re.sub(r'^# .*\n', '', detail, count=1, flags=re.M)
     out['units'][uid] = {'t': u['t'], 'h': u['h'], 'updated': (log['sessions'][-1]['date'] if log['sessions'] else ''), 'n': len(log['sessions']), 'reader': reader, 'md': detail, 'main': u['main'], 'mean': (re.search(r'<!-- عنوان: (.*?) -->', md).group(1).strip() if re.search(r'<!-- عنوان: (.*?) -->', md) else mean_of(u, uid))}
     for m in u['members']: out['map'][m] = uid
+# مداخل شواهدها لوحدة أخرى: فعل ḫpr مسجل بعنوان «ḫpr (m-sꜣ)»
+for _i,_u in {'858535':'r873698'}.items():
+    if _u in out['units']: out['map'][_i]=_u
 # الشبكة: الأنماط والروابط (تُولَّد تلقائيًا من analysis/knowledge)
 KN = os.path.join(A, 'knowledge'); GR = {'doc': 'موثّق', 'text': 'تدعمه الشواهد', 'form': 'تدعمه الصيغة', 'inf+': 'استنتاج قوي', 'inf': 'استنتاج محتمل', 'hyp': 'فرضية', 'hyp-': 'فرضية ضعيفة', 'open': 'غير محسوم', 'rej': 'مرفوضة', 'untested': 'لم يُختبر', 'mixed': 'أدلة مختلطة'}
 PD = json.load(open(os.path.join(KN, 'patterns.json'))); LD = json.load(open(os.path.join(KN, 'links.json')))['links']
