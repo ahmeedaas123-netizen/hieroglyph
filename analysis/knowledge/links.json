@@ -21866,6 +21866,206 @@
    "status": "inf",
    "era": "new",
    "from": "2026-12-30"
+  },
+  {
+   "id": "L2184",
+   "a": "r878351",
+   "b": "r870986",
+   "type": "construction",
+   "note": "rʾ 6 / 0.5",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2185",
+   "a": "r878351",
+   "b": "r866087",
+   "type": "parallel",
+   "note": "اشتراك الحرفين tm: التمام والانسداد",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2186",
+   "a": "r878351",
+   "b": "r877391",
+   "type": "construction",
+   "note": "إغلاق الكهوف",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2187",
+   "a": "r878351",
+   "b": "r874607",
+   "type": "construction",
+   "note": "انغلاق الجرح بإفرازه",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2188",
+   "a": "r878366",
+   "b": "r878438",
+   "type": "parallel",
+   "note": "التكسير والمسحوق",
+   "status": "inf",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2189",
+   "a": "r878375",
+   "b": "r864341",
+   "type": "construction",
+   "note": "tnj تفسَّر بـ jꜣw.t",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2190",
+   "a": "r878375",
+   "b": "r875960",
+   "type": "construction",
+   "note": "الشيخوخة وقت الدفن",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2191",
+   "a": "r878375",
+   "b": "r870242",
+   "type": "construction",
+   "note": "الشيخوخة تُبلَغ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2192",
+   "a": "r878414",
+   "b": "r865805",
+   "type": "construction",
+   "note": "السكر من النبيذ",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2193",
+   "a": "r878414",
+   "b": "r870554",
+   "type": "contrast",
+   "note": "الشرب فعل والسكر حال",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2194",
+   "a": "r878420",
+   "b": "r873917",
+   "type": "construction",
+   "note": "تورّم tḫb يرتفع",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2195",
+   "a": "r878420",
+   "b": "r870344",
+   "type": "construction",
+   "note": "التورّم على الشق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2196",
+   "a": "r878420",
+   "b": "r874607",
+   "type": "construction",
+   "note": "أرورات الحقل المغمورة",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2197",
+   "a": "r878429",
+   "b": "r864143",
+   "type": "construction",
+   "note": "شعر إيزيس المشعّث",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2198",
+   "a": "r878429",
+   "b": "r873914",
+   "type": "construction",
+   "note": "عند الاختباء",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2199",
+   "a": "r878438",
+   "b": "r877391",
+   "type": "construction",
+   "note": "صيغة الكهوف",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2200",
+   "a": "r878438",
+   "b": "r873041",
+   "type": "construction",
+   "note": "إلباس المسحوق",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2201",
+   "a": "r878450",
+   "b": "r878144",
+   "type": "construction",
+   "note": "tꜣš 6 / 0.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2202",
+   "a": "r878450",
+   "b": "r876293",
+   "type": "construction",
+   "note": "مهاجمة المتمرد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
+  },
+  {
+   "id": "L2203",
+   "a": "r878450",
+   "b": "l92870",
+   "type": "construction",
+   "note": "المعابد",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
   }
  ]
 }
