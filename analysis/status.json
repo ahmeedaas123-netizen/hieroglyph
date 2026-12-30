@@ -11670,6 +11670,22 @@
    "sessions": 1,
    "last": "2026-12-31",
    "record": "records/l75140/current.md"
+  },
+  "r878276": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/r878276/current.md"
+  },
+  "r873608": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/r873608/current.md"
   }
  }
 }
