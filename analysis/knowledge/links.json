@@ -22356,6 +22356,16 @@
    "status": "text",
    "era": "new",
    "from": "2026-12-30"
+  },
+  {
+   "id": "L2233",
+   "a": "r877139",
+   "b": "r865796",
+   "type": "construction",
+   "note": "العين 6 / 0.1",
+   "status": "text",
+   "era": "new",
+   "from": "2026-12-30"
   }
  ]
 }
