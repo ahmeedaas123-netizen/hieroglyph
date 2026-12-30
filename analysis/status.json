@@ -11882,16 +11882,16 @@
   "r878267": {
    "st": "studied",
    "at": "2026-12-31",
-   "session": "2026-12-31-1",
-   "sessions": 1,
+   "session": "2026-12-31-2",
+   "sessions": 2,
    "last": "2026-12-31",
    "record": "records/r878267/current.md"
   },
   "r870386": {
    "st": "studied",
    "at": "2026-12-31",
-   "session": "2026-12-31-1",
-   "sessions": 1,
+   "session": "2026-12-31-2",
+   "sessions": 2,
    "last": "2026-12-31",
    "record": "records/r870386/current.md"
   }
