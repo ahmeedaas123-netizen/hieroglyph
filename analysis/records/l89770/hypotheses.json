@@ -1,0 +1,36 @@
+{
+ "uid": "l89770",
+ "t": "n.t-ꜥ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "عرف وطقس ومعاهدة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "text",
+     "why": "الشواهد",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الجامع هو الالتزام",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-30-1",
+     "grade": "inf",
+     "why": "المقارنة",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
