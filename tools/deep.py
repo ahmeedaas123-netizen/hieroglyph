@@ -38,21 +38,22 @@ for uid in sorted(os.listdir(os.path.join(A, 'records'))):
     md = re.sub(r'^> آخر تحديث:.*\n+', '', md, flags=re.M)          # تفاصيل داخلية
     log = json.load(open(os.path.join(A, 'records', uid, 'log.json'))) if os.path.exists(os.path.join(A, 'records', uid, 'log.json')) else {'sessions': []}
     u = WL[uid]
-    det = [m for m in u['members'] if m in DET.get(uid, [])]
+    # قاعدة صاحب المشروع (2026-12-31): التحليل لنفس الكلمة بلفظها بالضبط؛ غيرها لا يُربط به
+    det = [m for m in u['members'] if m in DET.get(uid, []) or BYW.get(m, {}).get('t') != u['t']]
     for m in det: md = re.sub(r'^\| *' + m + r' .*\n', '', md, flags=re.M)
     if det: md = re.sub(r'(\| كلمات الوحدة \| )(\d+)', lambda x: x.group(1) + str(len(u['members']) - len(det)), md)
     m = re.search(r'<!-- عرض -->(.*?)<!-- /عرض -->', md, flags=re.S)
     reader = m.group(1).strip() if m else ''
     detail = (md[:m.start()] + md[m.end():]) if m else md
     detail = re.sub(r'^# .*\n', '', detail, count=1, flags=re.M)
-    cited = [t for t in dict.fromkeys(BYW[m]['t'] for m in det if m in BYW) if t != u['t'] and re.search(r'(?<![\w\u0331\u032f.])' + re.escape(t) + r'(?![\w\u0331\u032f])', reader)]
-    if cited: reader += '\n\n## تنبيه\nهذه الكلمات لفظها مختلف عن ' + u['t'] + '، وفُصلت عن هذا التحليل ولا تُحسب من معناه: ' + '، '.join(cited) + '.'
+    cited = [t for t in dict.fromkeys(BYW[m]['t'] for m in det if m in BYW) if t != u['t'] and re.search(r'(?<![\w\u0331\u032f.])' + re.escape(t) + r'(?![\w\u0331\u032f]|\.\w)', reader + detail)]
+    if cited: reader = '## تنبيه: هذا النص يحتاج إعادة\nكُتب قبل قاعدة «الكلمة بلفظها بالضبط»، وفيه كلام مأخوذ من كلمات غير ' + u['t'] + ' (' + '، '.join(cited[:8]) + ('…' if len(cited) > 8 else '') + '). لا يُعتمد عليه حتى يُعاد تحليل ' + u['t'] + ' من جملها وحدها.\n\n' + reader
     out['units'][uid] = {'t': u['t'], 'h': head(u), 'updated': (log['sessions'][-1]['date'] if log['sessions'] else ''), 'n': len(log['sessions']), 'reader': reader, 'md': detail, 'main': u['main'], 'mean': (re.search(r'<!-- عنوان: (.*?) -->', md).group(1).strip() if re.search(r'<!-- عنوان: (.*?) -->', md) else mean_of(u, uid))}
     for m in u['members']:
         if m not in det: out['map'][m] = uid
 # مداخل شواهدها لوحدة أخرى: فعل ḫpr مسجل بعنوان «ḫpr (m-sꜣ)»
 for _i,_u in {'858535':'r873698'}.items():
-    if _u in out['units']: out['map'][_i]=_u
+    if _u in out['units'] and BYW.get(_i, {}).get('t') == out['units'][_u]['t']: out['map'][_i]=_u
 # الشبكة: الأنماط والروابط (تُولَّد تلقائيًا من analysis/knowledge)
 KN = os.path.join(A, 'knowledge'); GR = {'doc': 'موثّق', 'text': 'تدعمه الشواهد', 'form': 'تدعمه الصيغة', 'inf+': 'استنتاج قوي', 'inf': 'استنتاج محتمل', 'hyp': 'فرضية', 'hyp-': 'فرضية ضعيفة', 'open': 'غير محسوم', 'rej': 'مرفوضة', 'untested': 'لم يُختبر', 'mixed': 'أدلة مختلطة'}
 PD = json.load(open(os.path.join(KN, 'patterns.json'))); LD = json.load(open(os.path.join(KN, 'links.json')))['links']
