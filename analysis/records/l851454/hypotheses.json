@@ -1,0 +1,51 @@
+{
+ "uid": "l851454",
+ "t": "m-sꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "خلف",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "الرعي",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "inf",
+     "why": "الربط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "هل «بعد» في الزمن فرع من «خلف» في المكان؟",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
