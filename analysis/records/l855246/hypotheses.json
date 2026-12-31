@@ -1,0 +1,51 @@
+{
+ "uid": "l855246",
+ "t": "nṯr-ꜥꜣ-ꜥnḫ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "الإله الحي العظيم",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "وثيقتان تحملانه",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "inf",
+     "why": "الربط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "من الإله المقصود في قصة ميري رع؟ الجمل نفسها لا تسمّيه، وتسميته في الترجمة بين قوسين من المترجم.",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
