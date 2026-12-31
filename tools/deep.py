@@ -8,6 +8,22 @@ import gzip
 _d = open(os.path.join(H, 'words.json'), 'rb').read(); _d = gzip.decompress(_d) if _d[:2] == b'\x1f\x8b' else _d
 _W = json.loads(_d); _W = _W if isinstance(_W, list) else _W.get('w', _W); BYW = {x['i']: x for x in _W}
 out = {'v': 1, 'units': {}, 'map': {}}
+# كلمات ضمّها الجذر في المصدر ولفظها مختلف: لا تُربط بتحليل غيرها
+DET = json.load(open(os.path.join(A, 'detached.json')))
+CH = {}                                                           # رمز غاردنر → الرسم، من القاموس نفسه
+for x in _W:
+    c, h = (x.get('g') or '').split('-'), x.get('h') or ''
+    if x.get('g') and len(c) == len(h):
+        for k, v in zip(c, h): CH.setdefault(k.upper(), v)
+def head(u):
+    """رسم العنوان: لا يُعرض رسم الصيغة السببية (بالسين) فوق جذر بلا سين."""
+    t = u['t'].lower()
+    if (u.get('g') or '').split('-')[0] != 'S29' or t.startswith(('s', 'z', 'š', '=')): return u['h']
+    for g, _n in u.get('spTop', []):
+        c = g.upper().split('-')
+        if c[0] not in ('S29', 'O34') and all(k in CH for k in c): return ''.join(CH[k] for k in c)
+    return ''
+
 def mean_of(u, uid):
     def first(x): return re.split(r'[؛;]', (x.get('a') or x.get('e') or ''))[0].strip()
     m = first(BYW.get(u['main'], {}))
@@ -22,12 +38,18 @@ for uid in sorted(os.listdir(os.path.join(A, 'records'))):
     md = re.sub(r'^> آخر تحديث:.*\n+', '', md, flags=re.M)          # تفاصيل داخلية
     log = json.load(open(os.path.join(A, 'records', uid, 'log.json'))) if os.path.exists(os.path.join(A, 'records', uid, 'log.json')) else {'sessions': []}
     u = WL[uid]
+    det = [m for m in u['members'] if m in DET.get(uid, [])]
+    for m in det: md = re.sub(r'^\| *' + m + r' .*\n', '', md, flags=re.M)
+    if det: md = re.sub(r'(\| كلمات الوحدة \| )(\d+)', lambda x: x.group(1) + str(len(u['members']) - len(det)), md)
     m = re.search(r'<!-- عرض -->(.*?)<!-- /عرض -->', md, flags=re.S)
     reader = m.group(1).strip() if m else ''
     detail = (md[:m.start()] + md[m.end():]) if m else md
     detail = re.sub(r'^# .*\n', '', detail, count=1, flags=re.M)
-    out['units'][uid] = {'t': u['t'], 'h': u['h'], 'updated': (log['sessions'][-1]['date'] if log['sessions'] else ''), 'n': len(log['sessions']), 'reader': reader, 'md': detail, 'main': u['main'], 'mean': (re.search(r'<!-- عنوان: (.*?) -->', md).group(1).strip() if re.search(r'<!-- عنوان: (.*?) -->', md) else mean_of(u, uid))}
-    for m in u['members']: out['map'][m] = uid
+    cited = [t for t in dict.fromkeys(BYW[m]['t'] for m in det if m in BYW) if t != u['t'] and re.search(r'(?<![\w\u0331\u032f.])' + re.escape(t) + r'(?![\w\u0331\u032f])', reader)]
+    if cited: reader += '\n\n## تنبيه\nهذه الكلمات لفظها مختلف عن ' + u['t'] + '، وفُصلت عن هذا التحليل ولا تُحسب من معناه: ' + '، '.join(cited) + '.'
+    out['units'][uid] = {'t': u['t'], 'h': head(u), 'updated': (log['sessions'][-1]['date'] if log['sessions'] else ''), 'n': len(log['sessions']), 'reader': reader, 'md': detail, 'main': u['main'], 'mean': (re.search(r'<!-- عنوان: (.*?) -->', md).group(1).strip() if re.search(r'<!-- عنوان: (.*?) -->', md) else mean_of(u, uid))}
+    for m in u['members']:
+        if m not in det: out['map'][m] = uid
 # مداخل شواهدها لوحدة أخرى: فعل ḫpr مسجل بعنوان «ḫpr (m-sꜣ)»
 for _i,_u in {'858535':'r873698'}.items():
     if _u in out['units']: out['map'][_i]=_u
