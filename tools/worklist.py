@@ -163,6 +163,12 @@ for x in W:
     u = mkunit('l' + x['i'], 'lemma', [x['i']])
     if u: units.append(u)
 
+# ---- وحدات مفصولة يدويًا (analysis/splits.json): كلمات ضمّها الجذر في المصدر ولفظها مختلف ----
+for _uid, _sp in json.load(open(P('analysis', 'splits.json'), encoding='utf-8')).items():
+    u = mkunit(_uid, 'lemma', _sp['members'])
+    if u:
+        u.update({k: _sp[k] for k in ('t', 'main', 'h', 'g') if _sp.get(k)}); u['base'] = base_of(u['t']); units.append(u)
+
 # ---- التسلسل الصوتي في كلمات أخرى (خارج كلمات الوحدة) ----
 EL = [(x['i'], elems(x.get('t')), skel(x.get('t'))) for x in W]
 byElem = collections.defaultdict(set);
@@ -216,6 +222,6 @@ with open(P('analysis', 'worklist.csv'), 'w', newline='', encoding='utf-8-sig') 
                 'في كلمات مركبة أخرى', 'داخل تسلسل كلمات أخرى', 'تنوع الكتابات', 'المراجع', 'قواميس أخرى (~ مطابقة بالنطق)', 'الحالة'])
     for u in units:
         w.writerow([u['rank'], TIER[u['tier']], u['uid'], u['t'], u['h'], u['g'], 'جذر' if u['kind'] == 'root' else 'كلمة', u['nMem'], u['nSense'], ' '.join(u['langs']), u['att'], u['att0'],
-                    u['inCompound'], '' if u['inSeq'] is None else u['inSeq'], u['nSpell'], '، '.join(u['bib']), '، '.join(u['linked']), STAT[u['status']]])
+                    u['inCompound'], '' if u['inSeq'] is None else u['inSeq'], u['nSpell'], '، '.join(u['bib']), '، '.join(u['linked']), STAT.get(u['status'], u['status'])])
 c = collections.Counter(u['tier'] for u in units); s = collections.Counter(u['status'] for u in units)
 print(len(units), dict(c), dict(s))
