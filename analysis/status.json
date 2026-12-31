@@ -12426,16 +12426,16 @@
   "r876749": {
    "st": "studied",
    "at": "2026-12-31",
-   "session": "2026-12-31-1",
-   "sessions": 1,
+   "session": "2026-12-31-2",
+   "sessions": 2,
    "last": "2026-12-31",
    "record": "records/r876749/current.md"
   },
   "r877040": {
    "st": "studied",
    "at": "2026-12-31",
-   "session": "2026-12-31-1",
-   "sessions": 1,
+   "session": "2026-12-31-2",
+   "sessions": 2,
    "last": "2026-12-31",
    "record": "records/r877040/current.md"
   }
