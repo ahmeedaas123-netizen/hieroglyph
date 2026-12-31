@@ -391,7 +391,7 @@
         mdInline(h('span'), 'كلمة أخرى تُنطق وتُكتب مثلها: ' + o.t + ' «' + o.mean + '» — لها تحليلها الخاص ›')));
     });
     if (D.reader) b.append(h('div', { class: 'rd' }, mdRender(D.reader, true)));
-    var full = h('details', { class: 'full' }); full.append(h('summary', { text: 'الأدلة والتفاصيل الكاملة' }), mdRender(D.md)); b.append(full);
+    if (D.md && D.md.trim()) { var full = h('details', { class: 'full' }); full.append(h('summary', { text: 'الأدلة والتفاصيل الكاملة' }), mdRender(D.md)); b.append(full); }
     if (D.net && D.ALL && (D.net.p.length || D.net.l.length)) b.append(netBlock(D));
     if (D.updated) b.append(h('div', { class: 'dm', text: 'آخر تحديث ' + D.updated }));
     return b;

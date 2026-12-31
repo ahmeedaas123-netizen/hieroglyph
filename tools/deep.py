@@ -10,6 +10,10 @@ _W = json.loads(_d); _W = _W if isinstance(_W, list) else _W.get('w', _W); BYW =
 out = {'v': 1, 'units': {}, 'map': {}}
 # كلمات ضمّها الجذر في المصدر ولفظها مختلف: لا تُربط بتحليل غيرها
 DET = json.load(open(os.path.join(A, 'detached.json')))
+HAND = set(json.load(open(os.path.join(A, 'splits.json'))))
+_a = open(os.path.join(H, 'att', 'lemmas.json'), 'rb').read(); ATT = json.loads(gzip.decompress(_a) if _a[:2] == b'\x1f\x8b' else _a)
+EG = r'[A-Za-zꜣꜥḥḫẖšṯḏḳȝꞽıİḤḪŠṮḎꜢꜤ\u0300-\u036f.=]+'
+hidden = []
 CH = {}                                                           # رمز غاردنر → الرسم، من القاموس نفسه
 for x in _W:
     c, h = (x.get('g') or '').split('-'), x.get('h') or ''
@@ -47,8 +51,13 @@ for uid in sorted(os.listdir(os.path.join(A, 'records'))):
     reader = m.group(1).strip() if m else ''
     detail = (md[:m.start()] + md[m.end():]) if m else md
     detail = re.sub(r'^# .*\n', '', detail, count=1, flags=re.M)
-    cited = [t for t in dict.fromkeys(BYW[m]['t'] for m in det if m in BYW) if t != u['t'] and re.search(r'(?<![\w\u0331\u032f.])' + re.escape(t) + r'(?![\w\u0331\u032f]|\.\w)', reader + detail)]
-    if cited: reader = '## تنبيه: هذا النص يحتاج إعادة\nكُتب قبل قاعدة «الكلمة بلفظها بالضبط»، وفيه كلام مأخوذ من كلمات غير ' + u['t'] + ' (' + '، '.join(cited[:8]) + ('…' if len(cited) > 8 else '') + '). لا يُعتمد عليه حتى يُعاد تحليل ' + u['t'] + ' من جملها وحدها.\n\n' + reader
+    # قاعدة صاحب المشروع (2026-12-31): «إمّا صحيح أو لا يُعرض». يُحجب (ولا يُحذف) كل تحليل
+    # فيه لفظ غير لفظه، أو دخلت فيه جمل كلمة بلفظ آخر. المكتوبة من جديد على القاعدة (splits.json) مستثناة.
+    if uid not in HAND:
+        other = any(x.strip('.') not in ('', u['t'], 'TT', 'TLA') and re.search(r'[a-zꜣꜥḥḫẖšṯḏ]', x) for x in re.findall(EG, reader))
+        if other or any(ATT.get(m, 0) for m in det if BYW.get(m, {}).get('t') != u['t'] or m in DET.get(uid, [])):
+            hidden.append(uid); continue
+        detail = ''
     out['units'][uid] = {'t': u['t'], 'h': head(u), 'updated': (log['sessions'][-1]['date'] if log['sessions'] else ''), 'n': len(log['sessions']), 'reader': reader, 'md': detail, 'main': u['main'], 'mean': (re.search(r'<!-- عنوان: (.*?) -->', md).group(1).strip() if re.search(r'<!-- عنوان: (.*?) -->', md) else mean_of(u, uid))}
     for m in u['members']:
         if m not in det: out['map'][m] = uid
@@ -73,6 +82,7 @@ for uid in out['units']:
     for l in LD:
         if uid in (l['a'], l['b']):
             o = l['b'] if l['a'] == uid else l['a']; out['words'].setdefault(o, wref(o)); lk.append({'o': o, 'n': l['note'], 'g': GR.get(l['status'], l['status'])})
-    out['units'][uid]['net'] = {'p': [pt['id'] for pt in out['patterns'] if uid in pt['u'] or uid in pt['c']], 'l': lk}
+    out['units'][uid]['net'] = {'p': [], 'l': []} if uid not in HAND else {'p': [pt['id'] for pt in out['patterns'] if uid in pt['u'] or uid in pt['c']], 'l': lk}
+json.dump(sorted(hidden), open(os.path.join(A, 'hidden.json'), 'w'))
 json.dump(out, open(os.path.join(H, 'deep.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 print(len(out['units']), 'وحدة،', len(out['map']), 'كلمة مربوطة')
