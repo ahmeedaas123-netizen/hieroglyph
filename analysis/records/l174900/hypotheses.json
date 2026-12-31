@@ -1,0 +1,51 @@
+{
+ "uid": "l174900",
+ "t": "ṯw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "ـك، أنت (للمذكر)",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "مفعولًا به",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "inf",
+     "why": "الربط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "لماذا يحتاج فعل القيام إلى ضمير يعود على صاحبه؟ الشواهد تعرض التركيب، ولا تقول سببه.",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
