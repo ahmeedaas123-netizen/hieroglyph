@@ -1,0 +1,51 @@
+{
+ "uid": "l109030",
+ "t": "ḥr.w-ꜥ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "دواء فوري",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "تركيبه",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "inf",
+     "why": "الربط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "القاموس والشواهد يختلفان؛ نقدّم الشواهد.",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
