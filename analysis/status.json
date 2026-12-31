@@ -18910,6 +18910,14 @@
    "sessions": 1,
    "last": "2026-12-31",
    "record": "records/l42370/current.md"
+  },
+  "l27940": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/l27940/current.md"
   }
  }
 }
