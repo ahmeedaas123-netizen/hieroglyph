@@ -18406,6 +18406,14 @@
    "sessions": 1,
    "last": "2026-12-31",
    "record": "records/l550016/current.md"
+  },
+  "l851525": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/l851525/current.md"
   }
  }
 }
