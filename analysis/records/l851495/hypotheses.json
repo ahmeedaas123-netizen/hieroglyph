@@ -14,6 +14,12 @@
      "grade": "text",
      "why": "الجمل",
      "evidence": "new"
+    },
+    {
+     "session": "2026-12-31-2",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
     }
    ]
   },
@@ -29,12 +35,18 @@
      "grade": "inf",
      "why": "الربط",
      "evidence": "new"
+    },
+    {
+     "session": "2026-12-31-2",
+     "grade": "inf",
+     "why": "الربط",
+     "evidence": "new"
     }
    ]
   },
   {
    "id": "H3",
-   "text": "بعض الترجمات لا تذكر \"ليبي\".",
+   "text": "صفة هذا الزيت واستعماله؛ جملنا قوائم لا تصفه.",
    "status": "open",
    "alt": null,
    "refs": [],
@@ -44,7 +56,16 @@
      "grade": "open",
      "why": "—",
      "evidence": "new"
+    },
+    {
+     "session": "2026-12-31-2",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
     }
+   ],
+   "old_texts": [
+    "بعض الترجمات لا تذكر \"ليبي\"."
    ]
   }
  ]
