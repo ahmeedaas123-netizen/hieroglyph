@@ -12438,6 +12438,22 @@
    "sessions": 2,
    "last": "2026-12-31",
    "record": "records/r877040/current.md"
+  },
+  "r871331": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/r871331/current.md"
+  },
+  "l58940": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/l58940/current.md"
   }
  }
 }
