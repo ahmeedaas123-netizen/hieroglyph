@@ -385,7 +385,7 @@
     after.after(m); m.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
   function deepBlock(D) {
-    var b = h('div', { class: 'andeep' }, mdInline(h('div', { class: 'dh', onclick: function () { if (CURID) openWord(CURID); } }), '📜 ' + D.t + ' ' + (D.h || '') + (D.mean ? ' — «' + D.mean + '»' : '')));
+    var b = h('div', { class: 'andeep' }, mdInline(h('div', { class: 'dh', onclick: function () { if (CURID) openWord(CURID); } }), (D.pre ? '📄 ' : '📜 ') + D.t + ' ' + (D.h || '') + (D.mean ? ' — «' + D.mean + '»' : '')));
     (D.sibs || []).forEach(function (o) {
       b.append(h('button', { class: 'ansib', onclick: function () { window.__HDAN.open(mainOf(D.ALL, Object.keys(D.ALL.units).filter(function (k) { return D.ALL.units[k] === o; })[0])); } },
         mdInline(h('span'), 'كلمة أخرى تُنطق وتُكتب مثلها: ' + o.t + ' «' + o.mean + '» — لها تحليلها الخاص ›')));
