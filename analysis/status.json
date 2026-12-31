@@ -17646,6 +17646,30 @@
    "sessions": 1,
    "last": "2026-12-31",
    "record": "records/l65950/current.md"
+  },
+  "l64580": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/l64580/current.md"
+  },
+  "l851453": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/l851453/current.md"
+  },
+  "l851443": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/l851443/current.md"
   }
  }
 }
