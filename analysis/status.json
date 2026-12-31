@@ -18222,6 +18222,22 @@
    "sessions": 1,
    "last": "2026-12-31",
    "record": "records/l851180/current.md"
+  },
+  "l59890": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/l59890/current.md"
+  },
+  "l851258": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/l851258/current.md"
   }
  }
 }
