@@ -1,0 +1,51 @@
+{
+ "uid": "l42240",
+ "t": "ꜥḏr",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "المُعين المساعد",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "المعيّة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "inf",
+     "why": "الربط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الشواهد كلها من الرسائل، ولا تحدد نوع العون. وفي جملة التسعة رجال كُتبت في النقحرة بحرف كبير، فقد تكون هناك اسم علم.",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
