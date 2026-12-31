@@ -1,0 +1,51 @@
+{
+ "uid": "l28360",
+ "t": "jr.t-nb.t",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "كل أحد، كل عين",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "النظر حاضر غالبًا",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "inf",
+     "why": "الربط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "هل بقي معنى العين حاضرًا في ذهن قائله حيث لا رؤية؟ جملة واحدة لا تكفي للحكم.",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}

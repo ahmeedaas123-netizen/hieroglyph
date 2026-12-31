@@ -1,0 +1,51 @@
+{
+ "uid": "l100520",
+ "t": "ḥꜣ.tj-ꜥ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "حاتي عا: رتبة عالية، عمدة",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "رفيقه الأول",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "inf",
+     "why": "الربط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "متى يكون رتبة شرف ومتى وظيفة عمدة؟ سلاسل الألقاب لا تميّز.",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
