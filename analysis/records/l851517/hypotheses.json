@@ -1,0 +1,51 @@
+{
+ "uid": "l851517",
+ "t": "pw",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "هو / ذلك هو",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "هوية لا حدث",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "inf",
+     "why": "الربط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "في جمل النداء باسم ببي ونيت يأتي pw في النطق والترجمة تقول «يا» أو «هذا»: هل هو هناك إشارة إلى المنادى، لا رابط هوية؟",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
