@@ -1,0 +1,51 @@
+{
+ "uid": "l44000",
+ "t": "wj",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "ـني، أنا",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "بعد «انظر»",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "inf",
+     "why": "الربط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "هل تحمل wj معنى زائدًا على «أنا» في جمل «لأني أعرف أسماءكم»؟ الشواهد لا تظهر إلا التعليل بما قبلها.",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
