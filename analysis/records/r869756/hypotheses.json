@@ -1,0 +1,51 @@
+{
+ "uid": "r869756",
+ "t": "bṯ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "قاطع القصب",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "حرفة موصوفة",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "inf",
+     "why": "الربط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "الجملة السادسة (رسالة) لا يظهر أنها هذا العامل.",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
