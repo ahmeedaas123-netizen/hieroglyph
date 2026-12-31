@@ -38,6 +38,12 @@
      "grade": "text",
      "why": "الجمل",
      "evidence": "new"
+    },
+    {
+     "session": "2026-12-31-6",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
     }
    ]
   },
@@ -74,6 +80,12 @@
     },
     {
      "session": "2026-12-31-5",
+     "grade": "inf",
+     "why": "الربط",
+     "evidence": "new"
+    },
+    {
+     "session": "2026-12-31-6",
      "grade": "inf",
      "why": "الربط",
      "evidence": "new"
@@ -116,6 +128,12 @@
     },
     {
      "session": "2026-12-31-5",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    },
+    {
+     "session": "2026-12-31-6",
      "grade": "open",
      "why": "—",
      "evidence": "new"
