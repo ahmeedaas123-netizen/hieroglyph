@@ -1,0 +1,51 @@
+{
+ "uid": "l851623",
+ "t": "nꜣ",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "الـ (للجمع)، هؤلاء",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "ما تفعله",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "inf",
+     "why": "الربط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "هل أصلها إشارة إلى القريب ثم صارت أداة تعريف؟ الشواهد تحمل الوجهين، والترجمة لا تفصل بينهما.",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
