@@ -42,6 +42,7 @@ for uid in sorted(os.listdir(os.path.join(A, 'records'))):
     det = [m for m in u['members'] if m in DET.get(uid, []) or BYW.get(m, {}).get('t') != u['t']]
     for m in det: md = re.sub(r'^\| *' + m + r' .*\n', '', md, flags=re.M)
     if det: md = re.sub(r'(\| كلمات الوحدة \| )(\d+)', lambda x: x.group(1) + str(len(u['members']) - len(det)), md)
+    if len(det) == len(u['members']): continue                  # لم يبق لها كلمة بلفظها: انتقل تحليلها
     m = re.search(r'<!-- عرض -->(.*?)<!-- /عرض -->', md, flags=re.S)
     reader = m.group(1).strip() if m else ''
     detail = (md[:m.start()] + md[m.end():]) if m else md
