@@ -1,0 +1,51 @@
+{
+ "uid": "l852474",
+ "t": "ḥnꜥ-ḏd",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "وأيضًا، ما يلي",
+   "status": "text",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "text": "في الرسائل",
+   "status": "inf",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "inf",
+     "why": "الربط",
+     "evidence": "new"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "هل تأتي أول الرسالة؟ أكثر ما نراه أنها تصل أمراً بأمر، أما الافتتاح فله الدعاء.",
+   "status": "open",
+   "alt": null,
+   "refs": [],
+   "history": [
+    {
+     "session": "2026-12-31-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    }
+   ]
+  }
+ ]
+}
