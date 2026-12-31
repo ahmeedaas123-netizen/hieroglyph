@@ -48,15 +48,8 @@ for uid in sorted(os.listdir(os.path.join(A, 'records'))):
     cited = [t for t in dict.fromkeys(BYW[m]['t'] for m in det if m in BYW) if t != u['t'] and re.search(r'(?<![\w\u0331\u032f.])' + re.escape(t) + r'(?![\w\u0331\u032f])', reader)]
     if cited: reader += '\n\n## تنبيه\nهذه الكلمات لفظها مختلف عن ' + u['t'] + '، وفُصلت عن هذا التحليل ولا تُحسب من معناه: ' + '، '.join(cited) + '.'
     out['units'][uid] = {'t': u['t'], 'h': head(u), 'updated': (log['sessions'][-1]['date'] if log['sessions'] else ''), 'n': len(log['sessions']), 'reader': reader, 'md': detail, 'main': u['main'], 'mean': (re.search(r'<!-- عنوان: (.*?) -->', md).group(1).strip() if re.search(r'<!-- عنوان: (.*?) -->', md) else mean_of(u, uid))}
-    if '<!-- أولي -->' in md: out['units'][uid]['pre'] = 1
     for m in u['members']:
         if m not in det: out['map'][m] = uid
-# كلمات فُصلت عن جذرها وانضمت لتحليل بنفس لفظها (analysis/joins.json)
-for _u, _ids in json.load(open(os.path.join(A, 'joins.json'), encoding='utf-8')).items():
-    if _u not in out['units']: continue
-    for _m in _ids: out['map'][_m] = _u
-    _l = '\n'.join('- **%s:** %s' % (BYW[_m]['t'], (BYW[_m].get('a') or BYW[_m].get('e') or '')) for _m in _ids if _m in BYW)
-    out['units'][_u]['reader'] += '\n\n## كلمات بنفس اللفظ\nانضمّت هنا للفظها، ولم تدخل في التحليل بعد:\n' + _l
 # مداخل شواهدها لوحدة أخرى: فعل ḫpr مسجل بعنوان «ḫpr (m-sꜣ)»
 for _i,_u in {'858535':'r873698'}.items():
     if _u in out['units']: out['map'][_i]=_u
