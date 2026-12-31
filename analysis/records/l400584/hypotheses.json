@@ -20,6 +20,12 @@
      "grade": "text",
      "why": "الجمل",
      "evidence": "new"
+    },
+    {
+     "session": "2026-12-31-3",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
     }
    ]
   },
@@ -41,12 +47,18 @@
      "grade": "inf",
      "why": "الربط",
      "evidence": "new"
+    },
+    {
+     "session": "2026-12-31-3",
+     "grade": "inf",
+     "why": "الربط",
+     "evidence": "new"
     }
    ]
   },
   {
    "id": "H3",
-   "text": "هل الموضع حجرة حفظ أم ورشة صنع؟ المترجمان يختلفان.",
+   "text": "أهو موضع حفظ أم صنع؟ لا تقوله الجملتان.",
    "status": "open",
    "alt": null,
    "refs": [],
@@ -62,7 +74,16 @@
      "grade": "open",
      "why": "—",
      "evidence": "new"
+    },
+    {
+     "session": "2026-12-31-3",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
     }
+   ],
+   "old_texts": [
+    "هل الموضع حجرة حفظ أم ورشة صنع؟ المترجمان يختلفان."
    ]
   }
  ]
