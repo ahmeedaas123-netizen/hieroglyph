@@ -12,7 +12,6 @@ out = {'v': 1, 'units': {}, 'map': {}}
 DET = json.load(open(os.path.join(A, 'detached.json')))
 HAND = set(json.load(open(os.path.join(A, 'splits.json'))))
 _a = open(os.path.join(H, 'att', 'lemmas.json'), 'rb').read(); ATT = json.loads(gzip.decompress(_a) if _a[:2] == b'\x1f\x8b' else _a)
-EG = r'[A-Za-zꜣꜥḥḫẖšṯḏḳȝꞽıİḤḪŠṮḎꜢꜤ\u0300-\u036f.=]+'
 hidden = []
 CH = {}                                                           # رمز غاردنر → الرسم، من القاموس نفسه
 for x in _W:
@@ -51,13 +50,13 @@ for uid in sorted(os.listdir(os.path.join(A, 'records'))):
     reader = m.group(1).strip() if m else ''
     detail = (md[:m.start()] + md[m.end():]) if m else md
     detail = re.sub(r'^# .*\n', '', detail, count=1, flags=re.M)
-    # قاعدة صاحب المشروع (2026-12-31): «إمّا صحيح أو لا يُعرض». يُحجب (ولا يُحذف) كل تحليل
-    # فيه لفظ غير لفظه، أو دخلت فيه جمل كلمة بلفظ آخر. المكتوبة من جديد على القاعدة (splits.json) مستثناة.
+    # المقصود بالخطأ (صاحب المشروع 2026-12-31): تحليل كلمةٍ يظهر على كلمة أخرى. يُحجب (ولا يُحذف)
+    # التحليل الذي أغلب جمله من لفظ غير لفظه؛ وما سواه يبقى كما هو.
     if uid not in HAND:
-        other = any(x.strip('.') not in ('', u['t'], 'TT', 'TLA') and re.search(r'[a-zꜣꜥḥḫẖšṯḏ]', x) for x in re.findall(EG, reader))
-        if other or any(ATT.get(m, 0) for m in det if BYW.get(m, {}).get('t') != u['t'] or m in DET.get(uid, [])):
+        own = [m for m in u['members'] if m not in det]
+        total = sum(ATT.get(m, 0) for m in u['members']); mine = sum(ATT.get(m, 0) for m in own)
+        if (total and mine * 2 < total) or (not total and BYW.get(u['main'], {}).get('t') != u['t']):
             hidden.append(uid); continue
-        detail = ''
     out['units'][uid] = {'t': u['t'], 'h': head(u), 'updated': (log['sessions'][-1]['date'] if log['sessions'] else ''), 'n': len(log['sessions']), 'reader': reader, 'md': detail, 'main': u['main'], 'mean': (re.search(r'<!-- عنوان: (.*?) -->', md).group(1).strip() if re.search(r'<!-- عنوان: (.*?) -->', md) else mean_of(u, uid))}
     for m in u['members']:
         if m not in det: out['map'][m] = uid
@@ -82,7 +81,7 @@ for uid in out['units']:
     for l in LD:
         if uid in (l['a'], l['b']):
             o = l['b'] if l['a'] == uid else l['a']; out['words'].setdefault(o, wref(o)); lk.append({'o': o, 'n': l['note'], 'g': GR.get(l['status'], l['status'])})
-    out['units'][uid]['net'] = {'p': [], 'l': []} if uid not in HAND else {'p': [pt['id'] for pt in out['patterns'] if uid in pt['u'] or uid in pt['c']], 'l': lk}
+    out['units'][uid]['net'] = {'p': [pt['id'] for pt in out['patterns'] if uid in pt['u'] or uid in pt['c']], 'l': lk}
 json.dump(sorted(hidden), open(os.path.join(A, 'hidden.json'), 'w'))
 json.dump(out, open(os.path.join(H, 'deep.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 print(len(out['units']), 'وحدة،', len(out['map']), 'كلمة مربوطة')
