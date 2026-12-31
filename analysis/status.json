@@ -12590,6 +12590,38 @@
    "sessions": 1,
    "last": "2026-12-31",
    "record": "records/r872927/current.md"
+  },
+  "r868895": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/r868895/current.md"
+  },
+  "r877118": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/r877118/current.md"
+  },
+  "r876125": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/r876125/current.md"
+  },
+  "r876152": {
+   "st": "studied",
+   "at": "2026-12-31",
+   "session": "2026-12-31-1",
+   "sessions": 1,
+   "last": "2026-12-31",
+   "record": "records/r876152/current.md"
   }
  }
 }
