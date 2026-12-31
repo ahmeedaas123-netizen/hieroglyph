@@ -14,6 +14,12 @@
      "grade": "text",
      "why": "الجمل",
      "evidence": "new"
+    },
+    {
+     "session": "2026-12-31-2",
+     "grade": "text",
+     "why": "الجمل",
+     "evidence": "new"
     }
    ]
   },
@@ -29,6 +35,12 @@
      "grade": "inf",
      "why": "حبل القياس",
      "evidence": "new"
+    },
+    {
+     "session": "2026-12-31-2",
+     "grade": "inf",
+     "why": "حبل القياس",
+     "evidence": "new"
     }
    ]
   },
@@ -41,6 +53,12 @@
    "history": [
     {
      "session": "2026-12-31-1",
+     "grade": "open",
+     "why": "—",
+     "evidence": "new"
+    },
+    {
+     "session": "2026-12-31-2",
      "grade": "open",
      "why": "—",
      "evidence": "new"
